@@ -4,7 +4,7 @@
   * [UpcA UPC-A]
   * [UpcE UPC-E]
   * [ISBN](ISBN)
-  * [Ismn ISMN]
+  * [ISMN](ISMN)
   * [Issn ISSN]
 * GS1 DataBar
   * [DataBarOmni GS1 DataBar Omnidirectional]
