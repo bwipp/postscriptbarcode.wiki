@@ -3,7 +3,7 @@
   * [Ean8 EAN-8]
   * [UpcA UPC-A]
   * [UpcE UPC-E]
-  * [Isbn ISBN]
+  * [ISBN](ISBN)
   * [Ismn ISMN]
   * [Issn ISSN]
 * GS1 DataBar
