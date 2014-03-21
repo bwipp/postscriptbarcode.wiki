@@ -1,4 +1,4 @@
-The wiki is in the process of being move to here.
+The wiki is in the process of being moved to here.
 
 For the time being see here:
 
