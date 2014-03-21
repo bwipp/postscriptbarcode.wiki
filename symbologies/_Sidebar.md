@@ -1,7 +1,7 @@
 * Point of Sale
   * [Ean13 EAN-13]
   * [Ean8 EAN-8]
-  * [UpcA UPC-A]
+  * [UPC-A](UPC-A)
   * [UpcE UPC-E]
   * [ISBN](ISBN)
   * [ISMN](ISMN)
@@ -9,7 +9,7 @@
 * GS1 DataBar
   * [DataBarOmni GS1 DataBar Omnidirectional]
   * [DataBarStacked GS1 DataBar Stacked]
-  * [DataBarStackedOmni GS1 DataBar Stacked Omnidirectional]
+  * [GS1 DataBar Stacked Omnidirectional](GS1-DataBar-Stacked-Omnidirectional)
   * [DataBarTruncated GS1 DataBar Truncated]
   * [DataBarLimited GS1 DataBar Limited]
   * [DataBarExpanded GS1 DataBar Expanded]
