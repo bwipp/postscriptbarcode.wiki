@@ -1,4 +1,4 @@
-<!-- title: UPC-A -->
+<!-- --- title: New Title -->
 
 UPC-A
 =====
