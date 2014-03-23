@@ -1,6 +1,7 @@
 **The documentation is in the process of being migrated here. For the time being see [here](https://code.google.com/p/postscriptbarcode/wiki/Symbologies).**
 
-Point of Sale:
+**Point of Sale**
+
   * [EAN-13](EAN-13)
   * [EAN-8](EAN-8)
   * [UPC-A](UPC-A)
@@ -9,7 +10,8 @@ Point of Sale:
   * [ISMN](ISMN)
   * [ISSN](ISSN)
 
-GS1 DataBar:
+**GS1 DataBar**
+
   * [GS1 DataBar Omnidirectional](GS1-DataBar-Omnidirectional)
   * [GS1 DataBar Stacked](GS1-DataBar-Stacked)
   * [GS1 DataBar Stacked Omnidirectional](GS1-DataBar-Stacked-Omnidirectional)
@@ -18,7 +20,8 @@ GS1 DataBar:
   * [GS1 DataBar Expanded](GS1-DataBar-Expanded)
   * [GS1 DataBar Expanded Stacked](GS1-DataBar-Expanded-Stacked)
 
-Supply Chain:
+**Supply Chain**
+
   * [GS1 DataMatrix](GS1-DataMatrix)
   * [GS1 QR Code](GS1-QR-Code)
   * [GS1-128](GS1-128)
@@ -26,14 +29,16 @@ Supply Chain:
   * [ITF-14](ITF-14)
   * [SSCC-18](SSCC-18)
 
-Common 2D Symbols:
+**Common 2D Symbols**
+
   * [Aztec Code](Aztec-Code)
   * [Data Matrix](Data-Matrix)
   * [MicroPDF417](MicroPDF417)
   * [PDF417](PDF417)
   * [QR Code](QR-Code)
 
-Common 1D Symbols:
+**Common 1D Symbols**
+
   * [Code 128](Code-128)
   * [Code 39](Code-39)
   * [Code 39 Extended](Code-39-Extended)
@@ -41,7 +46,8 @@ Common 1D Symbols:
   * [Code 93 Extended](Code-93-Extended)     
   * [Interleaved 2 of 5](Interleaved-2-of-5)
 
-Postal Symbols:
+**Postal Symbols**
+
   * [Australia Post](Australia-Post)
   * [Deutsche Post Identcode](Deutsche-Post-Identcode)
   * [Deutsche Post Leitcode](Deutsche-Post-Leitcode)
@@ -54,19 +60,22 @@ Postal Symbols:
   * [USPS PLANET](USPS-PLANET)
   * [USPS FIM symbols](USPS-FIM-symbols)
 
-Pharmaceutical Symbols:
+**Pharmaceutical Symbols**
+
   * [Italian Pharmacode](Italian-Pharmacode)
   * [Pharmacode](Pharmacode)
   * [Two-track Pharmacode](Two-track-Pharmacode)
   * [PZN](PZN)
 
-Less-used 2D Symbols:
+**Less-used 2D Symbols**
+
   * [Codablock F](Codablock-F)
   * [Code 16K](Code-16K)
   * [Code 49](Code-49)
   * [Code One](Code-One)
 
-Less-used 1D Symbols:
+**Less-used 1D Symbols**
+
   * [BC412](BC412)
   * [Channel Code](Channel-Code)
   * [Codabar](Codabar)
@@ -77,7 +86,8 @@ Less-used 1D Symbols:
   * [PosiCode](PosiCode)
   * [Telepen](Telepen)
 
-[GS1 Composite Symbols](GS1-Composite-Symbols):
+[GS1 Composite Symbols](GS1-Composite-Symbols)
+
   * [EAN-13 Composite](EAN-13-Composite)
   * [EAN-8 Composite](EAN-8-Composite)
   * [UPC-A Composite](UPC-A-Composite)
@@ -91,7 +101,8 @@ Less-used 1D Symbols:
   * [GS1 DataBar Expanded Stacked Composite](GS1-DataBar-Expanded-Stacked-Composite)
   * [GS1-128 Composite](GS1-128-Composite)
 
-[HIBC Symbols](HIBC-Symbols):
+[HIBC Symbols](HIBC-Symbols)
+
   * [HIBC Code 39](HIBC-Code-39)
   * [HIBC Code 128](HIBC-Code-128)
   * [HIBC PDF417](HIBC-PDF417)
@@ -100,12 +111,14 @@ Less-used 1D Symbols:
   * [HIBC Data Matrix](HIBC-Data-Matrix)
   * [HIBC Codablock F](HIBC-Codablock-F)
 
-Raw Symbols:
+**Raw Symbols**
+
   * [DAFT](DAFT)
   * [Flattermarken](Flattermarken)
   * [Raw](Raw)
 
-Partial Symbols:
+**Partial Symbols**
+
   * [EAN-2](EAN-2)
   * [EAN-5](EAN-5)
   * [GS1 Composite Component](GS1-Composite-Component)
