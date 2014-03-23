@@ -31,6 +31,8 @@ Identical symbols, input provided with and without an ISBN check digit:
     0 0 moveto (978-1-873671-00-9) (includetext)
     /isbn /uk.co.terryburton.bwipp findresource exec
 
+Equivalently:
+
     0 0 moveto (978-1-873671-00) (includetext)
     /isbn /uk.co.terryburton.bwipp findresource exec
 
@@ -48,6 +50,8 @@ The following ISBN-10 input will be automatically upgraded to a valid ISBN-13 sy
     0 0 moveto (1-86074-271-2) (includetext) /isbn
     /uk.co.terryburton.bwipp findresource exec
 
+Equivalently:
+
     0 0 moveto (1-86074-271) (includetext) /isbn
     /uk.co.terryburton.bwipp findresource exec
 
@@ -63,7 +67,7 @@ The following will generate an obsolete ISBN-10 symbol:
     0 0 moveto (1-86074-271-8) (legacy includetext guardwhitespace)
     /isbn /uk.co.terryburton.bwipp findresource exec
 
-The following is equivalent:
+Equivalently:
 
     0 0 moveto (1-86074-271) (legacy includetext guardwhitespace)
     /isbn /uk.co.terryburton.bwipp findresource exec
