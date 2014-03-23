@@ -8,28 +8,28 @@ Point of Sale:
   * [ISSN](ISSN)
 
 GS1 DataBar:
-  * [GS1 DataBar Omnidirectional]
-  * [GS1 DataBar Stacked]
+  * [GS1 DataBar Omnidirectional](GS1-DataBar-Omnidirectional)
+  * [GS1 DataBar Stacked](GS1-DataBar-Stacked)
   * [GS1 DataBar Stacked Omnidirectional](GS1-DataBar-Stacked-Omnidirectional)
-  * [GS1 DataBar Truncated]
-  * [GS1 DataBar Limited]
-  * [GS1 DataBar Expanded]
-  * [GS1 DataBar Expanded Stacked]
+  * [GS1 DataBar Truncated](GS1-DataBar-Truncated)
+  * [GS1 DataBar Limited](GS1-DataBar-Limited)
+  * [GS1 DataBar Expanded](GS1-DataBar-Expanded)
+  * [GS1 DataBar Expanded Stacked](GS1-DataBar-Expanded-Stacked)
 
 Supply Chain:
-  * [GS1 DataMatrix]
-  * [GS1 QR Code]
-  * [GS1-128]
-  * [EAN-14]
-  * [ITF-14]
-  * [SSCC-18]
+  * [GS1 DataMatrix](GS1-DataMatrix)
+  * [GS1 QR Code](GS1-QR-Code)
+  * [GS1-128](GS1-128)
+  * [EAN-14](EAN-14)
+  * [ITF-14](ITF-14)
+  * [SSCC-18](SSCC-18)
 
 Common 2D Symbols:
-  * [Aztec Code]
-  * [Data Matrix]
-  * [MicroPDF417]
-  * [PDF417]
-  * [QR Code]
+  * [Aztec Code](Aztec-Code)
+  * [Data Matrix](Data-Matrix)
+  * [MicroPDF417](MicroPDF417)
+  * [PDF417](PDF417)
+  * [QR Code](QR-Code)
 
 Common 1D Symbols:
   * [Code 128]
