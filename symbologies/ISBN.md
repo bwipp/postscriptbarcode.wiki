@@ -1,5 +1,3 @@
-<!-- #summary Reference for ISBN ->>
-
 ISBN
 ====
 
@@ -16,7 +14,7 @@ Data and Options
   * The data can also be provided in legacy ISBN-10 format as 9 or 10 digits separated appropriately by dash characters _-_. This will be automatically upgraded to the ISBN-13 format.
   * If the last digit of the primary data is not given then the ISBN checkdigit is calculated automatically.
   * The **legacy** option prevents ISBN-10 input from being upgraded to ISBN-13 and will result in a symbol that is obsolete and should not be used at point of sale.
-  * The primary data can optionally be followed by a space then two or five digits if an [Ean2 EAN-2] or [Ean5 EAN-5] add-on is required.
+  * The primary data can optionally be followed by a space then two or five digits if an [EAN-2](EAN-2) or [EAN-5](EAN-5) add-on is required.
   * The **includetext** option should normally be supplied.
   * The **guardwhitespace** option enables the display of whitespace guard marks.
   * The following options are also relevant to this barcode symbology:
@@ -38,7 +36,7 @@ Identical symbols, input provided with and without an ISBN check digit:
 
 ![](images/isbn-1.png)
 
-An ISBN with a [Ean5 5 digit add-on]:
+An ISBN with a [5 digit add-on](EAN-5):
 
     0 0 moveto (978-1-873671-00-9 54499) (includetext guardwhitespace)
     /isbn /uk.co.terryburton.bwipp findresource exec
@@ -71,4 +69,3 @@ The following is equivalent:
     /isbn /uk.co.terryburton.bwipp findresource exec
 
 ![](images/isbn-4.png)
-
