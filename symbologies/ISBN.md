@@ -1,7 +1,4 @@
-ISBN
-====
-
-An ISBN barcode is an [EAN-13](EAN-13) with prefix _978_ for the older ISBN-10 format, and others for the new ISBN-13 format, used to identify books. The ISBN-10 format was depreciated for public use after 1st January 2007.
+An **ISBN** barcode is an [EAN-13](EAN-13) with prefix _978_ for the older ISBN-10 format, and others for the new ISBN-13 format, used to identify books. The ISBN-10 format was depreciated for public use after 1st January 2007.
 
 Also known as: ISBN-13, ISBN-10, International Standard Book Number, Bookland EAN-13.
 
