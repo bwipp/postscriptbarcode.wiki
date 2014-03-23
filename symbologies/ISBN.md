@@ -30,23 +30,28 @@ Example ISBN
 
 Identical symbols, input provided with and without an ISBN check digit:
 
-    0 0 moveto (978-1-873671-00-9) (includetext) /isbn /uk.co.terryburton.bwipp findresource exec
+    0 0 moveto (978-1-873671-00-9) (includetext)
+    /isbn /uk.co.terryburton.bwipp findresource exec
 
-    0 0 moveto (978-1-873671-00) (includetext) /isbn /uk.co.terryburton.bwipp findresource exec
+    0 0 moveto (978-1-873671-00) (includetext)
+    /isbn /uk.co.terryburton.bwipp findresource exec
 
 ![](images/isbn-1.png)
 
 An ISBN with a [Ean5 5 digit add-on]:
 
-    0 0 moveto (978-1-873671-00-9 54499) (includetext guardwhitespace) /isbn /uk.co.terryburton.bwipp findresource exec
+    0 0 moveto (978-1-873671-00-9 54499) (includetext guardwhitespace)
+    /isbn /uk.co.terryburton.bwipp findresource exec
 
 ![](images/isbn-2.png)
 
 The following ISBN-10 input will be automatically upgraded to a valid ISBN-13 symbol:
 
-    0 0 moveto (1-86074-271-2) (includetext) /isbn /uk.co.terryburton.bwipp findresource exec
+    0 0 moveto (1-86074-271-2) (includetext) /isbn
+    /uk.co.terryburton.bwipp findresource exec
 
-    0 0 moveto (1-86074-271) (includetext) /isbn /uk.co.terryburton.bwipp findresource exec
+    0 0 moveto (1-86074-271) (includetext) /isbn
+    /uk.co.terryburton.bwipp findresource exec
 
 ![](images/isbn-3.png)
 
@@ -55,9 +60,11 @@ Example ISBN-10 (legacy format not for use at P.O.S.)
 
 The following will generate an obsolete ISBN-10 symbol:
 
-    0 0 moveto (1-86074-271-8) (legacy includetext guardwhitespace) /isbn /uk.co.terryburton.bwipp findresource exec
+    0 0 moveto (1-86074-271-8) (legacy includetext guardwhitespace)
+    /isbn /uk.co.terryburton.bwipp findresource exec
 
-    0 0 moveto (1-86074-271) (legacy includetext guardwhitespace) /isbn /uk.co.terryburton.bwipp findresource exec
+    0 0 moveto (1-86074-271) (legacy includetext guardwhitespace)
+    /isbn /uk.co.terryburton.bwipp findresource exec
 
 ![](images/isbn-4.png)
 
