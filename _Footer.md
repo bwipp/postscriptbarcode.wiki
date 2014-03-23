@@ -1,1 +1,1 @@
-Home | Download | Reference | Source | Issues | Mailing List | Copyright © 2004-2014 Terry Burton
+[Home](http://www.terryburton.co.uk/barcodewriter/) | [Download](https://github.com/bwipp/postscriptbarcode/releases/latest) | [Reference](https://github.com/bwipp/postscriptbarcode/wiki) | [Source](https://github.com/bwipp/postscriptbarcode) | [Issues](https://github.com/bwipp/postscriptbarcode/issues) | [Mailing List](https://groups.google.com/forum/#!forum/postscriptbarcode) | Copyright © 2004-2014 Terry Burton
