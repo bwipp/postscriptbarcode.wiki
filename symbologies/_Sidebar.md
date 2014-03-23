@@ -32,78 +32,78 @@ Common 2D Symbols:
   * [QR Code](QR-Code)
 
 Common 1D Symbols:
-  * [Code 128]
-  * [Code 39]
-  * [Code 39 Extended]
-  * [Code 93]
-  * [Code 93 Extended]     
-  * [Interleaved 2 of 5]
+  * [Code 128](Code-128)
+  * [Code 39](Code-39)
+  * [Code 39 Extended](Code-39-Extended)
+  * [Code 93](Code-93)
+  * [Code 93 Extended](Code-93-Extended)     
+  * [Interleaved 2 of 5](Interleaved-2-of-5)
 
 Postal Symbols:
-  * [Australia Post]
-  * [Deutsche Post Identcode]
-  * [Deutsche Post Leitcode]
-  * [Japan Post]
-  * [MaxiCode]
-  * [Royal Mail]
-  * [Royal TNT Post]
-  * [USPS Intelligent Mail]
-  * [USPS POSTNET]
-  * [USPS PLANET]
-  * [USPS FIM symbols]
+  * [Australia Post](Australia-Post)
+  * [Deutsche Post Identcode](Deutsche-Post-Identcode)
+  * [Deutsche Post Leitcode](Deutsche-Post-Leitcode)
+  * [Japan Post](Japan-Post)
+  * [MaxiCode](MaxiCode)
+  * [Royal Mail](Royal-Mail)
+  * [Royal TNT Post](Royal-TNT-Post)
+  * [USPS Intelligent Mail](USPS-Intelligent-Mail)
+  * [USPS POSTNET](USPS-POSTNET)
+  * [USPS PLANET](USPS-PLANET)
+  * [USPS FIM symbols](USPS-FIM-symbols)
 
 Pharmaceutical Symbols:
-  * [Italian Pharmacode]
-  * [Pharmacode]
-  * [Two-track Pharmacode]
-  * [PZN]
+  * [Italian Pharmacode](Italian-Pharmacode)
+  * [Pharmacode](Pharmacode)
+  * [Two-track Pharmacode](Two-track-Pharmacode)
+  * [PZN](PZN)
 
 Less-used 2D Symbols:
-  * [Codablock F]
-  * [Code 16K]
-  * [Code 49]
-  * [Code One]
+  * [Codablock F](Codablock-F)
+  * [Code 16K](Code-16K)
+  * [Code 49](Code-49)
+  * [Code One](Code-One)
 
 Less-used 1D Symbols:
-  * [BC412]
-  * [Channel Code]
-  * [Codabar]
-  * [Code 11]
-  * [Code 25]
-  * [MSI Plessey]
-  * [Plessey]
-  * [PosiCode]
-  * [Telepen]
+  * [BC412](BC412)
+  * [Channel Code](Channel-Code)
+  * [Codabar](Codabar)
+  * [Code 11](Code-11)
+  * [Code 25](Code-25)
+  * [MSI Plessey](MSI-Plessey)
+  * [Plessey](Plessey)
+  * [PosiCode](PosiCode)
+  * [Telepen](Telepen)
 
 [Gs1Composite GS1 Composite Symbols]:
-  * [EAN-13 Composite]
-  * [EAN-8 Composite]
-  * [UPC-A Composite]
-  * [UPC-E Composite]
-  * [GS1 DataBar Omnidirectional Composite]
-  * [GS1 DataBar Stacked Composite]
-  * [GS1 DataBar Stacked Omnidirectional Composite]
-  * [GS1 DataBar Truncated Composite]
-  * [GS1 DataBar Limited Composite]
-  * [GS1 DataBar Expanded Composite]
-  * [GS1 DataBar Expanded Stacked Composite]
-  * [GS1-128 Composite]
+  * [EAN-13 Composite](EAN-13-Composite)
+  * [EAN-8 Composite](EAN-8-Composite)
+  * [UPC-A Composite](UPC-A-Composite)
+  * [UPC-E Composite](UPC-E-Composite)
+  * [GS1 DataBar Omnidirectional Composite](GS1-DataBar-Omnidirectional-Composite)
+  * [GS1 DataBar Stacked Composite](GS1-DataBar-Stacked-Composite)
+  * [GS1 DataBar Stacked Omnidirectional Composite](GS1-DataBar-Stacked-Omnidirectional-Composite)
+  * [GS1 DataBar Truncated Composite](GS1-DataBar-Truncated-Composite)
+  * [GS1 DataBar Limited Composite](GS1-DataBar-Limited-Composite)
+  * [GS1 DataBar Expanded Composite](GS1-DataBar-Expanded-Composite)
+  * [GS1 DataBar Expanded Stacked Composite](GS1-DataBar-Expanded-Stacked-Composite)
+  * [GS1-128 Composite](GS1-128-Composite)
 
 [Hibc HIBC Symbols]:
-  * [HIBC Code 39]
-  * [HIBC Code 128]
-  * [HIBC PDF417]
-  * [HIBC MicroPDF417]
-  * [HIBC QR Code]
-  * [HIBC Data Matrix]
-  * [HIBC Codablock F]
+  * [HIBC Code 39](HIBC-Code-39)
+  * [HIBC Code 128](HIBC-Code-128)
+  * [HIBC PDF417](HIBC-PDF417)
+  * [HIBC MicroPDF417](HIBC-MicroPDF417)
+  * [HIBC QR Code](HIBC-QR-Code)
+  * [HIBC Data Matrix](HIBC-Data-Matrix)
+  * [HIBC Codablock F](HIBC-Codablock-F)
 
 Raw Symbols:
-  * [DAFT]
-  * [Flattermarken]
-  * [Raw]
+  * [DAFT](DAFT)
+  * [Flattermarken](Flattermarken)
+  * [Raw](Raw)
 
 Partial Symbols:
-  * [EAN-2]
-  * [EAN-5]
-  * [GS1 Composite Component]
+  * [EAN-2](EAN-2)
+  * [EAN-5](EAN-5)
+  * [GS1 Composite Component](GS1-Composite-Component)
