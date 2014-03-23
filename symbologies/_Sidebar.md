@@ -75,7 +75,7 @@ Less-used 1D Symbols:
   * [PosiCode](PosiCode)
   * [Telepen](Telepen)
 
-[Gs1Composite GS1 Composite Symbols]:
+[GS1 Composite Symbols](GS1-Composite-Symbols):
   * [EAN-13 Composite](EAN-13-Composite)
   * [EAN-8 Composite](EAN-8-Composite)
   * [UPC-A Composite](UPC-A-Composite)
@@ -89,7 +89,7 @@ Less-used 1D Symbols:
   * [GS1 DataBar Expanded Stacked Composite](GS1-DataBar-Expanded-Stacked-Composite)
   * [GS1-128 Composite](GS1-128-Composite)
 
-[Hibc HIBC Symbols]:
+[HIBC Symbols](HIBC-Symbols):
   * [HIBC Code 39](HIBC-Code-39)
   * [HIBC Code 128](HIBC-Code-128)
   * [HIBC PDF417](HIBC-PDF417)
