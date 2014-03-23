@@ -63,6 +63,8 @@ The following will generate an obsolete ISBN-10 symbol:
     0 0 moveto (1-86074-271-8) (legacy includetext guardwhitespace)
     /isbn /uk.co.terryburton.bwipp findresource exec
 
+The following is equivalent:
+
     0 0 moveto (1-86074-271) (legacy includetext guardwhitespace)
     /isbn /uk.co.terryburton.bwipp findresource exec
 
