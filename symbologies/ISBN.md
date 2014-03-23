@@ -36,14 +36,14 @@ Equivalently:
     0 0 moveto (978-1-873671-00) (includetext)
     /isbn /uk.co.terryburton.bwipp findresource exec
 
-![](images/isbn-1.png)
+[[images/isbn-1.png|frame]]
 
 An ISBN with a [5 digit add-on](EAN-5):
 
     0 0 moveto (978-1-873671-00-9 54499) (includetext guardwhitespace)
     /isbn /uk.co.terryburton.bwipp findresource exec
 
-![](images/isbn-2.png)
+[[images/isbn-2.png]]
 
 The following ISBN-10 input will be automatically upgraded to a valid ISBN-13 symbol:
 
@@ -55,7 +55,7 @@ Equivalently:
     0 0 moveto (1-86074-271) (includetext) /isbn
     /uk.co.terryburton.bwipp findresource exec
 
-![](images/isbn-3.png)
+[[images/isbn-3.png]]
 
 Example ISBN-10
 ---------------
@@ -72,4 +72,4 @@ Equivalently:
     0 0 moveto (1-86074-271) (legacy includetext guardwhitespace)
     /isbn /uk.co.terryburton.bwipp findresource exec
 
-![](images/isbn-4.png)
+[[images/isbn-4.png]]
