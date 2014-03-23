@@ -1,4 +1,4 @@
-** The documentation is in the process of being migrated here. For the time being see [here](https://code.google.com/p/postscriptbarcode/wiki/Symbologies). **
+**The documentation is in the process of being migrated here. For the time being see [here](https://code.google.com/p/postscriptbarcode/wiki/Symbologies).**
 
 Point of Sale:
   * [EAN-13](EAN-13)
