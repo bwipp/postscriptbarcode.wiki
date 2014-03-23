@@ -26,7 +26,7 @@ Data and Options
     * **isbntextyoffset**: Vertical position of ISBN text, in points
 
 Example ISBN
-============
+------------
 
 Identical symbols, input provided with and without an ISBN check digit:
 
@@ -55,8 +55,10 @@ The following ISBN-10 input will be automatically upgraded to a valid ISBN-13 sy
 
 ![](images/isbn-3.png)
 
-Example ISBN-10 (legacy format not for use at P.O.S.)
------------------------------------------------------
+Example ISBN-10
+---------------
+
+Note: ISBN-10 is a legacy format not for use at P.O.S.
 
 The following will generate an obsolete ISBN-10 symbol:
 
