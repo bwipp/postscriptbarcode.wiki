@@ -81,93 +81,109 @@ GS1 DataBar Truncated, RSS-14 Truncated, GS1 DataBar Truncated Composite, RSS-14
 
 || [https://code.google.com/p/postscriptbarcode/wiki/DataBarTruncated http://wiki.postscriptbarcode.googlecode.com/git/images/databartruncated-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/Gs1Composite http://wiki.postscriptbarcode.googlecode.com/git/images/databartruncatedcomposite-1.png] ||
 
-===[DataBarLimited GS1 DataBar Limited]===
+[GS1 DataBar Limited](GS1-DataBar-Limited)
+------------------------------------------
 
 GS1 DataBar Limited, RSS Limited, GS1 DataBar Limited Composite, RSS Limited Composite
 
 || [https://code.google.com/p/postscriptbarcode/wiki/DataBarLimited http://wiki.postscriptbarcode.googlecode.com/git/images/databarlimited-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/Gs1Composite http://wiki.postscriptbarcode.googlecode.com/git/images/databarlimitedcomposite-1.png] ||
 
-===[DataBarExpanded GS1 DataBar Expanded]===
+[GS1 DataBar Expanded](GS1 DataBar Expanded)
+--------------------------------------------
 
 GS1 DataBar Expanded, RSS Expanded, GS1 DataBar Expanded Composite, RSS Expanded Composite
 
 || [https://code.google.com/p/postscriptbarcode/wiki/DataBarExpanded http://wiki.postscriptbarcode.googlecode.com/git/images/databarexpanded-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/Gs1Composite http://wiki.postscriptbarcode.googlecode.com/git/images/databarexpandedcomposite-1.png] ||
 
-===[DataBarExpandedStacked GS1 DataBar Expanded Stacked]===
+[GS1 DataBar Expanded Stacked](GS1 DataBar Expanded Stacked)
+------------------------------------------------------------
 
 GS1 DataBar Expanded Stacked, RSS Expanded Stacked, GS1 DataBar Expanded Stacked Composite, RSS Expanded Stacked Composite
 
 || [https://code.google.com/p/postscriptbarcode/wiki/DataBarExpandedStacked http://wiki.postscriptbarcode.googlecode.com/git/images/databarexpandedstacked-1.png ] || || [https://code.google.com/p/postscriptbarcode/wiki/Gs1Composite http://wiki.postscriptbarcode.googlecode.com/git/images/databarexpandedstackedcomposite-1.png] ||
 
-===[Ean128 GS1-128]===
+[GS1-128](GS1-128)
+------------------
 
 GS1-128, UCC/EAN-128, EAN-128, UCC-128, GS1-128 Composite
 
 || [https://code.google.com/p/postscriptbarcode/wiki/Ean128 http://wiki.postscriptbarcode.googlecode.com/git/images/ean128-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/Gs1Composite http://wiki.postscriptbarcode.googlecode.com/git/images/ean128composite-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/Gs1Composite http://wiki.postscriptbarcode.googlecode.com/git/images/ean128composite-2.png] ||
 
-===[Sscc18 SSCC-18]===
+[SSCC-18](SSCC-18)
+------------------
 
 SSCC-18, EAN-18, NVE
 
 || [https://code.google.com/p/postscriptbarcode/wiki/Sscc18 http://wiki.postscriptbarcode.googlecode.com/git/images/sscc18-1.png] || 
 
-===[Ean14 EAN-14]===
+[EAN-14](EAN-14)
+----------------
 
 EAN-14, UCC-14
 
 || [https://code.google.com/p/postscriptbarcode/wiki/Ean14 http://wiki.postscriptbarcode.googlecode.com/git/images/ean14-1.png] ||
 
-===[Itf14 ITF-14]===
+[ITF-14](ITF-14)
+----------------
 
 ITF-14, SCC-14, UPC Case Code
 
 || [https://code.google.com/p/postscriptbarcode/wiki/Itf14 http://wiki.postscriptbarcode.googlecode.com/git/images/itf-14-1.png ] ||
 
-===[QrCode QR Code]===
+[QR Code](QR-Code)
+------------------
 
 QR Code, Quick Response Code, Micro QR Code 
 
 || [https://code.google.com/p/postscriptbarcode/wiki/QrCode http://wiki.postscriptbarcode.googlecode.com/git/images/qrcode-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/QrCode http://wiki.postscriptbarcode.googlecode.com/git/images/qrcode-4.png] ||
 || Full || || Micro ||
 
-===[Gs1QrCode GS1 QR Code]===
+[GS1 QR Code](GS1-QR-Code)
+--------------------------
 
 || [https://code.google.com/p/postscriptbarcode/wiki/Gs1QrCode http://wiki.postscriptbarcode.googlecode.com/git/images/gs1qrcode-1.png] ||
 
-===[DataMatrix Data Matrix]===
+[Data Matrix](Data Matrix)
+--------------------------
 
 Data Matrix, Data Matrix ECC 200
 
 || [https://code.google.com/p/postscriptbarcode/wiki/DataMatrix  http://wiki.postscriptbarcode.googlecode.com/git/images/datamatrix-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/DataMatrix http://wiki.postscriptbarcode.googlecode.com/git/images/datamatrix-3.png ] ||
 
-===[Gs1DataMatrix GS1 Data Matrix]===
+[GS1 Data Matrix](GS1 Data Matrix)
+----------------------------------
 
 || [https://code.google.com/p/postscriptbarcode/wiki/GS1DataMatrix http://wiki.postscriptbarcode.googlecode.com/git/images/gs1datamatrix-1.png] ||
 
-===[AztecCode Aztec Code]===
+[Aztec Code](Aztec Code)
+------------------------
 
 Aztec Code, Compact Aztec Code, Aztec Runes
 
 || [[https://code.google.com/p/postscriptbarcode/wiki/AztecCode http://wiki.postscriptbarcode.googlecode.com/git/images/aztec-2.png] || || [https://code.google.com/p/postscriptbarcode/wiki/AztecCode http://wiki.postscriptbarcode.googlecode.com/git/images/aztec-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/AztecCode http://wiki.postscriptbarcode.googlecode.com/git/images/aztec-3.png] ||
 || Full || || Compact || || Rune ||
 
-===[Pdf417 PDF147]===
+[PDF147](PDF147)
+----------------
 
 PDF417, Truncated PDF417
 
 || [https://code.google.com/p/postscriptbarcode/wiki/Pdf417 http://wiki.postscriptbarcode.googlecode.com/git/images/pdf417-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/Pdf417 http://wiki.postscriptbarcode.googlecode.com/git/images/pdf417-3.png] ||
 
-===[MicroPdf417 Micro PDF417]===
+[Micro PDF417](Micro PDF417)
+----------------------------
 
 || [https://code.google.com/p/postscriptbarcode/wiki/MicroPdf417 http://wiki.postscriptbarcode.googlecode.com/git/images/micropdf417-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/MicroPdf417 http://wiki.postscriptbarcode.googlecode.com/git/images/micropdf417-2.png] ||
 
-===[MaxiCode MaxiCode]===
+[MaxiCode](MaxiCode)
+--------------------
 
 MaxiCode, UPS Code, Code 6
 
 || [https://code.google.com/p/postscriptbarcode/wiki/MaxiCode http://wiki.postscriptbarcode.googlecode.com/git/images/maxicode-1.png] ||
 
-===[CodablockF Codablock-F]===
+[Codablock-F](Codablock-F)
+--------------------------
 
 || [https://code.google.com/p/postscriptbarcode/wiki/CodablockF http://wiki.postscriptbarcode.googlecode.com/git/images/codablockf-2.png] ||
 
