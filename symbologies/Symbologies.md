@@ -199,168 +199,197 @@ MaxiCode, UPS Code, Code 6
 
 || [https://code.google.com/p/postscriptbarcode/wiki/CodablockF http://wiki.postscriptbarcode.googlecode.com/git/images/codablockf-2.png] ||
 
-===[Code16K Code 16K]===
+[Code 16K](Code-16K)
+--------------------
 
 Code 16K, USS-16K
 
 || [https://code.google.com/p/postscriptbarcode/wiki/Code16K http://wiki.postscriptbarcode.googlecode.com/git/images/code16k-1.png] ||
 
-===[Code49 Code 49]===
+[Code 49](Code-49)
+------------------
 
 Code 49, USS-49
 
 || [https://code.google.com/p/postscriptbarcode/wiki/Code49 http://wiki.postscriptbarcode.googlecode.com/git/images/code49-1.png] ||
 
-===[CodeOne Code One]===
+[Code One](Code-One)
+--------------------
 
 Code One, Code 1, Code 1S
 
 || [https://code.google.com/p/postscriptbarcode/wiki/CodeOne http://wiki.postscriptbarcode.googlecode.com/git/images/codeone-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/CodeOne http://wiki.postscriptbarcode.googlecode.com/git/images/codeone-3.png] || || [https://code.google.com/p/postscriptbarcode/wiki/CodeOne http://wiki.postscriptbarcode.googlecode.com/git/images/codeone-4.png] ||
 
-===[Postnet USPS POSTNET]===
+[USPS POSTNET](USPS-POSTNET)
+----------------------------
 
 || [https://code.google.com/p/postscriptbarcode/wiki/Postnet http://wiki.postscriptbarcode.googlecode.com/git/images/postnet-1.png] ||
 
-===[Planet USPS PLANET]===
+[USPS PLANET](USPS PLANET)
+--------------------------
 
 || [https://code.google.com/p/postscriptbarcode/wiki/Planet http://wiki.postscriptbarcode.googlecode.com/git/images/planet-1.png] ||
 
-===[OneCode USPS Intelligent Mail]===
+[USPS Intelligent Mail](USPS-Intelligent-Mail)
+----------------------------------------------
 
 USPS Intelligent Mail, USPS OneCode
 
 || [https://code.google.com/p/postscriptbarcode/wiki/OneCode http://wiki.postscriptbarcode.googlecode.com/git/images/onecode-1.png] ||
 
-===[Symbol USPS FIM]===
+[USPS FIM](USPS-FIM)
+--------------------
 
 || [https://code.google.com/p/postscriptbarcode/wiki/Symbol http://wiki.postscriptbarcode.googlecode.com/git/images/fima-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/Symbol http://wiki.postscriptbarcode.googlecode.com/git/images/fimb-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/Symbol http://wiki.postscriptbarcode.googlecode.com/git/images/fimc-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/Symbol http://wiki.postscriptbarcode.googlecode.com/git/images/fimd-1.png] ||
 || FIM A || || FIM B || || FIM C || || FIM D ||
 
-===[RoyalMail Royal Mail]===
+[Royal Mail](Royal-Mail)
+------------------------
 
 Royal Mail, RM4SCC, CBC
 
 || [https://code.google.com/p/postscriptbarcode/wiki/RoyalMail http://wiki.postscriptbarcode.googlecode.com/git/images/rm4scc-1.png] ||
 
-===[Kix Royal TNT Post]===
+[Royal TNT Post](Royal-TNT-Post)
+--------------------------------
 
 Royal TNT Post, KIX
 
 || [https://code.google.com/p/postscriptbarcode/wiki/Kix http://wiki.postscriptbarcode.googlecode.com/git/images/kix-1.png] ||
 
-===[JapanPost Japan Post]===
+[Japan Post](Japan-Post)
+------------------------
 
 || [https://code.google.com/p/postscriptbarcode/wiki/JapanPost http://wiki.postscriptbarcode.googlecode.com/git/images/japanpost-1.png] ||
 
-===[Auspost Australia Post]===
+[Australia Post](Australia-Post)
+--------------------------------
 
 || [https://code.google.com/p/postscriptbarcode/wiki/Auspost http://wiki.postscriptbarcode.googlecode.com/git/images/auspost-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/Auspost http://wiki.postscriptbarcode.googlecode.com/git/images/auspost-2.png] ||
 
-===[Identcode Deutsche Post Identcode]===
+[Deutsche Post Identcode](Deutsche-Post-Identcode)
+--------------------------------------------------
 
 Deutsche Post Identcode, DHL Identcode
 
 || [https://code.google.com/p/postscriptbarcode/wiki/Identcode http://wiki.postscriptbarcode.googlecode.com/git/images/identcode-1.png] ||
 
-===[Leitcode Deutsche Post Leitcode]===
+[Deutsche Post Leitcode](Deutsche-Post-Leitcode)
+------------------------------------------------
 
 Deutsche Post Leitcode, DHL Leitcode
 
 || [https://code.google.com/p/postscriptbarcode/wiki/Leitcode http://wiki.postscriptbarcode.googlecode.com/git/images/leitcode-1.png] ||
 
-===[Pharmacode Pharmacode]===
+[Pharmacode](Pharmacode)
+------------------------
 
 Pharmacode, Pharmaceutical Binary Code
 
 || [https://code.google.com/p/postscriptbarcode/wiki/Pharmacode http://wiki.postscriptbarcode.googlecode.com/git/images/pharmacode-1.png] ||
 
-===[Pharmacode2 Two-track Pharmacode]===
+[Two-track Pharmacode](Two-track-Pharmacode)
+--------------------------------------------
 
 Two-track Pharmacode, Two-track Pharmaceutical Binary Code
 
 || [https://code.google.com/p/postscriptbarcode/wiki/Pharmacode2 http://wiki.postscriptbarcode.googlecode.com/git/images/pharmacode2-1.png] ||
 
-===[Code32 Code 32]===
+[Code 32](Code-32)
+------------------
 
 Code 32, Italian Pharmacode, IMH
 
 || [https://code.google.com/p/postscriptbarcode/wiki/Code32 http://wiki.postscriptbarcode.googlecode.com/git/images/code32-1.png] ||
 
-===[Pzn Pharmazentralnummer]===
+[Pharmazentralnummer](Pharmazentralnummer)
+------------------------------------------
 
 Pharmazentralnummer, PZN, PZN-8, PZN-7
 
 || [https://code.google.com/p/postscriptbarcode/wiki/Pzn http://wiki.postscriptbarcode.googlecode.com/git/images/pzn-2.png] || || [https://code.google.com/p/postscriptbarcode/wiki/Pzn http://wiki.postscriptbarcode.googlecode.com/git/images/pzn-1.png] ||
 || PZN-8 || || PZN-7 ||
 
-===[Code39 Code 39]===
+[Code 39](Code-39)
+------------------
 
 Code 39, Code 3 of 9, LOGMARS, Alpha39, USD-3, USD-2, USS-39
 
 || [https://code.google.com/p/postscriptbarcode/wiki/Code39 http://wiki.postscriptbarcode.googlecode.com/git/images/code39-1.png] ||
 
-===[Code39Ext Code 39 Extended]===
+[Code 39 Extended](Code-39-Extended)
+------------------------------------
 
 Code 39 Extended, Code 39 Full ASCII
 
 || [https://code.google.com/p/postscriptbarcode/wiki/Code39Ext http://wiki.postscriptbarcode.googlecode.com/git/images/code39ext-1.png] ||
 
-===[Code93 Code 93]===
+[Code 93](Code-93)
+------------------
 
 Code 93, USD-7, USS-93
 
 || [https://code.google.com/p/postscriptbarcode/wiki/Code93 http://wiki.postscriptbarcode.googlecode.com/git/images/code93-1.png] ||
 
-===[Code93Ext Code 93 Extended]===
+[Code 93 Extended](Code-93-Extended)
+------------------------------------
 
 Code 93 Extended, Code 93 Full ASCII
 
 || [https://code.google.com/p/postscriptbarcode/wiki/Code93Ext http://wiki.postscriptbarcode.googlecode.com/git/images/code93ext-1.png] ||
 
-===[Code128 Code 128]===
+[Code 128](Code-128)
+--------------------
 
 Code 128, Code 128A, Code 128B, Code 128C, USD-6, USS-128
 
 || [https://code.google.com/p/postscriptbarcode/wiki/Code128 http://wiki.postscriptbarcode.googlecode.com/git/images/code128-1.png] ||
 
-===[Code2Of5 Code 2 of 5]===
+[Code 2 of 5](Code-2-of-5)
+--------------------------
 
 Code 2 of 5, Code 25, Industrial 2 of 5, IATA 2 of 5, Data Logic 2 of 5, 
 Matrix 2 of 5, COOP 2 of 5
 
 || [https://code.google.com/p/postscriptbarcode/wiki/Code2Of5 http://wiki.postscriptbarcode.googlecode.com/git/images/code25-1.png] ||
 
-===[Interleaved2Of5 Interleaved 2 of 5]===
+[Interleaved 2 of 5](Interleaved-2-of-5)
+----------------------------------------
 
 Interleaved 2 of 5, ITF, Code 2 of 5 Interleaved, USD-1, USS-Interleaved 2 of 5
 
 || [https://code.google.com/p/postscriptbarcode/wiki/Interleaved2Of5 http://wiki.postscriptbarcode.googlecode.com/git/images/itf-2.png] ||
 
-===[Code11 Code 11]===
+[Code 11](Code-11)
+------------------
 
 Code 11, USD-8
 
 || [https://code.google.com/p/postscriptbarcode/wiki/Code11 http://wiki.postscriptbarcode.googlecode.com/git/images/code11-1.png] ||
 
-===[RationalizedCodabar Codabar]===
+[Codabar](Codabar)
+------------------
 
 Codabar, Rationalized Codabar, Ames Code, NW-7, USD-4, USS-Codabar, Monarch, Code 2 of 7
 
 || [https://code.google.com/p/postscriptbarcode/wiki/RationalizedCodabar http://wiki.postscriptbarcode.googlecode.com/git/images/codabar-1.png] ||
 
-===[Plessey Plessey]===
+[Plessey](Plessey)
+------------------
 
 Plessey, Anker Code
 
 || [https://code.google.com/p/postscriptbarcode/wiki/Plessey http://wiki.postscriptbarcode.googlecode.com/git/images/plessey-1.png] ||
 
-===[Msi MSI Plessey]===
+[MSI Plessey](MSI-Plessey)
+--------------------------
 
 MSI Plessey, MSI, MSI Modified Plessey
 
 || [https://code.google.com/p/postscriptbarcode/wiki/Msi http://wiki.postscriptbarcode.googlecode.com/git/images/msi-1.png] ||
 
-===[Telepen Telepen]===
+[Telepen](Telepen)
+------------------
 
 Telepen, Telepen Alpha, Telepen Full ASCII, Telepen Numeric
 
