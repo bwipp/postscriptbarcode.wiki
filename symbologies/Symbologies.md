@@ -136,9 +136,9 @@ GS1-128, UCC/EAN-128, EAN-128, UCC-128, GS1-128 Composite
 | --- |
 |     |
 
-[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
---- | --- | ---
-    |     |
+[![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
+--- | ---
+    |
 
 [SSCC-18](SSCC-18)
 ------------------
