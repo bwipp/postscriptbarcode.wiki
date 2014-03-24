@@ -330,122 +330,99 @@ Royal TNT Post, KIX
 
 Deutsche Post Identcode, DHL Identcode
 
-[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
---- | --- | ---
-    |     |
-
-|| [https://code.google.com/p/postscriptbarcode/wiki/Identcode http://wiki.postscriptbarcode.googlecode.com/git/images/identcode-1.png] ||
+| [![](images/identcode-1.png)](Deutsche-Post-Identcode) |
+| --- |
+|     |
 
 [Deutsche Post Leitcode](Deutsche-Post-Leitcode)
 ------------------------------------------------
 
 Deutsche Post Leitcode, DHL Leitcode
 
-[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
---- | --- | ---
-    |     |
-
-|| [https://code.google.com/p/postscriptbarcode/wiki/Leitcode http://wiki.postscriptbarcode.googlecode.com/git/images/leitcode-1.png] ||
+| [![](images/leitcode-1.png)](Deutsche-Post-Leitcode) |
+| --- |
+|     |
 
 [Pharmacode](Pharmacode)
 ------------------------
 
 Pharmacode, Pharmaceutical Binary Code
 
-[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
---- | --- | ---
-    |     |
-
-|| [https://code.google.com/p/postscriptbarcode/wiki/Pharmacode http://wiki.postscriptbarcode.googlecode.com/git/images/pharmacode-1.png] ||
+| [![](images/pharmacode-1.png)](Pharmacode) |
+| --- |
+|     |
 
 [Two-track Pharmacode](Two-track-Pharmacode)
 --------------------------------------------
 
 Two-track Pharmacode, Two-track Pharmaceutical Binary Code
 
-[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
---- | --- | ---
-    |     |
-
-|| [https://code.google.com/p/postscriptbarcode/wiki/Pharmacode2 http://wiki.postscriptbarcode.googlecode.com/git/images/pharmacode2-1.png] ||
+| [![](images/pharmacode2-1.png)](Two-track-Pharmacode) |
+| --- |
+|     |
 
 [Code 32](Code-32)
 ------------------
 
 Code 32, Italian Pharmacode, IMH
 
-[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
---- | --- | ---
-    |     |
-
-|| [https://code.google.com/p/postscriptbarcode/wiki/Code32 http://wiki.postscriptbarcode.googlecode.com/git/images/code32-1.png] ||
+| [![](images/code32-1.png)](Code-32) |
+| --- |
+|     |
 
 [Pharmazentralnummer](Pharmazentralnummer)
 ------------------------------------------
 
 Pharmazentralnummer, PZN, PZN-8, PZN-7
 
-[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
---- | --- | ---
-    |     |
-
-|| [https://code.google.com/p/postscriptbarcode/wiki/Pzn http://wiki.postscriptbarcode.googlecode.com/git/images/pzn-2.png] || || [https://code.google.com/p/postscriptbarcode/wiki/Pzn http://wiki.postscriptbarcode.googlecode.com/git/images/pzn-1.png] ||
-|| PZN-8 || || PZN-7 ||
+[![](images/pzn-2.png)](Pharmazentralnummer) | [![](images/pzn-1.png)](Pharmazentralnummer)
+----- | -----
+PZN-8 | PZN-7    
 
 [Code 39](Code-39)
 ------------------
 
 Code 39, Code 3 of 9, LOGMARS, Alpha39, USD-3, USD-2, USS-39
 
-[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
---- | --- | ---
-    |     |
-
-|| [https://code.google.com/p/postscriptbarcode/wiki/Code39 http://wiki.postscriptbarcode.googlecode.com/git/images/code39-1.png] ||
+| [![](images/code39-1.png)](Code-39) |
+| --- |
+|     |
 
 [Code 39 Extended](Code-39-Extended)
 ------------------------------------
 
 Code 39 Extended, Code 39 Full ASCII
 
-[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
---- | --- | ---
-    |     |
-
-|| [https://code.google.com/p/postscriptbarcode/wiki/Code39Ext http://wiki.postscriptbarcode.googlecode.com/git/images/code39ext-1.png] ||
+| [![](images/code39ext-1.png)](Code-39-Extended) |
+| --- |
+|     |
 
 [Code 93](Code-93)
 ------------------
 
 Code 93, USD-7, USS-93
 
-[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
---- | --- | ---
-    |     |
-
-|| [https://code.google.com/p/postscriptbarcode/wiki/Code93 http://wiki.postscriptbarcode.googlecode.com/git/images/code93-1.png] ||
+| [![](images/code93-1.png)](Code-93) |
+| --- |
+|     |
 
 [Code 93 Extended](Code-93-Extended)
 ------------------------------------
 
 Code 93 Extended, Code 93 Full ASCII
 
-[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
---- | --- | ---
-    |     |
-
-|| [https://code.google.com/p/postscriptbarcode/wiki/Code93Ext http://wiki.postscriptbarcode.googlecode.com/git/images/code93ext-1.png] ||
+| [![](images/code93ext-1.png)](Code-93-Extended) |
+| --- |
+|     |
 
 [Code 128](Code-128)
 --------------------
 
 Code 128, Code 128A, Code 128B, Code 128C, USD-6, USS-128
 
-[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
---- | --- | ---
-    |     |
-
-|| [https://code.google.com/p/postscriptbarcode/wiki/Code128 http://wiki.postscriptbarcode.googlecode.com/git/images/code128-1.png] ||
+| [![](images/code128-1.png)](Code-128) |
+| --- |
+|     |
 
 [Code 2 of 5](Code-2-of-5)
 --------------------------
@@ -453,66 +430,54 @@ Code 128, Code 128A, Code 128B, Code 128C, USD-6, USS-128
 Code 2 of 5, Code 25, Industrial 2 of 5, IATA 2 of 5, Data Logic 2 of 5, 
 Matrix 2 of 5, COOP 2 of 5
 
-[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
---- | --- | ---
-    |     |
-
-|| [https://code.google.com/p/postscriptbarcode/wiki/Code2Of5 http://wiki.postscriptbarcode.googlecode.com/git/images/code25-1.png] ||
+| [![](images/code25-1.png)](Code-2-of-5) |
+| --- |
+|     |
 
 [Interleaved 2 of 5](Interleaved-2-of-5)
 ----------------------------------------
 
 Interleaved 2 of 5, ITF, Code 2 of 5 Interleaved, USD-1, USS-Interleaved 2 of 5
 
-[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
---- | --- | ---
-    |     |
-
-|| [https://code.google.com/p/postscriptbarcode/wiki/Interleaved2Of5 http://wiki.postscriptbarcode.googlecode.com/git/images/itf-2.png] ||
+| [![](images/itf-2.png)](Interleaved-2-of-5) |
+| --- |
+|     |
 
 [Code 11](Code-11)
 ------------------
 
 Code 11, USD-8
 
-[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
---- | --- | ---
-    |     |
-
-|| [https://code.google.com/p/postscriptbarcode/wiki/Code11 http://wiki.postscriptbarcode.googlecode.com/git/images/code11-1.png] ||
+| [![](images/code11-1.png)](Code-11) |
+| --- |
+|     |
 
 [Codabar](Codabar)
 ------------------
 
 Codabar, Rationalized Codabar, Ames Code, NW-7, USD-4, USS-Codabar, Monarch, Code 2 of 7
 
-[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
---- | --- | ---
-    |     |
-
-|| [https://code.google.com/p/postscriptbarcode/wiki/RationalizedCodabar http://wiki.postscriptbarcode.googlecode.com/git/images/codabar-1.png] ||
+| [![](images/codabar-1.png)](Codabar) |
+| --- |
+|     |
 
 [Plessey](Plessey)
 ------------------
 
 Plessey, Anker Code
 
-[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
---- | --- | ---
-    |     |
-
-|| [https://code.google.com/p/postscriptbarcode/wiki/Plessey http://wiki.postscriptbarcode.googlecode.com/git/images/plessey-1.png] ||
+| [![](images/plessey-1.png)](Plessey) |
+| --- |
+|     |
 
 [MSI Plessey](MSI-Plessey)
 --------------------------
 
 MSI Plessey, MSI, MSI Modified Plessey
 
-[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
---- | --- | ---
-    |     |
-
-|| [https://code.google.com/p/postscriptbarcode/wiki/Msi http://wiki.postscriptbarcode.googlecode.com/git/images/msi-1.png] ||
+| [![](images/msi-1.png)](MSI-Plessey) |
+| --- |
+|     |
 
 [Telepen](Telepen)
 ------------------
@@ -528,6 +493,11 @@ Telepen, Telepen Alpha, Telepen Full ASCII, Telepen Numeric
 
 [Channel Code](Channel-Code)
 ----------------------------
+
+| [![](images/japanpost-1.png)](JapanPost) |
+| --- |
+|     |
+
 
 [![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
 --- | --- | ---
