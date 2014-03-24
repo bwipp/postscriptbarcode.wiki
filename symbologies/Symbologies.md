@@ -77,21 +77,27 @@ GS1 DataBar Omnidirectional, RSS-14, GS1 DataBar Omnidirectional Composite, RSS-
 
 GS1 DataBar Stacked Omnidirectional, RSS-14 Stacked Omnidirectional, GS1 DataBar Stacked Omnidirectional Composite, RSS-14 Stacked Omnidirectional Composite
 
-|| [https://code.google.com/p/postscriptbarcode/wiki/DataBarStackedOmni http://wiki.postscriptbarcode.googlecode.com/git/images/databarstackedomni-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/Gs1Composite http://wiki.postscriptbarcode.googlecode.com/git/images/databarstackedomnicomposite-1.png] ||
+[![](images/databarstackedomni-1.png)](GS1-DataBar-Stacked-Omnidirectional) | [![](images/databarstackedomnicomposite-1.png)](GS1-Composite-Components)
+--- | --- | ---
+    |     |
 
 [GS1 DataBar Stacked](GS1-DataBar-Stacked)
 ------------------------------------------
 
 GS1 DataBar Stacked, RSS-14 Stacked, GS1 DataBar Stacked Composite, RSS-14 Stacked Composite
 
-|| [https://code.google.com/p/postscriptbarcode/wiki/DataBarStacked http://wiki.postscriptbarcode.googlecode.com/git/images/databarstacked-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/Gs1Composite http://wiki.postscriptbarcode.googlecode.com/git/images/databarstackedcomposite-1.png] ||
+[![](images/databarstacked-1.png)](GS1-DataBar-Stacked) | [![](images/databarstackedcomposite-1.png)](GS1-Composite-Components)
+--- | --- | ---
+    |     |
 
 [GS1 DataBar Truncated](GS1-DataBar-Truncated)
 ----------------------------------------------
 
 GS1 DataBar Truncated, RSS-14 Truncated, GS1 DataBar Truncated Composite, RSS-14 Truncated Composite
 
-|| [https://code.google.com/p/postscriptbarcode/wiki/DataBarTruncated http://wiki.postscriptbarcode.googlecode.com/git/images/databartruncated-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/Gs1Composite http://wiki.postscriptbarcode.googlecode.com/git/images/databartruncatedcomposite-1.png] ||
+[![](images/databartruncated-1.png)](GS1-DataBar-Truncated) | [![](images/databartruncatedcomposite-1.png)](GS1-Composite-Components)
+--- | --- | ---
+    |     |
 
 [GS1 DataBar Limited](GS1-DataBar-Limited)
 ------------------------------------------
