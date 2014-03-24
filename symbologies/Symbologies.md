@@ -141,6 +141,10 @@ GS1-128, UCC/EAN-128, EAN-128, UCC-128, GS1-128 Composite
 
 SSCC-18, EAN-18, NVE
 
+| [![](images/sscc18-1.png)](SSCC-18) |
+| --- |
+|     |
+
 || [https://code.google.com/p/postscriptbarcode/wiki/Sscc18 http://wiki.postscriptbarcode.googlecode.com/git/images/sscc18-1.png] || 
 
 [EAN-14](EAN-14)
@@ -148,25 +152,34 @@ SSCC-18, EAN-18, NVE
 
 EAN-14, UCC-14
 
-|| [https://code.google.com/p/postscriptbarcode/wiki/Ean14 http://wiki.postscriptbarcode.googlecode.com/git/images/ean14-1.png] ||
+| [![](images/ean14-1.png)](EAN-14) |
+| --- |
+|     |
 
 [ITF-14](ITF-14)
 ----------------
 
 ITF-14, SCC-14, UPC Case Code
 
-|| [https://code.google.com/p/postscriptbarcode/wiki/Itf14 http://wiki.postscriptbarcode.googlecode.com/git/images/itf-14-1.png ] ||
+| [![](images/itf-14-1.png)](ITF-14) |
+| --- |
+|     |
 
 [QR Code](QR-Code)
 ------------------
 
 QR Code, Quick Response Code, Micro QR Code 
 
-|| [https://code.google.com/p/postscriptbarcode/wiki/QrCode http://wiki.postscriptbarcode.googlecode.com/git/images/qrcode-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/QrCode http://wiki.postscriptbarcode.googlecode.com/git/images/qrcode-4.png] ||
-|| Full || || Micro ||
+[![](images/qrcode-1.png)](QR-Code) | [![](images/qrcode-4.png)](QR-Code) |
+--- | ---
+Full | Micro    
 
 [GS1 QR Code](GS1-QR-Code)
 --------------------------
+
+[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
+--- | --- | ---
+    |     |
 
 || [https://code.google.com/p/postscriptbarcode/wiki/Gs1QrCode http://wiki.postscriptbarcode.googlecode.com/git/images/gs1qrcode-1.png] ||
 
@@ -175,10 +188,18 @@ QR Code, Quick Response Code, Micro QR Code
 
 Data Matrix, Data Matrix ECC 200
 
+[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
+--- | --- | ---
+    |     |
+
 || [https://code.google.com/p/postscriptbarcode/wiki/DataMatrix  http://wiki.postscriptbarcode.googlecode.com/git/images/datamatrix-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/DataMatrix http://wiki.postscriptbarcode.googlecode.com/git/images/datamatrix-3.png ] ||
 
 [GS1 Data Matrix](GS1 Data Matrix)
 ----------------------------------
+
+[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
+--- | --- | ---
+    |     |
 
 || [https://code.google.com/p/postscriptbarcode/wiki/GS1DataMatrix http://wiki.postscriptbarcode.googlecode.com/git/images/gs1datamatrix-1.png] ||
 
@@ -186,6 +207,10 @@ Data Matrix, Data Matrix ECC 200
 ------------------------
 
 Aztec Code, Compact Aztec Code, Aztec Runes
+
+[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
+--- | --- | ---
+    |     |
 
 || [[https://code.google.com/p/postscriptbarcode/wiki/AztecCode http://wiki.postscriptbarcode.googlecode.com/git/images/aztec-2.png] || || [https://code.google.com/p/postscriptbarcode/wiki/AztecCode http://wiki.postscriptbarcode.googlecode.com/git/images/aztec-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/AztecCode http://wiki.postscriptbarcode.googlecode.com/git/images/aztec-3.png] ||
 || Full || || Compact || || Rune ||
@@ -195,10 +220,19 @@ Aztec Code, Compact Aztec Code, Aztec Runes
 
 PDF417, Truncated PDF417
 
+[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
+--- | --- | ---
+    |     |
+
+
 || [https://code.google.com/p/postscriptbarcode/wiki/Pdf417 http://wiki.postscriptbarcode.googlecode.com/git/images/pdf417-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/Pdf417 http://wiki.postscriptbarcode.googlecode.com/git/images/pdf417-3.png] ||
 
 [Micro PDF417](Micro PDF417)
 ----------------------------
+
+[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
+--- | --- | ---
+    |     |
 
 || [https://code.google.com/p/postscriptbarcode/wiki/MicroPdf417 http://wiki.postscriptbarcode.googlecode.com/git/images/micropdf417-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/MicroPdf417 http://wiki.postscriptbarcode.googlecode.com/git/images/micropdf417-2.png] ||
 
@@ -207,12 +241,20 @@ PDF417, Truncated PDF417
 
 MaxiCode, UPS Code, Code 6
 
+[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
+--- | --- | ---
+    |     |
+
 | [![](images/maxicode-1.png)](MaxiCode) |
 | --- |
 |     |
 
 [Codablock-F](Codablock-F)
 --------------------------
+
+[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
+--- | --- | ---
+    |     |
 
 || [https://code.google.com/p/postscriptbarcode/wiki/CodablockF http://wiki.postscriptbarcode.googlecode.com/git/images/codablockf-2.png] ||
 
@@ -221,12 +263,20 @@ MaxiCode, UPS Code, Code 6
 
 Code 16K, USS-16K
 
+[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
+--- | --- | ---
+    |     |
+
 || [https://code.google.com/p/postscriptbarcode/wiki/Code16K http://wiki.postscriptbarcode.googlecode.com/git/images/code16k-1.png] ||
 
 [Code 49](Code-49)
 ------------------
 
 Code 49, USS-49
+
+[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
+--- | --- | ---
+    |     |
 
 || [https://code.google.com/p/postscriptbarcode/wiki/Code49 http://wiki.postscriptbarcode.googlecode.com/git/images/code49-1.png] ||
 
@@ -235,15 +285,27 @@ Code 49, USS-49
 
 Code One, Code 1, Code 1S
 
+[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
+--- | --- | ---
+    |     |
+
 || [https://code.google.com/p/postscriptbarcode/wiki/CodeOne http://wiki.postscriptbarcode.googlecode.com/git/images/codeone-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/CodeOne http://wiki.postscriptbarcode.googlecode.com/git/images/codeone-3.png] || || [https://code.google.com/p/postscriptbarcode/wiki/CodeOne http://wiki.postscriptbarcode.googlecode.com/git/images/codeone-4.png] ||
 
 [USPS POSTNET](USPS-POSTNET)
 ----------------------------
 
+[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
+--- | --- | ---
+    |     |
+
 || [https://code.google.com/p/postscriptbarcode/wiki/Postnet http://wiki.postscriptbarcode.googlecode.com/git/images/postnet-1.png] ||
 
 [USPS PLANET](USPS PLANET)
 --------------------------
+
+[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
+--- | --- | ---
+    |     |
 
 || [https://code.google.com/p/postscriptbarcode/wiki/Planet http://wiki.postscriptbarcode.googlecode.com/git/images/planet-1.png] ||
 
@@ -252,10 +314,18 @@ Code One, Code 1, Code 1S
 
 USPS Intelligent Mail, USPS OneCode
 
+[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
+--- | --- | ---
+    |     |
+
 || [https://code.google.com/p/postscriptbarcode/wiki/OneCode http://wiki.postscriptbarcode.googlecode.com/git/images/onecode-1.png] ||
 
 [USPS FIM](USPS-FIM)
 --------------------
+
+[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
+--- | --- | ---
+    |     |
 
 || [https://code.google.com/p/postscriptbarcode/wiki/Symbol http://wiki.postscriptbarcode.googlecode.com/git/images/fima-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/Symbol http://wiki.postscriptbarcode.googlecode.com/git/images/fimb-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/Symbol http://wiki.postscriptbarcode.googlecode.com/git/images/fimc-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/Symbol http://wiki.postscriptbarcode.googlecode.com/git/images/fimd-1.png] ||
 || FIM A || || FIM B || || FIM C || || FIM D ||
@@ -265,6 +335,10 @@ USPS Intelligent Mail, USPS OneCode
 
 Royal Mail, RM4SCC, CBC
 
+[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
+--- | --- | ---
+    |     |
+
 || [https://code.google.com/p/postscriptbarcode/wiki/RoyalMail http://wiki.postscriptbarcode.googlecode.com/git/images/rm4scc-1.png] ||
 
 [Royal TNT Post](Royal-TNT-Post)
@@ -272,15 +346,27 @@ Royal Mail, RM4SCC, CBC
 
 Royal TNT Post, KIX
 
+[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
+--- | --- | ---
+    |     |
+
 || [https://code.google.com/p/postscriptbarcode/wiki/Kix http://wiki.postscriptbarcode.googlecode.com/git/images/kix-1.png] ||
 
 [Japan Post](Japan-Post)
 ------------------------
 
+[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
+--- | --- | ---
+    |     |
+
 || [https://code.google.com/p/postscriptbarcode/wiki/JapanPost http://wiki.postscriptbarcode.googlecode.com/git/images/japanpost-1.png] ||
 
 [Australia Post](Australia-Post)
 --------------------------------
+
+[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
+--- | --- | ---
+    |     |
 
 || [https://code.google.com/p/postscriptbarcode/wiki/Auspost http://wiki.postscriptbarcode.googlecode.com/git/images/auspost-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/Auspost http://wiki.postscriptbarcode.googlecode.com/git/images/auspost-2.png] ||
 
@@ -289,12 +375,20 @@ Royal TNT Post, KIX
 
 Deutsche Post Identcode, DHL Identcode
 
+[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
+--- | --- | ---
+    |     |
+
 || [https://code.google.com/p/postscriptbarcode/wiki/Identcode http://wiki.postscriptbarcode.googlecode.com/git/images/identcode-1.png] ||
 
 [Deutsche Post Leitcode](Deutsche-Post-Leitcode)
 ------------------------------------------------
 
 Deutsche Post Leitcode, DHL Leitcode
+
+[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
+--- | --- | ---
+    |     |
 
 || [https://code.google.com/p/postscriptbarcode/wiki/Leitcode http://wiki.postscriptbarcode.googlecode.com/git/images/leitcode-1.png] ||
 
@@ -303,12 +397,20 @@ Deutsche Post Leitcode, DHL Leitcode
 
 Pharmacode, Pharmaceutical Binary Code
 
+[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
+--- | --- | ---
+    |     |
+
 || [https://code.google.com/p/postscriptbarcode/wiki/Pharmacode http://wiki.postscriptbarcode.googlecode.com/git/images/pharmacode-1.png] ||
 
 [Two-track Pharmacode](Two-track-Pharmacode)
 --------------------------------------------
 
 Two-track Pharmacode, Two-track Pharmaceutical Binary Code
+
+[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
+--- | --- | ---
+    |     |
 
 || [https://code.google.com/p/postscriptbarcode/wiki/Pharmacode2 http://wiki.postscriptbarcode.googlecode.com/git/images/pharmacode2-1.png] ||
 
@@ -317,12 +419,20 @@ Two-track Pharmacode, Two-track Pharmaceutical Binary Code
 
 Code 32, Italian Pharmacode, IMH
 
+[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
+--- | --- | ---
+    |     |
+
 || [https://code.google.com/p/postscriptbarcode/wiki/Code32 http://wiki.postscriptbarcode.googlecode.com/git/images/code32-1.png] ||
 
 [Pharmazentralnummer](Pharmazentralnummer)
 ------------------------------------------
 
 Pharmazentralnummer, PZN, PZN-8, PZN-7
+
+[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
+--- | --- | ---
+    |     |
 
 || [https://code.google.com/p/postscriptbarcode/wiki/Pzn http://wiki.postscriptbarcode.googlecode.com/git/images/pzn-2.png] || || [https://code.google.com/p/postscriptbarcode/wiki/Pzn http://wiki.postscriptbarcode.googlecode.com/git/images/pzn-1.png] ||
 || PZN-8 || || PZN-7 ||
@@ -332,12 +442,20 @@ Pharmazentralnummer, PZN, PZN-8, PZN-7
 
 Code 39, Code 3 of 9, LOGMARS, Alpha39, USD-3, USD-2, USS-39
 
+[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
+--- | --- | ---
+    |     |
+
 || [https://code.google.com/p/postscriptbarcode/wiki/Code39 http://wiki.postscriptbarcode.googlecode.com/git/images/code39-1.png] ||
 
 [Code 39 Extended](Code-39-Extended)
 ------------------------------------
 
 Code 39 Extended, Code 39 Full ASCII
+
+[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
+--- | --- | ---
+    |     |
 
 || [https://code.google.com/p/postscriptbarcode/wiki/Code39Ext http://wiki.postscriptbarcode.googlecode.com/git/images/code39ext-1.png] ||
 
@@ -346,6 +464,10 @@ Code 39 Extended, Code 39 Full ASCII
 
 Code 93, USD-7, USS-93
 
+[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
+--- | --- | ---
+    |     |
+
 || [https://code.google.com/p/postscriptbarcode/wiki/Code93 http://wiki.postscriptbarcode.googlecode.com/git/images/code93-1.png] ||
 
 [Code 93 Extended](Code-93-Extended)
@@ -353,12 +475,20 @@ Code 93, USD-7, USS-93
 
 Code 93 Extended, Code 93 Full ASCII
 
+[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
+--- | --- | ---
+    |     |
+
 || [https://code.google.com/p/postscriptbarcode/wiki/Code93Ext http://wiki.postscriptbarcode.googlecode.com/git/images/code93ext-1.png] ||
 
 [Code 128](Code-128)
 --------------------
 
 Code 128, Code 128A, Code 128B, Code 128C, USD-6, USS-128
+
+[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
+--- | --- | ---
+    |     |
 
 || [https://code.google.com/p/postscriptbarcode/wiki/Code128 http://wiki.postscriptbarcode.googlecode.com/git/images/code128-1.png] ||
 
@@ -368,12 +498,20 @@ Code 128, Code 128A, Code 128B, Code 128C, USD-6, USS-128
 Code 2 of 5, Code 25, Industrial 2 of 5, IATA 2 of 5, Data Logic 2 of 5, 
 Matrix 2 of 5, COOP 2 of 5
 
+[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
+--- | --- | ---
+    |     |
+
 || [https://code.google.com/p/postscriptbarcode/wiki/Code2Of5 http://wiki.postscriptbarcode.googlecode.com/git/images/code25-1.png] ||
 
 [Interleaved 2 of 5](Interleaved-2-of-5)
 ----------------------------------------
 
 Interleaved 2 of 5, ITF, Code 2 of 5 Interleaved, USD-1, USS-Interleaved 2 of 5
+
+[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
+--- | --- | ---
+    |     |
 
 || [https://code.google.com/p/postscriptbarcode/wiki/Interleaved2Of5 http://wiki.postscriptbarcode.googlecode.com/git/images/itf-2.png] ||
 
@@ -382,12 +520,20 @@ Interleaved 2 of 5, ITF, Code 2 of 5 Interleaved, USD-1, USS-Interleaved 2 of 5
 
 Code 11, USD-8
 
+[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
+--- | --- | ---
+    |     |
+
 || [https://code.google.com/p/postscriptbarcode/wiki/Code11 http://wiki.postscriptbarcode.googlecode.com/git/images/code11-1.png] ||
 
 [Codabar](Codabar)
 ------------------
 
 Codabar, Rationalized Codabar, Ames Code, NW-7, USD-4, USS-Codabar, Monarch, Code 2 of 7
+
+[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
+--- | --- | ---
+    |     |
 
 || [https://code.google.com/p/postscriptbarcode/wiki/RationalizedCodabar http://wiki.postscriptbarcode.googlecode.com/git/images/codabar-1.png] ||
 
@@ -396,12 +542,20 @@ Codabar, Rationalized Codabar, Ames Code, NW-7, USD-4, USS-Codabar, Monarch, Cod
 
 Plessey, Anker Code
 
+[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
+--- | --- | ---
+    |     |
+
 || [https://code.google.com/p/postscriptbarcode/wiki/Plessey http://wiki.postscriptbarcode.googlecode.com/git/images/plessey-1.png] ||
 
 [MSI Plessey](MSI-Plessey)
 --------------------------
 
 MSI Plessey, MSI, MSI Modified Plessey
+
+[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
+--- | --- | ---
+    |     |
 
 || [https://code.google.com/p/postscriptbarcode/wiki/Msi http://wiki.postscriptbarcode.googlecode.com/git/images/msi-1.png] ||
 
@@ -410,11 +564,19 @@ MSI Plessey, MSI, MSI Modified Plessey
 
 Telepen, Telepen Alpha, Telepen Full ASCII, Telepen Numeric
 
+[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
+--- | --- | ---
+    |     |
+
 || [https://code.google.com/p/postscriptbarcode/wiki/Telepen http://wiki.postscriptbarcode.googlecode.com/git/images/telepen-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/Telepen http://wiki.postscriptbarcode.googlecode.com/git/images/telepen-3.png] ||
 || Telepen Alpha || || Telepen Numeric ||
 
 [Channel Code](Channel-Code)
 ----------------------------
+
+[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
+--- | --- | ---
+    |     |
 
 || [https://code.google.com/p/postscriptbarcode/wiki/ChannelCode http://wiki.postscriptbarcode.googlecode.com/git/images/channelcode-3.png] ||
 
@@ -423,6 +585,10 @@ Telepen, Telepen Alpha, Telepen Full ASCII, Telepen Numeric
 
 PosiCode, PosiCode A, PosiCode B
 
+[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
+--- | --- | ---
+    |     |
+
 || [https://code.google.com/p/postscriptbarcode/wiki/PosiCode http://wiki.postscriptbarcode.googlecode.com/git/images/posicode-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/PosiCode http://wiki.postscriptbarcode.googlecode.com/git/images/posicode-5.png] ||
 || PosiCode A || || PosiCode B ||
 
@@ -430,6 +596,10 @@ PosiCode, PosiCode A, PosiCode B
 --------------
 
 BC412, BC412 SEMI, BC412 IBM
+
+[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
+--- | --- | ---
+    |     |
 
 || [https://code.google.com/p/postscriptbarcode/wiki/Bc412 http://wiki.postscriptbarcode.googlecode.com/git/images/bc412-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/Bc412 http://wiki.postscriptbarcode.googlecode.com/git/images/bc412-2.png] ||
 
@@ -440,12 +610,20 @@ CC-A, CC-B, CC-C
 
 EAN-13 Composite, EAN-8 Composite, UPC-A Composite, UPC-E Composite, GS1 DataBar Omnidirectional Composite, GS1 DataBar Stacked Composite, GS1 DataBar Stacked Omni Composite, GS1 DataBar Truncated Composite, GS1 DataBar Limited Composite, GS1 DataBar Expanded Composite, GS1 DataBar Expanded Stacked Composite, GS1-128 Composite
 
+[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
+--- | --- | ---
+    |     |
+
 || [https://code.google.com/p/postscriptbarcode/wiki/Gs1Composite http://wiki.postscriptbarcode.googlecode.com/git/images/ean8composite-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/Gs1Composite http://wiki.postscriptbarcode.googlecode.com/git/images/databarexpandedcomposite-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/Gs1Composite http://wiki.postscriptbarcode.googlecode.com/git/images/ean128composite-1.png] ||
 
 [HIBC Barcodes](HIBC-Barcodes)
 ------------------------------
 
 HIBC Code 39, HIBC Code 128, HIBC Data Matrix, HIBC PDF417, HIBC MicroPDF417, HIBC QR Code, HIBC CodablockF
+
+[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
+--- | --- | ---
+    |     |
 
 || [https://code.google.com/p/postscriptbarcode/wiki/Hibc http://wiki.postscriptbarcode.googlecode.com/git/images/hibccode39-1.png] || ||  [https://code.google.com/p/postscriptbarcode/wiki/Hibc http://wiki.postscriptbarcode.googlecode.com/git/images/hibccode128-1.png] ||
 || HIBC Code 39 || || HIBC Code 128 ||
