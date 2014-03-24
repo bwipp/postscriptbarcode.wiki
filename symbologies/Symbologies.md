@@ -232,31 +232,27 @@ MaxiCode, UPS Code, Code 6
 [Codablock-F](Codablock-F)
 --------------------------
 
-[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
---- | --- | ---
-    |     |
-
-|| [https://code.google.com/p/postscriptbarcode/wiki/CodablockF http://wiki.postscriptbarcode.googlecode.com/git/images/codablockf-2.png] ||
+| [![](images/codablockf-2.png)](Codablock-F) |
+| --- |
+|     |
 
 [Code 16K](Code-16K)
 --------------------
 
 Code 16K, USS-16K
 
-[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
---- | --- | ---
-    |     |
-
-|| [https://code.google.com/p/postscriptbarcode/wiki/Code16K http://wiki.postscriptbarcode.googlecode.com/git/images/code16k-1.png] ||
+| [![](images/code16k-1.png)](Code-16K) |
+| --- |
+|     |
 
 [Code 49](Code-49)
 ------------------
 
 Code 49, USS-49
 
-[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
---- | --- | ---
-    |     |
+| [![](images/code49-1.png)](Code-49) |
+| --- |
+|     |
 
 || [https://code.google.com/p/postscriptbarcode/wiki/Code49 http://wiki.postscriptbarcode.googlecode.com/git/images/code49-1.png] ||
 
@@ -265,50 +261,39 @@ Code 49, USS-49
 
 Code One, Code 1, Code 1S
 
-[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
+[![](images/codeone-1.png)](Code-One) | [![](images/codeone-3.png)](Code-One) | [![](images/codeone-4.png)](Code-One)
 --- | --- | ---
     |     |
-
-|| [https://code.google.com/p/postscriptbarcode/wiki/CodeOne http://wiki.postscriptbarcode.googlecode.com/git/images/codeone-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/CodeOne http://wiki.postscriptbarcode.googlecode.com/git/images/codeone-3.png] || || [https://code.google.com/p/postscriptbarcode/wiki/CodeOne http://wiki.postscriptbarcode.googlecode.com/git/images/codeone-4.png] ||
 
 [USPS POSTNET](USPS-POSTNET)
 ----------------------------
 
-[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
---- | --- | ---
-    |     |
-
-|| [https://code.google.com/p/postscriptbarcode/wiki/Postnet http://wiki.postscriptbarcode.googlecode.com/git/images/postnet-1.png] ||
+| [![](images/postnet-1.png)](USPS-POSTNET) |
+| --- |
+|     |
 
 [USPS PLANET](USPS-PLANET)
 --------------------------
 
-[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
---- | --- | ---
-    |     |
-
-|| [https://code.google.com/p/postscriptbarcode/wiki/Planet http://wiki.postscriptbarcode.googlecode.com/git/images/planet-1.png] ||
+| [![](images/planet-1.png)](USPS-PLANET) |
+| --- |
+|     |
 
 [USPS Intelligent Mail](USPS-Intelligent-Mail)
 ----------------------------------------------
 
 USPS Intelligent Mail, USPS OneCode
 
-[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
---- | --- | ---
-    |     |
-
-|| [https://code.google.com/p/postscriptbarcode/wiki/OneCode http://wiki.postscriptbarcode.googlecode.com/git/images/onecode-1.png] ||
+| [![](images/onecode-1.png)](USPS-Intelligent-Mail) |
+| --- |
+|     |
 
 [USPS FIM](USPS-FIM)
 --------------------
 
-[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
---- | --- | ---
-    |     |
-
-|| [https://code.google.com/p/postscriptbarcode/wiki/Symbol http://wiki.postscriptbarcode.googlecode.com/git/images/fima-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/Symbol http://wiki.postscriptbarcode.googlecode.com/git/images/fimb-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/Symbol http://wiki.postscriptbarcode.googlecode.com/git/images/fimc-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/Symbol http://wiki.postscriptbarcode.googlecode.com/git/images/fimd-1.png] ||
-|| FIM A || || FIM B || || FIM C || || FIM D ||
+[![](images/fima-1.png)](USPS-FIM) | [![](images/fimb-1.png)](USPS-FIM) | [![](images/fimc-1.png)](USPS-FIM) | [![](images/fimd-1.png)](USPS-FIM)
+----- | ----- | ----- | -----
+FIM A | FIM B | FIM C | FIM D
 
 [Royal Mail](Royal-Mail)
 ------------------------
