@@ -175,73 +175,55 @@ Full | Micro
 [GS1 QR Code](GS1-QR-Code)
 --------------------------
 
-[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
---- | --- | ---
-    |     |
+| [![](images/gs1qrcode-1.png)](GS1-QR-Code) |
+| --- |
+|     |
 
-|| [https://code.google.com/p/postscriptbarcode/wiki/Gs1QrCode http://wiki.postscriptbarcode.googlecode.com/git/images/gs1qrcode-1.png] ||
-
-[Data Matrix](Data Matrix)
+[Data Matrix](Data-Matrix)
 --------------------------
 
 Data Matrix, Data Matrix ECC 200
 
-[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
---- | --- | ---
-    |     |
+[![](images/datamatrix-1.png)](Data-Matrix) | [![](images/datamatrix-3.png)](Data-Matrix) |
+--- | ---
+    |
 
-|| [https://code.google.com/p/postscriptbarcode/wiki/DataMatrix  http://wiki.postscriptbarcode.googlecode.com/git/images/datamatrix-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/DataMatrix http://wiki.postscriptbarcode.googlecode.com/git/images/datamatrix-3.png ] ||
-
-[GS1 Data Matrix](GS1 Data Matrix)
+[GS1 Data Matrix](GS1-Data-Matrix)
 ----------------------------------
 
-[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
---- | --- | ---
-    |     |
+| [![](images/gs1datamatrix-1.png)](GS1-Data-Matrix) |
+| --- |
+|     |
 
-|| [https://code.google.com/p/postscriptbarcode/wiki/GS1DataMatrix http://wiki.postscriptbarcode.googlecode.com/git/images/gs1datamatrix-1.png] ||
-
-[Aztec Code](Aztec Code)
+[Aztec Code](Aztec-Code)
 ------------------------
 
 Aztec Code, Compact Aztec Code, Aztec Runes
 
-[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
---- | --- | ---
-    |     |
-
-|| [[https://code.google.com/p/postscriptbarcode/wiki/AztecCode http://wiki.postscriptbarcode.googlecode.com/git/images/aztec-2.png] || || [https://code.google.com/p/postscriptbarcode/wiki/AztecCode http://wiki.postscriptbarcode.googlecode.com/git/images/aztec-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/AztecCode http://wiki.postscriptbarcode.googlecode.com/git/images/aztec-3.png] ||
-|| Full || || Compact || || Rune ||
+[![](images/aztec-2.png)](Aztec-Code) | [![](images/aztec-1.png)](Aztec-Code) | [![](images/aztec-3.png)](Aztec-Code)
+---- | ------- | ----
+Full | Compact | Rune
 
 [PDF147](PDF147)
 ----------------
 
 PDF417, Truncated PDF417
 
-[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
---- | --- | ---
-    |     |
+[![](images/pdf417-1.png)](PDF147) | [![](images/pdf417-3.png)](PDF147)
+--- | ---
+    |    
 
-
-|| [https://code.google.com/p/postscriptbarcode/wiki/Pdf417 http://wiki.postscriptbarcode.googlecode.com/git/images/pdf417-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/Pdf417 http://wiki.postscriptbarcode.googlecode.com/git/images/pdf417-3.png] ||
-
-[Micro PDF417](Micro PDF417)
+[Micro PDF417](Micro-PDF417)
 ----------------------------
 
-[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
---- | --- | ---
-    |     |
-
-|| [https://code.google.com/p/postscriptbarcode/wiki/MicroPdf417 http://wiki.postscriptbarcode.googlecode.com/git/images/micropdf417-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/MicroPdf417 http://wiki.postscriptbarcode.googlecode.com/git/images/micropdf417-2.png] ||
+[![](images/micropdf417-1.png)](Micro-PDF417) | [![](images/micropdf417-2.png)](Micro-PDF417)
+--- | ---
+    |    
 
 [MaxiCode](MaxiCode)
 --------------------
 
 MaxiCode, UPS Code, Code 6
-
-[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
---- | --- | ---
-    |     |
 
 | [![](images/maxicode-1.png)](MaxiCode) |
 | --- |
@@ -298,7 +280,7 @@ Code One, Code 1, Code 1S
 
 || [https://code.google.com/p/postscriptbarcode/wiki/Postnet http://wiki.postscriptbarcode.googlecode.com/git/images/postnet-1.png] ||
 
-[USPS PLANET](USPS PLANET)
+[USPS PLANET](USPS-PLANET)
 --------------------------
 
 [![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
