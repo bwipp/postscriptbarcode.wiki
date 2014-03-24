@@ -396,18 +396,21 @@ Telepen, Telepen Alpha, Telepen Full ASCII, Telepen Numeric
 || [https://code.google.com/p/postscriptbarcode/wiki/Telepen http://wiki.postscriptbarcode.googlecode.com/git/images/telepen-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/Telepen http://wiki.postscriptbarcode.googlecode.com/git/images/telepen-3.png] ||
 || Telepen Alpha || || Telepen Numeric ||
 
-===[ChannelCode Channel Code]===
+[Channel Code](Channel-Code)
+----------------------------
 
 || [https://code.google.com/p/postscriptbarcode/wiki/ChannelCode http://wiki.postscriptbarcode.googlecode.com/git/images/channelcode-3.png] ||
 
-===[PosiCode PosiCode]===
+[PosiCode](PosiCode)
+--------------------
 
 PosiCode, PosiCode A, PosiCode B
 
 || [https://code.google.com/p/postscriptbarcode/wiki/PosiCode http://wiki.postscriptbarcode.googlecode.com/git/images/posicode-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/PosiCode http://wiki.postscriptbarcode.googlecode.com/git/images/posicode-5.png] ||
 || PosiCode A || || PosiCode B ||
 
-===[Bc412 BC412]===
+[BC412](BC412)
+--------------
 
 BC412, BC412 SEMI, BC412 IBM
 
@@ -419,7 +422,8 @@ EAN-13 Composite, EAN-8 Composite, UPC-A Composite, UPC-E Composite, GS1 DataBar
 
 || [https://code.google.com/p/postscriptbarcode/wiki/Gs1Composite http://wiki.postscriptbarcode.googlecode.com/git/images/ean8composite-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/Gs1Composite http://wiki.postscriptbarcode.googlecode.com/git/images/databarexpandedcomposite-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/Gs1Composite http://wiki.postscriptbarcode.googlecode.com/git/images/ean128composite-1.png] ||
 
-===[Hibc HIBC Codes]===
+[HIBC Barcodes](HIBC-Barcodes)
+------------------------------
 
 HIBC Code 39, HIBC Code 128, HIBC Data Matrix, HIBC PDF417, HIBC MicroPDF417, HIBC QR Code, HIBC CodablockF
 
@@ -431,5 +435,3 @@ HIBC Code 39, HIBC Code 128, HIBC Data Matrix, HIBC PDF417, HIBC MicroPDF417, HI
 
 || [https://code.google.com/p/postscriptbarcode/wiki/Hibc http://wiki.postscriptbarcode.googlecode.com/git/images/hibcdatamatrix-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/Hibc http://wiki.postscriptbarcode.googlecode.com/git/images/hibccodablockf-1.png] ||
 || HIBC Data Matrix || || HIBC CodablockF ||
-
-				
