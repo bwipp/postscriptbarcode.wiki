@@ -180,7 +180,7 @@ PDF417, Truncated PDF417
 
 MaxiCode, UPS Code, Code 6
 
-[![](images/maxicode-1.png)](MaxiCode)
+| [![](images/maxicode-1.png)](MaxiCode) |
 | --- |
 |     |
 
