@@ -416,7 +416,10 @@ BC412, BC412 SEMI, BC412 IBM
 
 || [https://code.google.com/p/postscriptbarcode/wiki/Bc412 http://wiki.postscriptbarcode.googlecode.com/git/images/bc412-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/Bc412 http://wiki.postscriptbarcode.googlecode.com/git/images/bc412-2.png] ||
 
-===[Gs1Composite GS1 Composite Components CC-A, CC-B, CC-C]===
+[GS1 Composite Components ](Gs1Composite-GS1-Composite-Components)
+------------------------------------------------------------------
+
+CC-A, CC-B, CC-C
 
 EAN-13 Composite, EAN-8 Composite, UPC-A Composite, UPC-E Composite, GS1 DataBar Omnidirectional Composite, GS1 DataBar Stacked Composite, GS1 DataBar Stacked Omni Composite, GS1 DataBar Truncated Composite, GS1 DataBar Limited Composite, GS1 DataBar Expanded Composite, GS1 DataBar Expanded Stacked Composite, GS1-128 Composite
 
