@@ -484,49 +484,34 @@ MSI Plessey, MSI, MSI Modified Plessey
 
 Telepen, Telepen Alpha, Telepen Full ASCII, Telepen Numeric
 
-[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
---- | --- | ---
-    |     |
-
-|| [https://code.google.com/p/postscriptbarcode/wiki/Telepen http://wiki.postscriptbarcode.googlecode.com/git/images/telepen-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/Telepen http://wiki.postscriptbarcode.googlecode.com/git/images/telepen-3.png] ||
-|| Telepen Alpha || || Telepen Numeric ||
+[![](images/telepen-1.png)](Telepen) | [![](images/telepen-3.png)](Telepen)
+------------- | ---------------
+Telepen Alpha | Telepen Numeric    
 
 [Channel Code](Channel-Code)
 ----------------------------
 
-| [![](images/japanpost-1.png)](JapanPost) |
+| [![](images/channelcode-3.png)](Channel-Code) |
 | --- |
 |     |
-
-
-[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
---- | --- | ---
-    |     |
-
-|| [https://code.google.com/p/postscriptbarcode/wiki/ChannelCode http://wiki.postscriptbarcode.googlecode.com/git/images/channelcode-3.png] ||
 
 [PosiCode](PosiCode)
 --------------------
 
 PosiCode, PosiCode A, PosiCode B
 
-[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
---- | --- | ---
-    |     |
-
-|| [https://code.google.com/p/postscriptbarcode/wiki/PosiCode http://wiki.postscriptbarcode.googlecode.com/git/images/posicode-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/PosiCode http://wiki.postscriptbarcode.googlecode.com/git/images/posicode-5.png] ||
-|| PosiCode A || || PosiCode B ||
+[![](images/posicode-1.png)](PosiCode) | [![](images/posicode-5.png)](PosiCode)
+---------- | ----------
+PosiCode A | PosiCode B    
 
 [BC412](BC412)
 --------------
 
 BC412, BC412 SEMI, BC412 IBM
 
-[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
---- | --- | ---
-    |     |
-
-|| [https://code.google.com/p/postscriptbarcode/wiki/Bc412 http://wiki.postscriptbarcode.googlecode.com/git/images/bc412-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/Bc412 http://wiki.postscriptbarcode.googlecode.com/git/images/bc412-2.png] ||
+[![](images/bc412-1.png)](BC412) | [![](images/bc412-2.png)](BC412)
+--- | ---
+    |    
 
 [GS1 Composite Components ](Gs1Composite-GS1-Composite-Components)
 ------------------------------------------------------------------
