@@ -4,9 +4,10 @@ Supported barcode symbologies
 ------
 EAN-13, EAN, UCC-13, JAN, JAN-13, EAN-13+2, EAN-13+5, EAN-99, EAN-13 Composite
 
-| testasdfasdfasdfasdf |||
----- | ---- | ----
  ![](images/ean13-1.png) | ![](images/ean13-2.png) | ![](images/ean13composite-1.png)
+---- | ---- | ----
+| testasdfasdfasdfasdf |||
+
 
 EAN-8
 EAN-8, UCC-8, JAN-8, EAN-8+2, EAN-8+5, EAN-Velocity, EAN-8 Composite
