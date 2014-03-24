@@ -23,7 +23,7 @@ EAN-8, UCC-8, JAN-8, EAN-8+2, EAN-8+5, EAN-Velocity, EAN-8 Composite
 
 UPC-A, UPC, UCC-12, UPC-A+2, UPC-A+5, UPC-A Composite
 
-[![](images/upca-1.png)](EAN-8) | [![](images/upca-2.png)](EAN-8) | [![](images/upcacomposite-1.png)](EAN-8)
+[![](images/upca-1.png)](UPC-A) | [![](images/upca-2.png)](UPC-A) | [![](images/upcacomposite-1.png)](UPC-A)
 --- | --- | ---
     |     |
 
@@ -32,28 +32,36 @@ UPC-A, UPC, UCC-12, UPC-A+2, UPC-A+5, UPC-A Composite
 
 UPC-E, UPC-E0, UPC-E1, UPC-E+2, UPC-E+5, UPC-E Composite
 
-|| [https://code.google.com/p/postscriptbarcode/wiki/UpcE http://wiki.postscriptbarcode.googlecode.com/git/images/upce-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/UpcE http://wiki.postscriptbarcode.googlecode.com/git/images/upce-2.png] || || [https://code.google.com/p/postscriptbarcode/wiki/Gs1Composite http://wiki.postscriptbarcode.googlecode.com/git/images/upcecomposite-1.png] ||
+[![](images/upce-1.png)](UPC-E) | [![](images/upce-2.png)](UPC-E) | [![](images/upcecomposite-1.png)](UPC-E)
+--- | --- | ---
+    |     |
 
 [ISBN](ISBN)
 ------------
 
 ISBN, ISBN-13, ISBN-10, Bookland EAN-13
 
-|| [https://code.google.com/p/postscriptbarcode/wiki/Isbn http://wiki.postscriptbarcode.googlecode.com/git/images/isbn-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/Isbn http://wiki.postscriptbarcode.googlecode.com/git/images/isbn-2.png] || || [https://code.google.com/p/postscriptbarcode/wiki/Isbn http://wiki.postscriptbarcode.googlecode.com/git/images/isbn-4.png] ||
+[![](images/isbn-1.png)](ISBN) | [![](images/isbn-2.png)](ISBN) | [![](images/isbn-4.png)](ISBN)
+--- | --- | ---
+    |     |
 
 [ISMN](ISMN)
 ------------
 
 ISMN, ISMN-13, ISMN-10
 
-|| [https://code.google.com/p/postscriptbarcode/wiki/Ismn http://wiki.postscriptbarcode.googlecode.com/git/images/ismn-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/Ismn http://wiki.postscriptbarcode.googlecode.com/git/images/ismn-3.png] ||
+[![](images/ismn-1.png)](ISMN) | [![](images/ismn-3.png)](ISMN)
+--- | --- | ---
+    |     |
 
 [ISSN](ISSN)
 ------------
 
 ISSN
 
-|| [https://code.google.com/p/postscriptbarcode/wiki/Issn http://wiki.postscriptbarcode.googlecode.com/git/images/issn-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/Issn http://wiki.postscriptbarcode.googlecode.com/git/images/issn-2.png] ||
+[![](images/issn-1.png)](ISSN) | [![](images/issn-2.png)](ISSN)
+--- | --- | ---
+    |     |
 
 [GS1 DataBar Omnidirectional](GS1-DataBar-Omnidirectional)
 ----------------------------------------------------------
