@@ -298,40 +298,32 @@ FIM A | FIM B | FIM C | FIM D
 
 Royal Mail, RM4SCC, CBC
 
-[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
---- | --- | ---
-    |     |
-
-|| [https://code.google.com/p/postscriptbarcode/wiki/RoyalMail http://wiki.postscriptbarcode.googlecode.com/git/images/rm4scc-1.png] ||
+| [![](images/rm4scc-1.png)](Royal-Mail) |
+| --- |
+|     |
 
 [Royal TNT Post](Royal-TNT-Post)
 --------------------------------
 
 Royal TNT Post, KIX
 
-[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
---- | --- | ---
-    |     |
-
-|| [https://code.google.com/p/postscriptbarcode/wiki/Kix http://wiki.postscriptbarcode.googlecode.com/git/images/kix-1.png] ||
+| [![](images/kix-1.png)](Royal-TNT-Post) |
+| --- |
+|     |
 
 [Japan Post](Japan-Post)
 ------------------------
 
-[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
---- | --- | ---
-    |     |
-
-|| [https://code.google.com/p/postscriptbarcode/wiki/JapanPost http://wiki.postscriptbarcode.googlecode.com/git/images/japanpost-1.png] ||
+| [![](images/japanpost-1.png)](JapanPost) |
+| --- |
+|     |
 
 [Australia Post](Australia-Post)
 --------------------------------
 
-[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
+[![](images/auspost-1.png)](Australia-Post) | [![](images/auspost-2.png)](Australia-Post)
 --- | --- | ---
     |     |
-
-|| [https://code.google.com/p/postscriptbarcode/wiki/Auspost http://wiki.postscriptbarcode.googlecode.com/git/images/auspost-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/Auspost http://wiki.postscriptbarcode.googlecode.com/git/images/auspost-2.png] ||
 
 [Deutsche Post Identcode](Deutsche-Post-Identcode)
 --------------------------------------------------
