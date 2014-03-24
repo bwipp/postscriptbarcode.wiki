@@ -5,7 +5,7 @@ Supported barcode symbologies
 
 EAN-13, EAN, UCC-13, JAN, JAN-13, EAN-13+2, EAN-13+5, EAN-99, EAN-13 Composite
 
-[![](images/ean13-1.png)](EAN-13) | [![](images/ean13-2.png)](EAN-13) | [![](images/ean13composite-1.png)](EAN-13)
+[![](images/ean13-1.png)](EAN-13) | [![](images/ean13-2.png)](EAN-13) | [![](images/ean13composite-1.png)](GS1 Composite Components)
 --- | --- | ---
     |     |
 
@@ -14,7 +14,7 @@ EAN-13, EAN, UCC-13, JAN, JAN-13, EAN-13+2, EAN-13+5, EAN-99, EAN-13 Composite
 
 EAN-8, UCC-8, JAN-8, EAN-8+2, EAN-8+5, EAN-Velocity, EAN-8 Composite
 
-[![](images/ean8-1.png)](EAN-8) | [![](images/ean8-2.png)](EAN-8) | [![](images/ean8composite-1.png)](EAN-8)
+[![](images/ean8-1.png)](EAN-8) | [![](images/ean8-2.png)](EAN-8) | [![](images/ean8composite-1.png)](GS1 Composite Components)
 --- | --- | ---
     |     |
 
@@ -23,7 +23,7 @@ EAN-8, UCC-8, JAN-8, EAN-8+2, EAN-8+5, EAN-Velocity, EAN-8 Composite
 
 UPC-A, UPC, UCC-12, UPC-A+2, UPC-A+5, UPC-A Composite
 
-[![](images/upca-1.png)](UPC-A) | [![](images/upca-2.png)](UPC-A) | [![](images/upcacomposite-1.png)](UPC-A)
+[![](images/upca-1.png)](UPC-A) | [![](images/upca-2.png)](UPC-A) | [![](images/upcacomposite-1.png)](GS1 Composite Components)
 --- | --- | ---
     |     |
 
@@ -32,7 +32,7 @@ UPC-A, UPC, UCC-12, UPC-A+2, UPC-A+5, UPC-A Composite
 
 UPC-E, UPC-E0, UPC-E1, UPC-E+2, UPC-E+5, UPC-E Composite
 
-[![](images/upce-1.png)](UPC-E) | [![](images/upce-2.png)](UPC-E) | [![](images/upcecomposite-1.png)](UPC-E)
+[![](images/upce-1.png)](UPC-E) | [![](images/upce-2.png)](UPC-E) | [![](images/upcecomposite-1.png)](GS1 Composite Components)
 --- | --- | ---
     |     |
 
@@ -68,7 +68,9 @@ ISSN
 
 GS1 DataBar Omnidirectional, RSS-14, GS1 DataBar Omnidirectional Composite, RSS-14 Composite
 
-|| [https://code.google.com/p/postscriptbarcode/wiki/DataBarOmni http://wiki.postscriptbarcode.googlecode.com/git/images/databaromni-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/Gs1Composite http://wiki.postscriptbarcode.googlecode.com/git/images/databaromnicomposite-1.png] ||
+[![](images/databaromni-1.png)](GS1-DataBar-Omnidirectional) | [![](images/databaromnicomposite-1.png)](GS1 Composite Components)
+--- | --- | ---
+    |     |
 
 [GS1 DataBar Stacked Omnidirectional](GS1-DataBar-Stacked-Omnidirectional)
 --------------------------------------------------------------------------
