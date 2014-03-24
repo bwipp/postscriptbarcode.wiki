@@ -23,7 +23,9 @@ EAN-8, UCC-8, JAN-8, EAN-8+2, EAN-8+5, EAN-Velocity, EAN-8 Composite
 
 UPC-A, UPC, UCC-12, UPC-A+2, UPC-A+5, UPC-A Composite
 
-|| [https://code.google.com/p/postscriptbarcode/wiki/UpcA http://wiki.postscriptbarcode.googlecode.com/git/images/upca-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/UpcA http://wiki.postscriptbarcode.googlecode.com/git/images/upca-2.png ] || || [https://code.google.com/p/postscriptbarcode/wiki/Gs1Composite http://wiki.postscriptbarcode.googlecode.com/git/images/upcacomposite-1.png] ||
+[![](images/upca-1.png)](EAN-8) | [![](images/upca-2.png)](EAN-8) | [![](images/upcacomposite-1.png)](EAN-8)
+--- | --- | ---
+    |     |
 
 [UPC-E](UPC-E)
 --------------
