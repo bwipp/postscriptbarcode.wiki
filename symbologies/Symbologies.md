@@ -104,26 +104,37 @@ GS1 DataBar Truncated, RSS-14 Truncated, GS1 DataBar Truncated Composite, RSS-14
 
 GS1 DataBar Limited, RSS Limited, GS1 DataBar Limited Composite, RSS Limited Composite
 
-|| [https://code.google.com/p/postscriptbarcode/wiki/DataBarLimited http://wiki.postscriptbarcode.googlecode.com/git/images/databarlimited-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/Gs1Composite http://wiki.postscriptbarcode.googlecode.com/git/images/databarlimitedcomposite-1.png] ||
+[![](images/databarlimited-1.png)](GS1-DataBar-Limited) | [![](images/databarlimitedcomposite-1.png)](GS1-Composite-Components)
+--- | --- | ---
+    |     |
 
 [GS1 DataBar Expanded](GS1 DataBar Expanded)
 --------------------------------------------
 
 GS1 DataBar Expanded, RSS Expanded, GS1 DataBar Expanded Composite, RSS Expanded Composite
+databarexpanded-1.png
 
-|| [https://code.google.com/p/postscriptbarcode/wiki/DataBarExpanded http://wiki.postscriptbarcode.googlecode.com/git/images/databarexpanded-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/Gs1Composite http://wiki.postscriptbarcode.googlecode.com/git/images/databarexpandedcomposite-1.png] ||
+[![](images/databarexpanded-1.png)](GS1-DataBar-Expanded) | [![](images/databarexpandedcomposite-1.png)](GS1-Composite-Components)
+--- | --- | ---
+    |     |
 
 [GS1 DataBar Expanded Stacked](GS1 DataBar Expanded Stacked)
 ------------------------------------------------------------
 
 GS1 DataBar Expanded Stacked, RSS Expanded Stacked, GS1 DataBar Expanded Stacked Composite, RSS Expanded Stacked Composite
 
-|| [https://code.google.com/p/postscriptbarcode/wiki/DataBarExpandedStacked http://wiki.postscriptbarcode.googlecode.com/git/images/databarexpandedstacked-1.png ] || || [https://code.google.com/p/postscriptbarcode/wiki/Gs1Composite http://wiki.postscriptbarcode.googlecode.com/git/images/databarexpandedstackedcomposite-1.png] ||
+[![](images/databarexpandedstacked-1.png)](GS1-DataBar-Expanded-Stacked) | [![](images/databarexpandedstackedcomposite-1.png)](GS1-Composite-Components)
+--- | --- | ---
+    |     |
 
 [GS1-128](GS1-128)
 ------------------
 
 GS1-128, UCC/EAN-128, EAN-128, UCC-128, GS1-128 Composite
+
+[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
+--- | --- | ---
+    |     |
 
 || [https://code.google.com/p/postscriptbarcode/wiki/Ean128 http://wiki.postscriptbarcode.googlecode.com/git/images/ean128-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/Gs1Composite http://wiki.postscriptbarcode.googlecode.com/git/images/ean128composite-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/Gs1Composite http://wiki.postscriptbarcode.googlecode.com/git/images/ean128composite-2.png] ||
 
