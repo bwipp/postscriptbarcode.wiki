@@ -254,8 +254,6 @@ Code 49, USS-49
 | --- |
 |     |
 
-|| [https://code.google.com/p/postscriptbarcode/wiki/Code49 http://wiki.postscriptbarcode.googlecode.com/git/images/code49-1.png] ||
-
 [Code One](Code-One)
 --------------------
 
