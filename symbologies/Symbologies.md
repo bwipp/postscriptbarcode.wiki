@@ -513,33 +513,31 @@ BC412, BC412 SEMI, BC412 IBM
 --- | ---
     |    
 
-[GS1 Composite Components ](Gs1Composite-GS1-Composite-Components)
-------------------------------------------------------------------
+[GS1 Composite Components](Gs1Composite-GS1-Composite-Components)
+-----------------------------------------------------------------
 
 CC-A, CC-B, CC-C
 
 EAN-13 Composite, EAN-8 Composite, UPC-A Composite, UPC-E Composite, GS1 DataBar Omnidirectional Composite, GS1 DataBar Stacked Composite, GS1 DataBar Stacked Omni Composite, GS1 DataBar Truncated Composite, GS1 DataBar Limited Composite, GS1 DataBar Expanded Composite, GS1 DataBar Expanded Stacked Composite, GS1-128 Composite
 
-[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
+[![](images/ean8composite-1.png)](Gs1Composite-GS1-Composite-Components) | [![](images/databarexpandedcomposite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-1.png)](GS1-Composite-Components)
 --- | --- | ---
     |     |
-
-|| [https://code.google.com/p/postscriptbarcode/wiki/Gs1Composite http://wiki.postscriptbarcode.googlecode.com/git/images/ean8composite-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/Gs1Composite http://wiki.postscriptbarcode.googlecode.com/git/images/databarexpandedcomposite-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/Gs1Composite http://wiki.postscriptbarcode.googlecode.com/git/images/ean128composite-1.png] ||
 
 [HIBC Barcodes](HIBC-Barcodes)
 ------------------------------
 
 HIBC Code 39, HIBC Code 128, HIBC Data Matrix, HIBC PDF417, HIBC MicroPDF417, HIBC QR Code, HIBC CodablockF
 
-[![](images/ean128-1.png)](GS1-128) | [![](images/ean128composite-1.png)](GS1-Composite-Components) | [![](images/ean128composite-2.png)](GS1-Composite-Components)
---- | --- | ---
-    |     |
+[![](images/hibccode39-1.png)](HIBC-Barcodes) | [![](images/hibccode128-1.png)](HIBC-Barcodes)
+------------ | -------------
+HIBC Code 39 | HIBC Code 128
 
-|| [https://code.google.com/p/postscriptbarcode/wiki/Hibc http://wiki.postscriptbarcode.googlecode.com/git/images/hibccode39-1.png] || ||  [https://code.google.com/p/postscriptbarcode/wiki/Hibc http://wiki.postscriptbarcode.googlecode.com/git/images/hibccode128-1.png] ||
-|| HIBC Code 39 || || HIBC Code 128 ||
+[![](images/hibcpdf417-1.png)](HIBC-Barcodes) | [![](images/hibcmicropdf417-1.png)](HIBC-Barcodes) | [![](images/hibcqrcode-1.png)](HIBC-Barcodes)
+----------- | ---------------- | ------------
+HIBC PDF417 | HIBC MicroPDF417 | HIBC QR Code
 
-|| [https://code.google.com/p/postscriptbarcode/wiki/Hibc http://wiki.postscriptbarcode.googlecode.com/git/images/hibcpdf417-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/Hibc http://wiki.postscriptbarcode.googlecode.com/git/images/hibcmicropdf417-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/Hibc http://wiki.postscriptbarcode.googlecode.com/git/images/hibcqrcode-1.png] ||
-|| HIBC PDF417 || || HIBC MicroPDF417 || || HIBC QR Code ||
+[![](images/hibcdatamatrix-1.png)](HIBC-Barcodes) | [![](images/hibccodablockf-1.png)](HIBC-Barcodes)
+---------------- | ---------------
+HIBC Data Matrix | HIBC CodablockF
 
-|| [https://code.google.com/p/postscriptbarcode/wiki/Hibc http://wiki.postscriptbarcode.googlecode.com/git/images/hibcdatamatrix-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/Hibc http://wiki.postscriptbarcode.googlecode.com/git/images/hibccodablockf-1.png] ||
-|| HIBC Data Matrix || || HIBC CodablockF ||
