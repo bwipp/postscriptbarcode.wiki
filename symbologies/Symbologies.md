@@ -145,8 +145,6 @@ SSCC-18, EAN-18, NVE
 | --- |
 |     |
 
-|| [https://code.google.com/p/postscriptbarcode/wiki/Sscc18 http://wiki.postscriptbarcode.googlecode.com/git/images/sscc18-1.png] || 
-
 [EAN-14](EAN-14)
 ----------------
 
