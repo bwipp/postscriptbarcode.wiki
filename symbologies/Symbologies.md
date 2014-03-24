@@ -136,8 +136,6 @@ GS1-128, UCC/EAN-128, EAN-128, UCC-128, GS1-128 Composite
 --- | --- | ---
     |     |
 
-|| [https://code.google.com/p/postscriptbarcode/wiki/Ean128 http://wiki.postscriptbarcode.googlecode.com/git/images/ean128-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/Gs1Composite http://wiki.postscriptbarcode.googlecode.com/git/images/ean128composite-1.png] || || [https://code.google.com/p/postscriptbarcode/wiki/Gs1Composite http://wiki.postscriptbarcode.googlecode.com/git/images/ean128composite-2.png] ||
-
 [SSCC-18](SSCC-18)
 ------------------
 
