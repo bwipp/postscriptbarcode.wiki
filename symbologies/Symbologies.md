@@ -180,7 +180,9 @@ PDF417, Truncated PDF417
 
 MaxiCode, UPS Code, Code 6
 
-|| [https://code.google.com/p/postscriptbarcode/wiki/MaxiCode http://wiki.postscriptbarcode.googlecode.com/git/images/maxicode-1.png] ||
+| [![](images/maxicode-1.png)](MaxiCode) | [![](images/ean13-2.png)](EAN-13) | [![](images/ean13composite-1.png)](EAN-13) |
+| --- | --- | --- |
+|     |     |     |
 
 [Codablock-F](Codablock-F)
 --------------------------
