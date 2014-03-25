@@ -12,7 +12,7 @@ When an ISBN symbol is read by a barcode scanner that echos digits to a PC, the 
 
 **How do I integrate barcodes into my website or application?**
 
-Why not instead help to improve BWIPP and give attribution by referring people to this project's [online demonstration](http://www.terryburton.co.uk/barcodewriter/).
+Why not instead help to improve BWIPP and give attribution by referring people to this project's [online demonstration](http://www.terryburton.co.uk/barcodewriter/generator/).
 
 Remember, BWIPP is essentially a versatile library and is not necessarily a "turn key" solution by itself.
 
