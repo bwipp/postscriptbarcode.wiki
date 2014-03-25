@@ -18,4 +18,4 @@ Remember, BWIPP is essentially a versatile library and is not necessarily a "tur
 
 https://groups.google.com/d/topic/postscriptbarcode/UOmONFc6cGQ/discussion
 
-**If you are a programmer** then there are several language bindings that allow you to work with BWIPP without direct knowledge of PostScript. **If you are not a programmer** then there are a number of [front-ends](https://code.google.com/p/postscriptbarcode/#Front_Ends) that may be useful.
+If you are a programmer then there are several language bindings that allow you to work with BWIPP without direct knowledge of PostScript. If you are not a programmer then there are a number of [front-ends](https://code.google.com/p/postscriptbarcode/#Front_Ends) that may be useful.
