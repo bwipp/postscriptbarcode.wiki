@@ -3,5 +3,5 @@
 * [Quick Guide](https://github.com/bwipp/postscriptbarcode/wiki/Quick-Guide)
 * [Symbologies Reference](https://github.com/bwipp/postscriptbarcode/wiki/Symbologies-Reference)
 * [Options Reference](https://github.com/bwipp/postscriptbarcode/wiki/Options-Reference)
-* [Knowledge base](https://github.com/bwipp/postscriptbarcode/wiki/Knowledge-Base)
+* [Knowledge Base](https://github.com/bwipp/postscriptbarcode/wiki/Knowledge-Base)
 
