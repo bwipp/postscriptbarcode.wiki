@@ -14,8 +14,6 @@ When an ISBN symbol is read by a barcode scanner that echos digits to a PC, the 
 
 Why not instead help to improve BWIPP and give attribution by referring people to this project's [online demonstration](http://www.terryburton.co.uk/barcodewriter/generator/).
 
-Remember, BWIPP is essentially a versatile library and is not necessarily a "turn key" solution by itself.
-
-https://groups.google.com/d/topic/postscriptbarcode/UOmONFc6cGQ/discussion
+Remember, BWIPP is essentially a versatile library and is not necessarily a "turn key" solution by itself. https://groups.google.com/d/topic/postscriptbarcode/UOmONFc6cGQ/discussion
 
 If you are a programmer then there are several language bindings that allow you to work with BWIPP without direct knowledge of PostScript. If you are not a programmer then there are a number of [front-ends](https://code.google.com/p/postscriptbarcode/#Front_Ends) that may be useful.
