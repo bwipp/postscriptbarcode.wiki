@@ -39,7 +39,7 @@ The acceptable contents of the options field is for the most part common across 
 
 Using the references mentioned above you should now be able to experiment by carefully amending the sample section of the file.
 
-You will want to view the result of your changes regularly (since bugs may be hard to track down once introduced) either by using a software PostScript interpreter alongside a viewer or by sending the file to a PostScript enabled printer. Alternatively you can use the web-based generator to see the effect of the options on the output.
+You will want to view the result of your changes regularly (since bugs may be hard to track down once introduced) either by using a software PostScript interpreter alongside a viewer or by sending the file to a PostScript enabled printer. Alternatively you can use the [web-based generator](http://www.terryburton.co.uk/barcodewriter/generator/) to see the effect of the options on the output.
 
   * GhostScript is a free PostScript interpreter that is available for both Windows and Linux.
   * gsview is a viewer for PostScript files on Windows, which requires that GhostScript be installed.
