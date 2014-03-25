@@ -1,8 +1,8 @@
 **The documentation is in the process of being migrated here. For the time being see [here](https://code.google.com/p/postscriptbarcode/wiki/Symbologies).**
 
-* Quick Guide
-* Symbologies Reference 
-* Options Reference
+* [Quick Guide](Quick-Guide)
+* [Symbologies Reference](Symbologies)
+* [Options Reference](Options)
 * Knowledge base
 
 --------------------------------
