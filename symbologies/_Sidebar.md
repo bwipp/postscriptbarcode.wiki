@@ -1,5 +1,15 @@
 **The documentation is in the process of being migrated here. For the time being see [here](https://code.google.com/p/postscriptbarcode/wiki/Symbologies).**
 
+* Quick Guide
+* Reference 
+  * Symbologies
+  * Options
+* Knowledge base
+  * FAQs
+  * Articles
+
+--------------------------------
+
 **Point of Sale**
 
   * [EAN-13](EAN-13)
