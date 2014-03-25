@@ -6,7 +6,7 @@ Using Barcode Writer in Pure PostScript requires only some basic PostScript know
 First Steps
 -----------
 
-The best way to get familiar with using the code is to download the `barcode_with_sample.ps` file from the `monolithic` flavour of the [latest release](https://github.com/bwipp/postscriptbarcode/releases/latest) and open this with a text editor.
+The best way to get familiar with using the code is to download the _monolithic_ flavour of the [latest release](https://github.com/bwipp/postscriptbarcode/releases/latest) and open the `barcode_with_sample.ps` file with a text editor.
 
 This file consists of the following sections:
 
@@ -15,7 +15,7 @@ This file consists of the following sections:
   * a definition for the `uk.co.terryburton.bwipp` category for the named resources
   * named resource definitions for the renderers delimited by `% --BEGIN RENDERER ...--` and `% --END RENDERER ...--`
   * named resource definitions for the encoders delimited by `% --BEGIN ENCODER ...--` and `% --END ENCODER ...--`
-  * a set of sample barcode invokations delimited by `% --BEGIN SAMPLE--` and `% --END SAMPLE--`
+  * a set of sample barcode invocations delimited by `% --BEGIN SAMPLE--` and `% --END SAMPLE--`
 
 This is one example from the samples:
 
