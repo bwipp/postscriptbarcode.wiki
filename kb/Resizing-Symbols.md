@@ -7,7 +7,7 @@ Starting with this example:
 /ean13 /uk.co.terryburton.bwipp findresource exec
 ```
 
-![](images/resize1.png)
+![Original barcode](images/resize1.png)
 
 Find the uniform (same x and y) scale factor that makes your output of the required width:
 
@@ -19,7 +19,7 @@ gsave
 grestore
 ```
 
-![](images/resize2.png)
+![Uniformly scaled barcode](images/resize2.png)
 
 Add a height option that adjusts the bar height appropriately (taking the scaling into account):
 
@@ -31,6 +31,6 @@ gsave
 grestore
 ```
 
-![](images/resize3.png)
+![Truncated barcode](images/resize3.png)
 
 The result should now be of the intended dimensions with properly scaled (not stretched) text.
