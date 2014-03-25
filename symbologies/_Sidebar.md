@@ -103,13 +103,13 @@
 
 **[HIBC Symbols](HIBC-Symbols)**
 
-  * [HIBC Code 39](HIBC-Code-39)
-  * [HIBC Code 128](HIBC-Code-128)
-  * [HIBC PDF417](HIBC-PDF417)
-  * [HIBC MicroPDF417](HIBC-MicroPDF417)
-  * [HIBC QR Code](HIBC-QR-Code)
-  * [HIBC Data Matrix](HIBC-Data-Matrix)
-  * [HIBC Codablock F](HIBC-Codablock-F)
+  * [HIBC Code 39](HIBC-Symbols)
+  * [HIBC Code 128](HIBC-Symbols)
+  * [HIBC PDF417](HIBC-Symbols)
+  * [HIBC MicroPDF417](HIBC-Symbols)
+  * [HIBC QR Code](HIBC-Symbols)
+  * [HIBC Data Matrix](HIBC-Symbols)
+  * [HIBC Codablock F](HIBC-Symbols)
 
 **Raw Symbols**
 
