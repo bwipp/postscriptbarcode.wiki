@@ -1,5 +1,3 @@
-Supported barcode symbologies
-
 [EAN-13](EAN-13)
 ----------------
 
