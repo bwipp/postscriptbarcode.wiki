@@ -128,4 +128,4 @@
 
   * [EAN-2](EAN-2)
   * [EAN-5](EAN-5)
-  * [GS1 Composite Component](GS1-Composite-Component)
+  * [GS1 Composite Component](GS1-Composite)
