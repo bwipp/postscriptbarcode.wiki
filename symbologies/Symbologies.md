@@ -14,7 +14,7 @@ EAN-13, EAN, UCC-13, JAN, JAN-13, EAN-13+2, EAN-13+5, EAN-99, EAN-13 Composite
 
 EAN-8, UCC-8, JAN-8, EAN-8+2, EAN-8+5, EAN-Velocity, EAN-8 Composite
 
-[![](images/ean8-1.png)](EAN-8) | [![](images/ean8-2.png)](EAN-8) | [![](images/ean8composite-1.png)](GS1-Composite-Components)
+[![EAN-8](images/ean8-1.png)](EAN-8) | [![EAN-8 short](images/ean8-2.png)](EAN-8) | [![EAN-8 Composite](images/ean8composite-1.png)](GS1-Composite-Components)
 --- | --- | ---
     |     |
 
@@ -23,7 +23,7 @@ EAN-8, UCC-8, JAN-8, EAN-8+2, EAN-8+5, EAN-Velocity, EAN-8 Composite
 
 UPC-A, UPC, UCC-12, UPC-A+2, UPC-A+5, UPC-A Composite
 
-[![](images/upca-1.png)](UPC-A) | [![](images/upca-2.png)](UPC-A) | [![](images/upcacomposite-1.png)](GS1-Composite-Components)
+[![UPC-A](images/upca-1.png)](UPC-A) | [![UPC-A short](images/upca-2.png)](UPC-A) | [![UPC-A Composite](images/upcacomposite-1.png)](GS1-Composite-Components)
 --- | --- | ---
     |     |
 
@@ -32,7 +32,7 @@ UPC-A, UPC, UCC-12, UPC-A+2, UPC-A+5, UPC-A Composite
 
 UPC-E, UPC-E0, UPC-E1, UPC-E+2, UPC-E+5, UPC-E Composite
 
-[![](images/upce-1.png)](UPC-E) | [![](images/upce-2.png)](UPC-E) | [![](images/upcecomposite-1.png)](GS1-Composite-Components)
+[![UPC-E](images/upce-1.png)](UPC-E) | [![UPC-E short](images/upce-2.png)](UPC-E) | [![UPC-E Composite](images/upcecomposite-1.png)](GS1-Composite-Components)
 --- | --- | ---
     |     |
 
@@ -41,7 +41,7 @@ UPC-E, UPC-E0, UPC-E1, UPC-E+2, UPC-E+5, UPC-E Composite
 
 ISBN, ISBN-13, ISBN-10, Bookland EAN-13
 
-[![](images/isbn-1.png)](ISBN) | [![](images/isbn-2.png)](ISBN) | [![](images/isbn-4.png)](ISBN)
+[![ISBN](images/isbn-1.png)](ISBN) | [![ISBN+5](images/isbn-2.png)](ISBN) | [![ISBN-10](images/isbn-4.png)](ISBN)
 --- | --- | ---
     |     |
 
@@ -50,7 +50,7 @@ ISBN, ISBN-13, ISBN-10, Bookland EAN-13
 
 ISMN, ISMN-13, ISMN-10
 
-[![](images/ismn-1.png)](ISMN) | [![](images/ismn-3.png)](ISMN)
+[![ISMN](images/ismn-1.png)](ISMN) | [![ISMN-10](images/ismn-3.png)](ISMN)
 --- | --- | ---
     |     |
 
@@ -59,7 +59,7 @@ ISMN, ISMN-13, ISMN-10
 
 ISSN
 
-[![](images/issn-1.png)](ISSN) | [![](images/issn-2.png)](ISSN)
+[![ISSN](images/issn-1.png)](ISSN) | [![ISSN+2](images/issn-2.png)](ISSN)
 --- | --- | ---
     |     |
 
@@ -68,7 +68,7 @@ ISSN
 
 GS1 DataBar Omnidirectional, RSS-14, GS1 DataBar Omnidirectional Composite, RSS-14 Composite
 
-[![](images/databaromni-1.png)](GS1-DataBar-Omnidirectional) | [![](images/databaromnicomposite-1.png)](GS1-Composite-Components)
+[![GS1 DataBar Omnidirectional](images/databaromni-1.png)](GS1-DataBar-Omnidirectional) | [![GS1 DataBar Omnidirectional Composite](images/databaromnicomposite-1.png)](GS1-Composite-Components)
 --- | --- | ---
     |     |
 
@@ -77,7 +77,7 @@ GS1 DataBar Omnidirectional, RSS-14, GS1 DataBar Omnidirectional Composite, RSS-
 
 GS1 DataBar Stacked Omnidirectional, RSS-14 Stacked Omnidirectional, GS1 DataBar Stacked Omnidirectional Composite, RSS-14 Stacked Omnidirectional Composite
 
-[![](images/databarstackedomni-1.png)](GS1-DataBar-Stacked-Omnidirectional) | [![](images/databarstackedomnicomposite-1.png)](GS1-Composite-Components)
+[![GS1 DataBar Stacked Omnidirectional](images/databarstackedomni-1.png)](GS1-DataBar-Stacked-Omnidirectional) | [![GS1 DataBar Stacked Omnidirectional Composite](images/databarstackedomnicomposite-1.png)](GS1-Composite-Components)
 --- | --- | ---
     |     |
 
@@ -544,4 +544,3 @@ HIBC PDF417 | HIBC MicroPDF417 | HIBC QR Code
 [![](images/hibcdatamatrix-1.png)](HIBC-Barcodes) | [![](images/hibccodablockf-1.png)](HIBC-Barcodes)
 ---------------- | ---------------
 HIBC Data Matrix | HIBC CodablockF
-
