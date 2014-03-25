@@ -14,7 +14,8 @@ This file consists of the following sections:
 This is one example from the samples:
 
 ```
-150 750 moveto (0123456789) (includecheck includetext) /interleaved2of5 /uk.co.terryburton.bwipp findresource exec
+150 750 moveto (0123456789) (includecheck includetext)
+/interleaved2of5 /uk.co.terryburton.bwipp findresource exec
 ```
 
 The meaning of each component of the invocation is as follows:
