@@ -27,7 +27,8 @@ Add a height option that adjusts the bar height appropriately (taking the scalin
 gsave
 2 2 scale
 % Added height=0.8 option to adjust height
-0 0 moveto (977147396801) (includetext height=0.8) /ean13 /uk.co.terryburton.bwipp findresource exec
+0 0 moveto (977147396801) (includetext height=0.8)
+/ean13 /uk.co.terryburton.bwipp findresource exec
 grestore
 ```
 
