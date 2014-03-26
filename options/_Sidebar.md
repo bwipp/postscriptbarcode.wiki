@@ -15,5 +15,5 @@
 * [Text Positioning](Text-Positioning)
 * [Border Properties](Border-Properties)
 * [Symbol Colors](Symbol-Colors)
-* [EAN/UPC Add-ons](EAN/UPC-Add-ons)
-* [EAN/UPC Guards](EAN/UPC-Guards)
+* [EAN/UPC Add-ons](EAN-UPC-Add-ons)
+* [EAN/UPC Guards](EAN-UPC-Guards)
