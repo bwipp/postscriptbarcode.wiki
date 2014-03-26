@@ -1,14 +1,14 @@
 Note that besides these general options some encoders have additional options that are specified in the reference page for the barcode symbology.
 
-Property          | Options
-------------------|-------------------------
-Check digits      | includecheck, includecheckintext
-Input processing  | parse, parsefnc, raw
-Symbol dimensions | height, width
-Bar properties    | inkspread
-Text properties	  | includetext, textfont, textsize, textgaps
-Text positioning  | textxalign, textyalign, textxoffset, textyoffset
-Border properties | showborder, borderwidth, borderleft, borderright, bordertop, borderbottom
-Symbol colors     | barcolor, backgroundcolor, bordercolor, textcolor
-EAN/UPC add-ons   | addontextxoffset, addontextyoffset, addontextfont, addontextsize
-EAN/UPC guards    | guardwhitespace, guardwidth, guardheight, guardleftpos, guardrightpos, guardleftypos, guardrightypos
+Property                               | Options
+---------------------------------------|-------------------------
+[Check digits](Check-Digits)           | includecheck, includecheckintext
+[Input processing](Input-Processing)   | parse, parsefnc, raw
+[Symbol dimensions](Symbol-Dimensions) | height, width
+[Bar properties](Bar-Properties)       | inkspread
+[Text properties](Text-Properties)     | includetext, textfont, textsize, textgaps
+[Text positioning](Text-Positioning)   | textxalign, textyalign, textxoffset, textyoffset
+[Border properties](Border-Properties) | showborder, borderwidth, borderleft, borderright, bordertop, borderbottom
+[Symbol colors](Symbol-Colors)         | barcolor, backgroundcolor, bordercolor, textcolor
+[EAN/UPC add-ons](EAN-UPC-Add-ons)     | addontextxoffset, addontextyoffset, addontextfont, addontextsize
+[EAN/UPC guards](EAN-UPC-Guards)       | guardwhitespace, guardwidth, guardheight, guardleftpos, guardrightpos, guardleftypos, guardrightypos
