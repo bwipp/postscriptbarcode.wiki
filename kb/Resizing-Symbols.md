@@ -1,4 +1,4 @@
-To create a barcode of the required width and height (without stretching the text) perform the following steps, in order.
+To create a barcode of some required width and height (without stretching the text) perform the following steps, in order.
 
 Starting with this example:
 
