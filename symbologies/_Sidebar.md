@@ -7,6 +7,8 @@
 
 --------------------------------
 
+**[Symbologies Reference](Symbologies-Reference)**
+
 **Point of Sale**
 
   * [EAN-13](EAN-13)
