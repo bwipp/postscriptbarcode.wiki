@@ -7,6 +7,8 @@
 
 --------------------------------
 
+**[Knowledge Base](Knowledge-Base)**
+
   * [FAQs](FAQs)
   * Articles
     * [Resizing Symbols](Resizing-Symbols)
