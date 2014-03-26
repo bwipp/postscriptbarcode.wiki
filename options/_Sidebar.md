@@ -7,6 +7,8 @@
 
 --------------------------------
 
+**[Options Reference](Options-Reference)**
+
 * [Check Digits](Check-Digits)
 * [Input Processing](Input-Processing)
 * [Symbol Dimensions](Symbol-Dimensions)
