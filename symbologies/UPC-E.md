@@ -1,4 +1,4 @@
-UPC-E is a compacted form of the [UPC-A](UPC-A) barcode symbology that usually carries a GTIN-12 with a number system of _0_ or _1_ that is suitable for zero compression.
+**UPC-E** is a compacted form of the [UPC-A](UPC-A) barcode symbology that usually carries a GTIN-12 with a number system of _0_ or _1_ that is suitable for zero compression.
 
 Variants:
 
