@@ -19,6 +19,7 @@ Data and Options
   * The **includetext** option should normally be supplied.
 
 Examples
+--------
 
 Identical symbols, input provided with and without a check digit:
 
