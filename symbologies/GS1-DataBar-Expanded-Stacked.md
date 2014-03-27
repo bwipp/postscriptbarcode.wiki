@@ -1,20 +1,17 @@
-#summary Reference for GS1 DataBar Expanded Stacked
-
-=GS1 DataBar Expanded Stacked=
-
-GS1 DataBar Expanded Stacked is a variable-length, stacked-linear barcode symbology that can be used to encode a number of application identifiers.
+**GS1 DataBar Expanded Stacked** is a variable-length, stacked-linear barcode symbology that can be used to encode a number of application identifiers.
 
 Also known as: RSS Expanded Stacked.
 
 Variants:
 
-  * [Gs1Composite GS1 DataBar Expanded Stacked Composite] is a variant of GS1 DataBar Expanded Stacked that should be used when a CC-A or CC-B [Gs1Composite GS1 composite] 2D component is required.
+  * [GS1 DataBar Expanded Stacked Composite](GS1-Composite-Symbols) is a variant of GS1 DataBar Expanded Stacked that should be used when a CC-A or CC-B GS1 composite 2D component is required.
 
 Standards: ISO/IEC 24724, ITS Reduced Space Symbology (RSS), GS1 General Specifications.
 
-===Data and Options===
+Data and Options
+----------------
 
-  * The data field input is provided in [Gs1AiFormat GS1 Application Identifier standard format].
+  * The data field input is provided in [GS1 Application Identifier standard format](GS1-Application-Identifier-Standard-Format).
   * For maximal efficiency, if the data contains a number of application identifiers matching any of the specifications below then they should be provided in this given order:
     * `(01)9...(3103)...`
     * `(01)9...(3202)...`
@@ -24,13 +21,15 @@ Standards: ISO/IEC 24724, ITS Reduced Space Symbology (RSS), GS1 General Specifi
     * `(01)9...(392x)...`
     * `(01)9...(393x)...`
     * `(01)...`
-  * The *segments* options is used to specify the maximum number of segments per row. It must be an even number. The default is 4.
-  * The *linkage* option signifies the presence of a [Gs1Composite GS1 composite] 2D component.
+  * The **segments** options is used to specify the maximum number of segments per row. It must be an even number. The default is _4_.
+  * The **linkage** option signifies the presence of a GS1 composite 2D component.
 
-===Examples===
+Examples
+--------
 
-{{{
-0 0 moveto ((01)95012345678903(3103)000123) (segments=4) /databarexpandedstacked /uk.co.terryburton.bwipp findresource exec
-}}}
+```
+0 0 moveto ((01)95012345678903(3103)000123) (segments=4)
+/databarexpandedstacked /uk.co.terryburton.bwipp findresource exec
+```
 
-http://wiki.postscriptbarcode.googlecode.com/git/images/databarexpandedstacked-1.png
+![](images/databarexpandedstacked-1.png)
