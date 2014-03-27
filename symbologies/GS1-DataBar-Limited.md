@@ -1,4 +1,4 @@
-**GS1 DataBar Limited** is fixed-length, linear barcode symbology that can be used to encode a 14 digit GTIN beginning with 0 or 1.
+**GS1 DataBar Limited** is fixed-length, linear barcode symbology that can be used to encode a 14 digit GTIN beginning with _0_ or _1_.
 
 Also known as: RSS Limited.
 
