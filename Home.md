@@ -20,7 +20,8 @@ The resource is modular so you need only include the definitions for the symbolo
 
 Since this resource is written in PostScript and interpreted within the virtual machine of a printer it is compatible with virtually any hardware, operating system and application platform, for example Windows 95/XP on i386, Mac OS X/Linux on Power PC, Solaris on SPARC, and OpenVMS on Alpha AXP.
 
-**Sample Output**
+Sample Output
+-------------
 
 For an online demonstration of the code's barcode generation capabilities take a look at this [web-based front end](http://www.terryburton.co.uk/barcodewriter/generator/).
 
@@ -28,25 +29,30 @@ Here is a sample image obtained by running the current version of the code throu
 
 ![](wiki/images/barcode.jpg)
 
-**Use**
+Use
+---
 
 The anticipated use of the code is to include the procedural definitions for the relevant encoder and renderer within the prologue of your own PostScript documents. You can use these to create and place your own barcodes as demonstrated in the samples within the [quick guide](wiki/Quick-Guide) and PostScript code. I usually use the PostScript code within a template file into which I substitute the barcode data string as a parameter using a language like Perl, Java or C++.
 
 If you have a genuine PostScript printer then you can avoid the need to embed the code within each of your documents by installing the code within your printer's PostScript virtual machine which will give the device barcode production capabilities for all subsequent jobs until it is reset. This effectively converts a commodity laser printer into a very capable barcode printer all through the use of uploaded barcode software, no font chips required.
 
-**License**
+License
+-------
 
 Anybody is free to use and develop this code as they see fit, under the terms of the permissive [MIT/X-Consortium license](https://raw.github.com/bwipp/postscriptbarcode/master/LICENSE), which requires that developers attribute any derivative code to this project in both the source code and documentation. As such I take no liability for its use or misuse.
 
-**Support**
+Support
+-------
 
 The support is provided via the [project mailing list](https://groups.google.com/group/postscriptbarcode/topics) where you will normally find any questions or difficulties resolved quickly. Please do not email the author directly unless you are happy for your email to be reposted to the list.
 
-**Documentation**
+Documentation
+-------------
 
 The most complete reference for users and developers is this wiki.
 
-**Download**
+Download
+--------
 
 The current release is available for download in a number of formats from [here](https://github.com/bwipp/postscriptbarcode/releases/latest).
 
@@ -72,7 +78,8 @@ Browse or checkout the [source code](https://github.com/bwipp/postscriptbarcode)
 
 Stay up-to-date by following the [releases feed](https://github.com/bwipp/postscriptbarcode/releases.atom).
 
-**Front Ends**
+Front Ends
+----------
 
 Many applications embed or plugin this PostScript resource thereby making available to their users a complete or partial implementation of the resource's features. The following is a list of known open source applications that make BWIPP barcodes available to their intended audience without the need to manipulate direct PostScript:
 
@@ -87,7 +94,8 @@ PostScript::Barcode is a Perl binding that renders barcodes using GSAPI.
   * [bwip-js](https://code.google.com/p/bwip-js/) is a cross-compile of BWIPP to JavaScript that can run on any browser that natively supports the HTML canvas element.
   * [Eloquence](http://eloquence.marxmeier.com/) is an environment for business applications whose eqpcl component provides BWIPP integration.
 
-**Resources**
+Resources
+---------
 
 There are a number of different sample scripts and front-ends that make use of the project in the [contrib repository](https://github.com/bwipp/postscriptbarcode/tree/master/contrib).
 
