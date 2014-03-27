@@ -2,7 +2,7 @@
 
 Variants:
 
-  * [#EAN-13_Composite EAN-13 Composite] is a variant of [Ean13 EAN-13].
+  * [EAN-13 Composite](#ean-13-composite) is a variant of EAN-13(EAN-13).
   * [#EAN-8_Composite EAN-8 Composite] is a variant of [Ean8 EAN-8].
   * [#UPC-A_Composite UPC-A Composite] is a variant of [UpcA UPC-A].
   * [#UPC-E_Composite UPC-E Composite] is a variant of [UpcE UPC-E].
@@ -172,8 +172,7 @@ Isolated CC-A 2D component:
 
 ```
 0 0 moveto ((01)95012345678903) (ccversion=a cccolumns=3)
-/gs1-cc
-/uk.co.terryburton.bwipp findresource exec
+/gs1-cc /uk.co.terryburton.bwipp findresource exec
 ```
 
 ![](images/gs1composite-1.png)
