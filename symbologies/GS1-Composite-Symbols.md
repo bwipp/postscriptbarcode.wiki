@@ -6,14 +6,14 @@ Variants:
   * [EAN-8 Composite](#ean-8-composite) is a variant of [EAN-8](EAN-8).
   * [UPC-A Composite](#upc-a-composite) is a variant of [UPC-A](UPC-A).
   * [UPC-E Composite](#upc-e-composite) is a variant of [UPC-E](UPC-E).
-  * [#GS1_Omnidirectional_Composite GS1 DataBar Omnidirectional Composite] is a variant of [DataBarOmni GS1 DataBar Omnidirectional].
-  * [#GS1_Stacked_Composite GS1 DataBar Stacked Composite] is a variant of [DataBarStacked GS1 DataBar Stacked Composite].
-  * [#GS1_Stacked_Omni_Composite GS1 DataBar Stacked Omnidirectional Composite] is a variant of [DataBarStackedOmni GS1 DataBar Stacked Omnidirectional].
-  * [#GS1_Truncated_Composite GS1 DataBar Truncated Composite] is a variant of [DataBarTruncated GS1 DataBar Truncated Composite].
-  * [#GS1_Limited_Composite GS1 DataBar Limited Composite] is a variant of [DataBarLimited GS1 DataBar Limited].
-  * [#GS1_Expanded_Composite GS1 DataBar Expanded Composite] is a variant of [DataBarExpanded GS1 DataBar Expanded].
-  * [#GS1_Expanded_Stacked_Composite GS1 DataBar Expanded Stacked Composite] is a variant of [DataBarExpandedStacked GS1 DataBar Expanded Stacked].
-  * [#GS1-128_Composite GS1-128 Composite] is a variant of [Ean128 GS1-128].
+  * [GS1 DataBar Omnidirectional Composite] is a variant of [GS1 DataBar Omnidirectional](GS1-DataBar-Omnidirectional).
+  * [GS1 DataBar Stacked Composite] is a variant of [GS1 DataBar Stacked Composite](GS1-DataBar-Stacked Composite).
+  * [GS1 DataBar Stacked Omnidirectional Composite] is a variant of [GS1 DataBar Stacked Omnidirectional](GS1-DataBar-Stacked-Omnidirectional).
+  * [GS1 DataBar Truncated Composite] is a variant of [GS1 DataBar Truncated Composite](GS1-DataBar-Truncated-Composite).
+  * [GS1 DataBar Limited Composite] is a variant of [GS1 DataBar Limited](GS1-DataBar-Limited).
+  * [GS1 DataBar Expanded Composite] is a variant of [GS1 DataBar Expanded](GS1-DataBar-Expanded).
+  * [GS1 DataBar Expanded Stacked Composite] is a variant of [GS1 DataBar Expanded Stacked](GS1-DataBar-Expanded-Stacked).
+  * [GS1-128 Composite] is a variant of [GS1-128](GS1-128).
 
 Standards: ISO/IEC 24723, ITS EAN.UCC Composite Symbology, GS1 General Specifications.
 
