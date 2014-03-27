@@ -16,4 +16,4 @@ Example
 /ean5 /uk.co.terryburton.bwipp findresource exec
 ```
 
-![](ean5-1.png)
+![](images/ean5-1.png)
