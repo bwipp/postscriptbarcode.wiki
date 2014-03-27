@@ -28,10 +28,10 @@ Data and Options
     * `(17)...(10)...`
     * `(90){0-3 digits not starting 0}{upper alpha}...`
   * The **ccversion** option is used to select a specific 2D component:
-    * `ccversion=a` - [#CC-A CC-A]
-    * `ccversion=b` - [#CC-B CC-B]
-    * `ccversion=c` - [#CC-C CC-C] ([GS1-128 Composite](#gs1-128-composite) only)
-  * If **ccversion** is not specified a CC-A component will be selected if the data will fit, otherwise a CC-B component will be used. In the case of [GS1-128](GS1-128) Composite a CC-C component will be used if the data does not fit within either a CC-A or CC-B component.
+    * `ccversion=a` - [CC-A](#cc-a)
+    * `ccversion=b` - [CC-B](#cc-b)
+    * `ccversion=c` - [CC-C](#cc-c) ([GS1-128 Composite](#gs1-128-composite) only)
+  * If **ccversion** is not specified a CC-A component will be selected if the data will fit, otherwise a CC-B component will be used. In the case of [GS1-128 Composite](#gs1-128-composite) a CC-C component will be used if the data does not fit within either a CC-A or CC-B component.
 
 EAN-13 Composite
 ----------------
@@ -164,10 +164,8 @@ GS1-128 Composite with a CC-C 2D component:
 
 ![](images/ean128composite-2.png)
 
-Isolated GS1 Composite Components
----------------------------------
-
-**CC-A**
+CC-A
+----
 
 Isolated CC-A 2D component:
 
@@ -178,7 +176,8 @@ Isolated CC-A 2D component:
 
 ![](images/gs1composite-1.png)
 
-**CC-B**
+CC-B
+----
 
 Isolated CC-B 2D component:
 
@@ -189,7 +188,8 @@ Isolated CC-B 2D component:
 
 ![](images/gs1composite-2.png)
 
-**CC-C**
+CC-C
+----
 
 Isolated CC-C 2D component:
 
