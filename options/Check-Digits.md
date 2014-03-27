@@ -21,7 +21,7 @@ Show the calculated check digit in the human readable text.
 
 **Notes**
 
-  * For barcode symbologies where the check digit is not manditory, this option must be used in combination with *includecheck*.
+  * For barcode symbologies where the check digit is not mandatory, this option must be used in combination with **includecheck**.
   * If any part of the checksum does not have a printable representation then that part is not displayed.
 
 **Example**
