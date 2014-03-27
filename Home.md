@@ -61,13 +61,13 @@ This leads to the following set of four files.
 
 For production use:
 
-`postscriptbarcode-packaged-resource` – Packaged; Separate files.
-`postscriptbarcode-monolithic-package` – Packaged; Monolithic file.
+  * `postscriptbarcode-packaged-resource` – Packaged; Separate files.
+  * `postscriptbarcode-monolithic-package` – Packaged; Monolithic file.
 
 For BWIPP development:
 
-`postscriptbarcode-resource` – Unpackaged; Seperate files.
-`postscriptbarcode-monolithic` – Unpackaged; Monolithic file.
+  * `postscriptbarcode-resource` – Unpackaged; Seperate files.
+  * `postscriptbarcode-monolithic` – Unpackaged; Monolithic file.
 
 Browse or checkout the source code from the repository or view the changelog.
 
