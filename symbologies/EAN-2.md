@@ -16,4 +16,4 @@ Example
 /ean2 /uk.co.terryburton.bwipp findresource exec
 ```
 
-http://wiki.postscriptbarcode.googlecode.com/git/images/ean2-1.png
+![](images/ean2-1.png)
