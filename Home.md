@@ -75,16 +75,16 @@ Stay up-to-date by following the [releases feed](https://github.com/bwipp/postsc
 
 Many applications embed or plugin this PostScript resource thereby making available to their users a complete or partial implementation of the resource's features. The following is a list of known open source applications that make BWIPP barcodes available to their intended audience without the need to manipulate direct PostScript:
 
-  * Web-based generator that is useful for feature testing or generating a small number of barcodes.
-  * Scribus is a desktop publishing (DTP) application for Linux and Windows users.
-  * KBarcode (including KBarcode4-Light) is a WYSIWYG barcode and label printing application for Linux.
-  * SAP support is provided in the form of an output device type accessible from ABAP, SAPscript or Smart Forms.
-  * pst-barcode is part of the PSTricks package for the LaTeX document publishing system.
-Ruby Ghostscript Barcode is part of the RGhost library for PDF document generation.
-  * Elaphe is a Python binding that renders barcodes using the Python Imaging Library.
+  * [Web-based generator](http://www.terryburton.co.uk/barcodewriter/generator/) that is useful for feature testing or generating a small number of barcodes.
+  * [Scribus](http://www.scribus.net/) is a desktop publishing (DTP) application for Linux and Windows users.
+  * [KBarcode](http://sourceforge.net/projects/kbarcode/) (including [KBarcode4-Light](http://kde-apps.org/content/show.php/KBarcode4-light?content=128926)) is a WYSIWYG barcode and label printing application for Linux.
+  * [SAP](http://www.rjruss.info/p/barcodes-in-sap-with-barcode-writer-in.html) support is provided in the form of an output device type accessible from ABAP, SAPscript or Smart Forms.
+  * [pst-barcode](http://www.ctan.org/tex-archive/graphics/pstricks/contrib/pst-barcode/) is part of the PSTricks package for the LaTeX document publishing system.
+  * [Ruby Ghostscript Barcode](https://github.com/shairontoledo/rghost-barcode/wiki/) is part of the RGhost library for PDF document generation.
+  * [Elaphe](https://bitbucket.org/whosaysni/elaphe/) is a Python binding that renders barcodes using the Python Imaging Library.
 PostScript::Barcode is a Perl binding that renders barcodes using GSAPI.
-  * bwip-js is a cross-compile of BWIPP to JavaScript that can run on any browser that natively supports the HTML canvas element.
-  * Eloquence is an environment for business applications whose eqpcl component provides BWIPP integration.
+  * [bwip-js](https://code.google.com/p/bwip-js/) is a cross-compile of BWIPP to JavaScript that can run on any browser that natively supports the HTML canvas element.
+  * [Eloquence](http://eloquence.marxmeier.com/) is an environment for business applications whose eqpcl component provides BWIPP integration.
 
 **Resources**
 
