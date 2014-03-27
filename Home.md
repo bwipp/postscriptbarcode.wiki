@@ -7,7 +7,8 @@ It makes including any barcode within a PostScript document as simple as inserti
 /isbn /uk.co.terryburton.bwipp findresource exec
 ```
 
-**Features**
+Features
+--------
 
 BWIPP supports all major barcode symbologies including:
 
