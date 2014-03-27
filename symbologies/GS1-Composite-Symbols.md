@@ -3,9 +3,9 @@
 Variants:
 
   * [EAN-13 Composite](#ean-13-composite) is a variant of [EAN-13](EAN-13).
-  * [#EAN-8_Composite EAN-8 Composite] is a variant of [Ean8 EAN-8].
-  * [#UPC-A_Composite UPC-A Composite] is a variant of [UpcA UPC-A].
-  * [#UPC-E_Composite UPC-E Composite] is a variant of [UpcE UPC-E].
+  * [EAN-8 Composite](#ean-8-composite) is a variant of [EAN-8](EAN-8).
+  * [UPC-A Composite](#upc-a-composite) is a variant of [UPC-A](UPC-A).
+  * [UPC-E Composite](#upc-e-composite) is a variant of [UPC-E](UPC-E).
   * [#GS1_Omnidirectional_Composite GS1 DataBar Omnidirectional Composite] is a variant of [DataBarOmni GS1 DataBar Omnidirectional].
   * [#GS1_Stacked_Composite GS1 DataBar Stacked Composite] is a variant of [DataBarStacked GS1 DataBar Stacked Composite].
   * [#GS1_Stacked_Omni_Composite GS1 DataBar Stacked Omnidirectional Composite] is a variant of [DataBarStackedOmni GS1 DataBar Stacked Omnidirectional].
