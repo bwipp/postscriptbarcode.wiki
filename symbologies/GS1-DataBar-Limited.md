@@ -11,7 +11,7 @@ Standards: ISO/IEC 24724, ITS Reduced Space Symbology (RSS), GS1 General Specifi
 Data and Options
 ----------------
 
-  * The data field input is provided in [GS1 Application Identifier standard format](GS1-Application-Identifier-Standard-Format) and must be a solitary _AI (01)_ with 13 or 14 digits of a GTIN starting with 0 or 1, i.e. `(01)0...` or `(01)1...`.
+  * The data field input is provided in [GS1 Application Identifier standard format](GS1-Application-Identifier-Standard-Format) and must be a solitary _AI (01)_ with 13 or 14 digits of a GTIN starting with _0_ or _1_, i.e. `(01)0...` or `(01)1...`.
   * If 13 digits of _AI (01)_ data are supplied then the 14th check digit is calculated automatically, otherwise the digits are encoded as supplied.
   * The **linkage** option signifies the presence of a GS1 composite 2D component.
 
