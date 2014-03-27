@@ -29,7 +29,8 @@ Show the calculated check digit in the human readable text.
 Display the check digit of this Royal Mail barcode:
 
 ```
-0 0 moveto (LE28HS9Z) (includetext includecheckintext) /royalmail /uk.co.terryburton.bwipp findresource exec
+0 0 moveto (LE28HS9Z) (includetext includecheckintext)
+/royalmail /uk.co.terryburton.bwipp findresource exec
 ```
 
 ![](images/optincludecheckintext.png)
