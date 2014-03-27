@@ -27,4 +27,4 @@ Display a customised border around this Codabar symbol:
 /rationalizedCodabar /uk.co.terryburton.bwipp findresource exec
 ```
 
-http://wiki.postscriptbarcode.googlecode.com/git/images/optborder.png
+![](images/optborder.png)
