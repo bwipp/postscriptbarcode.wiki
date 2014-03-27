@@ -17,20 +17,21 @@ Variants:
 
 Standards: ISO/IEC 24723, ITS EAN.UCC Composite Symbology, GS1 General Specifications.
 
-===Data and Options===
+Data and Options
+----------------
 
   * The data field consists of a primary and secondary component separated by a pipe `|` character.
   * The data for the primary component (preceding the pipe) is entered in a format identical to the corresponding non-composite barcode symbology.
-  * The data for the 2D component (following the pipe) is entered in [Gs1AiFormat GS1 Application Identifier standard format].
+  * The data for the 2D component (following the pipe) is entered in [GS1 Application Identifier standard format](GS1-Application-Identifier-Standard-Format).
   * For maximal efficiency, if the data for the 2D component contains a number of application identifiers matching any of the specifications below then they should be provided in this given order:
     * `(11)...(10)...`
     * `(17)...(10)...`
     * `(90){0-3 digits not starting 0}{upper alpha}...`
-  * The *ccversion* option is used to select a specific 2D component:
+  * The **ccversion** option is used to select a specific 2D component:
     * `ccversion=a` - [#CC-A CC-A]
     * `ccversion=b` - [#CC-B CC-B]
-    * `ccversion=c` - [#CC-C CC-C] ([Ean128 GS1-128] Composite only)
-  * If **ccversion** is not specified a CC-A component will be selected if the data will fit, otherwise a CC-B component will be used. In the case of [Ean128 GS1-128] Composite a CC-C component will be used if the data does not fit within either a CC-A or CC-B component.
+    * `ccversion=c` - [#CC-C CC-C] ([GS1-128 Composite](#gs1-128-composite) only)
+  * If **ccversion** is not specified a CC-A component will be selected if the data will fit, otherwise a CC-B component will be used. In the case of [GS1-128](GS1-128) Composite a CC-C component will be used if the data does not fit within either a CC-A or CC-B component.
 
 EAN-13 Composite
 ----------------
