@@ -30,8 +30,6 @@ Identical symbols, input provided with and without a check digit:
 /ean8 /uk.co.terryburton.bwipp findresource exec
 ```
 
-Equivalently:
-
 ```
 0 0 moveto (0133558) (includetext)
 /ean8 /uk.co.terryburton.bwipp findresource exec
