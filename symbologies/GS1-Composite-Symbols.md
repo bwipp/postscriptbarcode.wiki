@@ -92,7 +92,7 @@ GS1 DataBar Stacked Composite
 
 ![](images/databarstackedcomposite-1.png)
 
-GS1 DataBar Stacked Omni Composite
+GS1 DataBar Stacked Omnidirectional Composite
 ----------------------------------
 
 ```
