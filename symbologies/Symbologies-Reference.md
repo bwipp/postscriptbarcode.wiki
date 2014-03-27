@@ -12,7 +12,7 @@ EAN-13, EAN, UCC-13, JAN, JAN-13, EAN-13+2, EAN-13+5, EAN-99, EAN-13 Composite
 
 EAN-8, UCC-8, JAN-8, EAN-8+2, EAN-8+5, EAN-Velocity, EAN-8 Composite
 
-[![EAN-8](images/ean8-1.png)](EAN-8) | [![EAN-8 short](images/ean8-2.png)](EAN-8) | [![EAN-8 Composite](images/ean8composite-1.png)](GS1-Composite-Components)
+[![EAN-8](images/ean8-1.png)](EAN-8) | [![EAN-8 short](images/ean8-2.png)](EAN-8) | [![EAN-8 Composite](images/ean8composite-1.png)](GS1-Composite-Symbols)
 --- | --- | ---
     |     |
 
@@ -21,7 +21,7 @@ EAN-8, UCC-8, JAN-8, EAN-8+2, EAN-8+5, EAN-Velocity, EAN-8 Composite
 
 UPC-A, UPC, UCC-12, UPC-A+2, UPC-A+5, UPC-A Composite
 
-[![UPC-A](images/upca-1.png)](UPC-A) | [![UPC-A short](images/upca-2.png)](UPC-A) | [![UPC-A Composite](images/upcacomposite-1.png)](GS1-Composite-Components)
+[![UPC-A](images/upca-1.png)](UPC-A) | [![UPC-A short](images/upca-2.png)](UPC-A) | [![UPC-A Composite](images/upcacomposite-1.png)](GS1-Composite-Symbols)
 --- | --- | ---
     |     |
 
@@ -30,7 +30,7 @@ UPC-A, UPC, UCC-12, UPC-A+2, UPC-A+5, UPC-A Composite
 
 UPC-E, UPC-E0, UPC-E1, UPC-E+2, UPC-E+5, UPC-E Composite
 
-[![UPC-E](images/upce-1.png)](UPC-E) | [![UPC-E short](images/upce-2.png)](UPC-E) | [![UPC-E Composite](images/upcecomposite-1.png)](GS1-Composite-Components)
+[![UPC-E](images/upce-1.png)](UPC-E) | [![UPC-E short](images/upce-2.png)](UPC-E) | [![UPC-E Composite](images/upcecomposite-1.png)](GS1-Composite-Symbols)
 --- | --- | ---
     |     |
 
@@ -66,7 +66,7 @@ ISSN
 
 GS1 DataBar Omnidirectional, RSS-14, GS1 DataBar Omnidirectional Composite, RSS-14 Composite
 
-[![GS1 DataBar Omnidirectional](images/databaromni-1.png)](GS1-DataBar-Omnidirectional) | [![GS1 DataBar Omnidirectional Composite](images/databaromnicomposite-1.png)](GS1-Composite-Components)
+[![GS1 DataBar Omnidirectional](images/databaromni-1.png)](GS1-DataBar-Omnidirectional) | [![GS1 DataBar Omnidirectional Composite](images/databaromnicomposite-1.png)](GS1-Composite-Symbols)
 --- | --- | ---
     |     |
 
@@ -75,7 +75,7 @@ GS1 DataBar Omnidirectional, RSS-14, GS1 DataBar Omnidirectional Composite, RSS-
 
 GS1 DataBar Stacked Omnidirectional, RSS-14 Stacked Omnidirectional, GS1 DataBar Stacked Omnidirectional Composite, RSS-14 Stacked Omnidirectional Composite
 
-[![GS1 DataBar Stacked Omnidirectional](images/databarstackedomni-1.png)](GS1-DataBar-Stacked-Omnidirectional) | [![GS1 DataBar Stacked Omnidirectional Composite](images/databarstackedomnicomposite-1.png)](GS1-Composite-Components)
+[![GS1 DataBar Stacked Omnidirectional](images/databarstackedomni-1.png)](GS1-DataBar-Stacked-Omnidirectional) | [![GS1 DataBar Stacked Omnidirectional Composite](images/databarstackedomnicomposite-1.png)](GS1-Composite-Symbols)
 --- | --- | ---
     |     |
 
@@ -84,7 +84,7 @@ GS1 DataBar Stacked Omnidirectional, RSS-14 Stacked Omnidirectional, GS1 DataBar
 
 GS1 DataBar Stacked, RSS-14 Stacked, GS1 DataBar Stacked Composite, RSS-14 Stacked Composite
 
-[![GS1 DataBar Stacked](images/databarstacked-1.png)](GS1-DataBar-Stacked) | [![GS1 DataBar Stacked Composite](images/databarstackedcomposite-1.png)](GS1-Composite-Components)
+[![GS1 DataBar Stacked](images/databarstacked-1.png)](GS1-DataBar-Stacked) | [![GS1 DataBar Stacked Composite](images/databarstackedcomposite-1.png)](GS1-Composite-Symbols)
 --- | --- | ---
     |     |
 
@@ -93,7 +93,7 @@ GS1 DataBar Stacked, RSS-14 Stacked, GS1 DataBar Stacked Composite, RSS-14 Stack
 
 GS1 DataBar Truncated, RSS-14 Truncated, GS1 DataBar Truncated Composite, RSS-14 Truncated Composite
 
-[![GS1 DataBar Truncated](images/databartruncated-1.png)](GS1-DataBar-Truncated) | [![GS1 DataBar Truncated Composite](images/databartruncatedcomposite-1.png)](GS1-Composite-Components)
+[![GS1 DataBar Truncated](images/databartruncated-1.png)](GS1-DataBar-Truncated) | [![GS1 DataBar Truncated Composite](images/databartruncatedcomposite-1.png)](GS1-Composite-Symbols)
 --- | --- | ---
     |     |
 
@@ -102,7 +102,7 @@ GS1 DataBar Truncated, RSS-14 Truncated, GS1 DataBar Truncated Composite, RSS-14
 
 GS1 DataBar Limited, RSS Limited, GS1 DataBar Limited Composite, RSS Limited Composite
 
-[![GS1-DataBar-Limited](images/databarlimited-1.png)](GS1-DataBar-Limited) | [![GS1-DataBar-Limited Composite](images/databarlimitedcomposite-1.png)](GS1-Composite-Components)
+[![GS1-DataBar-Limited](images/databarlimited-1.png)](GS1-DataBar-Limited) | [![GS1-DataBar-Limited Composite](images/databarlimitedcomposite-1.png)](GS1-Composite-Symbols)
 --- | --- | ---
     |     |
 
@@ -112,7 +112,7 @@ GS1 DataBar Limited, RSS Limited, GS1 DataBar Limited Composite, RSS Limited Com
 GS1 DataBar Expanded, RSS Expanded, GS1 DataBar Expanded Composite, RSS Expanded Composite
 databarexpanded-1.png
 
-[![GS1 DataBar Expanded](images/databarexpanded-1.png)](GS1-DataBar-Expanded) | [![GS1 DataBar Expanded Composite](images/databarexpandedcomposite-1.png)](GS1-Composite-Components)
+[![GS1 DataBar Expanded](images/databarexpanded-1.png)](GS1-DataBar-Expanded) | [![GS1 DataBar Expanded Composite](images/databarexpandedcomposite-1.png)](GS1-Composite-Symbols)
 --- | --- | ---
     |     |
 
@@ -121,7 +121,7 @@ databarexpanded-1.png
 
 GS1 DataBar Expanded Stacked, RSS Expanded Stacked, GS1 DataBar Expanded Stacked Composite, RSS Expanded Stacked Composite
 
-[![GS1 DataBar Expanded Stacked](images/databarexpandedstacked-1.png)](GS1-DataBar-Expanded-Stacked) | [![GS1 DataBar Expanded Stacked Composite](images/databarexpandedstackedcomposite-1.png)](GS1-Composite-Components)
+[![GS1 DataBar Expanded Stacked](images/databarexpandedstacked-1.png)](GS1-DataBar-Expanded-Stacked) | [![GS1 DataBar Expanded Stacked Composite](images/databarexpandedstackedcomposite-1.png)](GS1-Composite-Symbols)
 --- | --- | ---
     |     |
 
@@ -134,7 +134,7 @@ GS1-128, UCC/EAN-128, EAN-128, UCC-128, GS1-128 Composite
 | --- |
 |     |
 
-[![GS1-128 Composite CC-A](images/ean128composite-1.png)](GS1-Composite-Components) | [![GS1-128 Composite CC-C](images/ean128composite-2.png)](GS1-Composite-Components)
+[![GS1-128 Composite CC-A](images/ean128composite-1.png)](GS1-Composite-Symbols) | [![GS1-128 Composite CC-C](images/ean128composite-2.png)](GS1-Composite-Symbols)
 --- | ---
     |
 
@@ -515,14 +515,14 @@ BC412, BC412 SEMI, BC412 IBM
 --- | ---
     |    
 
-[GS1 Composite Components](Gs1Composite-GS1-Composite-Components)
+[GS1 Composite Components](Gs1Composite-GS1-Composite-Symbols)
 -----------------------------------------------------------------
 
 CC-A, CC-B, CC-C
 
 EAN-13 Composite, EAN-8 Composite, UPC-A Composite, UPC-E Composite, GS1 DataBar Omnidirectional Composite, GS1 DataBar Stacked Composite, GS1 DataBar Stacked Omni Composite, GS1 DataBar Truncated Composite, GS1 DataBar Limited Composite, GS1 DataBar Expanded Composite, GS1 DataBar Expanded Stacked Composite, GS1-128 Composite
 
-[![EAN-8 Composite](images/ean8composite-1.png)](Gs1Composite-GS1-Composite-Components) | [![GS1 DataBar Expanded Composite](images/databarexpandedcomposite-1.png)](GS1-Composite-Components) | [![GS1-128 Composite](images/ean128composite-1.png)](GS1-Composite-Components)
+[![EAN-8 Composite](images/ean8composite-1.png)](Gs1Composite-GS1-Composite-Symbols) | [![GS1 DataBar Expanded Composite](images/databarexpandedcomposite-1.png)](GS1-Composite-Symbols) | [![GS1-128 Composite](images/ean128composite-1.png)](GS1-Composite-Symbols)
 --- | --- | ---
     |     |
 
