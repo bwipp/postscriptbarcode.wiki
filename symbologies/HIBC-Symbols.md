@@ -2,13 +2,13 @@
 
 Variants:
 
-  * [#HIBC_Code_39 HIBC Code 39] is a variant of [Code39 Code 39].
-  * [#HIBC_Code_128 HIBC Code 128] is a variant of [Code128 Code 128].
-  * [#HIBC_PDF417 HIBC PDF417] is a variant of [Pdf417 PDF417].
-  * [#HIBC_MicroPDF417 HIBC MicroPDF417] is a variant of [MicroPdf417 MicroPDF417].
-  * [#HIBC_QR_Code HIBC QR Code] is a variant of [QrCode QR Code].
-  * [#HIBC_Data_Matrix HIBC Data Matrix] is a variant of [DataMatrix Data Matrix].
-  * [#HIBC_Codablock_F HIBC Codablock F] is a variant of [CodablockF Codablock F].
+  * [#HIBC_Code_39 HIBC Code 39] is a variant of [Code 39](Code-39).
+  * [#HIBC_Code_128 HIBC Code 128] is a variant of [Code 128](Code-128).
+  * [#HIBC_PDF417 HIBC PDF417] is a variant of [PDF417](PDF417).
+  * [#HIBC_MicroPDF417 HIBC MicroPDF417] is a variant of [MicroPDF417](MicroPDF417).
+  * [#HIBC_QR_Code HIBC QR Code] is a variant of [QR Code](QR-Code).
+  * [#HIBC_Data_Matrix HIBC Data Matrix] is a variant of [Data Matrix](Data-Matrix).
+  * [#HIBC_Codablock_F HIBC Codablock F] is a variant of [Codablock F](Codablock-F).
 
 Data and Options
 ----------------
