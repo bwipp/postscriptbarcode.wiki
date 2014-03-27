@@ -23,7 +23,8 @@ Data and Options
   * The *includetext* option should normally be supplied.
   * The *guardwhitespace* option enables the display of whitespace guard marks.
 
-**Examples**
+Examples
+--------
 
 Identical symbols, input provided with and without a check digit:
 
