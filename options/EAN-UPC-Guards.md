@@ -7,15 +7,15 @@ guardwidth
 guardheight
 -----------
 
-Display whitespace guards of the specified width and height, in points.
+Display white space guards of the specified width and height, in points.
 
 **Note**
 
-  * Usually the encoder specific default value of guardwidth and guardheight are sufficient.
+  * Usually the encoder specific default value of **guardwidth** and **guardheight** are sufficient.
 
 **Example**
 
-ISBN-13 with tiny whitespace guard:
+ISBN-13 with tiny white space guard:
 
 ```
 0 0 moveto (978-1-873671-00) (includetext guardwhitespace guardwidth=3 guardheight=3)
@@ -44,7 +44,7 @@ Amount of white space to guard to left and right of the symbol and vertical posi
 
 **Example**
 
-EAN-8 with very mangled guards:
+EAN-8 with very mangled white space guards:
 
 ```
 0 0 moveto (01335583)
