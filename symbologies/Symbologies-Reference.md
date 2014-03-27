@@ -3,7 +3,7 @@
 
 EAN-13, EAN, UCC-13, JAN, JAN-13, EAN-13+2, EAN-13+5, EAN-99, EAN-13 Composite
 
-[![EAN-13](images/ean13-1.png)](EAN-13) | [![EAN-13+5](images/ean13-2.png)](EAN-13) | [![EAN-13 Composite](images/ean13composite-1.png)](GS1-Composite-Components)
+[![EAN-13](images/ean13-1.png)](EAN-13) | [![EAN-13+5](images/ean13-2.png)](EAN-13) | [![EAN-13 Composite](images/ean13composite-1.png)](GS1-Composite-Symbols)
 --- | --- | ---
     |     |
 
