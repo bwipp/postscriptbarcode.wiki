@@ -1,8 +1,4 @@
-#summary Reference for HIBC Barcodes
-
-=HIBC Barcodes=
-
-The HIBC barcodes use a number of general symbologies as carrier symbols for data structured according to the LIC and PAS structured data definitions.
+**HIBC barcodes** use a number of general symbologies as carrier symbols for data structured according to the LIC and PAS structured data definitions.
 
 Variants:
 
@@ -14,64 +10,79 @@ Variants:
   * [#HIBC_Data_Matrix HIBC Data Matrix] is a variant of [DataMatrix Data Matrix].
   * [#HIBC_Codablock_F HIBC Codablock F] is a variant of [CodablockF Codablock F].
 
-===Data and Options===
+Data and Options
+----------------
 
   * The data should be pre-encoded to describe the intended barcode content.
   * The HIBC _+_ character is prefixed automatically.
   * The mandatory HIBC check character is automatically appended to the input.
 
-===HIBC Code 39===
+HIBC Code 39
+------------
 
-{{{
-0 0 moveto (A123BJC5D6E71) (includetext) /hibccode39 /uk.co.terryburton.bwipp findresource exec
-}}}
+```
+0 0 moveto (A123BJC5D6E71) (includetext)
+/hibccode39 /uk.co.terryburton.bwipp findresource exec
+```
 
-http://wiki.postscriptbarcode.googlecode.com/git/images/hibccode39-1.png
+![](images/hibccode39-1.png)
 
-===HIBC Code 128===
+HIBC Code 128
+-------------
 
-{{{
-0 0 moveto (A123BJC5D6E71) (includetext) /hibccode128 /uk.co.terryburton.bwipp findresource exec
-}}}
+```
+0 0 moveto (A123BJC5D6E71) (includetext)
+/hibccode128 /uk.co.terryburton.bwipp findresource exec
+```
 
-http://wiki.postscriptbarcode.googlecode.com/git/images/hibccode128-1.png
+![](images/hibccode128-1.png)
 
-===HIBC PDF417===
+HIBC PDF417
+-----------
 
-{{{
-0 0 moveto (A123BJC5D6E71) () /hibcpdf417 /uk.co.terryburton.bwipp findresource exec
-}}}
+```
+0 0 moveto (A123BJC5D6E71) ()
+/hibcpdf417 /uk.co.terryburton.bwipp findresource exec
+```
 
-http://wiki.postscriptbarcode.googlecode.com/git/images/hibcpdf417-1.png
+![](images/hibcpdf417-1.png)
 
-===HIBC MicroPDF417===
+HIBC MicroPDF417
+----------------
 
-{{{
-0 0 moveto (A123BJC5D6E71) () /hibcmicropdf417 /uk.co.terryburton.bwipp findresource exec
-}}}
+```
+0 0 moveto (A123BJC5D6E71) ()
+/hibcmicropdf417 /uk.co.terryburton.bwipp findresource exec
+```
 
-http://wiki.postscriptbarcode.googlecode.com/git/images/hibcmicropdf417-1.png
+![](images/hibcmicropdf417-1.png)
 
-===HIBC QR Code===
+HIBC QR Code
+------------
 
-{{{
-0 0 moveto (A123BJC5D6E71) () /hibcqrcode /uk.co.terryburton.bwipp findresource exec
-}}}
+```
+0 0 moveto (A123BJC5D6E71) ()
+/hibcqrcode /uk.co.terryburton.bwipp findresource exec
+```
 
-http://wiki.postscriptbarcode.googlecode.com/git/images/hibcqrcode-1.png
+![](images/hibcqrcode-1.png)
 
-===HIBC Data Matrix===
+HIBC Data Matrix
+----------------
 
-{{{
-0 0 moveto (A123BJC5D6E71) () /hibcdatamatrix /uk.co.terryburton.bwipp findresource exec
-}}}
+```
+0 0 moveto (A123BJC5D6E71) ()
+/hibcdatamatrix /uk.co.terryburton.bwipp findresource exec
+```
 
-http://wiki.postscriptbarcode.googlecode.com/git/images/hibcdatamatrix-1.png
+![](images/hibcdatamatrix-1.png)
 
-===HIBC Codablock F===
+HIBC Codablock F
+----------------
 
-{{{
-0 0 moveto (A123BJC5D6E71) () /hibccodablockf /uk.co.terryburton.bwipp findresource exec
-}}}
+```
+0 0 moveto (A123BJC5D6E71) ()
+/hibccodablockf /uk.co.terryburton.bwipp findresource exec
+```
 
-http://wiki.postscriptbarcode.googlecode.com/git/images/hibccodablockf-1.png
+![](images/hibccodablockf-1.png)
