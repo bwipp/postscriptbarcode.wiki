@@ -19,8 +19,8 @@ Data and Options
 
 A sequence variant is a two digit number that usually starts at zero and is incremented whenever the recommended retail price is amended, where applicable.
 
-Example ISSN
-------------
+Example
+-------
 
 Identical symbols, input provided with and without an ISSN check digit and having sequence number _00_:
 
