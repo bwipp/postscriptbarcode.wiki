@@ -4,7 +4,7 @@ Also known as: Data Matrix ECC 200.
 
 Variants:
 
-  * [GS1 DataMatrix](GS1-Data-Matrix) is a variant of Data Matrix that should be used when encoding data that is in [GS1 Application Identifier standard format](GS1-Application-Identifier-Standard-Format).
+  * [GS1 DataMatrix](GS1-DataMatrix) is a variant of Data Matrix that should be used when encoding data that is in [GS1 Application Identifier standard format](GS1-Application-Identifier-Standard-Format).
   * [HIBC Data Matrix](HIBC-Symbols) is a variant of Data Matrix that should be used when encoding HIBC formatted data.
 
 Standards: ISO/IEC 16022, ANSI/AIM BC11 ISS.
