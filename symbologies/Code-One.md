@@ -17,6 +17,7 @@ Data and Options
   * The **raw** option denotes that the data field is providing the input as a pre-encoded codewords in `^NNN` format, suitable for direct low-level encoding.
 
 Examples
+--------
 
 ```
 0 0 moveto (Code One) ()
