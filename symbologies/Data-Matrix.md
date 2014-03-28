@@ -24,7 +24,7 @@ Data and Options
     * `encoding=ascii` - Extended ASCII data (default).
     * `encoding=c40` - Optimized encoding for upper-case alphanumeric data. Can also encode extended ASCII data but incurs extra codeword overhead.
     * `encoding=text` - Optimized encoding for lower-case alphanumeric data. Can also encode extended ASCII data but incurs extra codeword overhead.
-    * `encoding=x12` - Optimized encoding restricted to upper-case alphanumeric data plus the characters _\r_ `*` _>_ and _space_.
+    * `encoding=x12` - Optimized encoding restricted to upper-case alphanumeric data plus the characters _\r_ `*` `>` and _space_.
     * `encoding=raw` - Same as the **raw** option.
   * The *prefix* option allows adding a special codeword to the symbol prior to the data.  Possible values are:
     * `prefix=MAC5` - Prefixes the data with the _05 Macro_ codeword.
