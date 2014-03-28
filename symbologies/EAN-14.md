@@ -8,7 +8,7 @@ Data and Options
 ----------------
 
   * The data field input is provided in [GS1 Application Identifier standard format](GS1-Application-Identifier-Standard-Format) and must be a solitary _AI (01)_ with 13 or 14 digits of a GTIN, i.e. `(01)...`.
-  * The mandatory check digit is calculated automatically and any user provided check digit is discarded.
+  * If omitted, the mandatory check digit is calculated automatically.
 
 Examples
 --------
