@@ -4,7 +4,7 @@ Also known as: Anker Code.
 
 Variants:
 
-  * [MSI Modified Plessey](MSI-Modified-Plessey) is a variant of the Plessey (UK) barcode developed by the MSI Data Corporation.
+  * [MSI Modified Plessey](MSI-Plessey) is a variant of the Plessey (UK) barcode developed by the MSI Data Corporation.
 
 Data and Options
 ----------------
