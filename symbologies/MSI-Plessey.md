@@ -39,7 +39,8 @@ Examples
 ![](images/msi-2.png)
 
 ```
-0 0 moveto (0123456785) (includecheck checktype=mod11 badmod11 includetext includecheckintext)
+0 0 moveto (0123456785)
+(includecheck checktype=mod11 badmod11 includetext includecheckintext)
 /msi /uk.co.terryburton.bwipp findresource exec
 ```
 
