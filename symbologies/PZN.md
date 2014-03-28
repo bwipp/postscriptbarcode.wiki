@@ -12,7 +12,7 @@ Data and Options
 
   * For the default PZN7 encoding, the data field must contain six digits or seven digits.
   * The **pzn8** option specifies that a PZN8 symbol is required, in which case the data field must contain seven digits or eight digits.
-  * The mandatory check digit is calculated automatically. Any provided check digit is recalculated.
+  * The mandatory check digit is calculated automatically if not provided.
   * Note: by definition, not all six-digit or seven-digit number sequences are valid inputs.
 
 Examples
