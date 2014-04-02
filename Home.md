@@ -1,4 +1,4 @@
-**Barcode Writer in Pure Postscript** generates all barcode formats entirely within PostScript so that the process of converting the input data into the printed output can be performed by the printer or RIP itself. This is ideal for variable data printing (VDP) and avoids the need to re-implement the barcode generation process whenever your language needs change.
+[Barcode Writer in Pure Postscript](http://bwipp.terryburton.co.uk) generates all barcode formats entirely within PostScript so that the process of converting the input data into the printed output can be performed by the printer or RIP itself. This is ideal for variable data printing (VDP) and avoids the need to re-implement the barcode generation process whenever your language needs change.
 
 It makes including any barcode within a PostScript document as simple as inserting the following directive:
 
