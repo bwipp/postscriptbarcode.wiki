@@ -6,7 +6,7 @@ To complete...
 
 **Contact the developer of BWIPP whilst you're still experimenting**
 
-[Terry Burton](https://github.com/terryburton). I'm friendly, usually, and will try not to insist on my own way. It's you that will end up supporting your creation after all so I want you to be happy with it.
+I'm [Terry Burton](https://github.com/terryburton). I'm usually friendly and will try not to insist on my own way. It's you that will end up supporting your creation after all so I want you to be happy with it, but it will help everyone if there is some consistency between your code and the next person's.
 
 **Point your users at the BWIPP symbologies and options references**
 
