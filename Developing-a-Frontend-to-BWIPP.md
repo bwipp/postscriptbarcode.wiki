@@ -10,7 +10,7 @@ I'm [Terry Burton](https://github.com/terryburton). I'm usually friendly and wil
 
 **Point your users at the BWIPP symbologies and options references**
 
-I try to write these in a way that is fairly environment agnostic but if you have any idea or want to improve them then let me know.
+The reference is written these in a way that is fairly environment agnostic but if you have any idea or want to improve them then please contribute.
 
   * https://github.com/bwipp/postscriptbarcode/wiki/Symbologies-Reference
   * https://github.com/bwipp/postscriptbarcode/wiki/Options-Reference
