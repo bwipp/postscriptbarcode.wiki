@@ -4,11 +4,13 @@ It would be nice to unify some of these projects but in the meantime this docume
 
 To complete...
 
-**Contact the Developer of BWIPP**
+**Contact the developer of BWIPP whilst you're still experimenting**
 
-[Terry Burton](https://github.com/terryburton). I'm friendly... usually! 
+[Terry Burton](https://github.com/terryburton). I'm friendly, usually, and will try not to insist on my own way. It's you that will end up supporting your creation after all so I want you to be happy with it.
 
 **Point your users at the BWIPP symbologies and options references**
+
+I try to write these in a way that is fairly environment agnostic but if you have any idea or want to improve them then let me know.
 
   * https://github.com/bwipp/postscriptbarcode/wiki/Symbologies-Reference
   * https://github.com/bwipp/postscriptbarcode/wiki/Options-Reference
