@@ -4,9 +4,9 @@ It would be nice to unify some of these projects but in the meantime this docume
 
 To complete...
 
-**Contact the Developer of BWIPP — Terry Burton**
+**Contact the Developer of BWIPP**
 
-I'm friendly... usually!
+[Terry Burton](https://github.com/terryburton). I'm friendly... usually! 
 
 **Point your users at the BWIPP symbologies and options references**
 
