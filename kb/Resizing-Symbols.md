@@ -9,7 +9,7 @@ Starting with this example:
 
 ![Original barcode](images/resize1.png)
 
-Find the uniform (same x and y) scale factor that makes your output of the required width:
+Find the uniform (same x and y) scale factor that makes your output of the required **width**:
 
 ```
 gsave
