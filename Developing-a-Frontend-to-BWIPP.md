@@ -8,7 +8,7 @@ To complete...
 
 I'm [Terry Burton](https://github.com/terryburton). I'm usually friendly and will try not to insist on my own way. It's you that will end up supporting your creation after all so I want you to be happy with it, but it will help everyone if there is some consistency between your code and the next person's.
 
-**Pass your arguments to BWIPP in an injection-proof way**
+**Safely pass your arguments to BWIPP in an injection-proof way**
 
 Hexify the data, options and encoder string input to BWIPP to prevent PostScript injection by means of un-escaped ")" or otherwise.
 
