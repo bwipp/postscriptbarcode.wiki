@@ -58,9 +58,9 @@ The reference is written these in a way that is fairly environment agnostic but 
 
 **Use the BWIPP metadata rather than embedding a load of static data in your library**
 
-Support barcode formats automatically by scanning the barcode.ps metadata for BEGIN/END ENCODER blocks. From these extract descriptions, example data and example options using the DESC, EXAM and EXOP stanzas within BEGIN/ENCODER ENCODER blocks.
+Support barcode formats automatically by scanning the barcode.ps metadata for `BEGIN/END ENCODER` blocks. From these extract descriptions, example data and example options using the `DESC`, `EXAM` and `EXOP` stanzas within the `BEGIN/ENCODER ENCODER` blocks.
 
-Example barcode.ps metadata for an encoder:
+Example BWIPP metadata for an encoder:
 
 ```
 % --BEGIN ENCODER ean8--
