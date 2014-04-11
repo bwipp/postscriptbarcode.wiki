@@ -12,6 +12,26 @@ I'm [Terry Burton](https://github.com/terryburton). I'm usually friendly and wil
 
 Hexify the data, options and encoder string input to BWIPP to prevent PostScript injection by means of un-escaped ")" or otherwise.
 
+**Not** like this:
+
+```
+0 0 moveto
+(02345673)
+(includetext)
+/ean8
+/uk.co.terryburton.bwipp findresource exec
+```
+
+**But like this:**
+
+```
+0 0 moveto
+<3032333435363733>
+<696e636c75646574657874>
+<65616e38> cvn
+/uk.co.terryburton.bwipp findresource exec
+```
+
 Python:
 
 ```python
