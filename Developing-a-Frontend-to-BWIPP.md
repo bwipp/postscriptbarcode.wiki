@@ -2,11 +2,18 @@ There are a number of frontends to BWIPP that vary in terms of the functionality
 
 It would be nice to unify some of these projects but in the meantime this document attempts to provide some guidelines to apply when developing something that places BWIPP in the hands of developers and users.
 
-To complete...
+**Author's commitment:** I will make a best efforts commitment to provide end user support and developer support for any library or application that makes an effort to adopt the principles given here. Such project should also feel free to adopt the [BWIPP mailing list](https://groups.google.com/forum/#!forum/postscriptbarcode) if they are so inclined.
 
-**Contact the developer of BWIPP whilst you're still experimenting**
+**Contact the author of BWIPP whilst you're still experimenting**
 
 I'm [Terry Burton](https://github.com/terryburton). I'm usually friendly and will try not to insist on my own way. It's you that will end up supporting your creation after all so I want you to be happy with it, but it will help everyone if there is some consistency between your code and the next person's.
+
+**Point your users at the BWIPP symbologies and options references**
+
+The reference is written these in a way that is fairly environment agnostic but if you have any idea or want to improve them then please contribute.
+
+  * https://github.com/bwipp/postscriptbarcode/wiki/Symbologies-Reference
+  * https://github.com/bwipp/postscriptbarcode/wiki/Options-Reference
 
 **Safely pass your arguments to BWIPP in an injection-proof way**
 
@@ -48,13 +55,6 @@ sub hexify {
   return join "\n ", unpack '(A72)*', unpack 'H*', shift;
 }
 ```
-
-**Point your users at the BWIPP symbologies and options references**
-
-The reference is written these in a way that is fairly environment agnostic but if you have any idea or want to improve them then please contribute.
-
-  * https://github.com/bwipp/postscriptbarcode/wiki/Symbologies-Reference
-  * https://github.com/bwipp/postscriptbarcode/wiki/Options-Reference
 
 **Use the BWIPP metadata rather than embedding a load of static data in your library**
 
