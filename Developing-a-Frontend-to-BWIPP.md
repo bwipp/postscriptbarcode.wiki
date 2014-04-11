@@ -56,6 +56,22 @@ The reference is written these in a way that is fairly environment agnostic but 
   * https://github.com/bwipp/postscriptbarcode/wiki/Symbologies-Reference
   * https://github.com/bwipp/postscriptbarcode/wiki/Options-Reference
 
+**Use the BWIPP metadata rather than embedding a load of static data in your library**
+
+Support barcode formats automatically by scanning the barcode.ps metadata for BEGIN/END ENCODER blocks. From these extract descriptions, example data and example options using the DESC, EXAM and EXOP stanzas within BEGIN/ENCODER ENCODER blocks.
+
+Example barcode.ps metadata for an encoder:
+
+```
+% --BEGIN ENCODER ean8--
+% --REQUIRES preamble raiseerror renlinear ean5 ean2--
+% --DESC: EAN-8
+% --EXAM: 02345673
+% --EXOP: includetext guardwhitespace
+% --RNDR: renlinear
+... PostScript resource definition here ...
+% --END ENCODER ean8--
+```
 
 **Use BWIPP's own error reporting**
 
