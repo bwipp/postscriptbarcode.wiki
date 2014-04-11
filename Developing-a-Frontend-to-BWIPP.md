@@ -10,18 +10,22 @@ I'm [Terry Burton](https://github.com/terryburton). I'm usually friendly and wil
 
 **Pass your arguments to BWIPP in an injection-proof way**
 
-Hexify the data, options and encoder string input to BWIPP to prevent PostScript injection by means of unescaped ")" or otherwise.
+Hexify the data, options and encoder string input to BWIPP to prevent PostScript injection by means of un-escaped ")" or otherwise.
+
+Python:
 
 ```python
 import binascii, textwrap
-string = 'test testtesttesttest test test testtesttest test \n sdfojsodfj oij 3240987u098rusipdjf948325u test'
-wrapper=textwrap.TextWrapper(subsequent_indent=' ', width=72)
-print wrapper.fill('<' + binascii.hexlify(string) + '>')
+def hexify(input):
+  return textwrap.TextWrapper(subsequent_indent=' ', width=72). \
+    fill('<' + binascii.hexlify(string) + '>')
 ```
+
+Perl: 
 
 ```perl
 sub hexify {
-  return join "\n ", unpack '(A72)*', unpack 'H*', shift
+  return join "\n ", unpack '(A72)*', unpack 'H*', shift;
 }
 ```
 
