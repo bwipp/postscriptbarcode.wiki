@@ -120,6 +120,8 @@ In any case, use the following search order to locate the `barcode.ps` resource:
   4. `/usr/share/postscriptbarcode` (Fedora's postscriptbarcode package)
   5. `/usr/share/libpostscriptbarcode` (Debian's libpostscriptbarcode package)
 
-**Also read**
+**Display the list of supported barcodes in a manageable way**
 
-http://wiki.scribus.net/canvas/Barcode_Plugin_Development
+To make the presentation of the list of barcode formats manageable any such list of barcodes should be rendered in the same/similar way as the [web-based generator](http://www.terryburton.co.uk/barcodewriter/generator/).
+
+Should we extend the metadata to help with this?
