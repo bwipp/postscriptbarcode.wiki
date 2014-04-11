@@ -22,7 +22,7 @@ Hexify the data, options and encoder string input to BWIPP to prevent PostScript
 /uk.co.terryburton.bwipp findresource exec
 ```
 
-But **like this**:
+But like this:
 
 ```
 0 0 moveto
