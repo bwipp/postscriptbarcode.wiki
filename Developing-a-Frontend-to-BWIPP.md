@@ -79,7 +79,7 @@ The aim is that libraries and graphical frontends can be light on compiled-in da
 
 To fully meet this objective may require extending the barcode.ps metadata to describe the individual options that are available for each encoder. The BWIPP author is certainly interested in having such a discussion so please make contact regarding your requirements.
 
-**Use BWIPP's own error reporting**
+**Interface with BWIPP's error reporting**
 
 Use the BWIPP error reporting mechanism to provide specific error messages to users so that they can understand why a given input is invalid. For example, the following PS procedure can be used to invoke `barcode.ps` and on error will halt with the descriptive text of the error (e.g. `BWIPP ERROR: EAN-13 must be 12 or 13 digits`) written to STDERR which can be intercepted and thrown or displayed in whatever manner is most appropriate.
 
