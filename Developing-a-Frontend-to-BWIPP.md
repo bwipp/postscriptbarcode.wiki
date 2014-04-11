@@ -39,7 +39,7 @@ But like this:
 /uk.co.terryburton.bwipp findresource exec
 ```
 
-Python:
+Example Python:
 
 ```python
 import binascii, textwrap
@@ -48,7 +48,7 @@ def hexify(input):
     fill('<' + binascii.hexlify(string) + '>')
 ```
 
-Perl: 
+Example Perl:
 
 ```perl
 sub hexify {
