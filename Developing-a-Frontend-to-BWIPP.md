@@ -56,6 +56,38 @@ The reference is written these in a way that is fairly environment agnostic but 
   * https://github.com/bwipp/postscriptbarcode/wiki/Symbologies-Reference
   * https://github.com/bwipp/postscriptbarcode/wiki/Options-Reference
 
+
+**Use BWIPP's own error reporting**
+
+Use the BWIPP error reporting mechanism to provide specific error messages to users so that they can understand why a given input is invalid. For example, the following PS procedure can be used to invoke `barcode.ps` and on error will halt with the descriptive text of the error (e.g. `BWIPP ERROR: EAN-13 must be 12 or 13 digits`) written to STDERR which can be intercepted and thrown or displayed in whatever manner is most appropriate.
+
+```
+%!PS
+errordict begin
+/handleerror {
+  $error begin
+  errorname dup length string cvs 0 6 getinterval (bwipp.) eq {
+    (%stderr) (w) file
+    dup (\nBWIPP ERROR: ) writestring
+    dup errorname dup length string cvs writestring
+    dup ( ) writestring
+    dup errorinfo dup length string cvs writestring
+    dup (\n) writestring
+    dup flushfile end quit
+  } if
+  end //handleerror exec
+} bind def
+end
+%
+% If necessary, set up anything else specific to the environment just here.
+%
+% Include the BWIPP resource, either directly or from PS
+(barcode.ps) run
+%
+% Now make the calls to BWIPP
+% 0 0 moveto (ABC) () /code39 /uk.co.terryburton.bwipp findresource exec
+```
+
 **Locating the resource**
 
 Consider allowing the location of the `barcode.ps` file to be configured by the user so that non-admins users can provide a local version and distributions that deprecate bundled libraries can provide a separately packaged version.
