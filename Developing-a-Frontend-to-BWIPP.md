@@ -60,13 +60,13 @@ The reference is written these in a way that is fairly environment agnostic but 
 
 Consider allowing the location of the `barcode.ps` file to be configured by the user so that non-admins users can provide a local version and distributions that deprecate bundled libraries can provide a separately packaged version.
 
-In any case, use the following search order for the `barcode.ps` resource:
+In any case, use the following search order to locate the `barcode.ps` resource:
 
-  * `[%USER_SPECIFIED_LOCATION%]`
-  * `~/.[%APP_RC_DIRECTORY%]` (a user's own replacement)
-  * `[%APP_INSTALL_DIR%]` (a version you have bundled)
-  * `/usr/share/postscriptbarcode` (Fedora's postscriptbarcode package)
-  * `/usr/share/libpostscriptbarcode` (Debian's libpostscriptbarcode package)
+  1. `[%USER_SPECIFIED_LOCATION%]`
+  2. `~/.[%APP_RC_DIRECTORY%]` (a user's own replacement)
+  3. `[%APP_INSTALL_DIR%]` (a version you have bundled)
+  4. `/usr/share/postscriptbarcode` (Fedora's postscriptbarcode package)
+  5. `/usr/share/libpostscriptbarcode` (Debian's libpostscriptbarcode package)
 
 **Also read**
 
