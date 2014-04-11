@@ -2,6 +2,8 @@ There are a number of frontends to BWIPP that vary in terms of the functionality
 
 It would be nice to unify some of these projects but in the meantime this document attempts to provide some guidelines to apply when developing something that places BWIPP in the hands of developers and users.
 
+The author would ideally like any language binding, libraries or graphical frontend to be representative of the complete functionality of the BWIPP resource and these guideline help to achieve this goal.
+
 **Author's commitment:** I will make a best efforts commitment to provide end user support and developer support for any library or application that makes an effort to adopt the principles given here. Such projects should also feel free to adopt the [BWIPP mailing list](https://groups.google.com/forum/#!forum/postscriptbarcode) if they are so inclined.
 
 **Contact the author of BWIPP whilst you're still experimenting**
