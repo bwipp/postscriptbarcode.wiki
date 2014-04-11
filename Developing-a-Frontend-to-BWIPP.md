@@ -10,7 +10,7 @@ I'm [Terry Burton](https://github.com/terryburton). I'm usually friendly and wil
 
 **Safely pass your arguments to BWIPP in an injection-proof way**
 
-Hexify the data, options and encoder string input to BWIPP to prevent PostScript injection by means of un-escaped ")" or otherwise.
+Hexify the data, options and encoder string input to BWIPP to prevent PostScript injection by means of un-escaped `)` or otherwise.
 
 **Not** like this:
 
