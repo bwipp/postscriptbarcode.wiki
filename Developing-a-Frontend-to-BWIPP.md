@@ -4,7 +4,7 @@ It would be nice to unify some of these projects but in the meantime this docume
 
 The author would ideally like any language binding, library or graphical frontend to be representative of the complete functionality of the BWIPP resource and to be maintainable with minimal effort and these guideline help to achieve this goal.
 
-**Author's commitment:** I will make a best efforts commitment to provide end user support and developer support for any library or application that makes an effort to adopt the principles given here. Such projects should also feel free to adopt the [BWIPP mailing list](https://groups.google.com/forum/#!forum/postscriptbarcode) if they are so inclined.
+**Author's commitment:** I will make a best efforts commitment to provide end user support and developer support for any library or application that makes an effort to adopt the principles given here. Such projects should also feel free to adopt the [BWIPP mailing list](https://groups.google.com/forum/#!forum/postscriptbarcode) if they are so inclined and to request access to extend this wiki.
 
 **Contact the author of BWIPP whilst you're still experimenting**
 
