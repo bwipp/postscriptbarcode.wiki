@@ -56,6 +56,18 @@ The reference is written these in a way that is fairly environment agnostic but 
   * https://github.com/bwipp/postscriptbarcode/wiki/Symbologies-Reference
   * https://github.com/bwipp/postscriptbarcode/wiki/Options-Reference
 
+**Locating the resource**
+
+Consider allowing the location of the `barcode.ps` file to be configured by the user so that non-admins users can provide a local version and distributions that deprecate bundled libraries can provide a separately packaged version.
+
+In any case, use the following search order for the `barcode.ps` resource:
+
+  * `[%USER_SPECIFIED_LOCATION%]`
+  * `~/.[%APP_RC_DIRECTORY%]` (a user's own replacement)
+  * `[%APP_INSTALL_DIR%]` (a version you have bundled)
+  * `/usr/share/postscriptbarcode` (Fedora's postscriptbarcode package)
+  * `/usr/share/libpostscriptbarcode` (Debian's libpostscriptbarcode package)
+
 **Also read**
 
 http://wiki.scribus.net/canvas/Barcode_Plugin_Development
