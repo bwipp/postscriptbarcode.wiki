@@ -4,4 +4,5 @@ To find out more see the Barcode Writer in Pure PostScript [homepage](http://bwi
 
 | Quick Guide | Barcode Reference | Options Reference | Knowledge Base
 |-------------|-----------------------|-------------------|---------------
-| [Quick Guide](https://github.com/bwipp/postscriptbarcode/wiki/Quick-Guide) | [Barcode Reference](https://github.com/bwipp/postscriptbarcode/wiki/Symbologies-Reference) | [Options Reference](https://github.com/bwipp/postscriptbarcode/wiki/Options-Reference) | [Knowledge Base](https://github.com/bwipp/postscriptbarcode/wiki/Knowledge-Base) |
+| 
+[![Quick Guide](wiki/images/quick-guide.png)](https://github.com/bwipp/postscriptbarcode/wiki/Quick-Guide) | [Barcode Reference](https://github.com/bwipp/postscriptbarcode/wiki/Symbologies-Reference) | [Options Reference](https://github.com/bwipp/postscriptbarcode/wiki/Options-Reference) | [Knowledge Base](https://github.com/bwipp/postscriptbarcode/wiki/Knowledge-Base) |
