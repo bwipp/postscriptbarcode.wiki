@@ -54,7 +54,7 @@ Example Perl:
 
 ```perl
 sub hexify {
-  return join "\n ", unpack '(A72)*', unpack 'H*', shift;
+  return '<'.(join "\n ", unpack '(A72)*', unpack 'H*', shift).'>';
 }
 ```
 
