@@ -35,9 +35,9 @@ But like this:
 
 ```
 0 0 moveto
-<3032333435363733>
-<696e636c75646574657874>
-<65616e38> cvn
+<3032333435363733>                          % (02345673)
+<696e636c75646574657874>                    % (includetext)
+<65616e38> cvn                              % /ean8
 /uk.co.terryburton.bwipp findresource exec
 ```
 
