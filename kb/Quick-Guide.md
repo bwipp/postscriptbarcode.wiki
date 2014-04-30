@@ -4,12 +4,12 @@ The best way to get familiar with using the code is to download the _monolithic_
 
 This file consists of the following sections:
 
-  * a PostScript indicator, beginning `%!PS`
-  * comments, with lines beginning `%`
-  * a definition for the `uk.co.terryburton.bwipp` category for the named resources
-  * named resource definitions for the renderers delimited by `% --BEGIN RENDERER ...--` and `% --END RENDERER ...--`
-  * named resource definitions for the encoders delimited by `% --BEGIN ENCODER ...--` and `% --END ENCODER ...--`
-  * a set of sample barcode invocations delimited by `% --BEGIN SAMPLE--` and `% --END SAMPLE--`
+  * A PostScript indicator, beginning `%!PS`.
+  * Comments, with lines beginning `%`.
+  * A definition for the `uk.co.terryburton.bwipp` category for the named resources.
+  * Named resource definitions for the renderers delimited by `% --BEGIN RENDERER ...--` and `% --END RENDERER ...--`.
+  * Named resource definitions for the encoders delimited by `% --BEGIN ENCODER ...--` and `% --END ENCODER ...--`.
+  * A set of sample barcode invocations delimited by `% --BEGIN SAMPLE--` and `% --END SAMPLE--`.
 
 This is one example from the samples:
 
