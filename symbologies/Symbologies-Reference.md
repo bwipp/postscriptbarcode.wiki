@@ -363,12 +363,12 @@ Two-track Pharmacode, Two-track Pharmaceutical Binary Code
 | --- |
 |     |
 
-[Code 32](Code-32)
+[Code 32](Italian-Pharmacode)
 ------------------
 
 Code 32, Italian Pharmacode, IMH
 
-| [![Code 32](images/code32-1.png)](Code-32) |
+| [![Code 32](images/code32-1.png)](Italian-Pharmacode) |
 | --- |
 |     |
 
