@@ -6,7 +6,7 @@ Variants:
 
   * [GS1 DataBar Expanded Stacked Composite](GS1-Composite-Symbols) is a variant of GS1 DataBar Expanded Stacked that should be used when a CC-A or CC-B GS1 composite 2D component is required.
 
-Standards: ISO/IEC 24724, ITS Reduced Space Symbology (RSS), GS1 General Specifications.
+Standards: ISO/IEC 24724, ITS Reduced Space Symbology (RSS), AIM ISS - Reduced Space Symbology (RSS), GS1 General Specifications.
 
 Data and Options
 ----------------
