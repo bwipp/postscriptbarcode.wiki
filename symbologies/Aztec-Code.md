@@ -4,7 +4,7 @@ Variants:
 
   * Aztec Runes are a set of small barcode symbols that are used for special applications.
 
-Standards: ISO/IEC 24778, ANSI/AIM BC13 ISS.
+Standards: ISO/IEC 24778, ANSI/AIM BC13 - ISS Aztec Code.
 
 Data and Options
 ----------------
