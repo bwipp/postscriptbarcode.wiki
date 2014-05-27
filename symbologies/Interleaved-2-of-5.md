@@ -6,7 +6,7 @@ Variants:
 
   * [ITF-14](ITF-14) is a variant of Interleaved 2 of 5 that should be used when encoding a 14 digit GTIN.
 
-Standards: ISO/IEC 16390, ANSI/AIM BC2-1995 USS, BS EN 801.
+Standards: ISO/IEC 16390, ANSI/AIM BC2 - USS Interleaved 2 of 5, BS EN 801.
 
 Data and Options
 ----------------
