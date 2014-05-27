@@ -8,7 +8,7 @@ Variants:
   * [GS1 QR Code](GS1-QR-Code) is a variant of Data Matrix that should be used when encoding data that is in [GS1 Application Identifier standard format](GS1-Application-Identifier-Standard-Format).
   * [HIBC QR Code](HIBC-Symbols) is a variant of QR Code that should be used when encoding HIBC formatted data.
 
-Standards: ISO/IEC 18004, ITS - QR Code.
+Standards: ISO/IEC 18004, ITS - QR Code, ISS - QR Code.
 
 Data and Options
 ----------------
