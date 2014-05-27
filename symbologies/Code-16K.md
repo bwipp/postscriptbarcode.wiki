@@ -2,7 +2,7 @@ The **Code 16K** barcode symbology is 2D stacked-linear barcode that can encode 
 
 Also known as: USS-16K
 
-Standards: ANSI/AIM BC7-1995 USS, BS EN 12323.
+Standards: ANSI/AIM BC7 - USS Code 16K, BS EN 12323.
 
 Data and Options
 ----------------
