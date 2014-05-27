@@ -6,7 +6,7 @@ Variants:
 
   * [Code 93 Extended](Code-93-Extended) is a variant of Code 93 that can be used to encode full 128 character ASCII with the use of special shift character combinations.
 
-Standards: ANSI/AIM BC5-1995 USS, ITS 93i.
+Standards: ANSI/AIM BC5 - USS Code 93, ITS 93i.
 
 Data and Options
 ----------------
