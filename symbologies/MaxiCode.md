@@ -2,7 +2,7 @@ The **MaxiCode** barcode symbology is 2D barcode based on a hexagonal matrix sur
 
 Also known as: UPS Code, Code 6.
 
-Standards: ISO/IEC 16023, ANSI/AIM BC10 ISS.
+Standards: ISO/IEC 16023, ANSI/AIM BC10 - ISS MaxiCode.
 
 Data and Options
 ----------------
