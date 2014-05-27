@@ -6,7 +6,7 @@ Variants:
 
   * [Code 39](Code-39) is a simpler variant of Code 39 Extended.
 
-Standards: ISO/IEC 16388, ANSI/AIM BC1-1995 USS, BS EN 800.
+Standards: ISO/IEC 16388, ANSI/AIM BC1 - USS Code 39, BS EN 800.
 
 Data and Options
 ----------------
