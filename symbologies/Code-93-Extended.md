@@ -6,7 +6,7 @@ Variants:
 
   * [Code 93](Code-93) is a simpler variant of the Code 93 Extended barcode symbology.
 
-Standards: ANSI/AIM BC5-1995 USS, ITS 93i.
+Standards: ANSI/AIM BC5 - USS Code 93, ITS 93i.
 
 Data and Options
 ----------------
