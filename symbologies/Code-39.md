@@ -8,7 +8,7 @@ Variants:
   * [HIBC Code39](HIBC-Symbols) is a variant of Code 39 that should be used when encoding HIBC formatted data.
   * AIM USD-2 is a subset of Code 39 containing the characters A-Z, 0-9, _space_, `-` and `.`.
 
-Standards: ISO/IEC 16388, ANSI/AIM BC1-1995 USS, BS EN 800, MIL STD 1189.
+Standards: ISO/IEC 16388, ANSI/AIM BC1 - USS Code 39, BS EN 800, MIL STD 1189.
 
 Data and Options
 ----------------
