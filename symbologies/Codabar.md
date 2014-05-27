@@ -2,7 +2,7 @@
 
 Also known as: Rationalized Codabar, Ames Code, NW-7, USD-4, USS-Codabar, ABC Codabar, Monarch, Code 2 of 7.
 
-Standards: ANSI/AIM BC3-1995 USS, BS EN 798.
+Standards: ANSI/AIM BC3 - USS Codabar, BS EN 798.
 
 Data and Options
 ----------------
