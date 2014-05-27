@@ -2,7 +2,7 @@
 
 Also known as: Code 1, Code 1S.
 
-Standards: USS Code One.
+Standards: AIM USS - Code One.
 
 Data and Options
 ----------------
