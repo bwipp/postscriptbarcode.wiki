@@ -2,7 +2,7 @@ The **Code 49** barcode symbology is 2D stacked-linear barcode that can encode 1
 
 Also known as: USS-49.
 
-Standards: ANSI/AIM BC6-1995 USS.
+Standards: ANSI/AIM BC6 - USS Code 49.
 
 Data and Options
 ----------------
