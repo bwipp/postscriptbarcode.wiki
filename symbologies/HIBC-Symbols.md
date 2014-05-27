@@ -10,7 +10,7 @@ Variants:
   * [HIBC Data Matrix](#hibc-data-matrix) is a variant of [Data Matrix](Data-Matrix).
   * [HIBC Codablock F](#hibc-codablock-f) is a variant of [Codablock F](Codablock-F).
 
-Specifications: ANSI HIBC Supplier Labelling Standard, ANSI HIBC Syntax Standard, ANSI HIBC Provider Applications Standard.
+Standards: ANSI HIBC Supplier Labelling Standard, ANSI HIBC Syntax Standard, ANSI HIBC Provider Applications Standard.
 
 Data and Options
 ----------------
