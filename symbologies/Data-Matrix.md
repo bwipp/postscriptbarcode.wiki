@@ -7,7 +7,7 @@ Variants:
   * [GS1 DataMatrix](GS1-DataMatrix) is a variant of Data Matrix that should be used when encoding data that is in [GS1 Application Identifier standard format](GS1-Application-Identifier-Standard-Format).
   * [HIBC Data Matrix](HIBC-Symbols) is a variant of Data Matrix that should be used when encoding HIBC formatted data.
 
-Standards: ISO/IEC 16022, ANSI/AIM BC11- ISS Data Matrix.
+Standards: ISO/IEC 16022, ANSI/AIM BC11 - ISS Data Matrix.
 
 
 Data and Options
