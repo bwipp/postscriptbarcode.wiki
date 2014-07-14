@@ -53,17 +53,3 @@ Examples
 
 ![](images/qrcode-5.png)
 
-```
-0 0 moveto (000100000010000000001100010101100110000110000) (raw)
-/qrcode /uk.co.terryburton.bwipp findresource exec
-```
-
-![](images/qrcode-3.png)
-
-```
-0 0 moveto (0010000000000110001010110011010100110111000010100111010100101)
-(format=micro raw)
-/qrcode /uk.co.terryburton.bwipp findresource exec
-```
-
-![](images/qrcode-4.png)
