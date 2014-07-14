@@ -20,18 +20,9 @@ Data and Options
     * `eclevel=M` - Medium (default for _full_ format symbols)
     * `eclevel=Q` - Quality
     * `eclevel=H` - High
-  * The _eclevel_ will be opportunistically raised beyond the specified level when this does not result in an increased symbol size.
-  * The **encoding** option is used to specify a desired encoding for the input data which can sometimes result in a more optimal symbol size:
-    * `encoding=alphanumeric` - Alphanumeric data
-    * `encoding=numeric` - Numeric data
-    * `encoding=byte` - Byte based encoding
-    * `encoding=kanji` - Kanji characters based on Shift JIS
-    * `encoding=raw` - Equivalent to the *raw* option
-    * If left unspecified the optimal available encoding will be chosen for the given data in the following order of preference: _numeric_, _alphanumeric_, _kanji_, _byte_.
   * The **version** option is used to specify the size of the symbol, 1 to 40 for full format symbols or `version=M1`, `version=M2`, `version=M3` or `version=M4` for _micro_ format symbols.
   * If unspecified, the encoder will select the version of the symbol that is the minimum size to represent the given data at the selected error correction level.
   * The **format** option is used to select between `format=full` and `format=micro` symbol types. By default, _full_ format symbols will be generated.
-  * The **raw** option denotes that the data field is providing the input as a pre-encoded bitstream (excluding the terminator bits) suitable for direct low-level encoding.
 
 Examples
 --------
