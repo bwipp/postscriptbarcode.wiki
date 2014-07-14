@@ -11,7 +11,6 @@ Data and Options
     * `eclevel=M` - Medium (default)
     * `eclevel=Q` - Quality
     * `eclevel=H` - High
-  * The _eclevel_ will be opportunistically raised beyond the specified level when this does not result in an increased symbol size.
   * The **version** option is used to specify the size of the symbol, 1 to 40.
   * If the **version** is unspecified, the encoder will default to creating a symbol that is the minimum size to represent the given data at the selected error correction level.
 
