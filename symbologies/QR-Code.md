@@ -22,7 +22,7 @@ Data and Options
     * `eclevel=H` - High
   * The **version** option is used to specify the size of the symbol, 1 to 40 for full format symbols or `version=M1`, `version=M2`, `version=M3` or `version=M4` for _micro_ format symbols.
   * If unspecified, the encoder will select the version of the symbol that is the minimum size to represent the given data at the selected error correction level.
-  * The **format** option is used to select between `format=full` and `format=micro` symbol types. By default, _full_ format symbols will be generated.
+  * The **format** option is used to select between `format=full` and `format=micro` symbol types. Alternatively, `format=any` will select the optimal symbol format for the given data. By default, _full_ format symbols will be generated.
 
 Examples
 --------
