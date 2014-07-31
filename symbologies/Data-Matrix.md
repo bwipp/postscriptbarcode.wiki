@@ -50,10 +50,3 @@ Examples
 ```
 
 ![](images/datamatrix-3.png)
-
-```
-0 0 moveto (^098^099^100^142^164^186^101^102^103^104^105) (raw)
-/datamatrix /uk.co.terryburton.bwipp findresource exec
-```
-
-![](images/datamatrix-4.png)
