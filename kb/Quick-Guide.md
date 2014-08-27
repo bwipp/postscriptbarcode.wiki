@@ -39,6 +39,7 @@ You will want to view the result of your changes regularly (since bugs may be ha
   * GhostScript is a free PostScript interpreter that is available for both Windows and Linux.
   * gsview is a viewer for PostScript files on Windows, which requires that GhostScript be installed.
   * gv is a viewer for PostScript files on Linux, which requires that GhostScript be installed.
+  * Adobe Distiller is a commercial PostScript interpreter that is available for Windows and MacOS.
   * Most reasonable laser printers have native support for PostScript.
   * CUPS, the Common Unix Printing System, adds PostScript support to most non-capable printers by filtering via GhostScript.
 
