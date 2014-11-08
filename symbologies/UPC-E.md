@@ -17,6 +17,7 @@ Data and Options
   * The data field takes either 7 or 8 digits, optionally followed by a space then two or five digits if an [EAN-2](EAN-2) or [EAN-5](EAN-5) add-on is required.
   * If 7 digits of primary data are supplied then the 8th check digit is calculated automatically. Otherwise the provided check digit must be correct.
   * The **includetext** option should normally be supplied.
+  * If the **compressupca** option is supplied then the data field can contain 11 or 12 digits of a UPC-A to produce the equivalent UPC-E symbol.
 
 Examples
 --------
