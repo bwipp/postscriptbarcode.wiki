@@ -15,9 +15,9 @@ Data and Options
 ----------------
 
   * The data field for a UPC-A may contain 11 or 12 digits, optionally followed by a space then two or five digits if an [EAN-2](EAN-2) or [EAN-5](EAN-5) add-on is required.
+  * Alternatively, the data field may contain 7 or 8 digits of a UPC-E to produce the equivalent UPC-A symbol.
   * If 11 digits of primary data are supplied the the 12th check digit is calculated automatically. Otherwise the provided check digit must be correct.
   * The **includetext** option should normally be supplied.
-  * If the **expandupce** option is supplied then the data field can contain 7 or 8 digits of a UPC-E to produce the equivalent UPC-A symbol.
 
 Examples
 --------
