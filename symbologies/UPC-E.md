@@ -6,7 +6,7 @@ Variants:
   * UPC-E1 is a UPC-E with a number system of _1_.
   * UPC-E+2 is an extension of UPC-E that includes a [two digit add-on](EAN-2).
   * UPC-E+5 is an extension of UPC-E that includes a [five digit add-on](EAN-5).
-  * [UPC-A](UPC-A) is a longer variant of UPC-E.
+  * [UPC-A](UPC-A) is the full size form of UPC-E.
   * [UPC-E Composite](GS1-Composite-Symbols) is a variant of UPC-E that should be used when a CC-A or CC-B GS1 Composite 2D component is required.
 
 Standards: ISO/IEC 15420, BS EN 797, GS1 General Specifications.
