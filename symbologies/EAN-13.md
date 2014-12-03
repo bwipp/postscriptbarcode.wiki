@@ -28,6 +28,7 @@ Examples
 
 Identical symbols, input provided with and without a check digit:
 
+[comment]: <> (Test comment)
 ```
 0 0 moveto (9771473968012) (includetext guardwhitespace)
 /ean13 /uk.co.terryburton.bwipp findresource exec
