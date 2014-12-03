@@ -28,10 +28,7 @@ Examples
 
 Identical symbols, input provided with and without a check digit:
 
-<!--
-Test comment
--->
-
+<!-- BWIPP 1 5 69 78 ean13-1.png -->
 ```
 0 0 moveto (9771473968012) (includetext guardwhitespace)
 /ean13 /uk.co.terryburton.bwipp findresource exec
