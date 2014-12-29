@@ -36,7 +36,7 @@
   * [ITF-14](ITF-14)
   * [SSCC-18](SSCC-18)
 
-**Common 2D Symbols**
+**Two-dimensional Symbols**
 
   * [Aztec Code](Aztec-Code)
   * [Data Matrix](Data-Matrix)
@@ -44,7 +44,7 @@
   * [PDF417](PDF417)
   * [QR Code](QR-Code)
 
-**Common 1D Symbols**
+**One-dimensional Symbols**
 
   * [Code 128](Code-128)
   * [Code 39](Code-39)
@@ -73,21 +73,25 @@
   * [Pharmacode](Pharmacode)
   * [Two-track Pharmacode](Two-track-Pharmacode)
   * [PZN](PZN)
+  * [HIBC Code 39](HIBC-Symbols)
+  * [HIBC Code 128](HIBC-Symbols)
+  * [HIBC PDF417](HIBC-Symbols)
+  * [HIBC MicroPDF417](HIBC-Symbols)
+  * [HIBC QR Code](HIBC-Symbols)
+  * [HIBC Data Matrix](HIBC-Symbols)
+  * [HIBC Codablock F](HIBC-Symbols)
 
-**Less-used 2D Symbols**
-
-  * [Codablock F](Codablock-F)
-  * [Code 16K](Code-16K)
-  * [Code 49](Code-49)
-  * [Code One](Code-One)
-
-**Less-used 1D Symbols**
+**Less-used Symbols**
 
   * [BC412](BC412)
   * [Channel Code](Channel-Code)
   * [Codabar](Codabar)
+  * [Codablock F](Codablock-F)
   * [Code 11](Code-11)
+  * [Code 16K](Code-16K)
   * [Code 25](Code-25)
+  * [Code 49](Code-49)
+  * [Code One](Code-One)
   * [MSI Plessey](MSI-Plessey)
   * [Plessey](Plessey)
   * [PosiCode](PosiCode)
@@ -107,16 +111,6 @@
   * [GS1 DataBar Expanded Composite](GS1-Composite-Symbols)
   * [GS1 DataBar Expanded Stacked Composite](GS1-Composite-Symbols)
   * [GS1-128 Composite](GS1-Composite-Symbols)
-
-**[HIBC Symbols](HIBC-Symbols)**
-
-  * [HIBC Code 39](HIBC-Symbols)
-  * [HIBC Code 128](HIBC-Symbols)
-  * [HIBC PDF417](HIBC-Symbols)
-  * [HIBC MicroPDF417](HIBC-Symbols)
-  * [HIBC QR Code](HIBC-Symbols)
-  * [HIBC Data Matrix](HIBC-Symbols)
-  * [HIBC Codablock F](HIBC-Symbols)
 
 **Raw Symbols**
 
