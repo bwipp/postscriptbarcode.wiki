@@ -96,6 +96,7 @@
   * [Plessey](Plessey)
   * [PosiCode](PosiCode)
   * [Telepen](Telepen)
+  * [Telepen Numeric](Telepen-Numeric)
 
 **[GS1 Composite Symbols](GS1-Composite-Symbols)**
 
