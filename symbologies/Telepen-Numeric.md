@@ -2,7 +2,7 @@
 
 Variants:
 
-  * Telepen Alpha, Telepen Full ASCII.
+  * [Telepen Alpha](Telepen).
 
 Standards: USS Telepen.
 
