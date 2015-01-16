@@ -1,19 +1,20 @@
 **Telepen** is an arbitrary length barcode symbology for encoding all 128 ASCII characters without the need for shift characters.
 
+Also known as: Telepen Alpha, Telepen Full ASCII.
+
 Variants:
 
-  * Telepen Alpha, Telepen Full ASCII.
-  * Telepen Numeric.
+  * [Telepen Numeric](Telepen-Numeric).
 
 Standards: USS Telepen.
 
 Data and Options
 ----------------
 
-  * In the default ASCII format the data can contain any standard ASCII data, values 0-127.
-  * When the **numeric** option is given, the data is read as either pairs of digits or `0X`, `1X`, etc. The singular values `^000` to `^016` can also be encoded using the *parse* option.
+  * The data can contain any standard ASCII data, values 0-127.
   * When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent ASCII value, useful for specifying unprintable characters.
   * The mandatory check digit is automatically included.
+  * Depricated: Use [Telepen Numeric](Telepen-Numeric) instead. When the **numeric** option is given, the data is read as either pairs of digits or `0X`, `1X`, etc. The singular values `^000` to `^016` can also be encoded using the *parse* option.
 
 Examples
 --------
@@ -32,23 +33,3 @@ Examples
 
 ![](images/telepen-2.png)
 
-```
-0 0 moveto (123456) (numeric)
-/telepen /uk.co.terryburton.bwipp findresource exec
-```
-
-![](images/telepen-3.png)
-
-```
-0 0 moveto (1X345X) (numeric)
-/telepen /uk.co.terryburton.bwipp findresource exec
-```
-
-![](images/telepen-4.png)
-
-```
-0 0 moveto (1234^005) (numeric parse includetext)
-/telepen /uk.co.terryburton.bwipp findresource exec
-```
-
-![](images/telepen-5.png)
