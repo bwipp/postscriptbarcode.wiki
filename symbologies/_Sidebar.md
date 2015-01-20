@@ -43,6 +43,7 @@
   * [MicroPDF417](MicroPDF417)
   * [PDF417](PDF417)
   * [QR Code](QR-Code)
+  * [Micro QR Code](Micro-QR-Code)
 
 **One-dimensional Symbols**
 
