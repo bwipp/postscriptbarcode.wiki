@@ -18,10 +18,10 @@ Data and Options
   * The **includecheck** option calculates the check digit.
   * The **version** option determines which variant to use:
     * `version=industrial` (default) - Industrial 2 of 5.
-    * `version=iata` - IATA 2 of 5
-    * `version=datalogic` - Data Logic 2 of 5
-    * `version=matrix` - Matrix 2 of 5
-    * `version=coop` - COOP 2 of 5
+    * `version=iata` - _Deprecated: Use [IATA 2 of 5](IATA-2-of-5)_
+    * `version=datalogic` - _Deprecated: Use [Data Logic 2 of 5](Data-Logic-2-of-5)_
+    * `version=matrix` - _Deprecated: Use [Matrix 2 of 5](Matrix-2-of-5)_
+    * `version=coop` - _Deprecated: Use [COOP 2 of 5](COOP-2-of-5)_
 
 Examples
 
