@@ -51,13 +51,6 @@ Examples
 ![](images/aztec-5.png)
 
 ```
-0 0 moveto (25) (format=rune)
-/azteccode /uk.co.terryburton.bwipp findresource exec
-```
-
-![](images/aztec-3.png)
-
-```
 0 0 moveto (00100111001000000101001101111000010100111100101000000110) (raw)
 /azteccode /uk.co.terryburton.bwipp findresource exec
 ```
