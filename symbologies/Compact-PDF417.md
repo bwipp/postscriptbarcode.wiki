@@ -26,37 +26,9 @@ Examples
 --------
 
 ```
-0 0 moveto (PDF417) ()
-/pdf417 /uk.co.terryburton.bwipp findresource exec
-```
-
-![](images/pdf417-1.png)
-
-```
-0 0 moveto (P^068F417) (parse columns=2 rows=15)
-/pdf417 /uk.co.terryburton.bwipp findresource exec
-```
-
-![](images/pdf417-2.png)
-
-```
-0 0 moveto (A truncated PDF417) (columns=4 compact)
-/pdf417 /uk.co.terryburton.bwipp findresource exec
+0 0 moveto (A truncated PDF417) (columns=4)
+/pdf417compact /uk.co.terryburton.bwipp findresource exec
 ```
 
 ![](images/pdf417-3.png)
-
-```
-0 0 moveto (Strong error correction) (columns=2 eclevel=5)
-/pdf417 /uk.co.terryburton.bwipp findresource exec
-```
-
-![](images/pdf417-4.png)
-
-```
-0 0 moveto (^453^178^121^239) (raw columns=2)
-/pdf417 /uk.co.terryburton.bwipp findresource exec
-```
-
-![](images/pdf417-5.png)
 
