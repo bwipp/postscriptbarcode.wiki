@@ -5,7 +5,6 @@ Also known as: Computer Identics 2 of 5.
 Variants:
 
   * [Industrial 2 of 5](Code-25), Standard 2 of 5.
-  * [IATA 2 of 5](IATA-2-of-5), Computer Identics 2 of 5.
   * [Datalogic 2 of 5](Datalogic-2-of-5).
   * [Matrix 2 of 5](Matrix-2-of-5).
   * [COOP 2 of 5](COOP-2-of-5).
