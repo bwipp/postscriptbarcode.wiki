@@ -19,7 +19,7 @@ Data and Options
   * The **version** option determines which variant to use:
     * `version=industrial` (default) - Industrial 2 of 5.
     * `version=iata` - _Deprecated: Use [IATA 2 of 5](IATA-2-of-5)_
-    * `version=datalogic` - _Deprecated: Use [Datalogic 2 of 5](Data-Logic-2-of-5)_
+    * `version=datalogic` - _Deprecated: Use [Datalogic 2 of 5](Datalogic-2-of-5)_
     * `version=matrix` - _Deprecated: Use [Matrix 2 of 5](Matrix-2-of-5)_
     * `version=coop` - _Deprecated: Use [COOP 2 of 5](COOP-2-of-5)_
 
