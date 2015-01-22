@@ -2,7 +2,7 @@
 
 Variants:
 
-  * Aztec Runes are a set of small barcode symbols that are used for special applications.
+  * [Aztec Runes](Aztec-Runes) are a set of small barcode symbols that are used for special applications.
 
 Standards: ISO/IEC 24778, ANSI/AIM BC13 - ISS Aztec Code.
 
@@ -15,7 +15,7 @@ Data and Options
   * The **ecaddchars** option is used to specify how many additional error correction character to apply the data once expanded by the eclevel percentage, by default 3.
   * The **layers** option is used to specify a particular number of layers in which to encode the data, between 1 and 32. By default, the encoder will create a symbol with be minimal number of layers to encode the given data.
   * The **format** option is used to select between `format=full` and `format=compact` symbol types. By default, the encoder will choose the most appropriate format to create a symbol of minimal size.
-  * The **format** option can also be used to create Aztec Code "runes", using `format=rune`. In this case the rune symbol number should be given in the data field.
+  * _Deprecated: Use [Aztec Runes](Aztec-Runes) instead. The **format** option can also be used to create Aztec Code "runes", using `format=rune`. In this case the rune symbol number should be given in the data field._
   * The **readerinit** option denotes that the symbol is used for programming the barcode reader.
   * The **raw** option denotes that the data field is providing the input as a pre-encoded bitstream suitable for direct low-level encoding.
 

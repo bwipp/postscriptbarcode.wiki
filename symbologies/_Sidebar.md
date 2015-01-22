@@ -39,6 +39,7 @@
 **Two-dimensional Symbols**
 
   * [Aztec Code](Aztec-Code)
+  * [Aztec Runes](Aztec-Runes)
   * [Data Matrix](Data-Matrix)
   * [MicroPDF417](MicroPDF417)
   * [PDF417](PDF417)
