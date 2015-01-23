@@ -170,7 +170,7 @@ ITF-14, SCC-14, UPC Case Code
 
 QR Code, Quick Response Code, Micro QR Code 
 
-[![QR Code](images/qrcode-1.png)](QR-Code) | [![Micro QR Code](images/qrcode-4.png)](QR-Code) |
+[![QR Code](images/qrcode-1.png)](QR-Code) | [![Micro QR Code](images/qrcode-4.png)](Micro-QR-Code) |
 --- | ---
 Full | Micro    
 
