@@ -165,8 +165,8 @@ ITF-14, SCC-14, UPC Case Code
 | --- |
 |     |
 
-[QR Code](QR-Code)
-------------------
+[QR Code](QR-Code) and [Micro QR Code](Micro-QR-Code)
+-----------------------------------------------------
 
 QR Code, Quick Response Code, Micro QR Code 
 
