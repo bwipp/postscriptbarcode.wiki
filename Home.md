@@ -1,4 +1,6 @@
-Welcome to **Barcode Writer in Pure PostScript** wiki. This wiki is the primary source of documentation for BWIPP users and developers.
+Welcome to **Barcode Writer in Pure PostScript** documentation.
+
+The [wiki](https://github.com/bwipp/postscriptbarcode/wiki) is the primary source of documentation for BWIPP users and developers.
 
 To find out more see the Barcode Writer in Pure PostScript [homepage](http://bwipp.terryburton.co.uk).
 
