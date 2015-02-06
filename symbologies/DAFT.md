@@ -1,12 +1,13 @@
+DAFT
+----
+
 **DAFT** is an encoder for directly specifying the descender, ascender, full-height, tracker-bar succession for a custom 4 state barcode symbol.
 
-Data and Options
-----------------
+### Data and Options
 
   * The data field contains a sequence of the characters `D`, `A`, `F` or `T` to denote the descender, ascender, full-height and tracker bars of a custom 4 state symbol.
 
-Example
--------
+### Example
 
 ```
 0 0 moveto (FATDAFTDAD) ()
