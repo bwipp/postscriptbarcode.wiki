@@ -1,3 +1,6 @@
+Code 2 of 5
+-----------
+
 **Code 2 of 5** is a simple low density numeric barcode symbology.
 
 Also known as: Code 25, Industrial 2 of 5, Standard 2 of 5
@@ -11,8 +14,7 @@ Variants:
   * [COOP 2 of 5](COOP-2-of-5).
 
 
-Data and Options
-----------------
+### Data and Options
 
   * The data consists of any number of digits.
   * The **includecheck** option calculates the check digit.
@@ -23,7 +25,7 @@ Data and Options
     * `version=matrix` - _Deprecated: Use [Matrix 2 of 5](Matrix-2-of-5)_
     * `version=coop` - _Deprecated: Use [COOP 2 of 5](COOP-2-of-5)_
 
-Examples
+### Examples
 
 ```
 0 0 moveto (01234567) ()
