@@ -1,3 +1,6 @@
+GS1 DataBar Expanded
+--------------------
+
 **GS1 DataBar Expanded** is a variable-length, linear barcode symbology that can be used to encode a number of application identifiers.
 
 Also known as: RSS Expanded.
@@ -8,8 +11,7 @@ Variants:
 
 Standards: ISO/IEC 24724, ITS Reduced Space Symbology (RSS), AIM ISS - Reduced Space Symbology (RSS), GS1 General Specifications.
 
-Data and Options
-----------------
+### Data and Options
 
   * The data field input is provided in [GS1 Application Identifier standard format](GS1-Application-Identifier-Standard-Format).
   * For maximal efficiency, if the data contains a number of application identifiers matching any of the specifications below then they should be provided in this given order:
@@ -23,8 +25,7 @@ Data and Options
     * `(01)...`
   * The **linkage** option signifies the presence of a GS1 composite 2D component.
 
-Examples
---------
+### Examples
 
 ```
 0 0 moveto ((01)95012345678903(3103)000123) ()
