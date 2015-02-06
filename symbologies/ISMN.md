@@ -1,3 +1,6 @@
+ISMN
+----
+
 An **ISMN** barcode is a variant of [EAN-13](EAN-13) with a prefix _979_ that is used to identify printed music.
 
 Also known as: International Standard Music Number, ISMN-13.
@@ -8,8 +11,7 @@ Variants:
 
 Standards: ISO 10957, ISO/IEC 15420, BS EN 797, GS1 General Specifications.
 
-Data and Options
-----------------
+### Data and Options
 
   * The data should contain 12 or 13 digits separated appropriately by dash characters _-_.
   * The data can also be provided in legacy ISMN-10 format start _M-_ then 8 or 9 digits separated appropriately by dash characters _-_. This will be automatically upgraded to the ISMN-13 format.
@@ -24,8 +26,7 @@ Data and Options
     * **ismntextxoffset**: Horizontal position of ISMN text, in points
     * **ismntextyoffset**: Vertical position of ISMN text, in points
 
-Example ISMN
-------------
+### Example ISMN
 
 Identical symbols, input provided with and without an ISMN check digit:
 
