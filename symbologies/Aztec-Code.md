@@ -1,3 +1,6 @@
+Aztec Code
+----------
+
 **Aztec Code** is a 2D matrix-style barcode symbology. It can encode full 256 character extended-ASCII.
 
 Variants:
@@ -6,8 +9,7 @@ Variants:
 
 Standards: ISO/IEC 24778, ANSI/AIM BC13 - ISS Aztec Code.
 
-Data and Options
-----------------
+### Data and Options
 
   * The data field can contain any extended ASCII data.
   * When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent ASCII value, useful for specifying unprintable characters.
@@ -19,8 +21,7 @@ Data and Options
   * The **readerinit** option denotes that the symbol is used for programming the barcode reader.
   * The **raw** option denotes that the data field is providing the input as a pre-encoded bitstream suitable for direct low-level encoding.
 
-Examples
---------
+### Examples
 
 ```
 0 0 moveto (This is Aztec Code) ()
