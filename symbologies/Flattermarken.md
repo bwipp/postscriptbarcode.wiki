@@ -1,7 +1,9 @@
+Flattermarken
+-------------
+
 **Flattermarken** are identification marks used in book production that facilitate the proper arrangement of bound sections by a book binder.
 
-Data and Options
-----------------
+### Data and Options
 
   * The data field can holding any sequence of digits corresponds to a 9 module width with the following meaning:
     * `1-9`: a single mark exists in the corresponding module position
@@ -9,8 +11,7 @@ Data and Options
   * The **inkspread** option can be used to adjust the width of the bars.
   * If greater fidelity is required then the [raw](Raw) encoder should be used instead. 
 
-Example
--------
+### Example
 
 ```
 0 0 moveto (1304) (inkspread=-1)
