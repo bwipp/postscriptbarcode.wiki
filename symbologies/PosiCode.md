@@ -1,9 +1,11 @@
-PosiCode is a continuous, variable length, non-self-checking, bidirectional barcode symbology that is designed for use within printing processes where it is difficult to precisely control the width of a bar.
+PosiCode
+--------
+
+**PosiCode** is a continuous, variable length, non-self-checking, bidirectional barcode symbology that is designed for use within printing processes where it is difficult to precisely control the width of a bar.
 
 Standards: ITS PosiCode.
 
-Data and Options
-----------------
+### Data and Options
 
   * The data field can hold the following:
     * For _standard_ symbols: Any ASCII data
@@ -17,8 +19,7 @@ Data and Options
   * When the **parsefnc** option is specified, non-data function characters can be specified by `^FNC1` through `^FNC4`.
   * The **inkspread** option can be used to adjust the width of the bars.
 
-Example PosiCode
-----------------
+### Example PosiCode
 
 Equivalent ways to generate a PosiCode A symbol:
 
@@ -61,8 +62,7 @@ PosiCode B symbol with widened bars:
 
 ![](images/posicode-4.png)
 
-Example Limited PosiCode
-------------------------
+### Example Limited PosiCode
 
 Limited PosiCode A with narrowed bars:
 
