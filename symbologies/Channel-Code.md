@@ -1,3 +1,5 @@
+Channel Code
+
 **Channel Code** is a linear, continuous, self-checking, bidirectional barcode symbology that encodes between 2 and 7 digits in a short space.
 
 Standards: ANSI/AIM BC12 - USS Channel Code.
