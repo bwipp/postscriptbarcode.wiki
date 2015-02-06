@@ -1,3 +1,6 @@
+Two-Track Pharmacode
+--------------------
+
 **Two-Track Pharmacode** is a binary barcode symbology used by the Pharmaceutical industry.
 
 Also known as: Two-track Pharmaceutical Binary Code.
@@ -6,13 +9,11 @@ Variants:
 
   * [Pharmacode](Pharmacode) is a variant of the Two-track Pharmacode barcode.
 
-Data and Options
-----------------
+### Data and Options
 
   * The data field must contain a number between `4` and `64570080` inclusive.
 
-Example
--------
+### Example
 
 ```
 0 0 moveto (117480) ()
