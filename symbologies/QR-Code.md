@@ -1,3 +1,6 @@
+QR Code
+-------
+
 The **QR Code** symbology is a 2D matrix-style barcode symbology that can encode full 256 character extended-ASCII.
 
 Also known as: Quick Response Code.
@@ -10,8 +13,7 @@ Variants:
 
 Standards: ISO/IEC 18004, JIS X 0510, ITS - QR Code, AIM ISS - QR Code.
 
-Data and Options
-----------------
+### Data and Options
 
   * The data field can contain any extended ASCII data.
   * When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent ASCII value, useful for specifying unprintable characters.
@@ -25,8 +27,7 @@ Data and Options
   * The **format** option is used to select between `format=full` and `format=micro` symbol types. Alternatively, `format=any` will select the optimal symbol format for the given data. By default, _full_ format symbols will be generated.
   * Note: It is recommended that the [Micro QR Code](Micro-QR-Code) encoder is used for such symbols.
 
-Examples
---------
+### Examples
 
 ```
 0 0 moveto (QR Code) ()
