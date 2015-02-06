@@ -1,17 +1,18 @@
+Royal Mail 4 State Customer Code
+--------------------------------
+
 The **Royal Mail 4 State Customer Code** is a barcode symbology used by the British Postal Service to encode the postcode and delivery point identifier on letter mail.
 
 Also known as: RM4SCC, CBC.
 
-Data and Options
-----------------
+### Data and Options
 
   * The data may contain any of the following characters from the postcode and DPID:
     * Capital letters A-Z
     * Digits 0-9
   * The maditory checksum digit is calculated automatically and must not be included in the data field
 
-Example
--------
+### Example
 
 ```
 0 0 moveto (LE28HS9Z) (includetext)
