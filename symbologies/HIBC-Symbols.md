@@ -1,3 +1,6 @@
+HIBC barcodes
+=============
+
 **HIBC barcodes** use a number of general symbologies as carrier symbols for data structured according to the LIC and PAS structured data definitions.
 
 Variants:
@@ -12,8 +15,7 @@ Variants:
 
 Standards: ANSI/HIBC Provider Applications Standard, ANSI/HIBC Supplier Labelling Standard, ANSI/HIBC Positive Identification for Patient Safety, ANSI/HIBC Syntax Standard.
 
-Data and Options
-----------------
+### Data and Options
 
   * The data should be pre-encoded to describe the intended barcode content.
   * The HIBC _+_ character is prefixed automatically.
