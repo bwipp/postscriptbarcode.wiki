@@ -1,9 +1,11 @@
+Deutsche Post Identcode
+-----------------------
+
 **Deutsche Post Identcode** is an implementation of the [Interleaved 2 of 5](Interleaved-2-of-5) barcode symbology that is used by German Post for mail routing.
 
 Also known as: DHL Identcode.
 
-Data and Options
-----------------
+### Data and Options
 
   * The data consists of a consecutive string of 11 or 12 numbers consisting of:
     * 2 digit primary distribution centre identifier
@@ -12,8 +14,7 @@ Data and Options
     * 1 digit check digit (may be omitted)
   * If 11 digits are supplied then the check digit is calculated automatically. Otherwise the provided check digit must be correct.
 
-Example
--------
+### Example
 
 Identical symbols, input provided with an without a check digit:
 
