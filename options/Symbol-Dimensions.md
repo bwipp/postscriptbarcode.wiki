@@ -3,9 +3,9 @@ height
 
 Height of longest bar, in inches.
 
-**Example**
+### Example
 
-A ½ inch tall EAN-13:
+A 1/2 inch tall EAN-13:
 
 ```
 0 0 moveto (977147396801) (includetext height=0.5)
@@ -19,12 +19,12 @@ width
 
 Stretch the symbol to precisely this width, in inches.
 
-**Notes**
+### Notes
 
   * This parameter literally stretches the symbol and text to the desired width which will may distort the human readable text.
   * For information about resizing symbols read the article on [resizing symbols](Resizing-Symbols).
 
-**Example**
+### Example
 
 A 2 inch wide Code 93 symbol:
 
@@ -34,3 +34,4 @@ A 2 inch wide Code 93 symbol:
 ```
 
 ![](images/optwidth.png)
+

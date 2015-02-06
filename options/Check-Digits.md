@@ -3,7 +3,7 @@ includecheck
 
 Generate check digit(s), where relevant.
 
-**Example**
+### Example
 
 Calculate the optional check characters of this Code 93 symbol:
 
@@ -19,12 +19,12 @@ includecheckintext
 
 Show the calculated check digit in the human readable text.
 
-**Notes**
+### Notes
 
   * For barcode symbologies where the check digit is not mandatory, this option must be used in combination with **includecheck**.
   * If any part of the checksum does not have a printable representation then that part is not displayed.
 
-**Example**
+### Example
 
 Display the check digit of this Royal Mail barcode:
 
@@ -34,3 +34,4 @@ Display the check digit of this Royal Mail barcode:
 ```
 
 ![](images/optincludecheckintext.png)
+

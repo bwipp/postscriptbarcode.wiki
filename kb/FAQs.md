@@ -1,3 +1,6 @@
+FAQs
+----
+
 **How do I resize symbols without stretching the text?**
 
 See this article on [resizing symbols](Resizing-Symbols).

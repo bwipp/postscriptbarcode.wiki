@@ -3,11 +3,11 @@ inkspread
 
 Amount by which to reduce the bar widths to compensate for inkspread, in points.
 
-**Notes**
+### Notes
 
   * Negative values will increase the bar width.
 
-**Example**
+### Example
 
 Code 39 for a printer with very runny ink:
 
@@ -17,3 +17,4 @@ Code 39 for a printer with very runny ink:
 ```
 
 ![](images/optinkspread.png)
+

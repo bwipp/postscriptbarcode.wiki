@@ -9,11 +9,11 @@ guardheight
 
 Display white space guards of the specified width and height, in points.
 
-**Note**
+### Note
 
   * Usually the encoder specific default value of **guardwidth** and **guardheight** are sufficient.
 
-**Example**
+### Example
 
 ISBN-13 with tiny white space guard:
 
@@ -38,11 +38,11 @@ guardrightypos
 
 Amount of white space to guard to left and right of the symbol and vertical position of the guard symbols, in points.
 
-**Note**
+### Note
 
   * The encoder specific default value of each of these parameters is normally sufficient.
 
-**Example**
+### Example
 
 EAN-8 with very mangled white space guards:
 
@@ -53,3 +53,4 @@ EAN-8 with very mangled white space guards:
 ```
 
 ![](images/optguardpos.png)
+

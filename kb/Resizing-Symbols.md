@@ -1,3 +1,6 @@
+Resizing Symbols
+----------------
+
 To create a barcode of some required width and height (without stretching the text) perform the following steps, in order.
 
 Starting with this example:

@@ -12,7 +12,7 @@ textcolor
 
 Color of the respective component, either as a hex `RRGGBB` value or a hex `CCMMYYKK` value.
 
-**Examples**
+### Examples
 
 Colorized Code 11 symbol using the RGB colour space:
 
@@ -33,3 +33,4 @@ Colorized Code 11 symbol using the CMYK colour space:
 ```
 
 ![](images/optcolorcmyk.png)
+
