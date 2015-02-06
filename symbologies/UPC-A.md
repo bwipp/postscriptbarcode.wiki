@@ -45,3 +45,4 @@ A symbol that includes a [5 digit add-on](EAN-5):
 ```
 
 ![](images/upca-2.png)
+

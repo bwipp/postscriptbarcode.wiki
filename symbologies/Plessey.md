@@ -44,3 +44,4 @@ A unidirectional symbol:
 ```
 
 ![](images/plessey-3.png)
+

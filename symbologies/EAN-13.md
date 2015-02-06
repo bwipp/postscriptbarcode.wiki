@@ -53,3 +53,4 @@ A symbol that includes a [five digit add-on](EAN-5):
 ```
 
 ![](images/ean13-2.png)
+

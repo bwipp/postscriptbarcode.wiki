@@ -82,3 +82,4 @@ The following will generate an obsolete ISBN-10 symbol:
 ```
 
 ![](images/isbn-4.png)
+

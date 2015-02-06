@@ -25,3 +25,4 @@ Identical symbols, input provided with and without a check digit:
 ```
 
 ![](images/code32-1.png)
+

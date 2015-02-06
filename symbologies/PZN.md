@@ -46,3 +46,4 @@ Identical PZN8 symbols, input provided with and without a check digit:
 ```
 
 ![](images/pzn-2.png)
+

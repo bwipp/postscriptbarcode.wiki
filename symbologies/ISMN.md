@@ -73,3 +73,4 @@ The following will generate an obsolete ISMN-10 symbol:
 ```
 
 ![](images/ismn-3.png)
+

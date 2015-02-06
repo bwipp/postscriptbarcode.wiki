@@ -27,3 +27,4 @@ Standards: ANSI/AIM BC3 - USS Codabar, BS EN 798.
 ```
 
 ![](images/codabar-1.png)
+
