@@ -1,11 +1,13 @@
+ISSN
+----
+
 An **ISSN** barcode is an [EAN-13](EAN-13) with prefix _977_ used to identify periodicals.
 
 Also known as: International Standard Serial Number.
 
 Standards: ISO 3297, ISO/IEC 15420, BS EN 797, GS1 General Specifications.
 
-Data and Options
-----------------
+### Data and Options
 
   * The data should contain the 7 or 8 digits ISSN separated by a dash characters _-_, followed by a two digit sequence variant, optionally followed by two or five digits if a [two digit add-on](EAN-2) or [five digit add-on](EAN-5) is required.
   * If the last digit of the ISSN data is not given then the ISSN check digit is calculated automatically.
@@ -19,8 +21,7 @@ Data and Options
 
 A sequence variant is a two digit number that usually starts at zero and is incremented whenever the recommended retail price is amended, where applicable.
 
-Example
--------
+### Example
 
 Identical symbols, input provided with and without an ISSN check digit and having sequence number _00_:
 
