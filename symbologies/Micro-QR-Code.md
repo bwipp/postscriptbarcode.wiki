@@ -1,3 +1,6 @@
+Micro QR Code
+-------------
+
 The **Micro QR Code** symbology is a smaller variant of [QR Code](QR-Code) that is used in applications that require a small symbol space.
 
 Also known as: Micro Quick Response Code.
@@ -8,8 +11,7 @@ Variants:
 
 Standards: ISO/IEC 18004, JIS X 0510, ITS - QR Code, AIM ISS - QR Code.
 
-Data and Options
-----------------
+### Data and Options
 
   * The data field can contain any extended ASCII data and will select the appropriate size symbol to work around the following restrictions:
     * An M1 symbol is only compatible with numeric data.
@@ -22,8 +24,7 @@ Data and Options
     * `eclevel=Q` - Quality; Only compatible with M4 symbols
   * If unspecified, the encoder will select the version of the symbol that is the minimum size to represent the given data at the selected error correction level.
 
-Examples
---------
+### Examples
 
 ```
 0 0 moveto (01234567) ()
