@@ -1,3 +1,6 @@
+EAN-13
+------
+
 **EAN-13** is an extension of the [UPC-A](UPC-A) barcode symbology that usually carries a GTIN-13. It was designed by the International Article Numbering Association in 1976 for identification of retail goods at point of sale outside of the US.
 
 Also known as: EAN, UCC-13, European Article Number, International Article Number, JAN, JAN-13.
@@ -15,16 +18,14 @@ Variants:
 
 Standards: ISO/IEC 15420, BS EN 797, GS1 General Specifications.
 
-Data and Options
-----------------
+### Data and Options
 
   * The data field for a EAN-13 may contain 12 or 13 digits, optionally followed by a space then two or five digits if an [EAN-2](EAN-2) or [EAN-5](EAN-5) add-on is required.
   * If 12 digits of primary data are supplied the the 13th check digit is calculated automatically. Otherwise the provided check digit must be correct.
   * The **includetext** option should normally be supplied.
   * The **guardwhitespace** option enables the display of whitespace guard marks.
 
-Examples
---------
+### Examples
 
 Identical symbols, input provided with and without a check digit:
 
