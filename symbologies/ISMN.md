@@ -56,8 +56,7 @@ The following ISMN-10 input will be automatically upgraded to a valid ISMN-13 sy
 
 ![](images/ismn-2.png)
 
-Example ISMN-10
----------------
+### Example ISMN-10
 
 Note that ISMN-10 is a legacy format not for use at P.O.S.
 
