@@ -1,3 +1,6 @@
+MicroPDF417
+-----------
+
 The **MicroPDF417** barcode symbology is 2D stacked-linear barcode based on [PDF417](PDF417) that can encode full 256 character extended-ASCII.
 
 Variants:
@@ -7,8 +10,7 @@ Variants:
 
 Standards: ISO/IEC 24728, AIM ISS - MicroPDF417.
 
-Data and Options
-----------------
+### Data and Options
 
   * The data field can contain any extended ASCII data.
   * When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent ASCII value, useful for specifying unprintable characters.
@@ -22,8 +24,7 @@ Data and Options
   * Note: Special size rules apply when the **cca** option is given, in which case the **columns** and **rows** options that are used to specify the size of the symbol much be one of: 
    * _2x5_, _2x6_, _2x7_, _2x8_, _2x9_, _2x10_, _2x12_, _3x4_, _3x5_, _3x6_, _3x7_, _3x8_, _4x3_, _4x4_, _4x5_, _4x6_, _4x7_
 
-Examples
---------
+### Examples
 
 ```
 0 0 moveto (MicroPDF417) ()
