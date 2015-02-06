@@ -1,3 +1,6 @@
+Code 39
+-------
+
 The **Code 39** barcode symbology is discrete, variable length, and self-checking.
 
 Also known as: Code 3 of 9, LOGMARS, Alpha39, USD-3, USS-39.
@@ -10,8 +13,7 @@ Variants:
 
 Standards: ISO/IEC 16388, ANSI/AIM BC1 - USS Code 39, BS EN 800, MIL STD 1189.
 
-Data and Options
-----------------
+### Data and Options
 
   * The data field can hold any of the following:
     * Numbers 0-9
@@ -21,8 +23,7 @@ Data and Options
   * The **includecheckintext** option makes the calculated checksum appear in the human readable text.
   * The **hidestars** option suppresses the asterisks in the human readable text.
 
-Examples
---------
+### Examples
 
 ```
 0 0 moveto (CODE39) (includetext)
