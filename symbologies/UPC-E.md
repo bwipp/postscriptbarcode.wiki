@@ -1,3 +1,6 @@
+UPC-E
+-----
+
 **UPC-E** is a compacted form of the [UPC-A](UPC-A) barcode symbology that usually carries a GTIN-12 with a number system of _0_ or _1_ that has been zero compressed.
 
 Variants:
@@ -11,16 +14,14 @@ Variants:
 
 Standards: ISO/IEC 15420, BS EN 797, GS1 General Specifications.
 
-Data and Options
-----------------
+### Data and Options
 
   * The data field takes either 7 or 8 digits, optionally followed by a space then two or five digits if an [EAN-2](EAN-2) or [EAN-5](EAN-5) add-on is required.
   * Alternatively, the data field may contain 11 or 12 digits of a [UPC-A](UPC-A) to produce the equivalent UPC-E symbol, provided that the input can be zero suppressed.
   * If 7 digits of primary data are supplied then the 8th check digit is calculated automatically. Otherwise the provided check digit must be correct.
   * The **includetext** option should normally be supplied.
 
-Examples
---------
+### Examples
 
 Identical symbols, input provided with and without a check digit:
 
