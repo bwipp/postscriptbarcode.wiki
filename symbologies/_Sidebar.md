@@ -94,7 +94,7 @@
   * [Code 16K](Code-16K)
   * [Code 25](Code-25)
   * [IATA 2 of 5](IATA-2-of-5)
-  * [Matrix 2 of 25](Matrix-2-of-5)
+  * [Matrix 2 of 5](Matrix-2-of-5)
   * [Datalogic 2 of 5](Datalogic-2-of-5)
   * [COOP 2 of 5](COOP-2-of-5)
   * [Code 49](Code-49)
