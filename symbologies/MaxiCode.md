@@ -1,11 +1,13 @@
+MaxiCode
+--------
+
 The **MaxiCode** barcode symbology is 2D barcode based on a hexagonal matrix surrounding a bulls eye pattern. It can encode a structured carrier message and full 256 character extended-ASCII.
 
 Also known as: UPS Code, Code 6.
 
 Standards: ISO/IEC 16023, ANSI/AIM BC10 - ISS MaxiCode.
 
-Data and Options
-----------------
+### Data and Options
 
   * The **mode** option is used to specify which how the data is structured in the symbol:
     * `mode=2` - Formatted data containing a Structured Carrier Message with a numeric (US domestic) postal code
@@ -20,8 +22,7 @@ Data and Options
   * The structured carrier message contains a postal code, 3 digit class of service and a 3 digit ISO country code separated by _GS_ (ASCII 29) characters. It is formatted in the data field as follows: `[postal code]^029[country code]^029[service class]^029`. If `mode=2` the postcode must be numeric, whilst if `mode=3` the postcode may contain up to six numbers, upper case letters and spaces.
   * Alternatively, messages may begin with the special application field identifier `[)>{RS}01{GS}yy` where `{RS}` represents ASCII value 30, `{GS}` represents ASCII value 29, and `yy` is a two digit year. In parse mode this is represented as `[)>^03001^0299`. If `mode=2` or `mode=3` this must be immediately followed by the structured carrier message.
 
-Examples
---------
+### Examples
 
 ```
 0 0 moveto (This is MaxiCode) ()
