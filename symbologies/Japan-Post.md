@@ -18,3 +18,4 @@ The **Japan Post 4 state barcode** symbology is used by the Japan Post service t
 ```
 
 ![](images/japanpost-1.png)
+
