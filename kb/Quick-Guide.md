@@ -1,5 +1,5 @@
 Quick Guide
------------
+===========
 
 Using Barcode Writer in Pure PostScript requires only some basic PostScript knowledge that is easily learned by experimentation. If you do not want to get your hands messy playing with PostScript then you can use one of the project's frontends which hide many of the details.
 
