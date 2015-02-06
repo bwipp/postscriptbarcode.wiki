@@ -1,3 +1,6 @@
+IATA 2 of 5
+-----------
+
 **IATA 2 of 5** is a variant of the [Code 2 of 5](Code-25) barcode symbology.
 
 Also known as: Computer Identics 2 of 5.
@@ -9,13 +12,12 @@ Variants:
   * [Matrix 2 of 5](Matrix-2-of-5).
   * [COOP 2 of 5](COOP-2-of-5).
 
-Data and Options
-----------------
+### Data and Options
 
   * The data consists of any number of digits.
   * The **includecheck** option calculates the check digit.
 
-Examples
+### Examples
 
 ```
 0 0 moveto (01234567) (includetext includecheck includecheckintext)
