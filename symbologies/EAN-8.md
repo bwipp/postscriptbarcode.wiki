@@ -17,8 +17,8 @@ Standards: ISO/IEC 15420, BS EN 797, GS1 General Specifications.
 
 ### Data and Options
 
-  * The data field takes either 7 or 8 digits, optionally followed by a space then two or five digits if an [EAN-2](EAN-2) or [EAN-5](EAN-5) add-on is required.
-  * If 7 digits of primary data are supplied the the 8th check digit is calculated automatically. Otherwise the provided check digit must be correct.
+  * The data field takes either seven or eight digits, optionally followed by a space then two or five digits if an [EAN-2](EAN-2) or [EAN-5](EAN-5) add-on is required.
+  * If seven digits of primary data are supplied then the check digit is calculated automatically. Otherwise the provided check digit must be correct.
   * The **includetext** option should normally be supplied.
   * The **guardwhitespace** option enables the display of white space guard marks.
 
