@@ -7,20 +7,16 @@
 
 # make -f __pandoc/Makefile
 
-__pandoc/barcodewriter.pdf:
-	pandoc \
-  -f markdown_github -t latex \
-  --data-dir=__pandoc --template template.latex \
-  -M title="Barcode Writer in Pure PostScript" \
-  -M author="http://bwipp.terryburton.co.uk" \
-  -B __pandoc/__introduction.txt \
-  --toc --toc-depth=2 \
-  --chapters \
-  -o $@ \
-  \
+PANDOC_DIR = __pandoc
+PANDOC_TEMPLATE = $(PANDOC_DIR)/templates/template.latex
+INTRO_FILE = $(PANDOC_DIR)/__introduction.txt
+
+# MD_FILES = $(shell find -type f -name '*.md')
+
+define MD_FILES =
   kb/Quick-Guide.md \
   \
-  __pandoc/__symbology-reference.md \
+  $(PANDOC_DIR)/__symbology-reference.md \
   symbologies/EAN-13.md \
   symbologies/EAN-8.md \
   symbologies/UPC-A.md \
@@ -97,7 +93,7 @@ __pandoc/barcodewriter.pdf:
   symbologies/EAN-2.md \
   symbologies/EAN-5.md \
   \
-  __pandoc/__options-reference.md \
+  $(PANDOC_DIR)/__options-reference.md \
   options/Check-Digits.md \
   options/Input-Processing.md \
   options/Symbol-Dimensions.md \
@@ -109,8 +105,22 @@ __pandoc/barcodewriter.pdf:
   options/EAN-UPC-Add-ons.md \
   options/EAN-UPC-Guards.md \
   \
-  __pandoc/__knowledge-base.md \
+  $(PANDOC_DIR)/__knowledge-base.md \
   kb/FAQs.md \
   kb/Resizing-Symbols.md \
   kb/Developing-a-Frontend-to-BWIPP.md
+endef
 
+
+__pandoc/barcodewriter.pdf: $(MD_FILES) $(PANDOC_TEMPLATE) $(INTRO_FILE)
+	pandoc \
+  -f markdown_github -t latex \
+  --data-dir=$(PANDOC_DIR) --template $(notdir $(PANDOC_TEMPLATE)) \
+  -M title="Barcode Writer in Pure PostScript" \
+  -M author="http://bwipp.terryburton.co.uk" \
+  -B $(INTRO_FILE) \
+  --toc --toc-depth=2 \
+  --chapters \
+  -o $@ \
+  \
+  $(MD_FILES)
