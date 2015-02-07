@@ -1,0 +1,116 @@
+# Barcode Writer in Pure PostScript
+# http://bwipp.terryburton.co.uk
+#
+# Copyright (c) 2004-2015 Terry Burton
+#
+# $Id$
+
+# make -f __pandoc/Makefile
+
+__pandoc/barcodewriter.pdf:
+	pandoc \
+  -f markdown_github -t latex \
+  --data-dir=__pandoc --template template.latex \
+  -M title="Barcode Writer in Pure PostScript" \
+  -M author="http://bwipp.terryburton.co.uk" \
+  --toc --toc-depth=2 \
+  --chapters \
+  -o $@ \
+  \
+  __pandoc/introduction.md \
+  kb/Quick-Guide.md \
+  \
+  __pandoc/symbology-reference.md \
+  symbologies/EAN-13.md \
+  symbologies/EAN-8.md \
+  symbologies/UPC-A.md \
+  symbologies/UPC-E.md \
+  symbologies/ISBN.md \
+  symbologies/ISMN.md \
+  symbologies/ISSN.md \
+  symbologies/GS1-DataBar-Omnidirectional.md \
+  symbologies/GS1-DataBar-Stacked.md \
+  symbologies/GS1-DataBar-Stacked-Omnidirectional.md \
+  symbologies/GS1-DataBar-Truncated.md \
+  symbologies/GS1-DataBar-Limited.md \
+  symbologies/GS1-DataBar-Expanded.md \
+  symbologies/GS1-DataBar-Expanded-Stacked.md \
+  symbologies/GS1-DataMatrix.md \
+  symbologies/GS1-QR-Code.md \
+  symbologies/GS1-128.md \
+  symbologies/EAN-14.md \
+  symbologies/ITF-14.md \
+  symbologies/SSCC-18.md \
+  symbologies/Aztec-Code.md \
+  symbologies/Aztec-Runes.md \
+  symbologies/Data-Matrix.md \
+  symbologies/MicroPDF417.md \
+  symbologies/PDF417.md \
+  symbologies/Compact-PDF417.md \
+  symbologies/QR-Code.md \
+  symbologies/Micro-QR-Code.md \
+  symbologies/Code-128.md \
+  symbologies/Code-39.md \
+  symbologies/Code-39-Extended.md \
+  symbologies/Code-93.md \
+  symbologies/Code-93-Extended.md \
+  symbologies/Interleaved-2-of-5.md \
+  symbologies/Australia-Post.md \
+  symbologies/Deutsche-Post-Identcode.md \
+  symbologies/Deutsche-Post-Leitcode.md \
+  symbologies/Japan-Post.md \
+  symbologies/MaxiCode.md \
+  symbologies/Royal-Mail.md \
+  symbologies/Royal-TNT-Post.md \
+  symbologies/USPS-Intelligent-Mail.md \
+  symbologies/USPS-POSTNET.md \
+  symbologies/USPS-PLANET.md \
+  symbologies/USPS-FIM-symbols.md \
+  symbologies/Italian-Pharmacode.md \
+  symbologies/Pharmacode.md \
+  symbologies/Two-track-Pharmacode.md \
+  symbologies/PZN.md \
+  symbologies/HIBC-Symbols.md \
+  symbologies/HIBC-Symbols.md \
+  symbologies/BC412.md \
+  symbologies/Channel-Code.md \
+  symbologies/Codabar.md \
+  symbologies/Codablock-F.md \
+  symbologies/Code-11.md \
+  symbologies/Code-16K.md \
+  symbologies/Code-25.md \
+  symbologies/IATA-2-of-5.md \
+  symbologies/Matrix-2-of-5.md \
+  symbologies/Datalogic-2-of-5.md \
+  symbologies/COOP-2-of-5.md \
+  symbologies/Code-49.md \
+  symbologies/Code-One.md \
+  symbologies/MSI-Plessey.md \
+  symbologies/Plessey.md \
+  symbologies/PosiCode.md \
+  symbologies/Telepen.md \
+  symbologies/Telepen-Numeric.md \
+  symbologies/GS1-Composite-Symbols.md \
+  symbologies/DAFT.md \
+  symbologies/Flattermarken.md \
+  symbologies/Raw.md \
+  symbologies/EAN-2.md \
+  symbologies/EAN-5.md \
+  \
+  __pandoc/options-reference.md \
+  options/Check-Digits.md \
+  options/Input-Processing.md \
+  options/Symbol-Dimensions.md \
+  options/Bar-Properties.md \
+  options/Text-Properties.md \
+  options/Text-Positioning.md \
+  options/Border-Properties.md \
+  options/Symbol-Colors.md \
+  options/EAN-UPC-Add-ons.md \
+  options/EAN-UPC-Guards.md \
+  \
+  __pandoc/knowledge-base.md \
+  kb/FAQs.md \
+  kb/Resizing-Symbols.md \
+  kb/Developing-a-Frontend-to-BWIPP.md
+
