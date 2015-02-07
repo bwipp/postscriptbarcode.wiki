@@ -31,9 +31,9 @@ The meaning of each component of the invocation is as follows:
 /uk.co.terryburton.bwipp findresource exec   % plot the symbol on the canvas
 ```
 
-The acceptable contents of the data field varies from symbology to symbology as defined in the symbologies reference.
+The acceptable contents of the data field varies between symbologies as defined in the symbologies reference.
 
-The acceptable contents of the options field is for the most part common across all of the symbologies as defined in the options reference, however encoder specific options do exist in some cases and the default values of omitted options varies across symbologies.
+The acceptable contents of the options field is for the most part common across all of the symbologies as defined in the options reference, however encoder-specific options do exist in some cases and the default values of omitted options varies across symbologies.
 
 Using the references mentioned above you should now be able to experiment by carefully amending the sample section of the file.
 
@@ -46,7 +46,7 @@ You will want to view the result of your changes regularly (since bugs may be ha
   * Most reasonable laser printers have native support for PostScript.
   * CUPS, the Common Unix Printing System, adds PostScript support to most non-capable printers by filtering via GhostScript.
 
-To directly print a file to an installed, PostScript enabled printer in Windows use the following command:
+To directly print a file to an installed, PostScript-enabled printer in Windows use the following command:
 
 ```
 PRINT [/D:device] barcode_with_sample.ps
@@ -58,7 +58,7 @@ Alternatively for a printer attached directly to the first parallel port:
 COPY /B barcode_with_sample.ps LPT1:
 ```
 
-To directly print a file to a PostScript enabled printer in Linux use the following command:
+To directly print a file to a PostScript-enabled printer in Linux use the following command:
 
 ```
 lpr -Pdevice -o raw barcode_with_sample.ps
@@ -67,4 +67,4 @@ lpr -Pdevice -o raw barcode_with_sample.ps
 Once you are comfortable with amending the `barcode_with_sample.ps` file you may want to simplify the file bearing in mind the following points:
 
   * You need only include the named resource definitions for the symbologies of the symbols that you are actually intending to create, and any dependencies as specified in the resource file. Examining the contents of the PS files created by the web-based generator at http://www.terryburton.co.uk/barcodewriter/generator/ illustrates this point. If you have downloaded the source distribution of BWIPP you can create a standalone file containing only the resources required for a particular symbology by running something like `make build/standalone/code39.ps` or `make build/standalone_package/code39.ps`.
-  * If you intend to create an application for generation of documents containing barcodes it is suggested that you use the file monolithic `barcode.ps` as a template and use the `% --BEGIN/END ENCODER ...--` and `% --BEGIN/END RENDERER ...--` delimiters to extract the relevant named resource definitions into your documents. This will allow you to simply update your project to the latest version of the BWIPP resource by just replacing your `barcode.ps` with the latest version.
+  * If you intend to create an application whose purpose is to generate documents containing barcodes it is suggested that you use the monolithic `barcode.ps` file as a template and use the `% --BEGIN/END ENCODER ...--` and `% --BEGIN/END RENDERER ...--` delimiters to extract the relevant named resource definitions into your documents. This will allow you to simply update your project to the latest version of the BWIPP resource by just replacing your `barcode.ps` with the latest version.
