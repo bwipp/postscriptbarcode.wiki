@@ -13,11 +13,11 @@ __pandoc/barcodewriter.pdf:
   --data-dir=__pandoc --template template.latex \
   -M title="Barcode Writer in Pure PostScript" \
   -M author="http://bwipp.terryburton.co.uk" \
+  -B __pandoc/__introduction.txt \
   --toc --toc-depth=2 \
   --chapters \
   -o $@ \
   \
-  __pandoc/__introduction.md \
   kb/Quick-Guide.md \
   \
   __pandoc/__symbology-reference.md \
