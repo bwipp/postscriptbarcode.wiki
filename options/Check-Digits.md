@@ -1,7 +1,7 @@
 includecheck
 ------------
 
-Generate check digit(s), where relevant.
+Generate check digit(s) for symbologies where the use of check digits is optional.
 
 ### Example
 
