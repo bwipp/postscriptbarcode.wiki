@@ -42,7 +42,7 @@ Identical symbols, input provided with and without an ISBN check digit:
 
 ![](images/isbn-1.png)
 
-An ISBN with a [five digit add-on](EAN-5):
+An ISBN with a [five-digit add-on](EAN-5):
 
 ```
 0 0 moveto (978-1-873671-00-9 54499) (includetext guardwhitespace)
