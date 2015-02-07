@@ -17,10 +17,10 @@ __pandoc/barcodewriter.pdf:
   --chapters \
   -o $@ \
   \
-  __pandoc/introduction.md \
+  __pandoc/__introduction.md \
   kb/Quick-Guide.md \
   \
-  __pandoc/symbology-reference.md \
+  __pandoc/__symbology-reference.md \
   symbologies/EAN-13.md \
   symbologies/EAN-8.md \
   symbologies/UPC-A.md \
@@ -97,7 +97,7 @@ __pandoc/barcodewriter.pdf:
   symbologies/EAN-2.md \
   symbologies/EAN-5.md \
   \
-  __pandoc/options-reference.md \
+  __pandoc/__options-reference.md \
   options/Check-Digits.md \
   options/Input-Processing.md \
   options/Symbol-Dimensions.md \
@@ -109,7 +109,7 @@ __pandoc/barcodewriter.pdf:
   options/EAN-UPC-Add-ons.md \
   options/EAN-UPC-Guards.md \
   \
-  __pandoc/knowledge-base.md \
+  __pandoc/__knowledge-base.md \
   kb/FAQs.md \
   kb/Resizing-Symbols.md \
   kb/Developing-a-Frontend-to-BWIPP.md
