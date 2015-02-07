@@ -14,7 +14,7 @@ Standards: ISO/IEC 24724, ITS Reduced Space Symbology (RSS), AIM ISS - Reduced S
 ### Data and Options
 
   * The data field input is provided in [GS1 Application Identifier standard format](GS1-Application-Identifier-Standard-Format).
-  * For maximal efficiency, if the data contains a number of application identifiers matching any of the specifications below then they should be provided in this given order:
+  * For maximum efficiency, if the data contains a number of application identifiers matching any of the specifications below then they should be provided in this given order:
     * `(01)9...(3103)...`
     * `(01)9...(3202)...`
     * `(01)9...(3203)...`

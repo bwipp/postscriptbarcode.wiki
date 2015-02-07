@@ -1,13 +1,13 @@
 Channel Code
 ------------
 
-**Channel Code** is a linear, continuous, self-checking, bidirectional barcode symbology that encodes between 2 and 7 digits in a short space.
+**Channel Code** is a linear, continuous, self-checking, bidirectional barcode symbology that encodes between two and seven digits in a short space.
 
 Standards: ANSI/AIM BC12 - USS Channel Code.
 
 ### Data and Options
 
-  * The data field can hold zero prefixed numbers from any of the following ranges:
+  * The data field can hold zero prefixed values from any of the following ranges:
     * Channel 3: `00-26`
     * Channel 4: `000-292`
     * Channel 5: `0000-3493`
@@ -20,7 +20,7 @@ Standards: ANSI/AIM BC12 - USS Channel Code.
 
 ### Examples
 
-A channel 3 symbol holding the value 5:
+A channel 3 symbol holding the value five:
 
 ```
 0 0 moveto (05) (includetext)
@@ -38,7 +38,7 @@ A channel 4 symbol holding the value 123:
 
 ![](images/channelcode-2.png)
 
-A channel 4 symbol holding the value 5 including optional check bars:
+A channel 4 symbol holding the value five including optional check bars:
 
 ```
 0 0 moveto (005) (includetext includecheck)

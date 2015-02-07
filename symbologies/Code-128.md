@@ -1,7 +1,7 @@
 Code 128
 --------
 
-**Code 128** is a arbitrarily long, high density barcode symbology that can be used to encode 128 character ASCII. Extended ASCII characters can be encoded using the _FNC4_ shift character.
+**Code 128** is an arbitrarily long, high-density barcode symbology that can be used to encode 128 character ASCII. Extended ASCII characters can be encoded using the _FNC4_ shift character.
 
 Also known as: USD-6, USS-128, Code 128A, Code 128B, Code 128C.
 
@@ -18,7 +18,7 @@ Standards: ISO/IEC 15417, ANSI/AIM BC4 - ISS Code 128, BS EN 799.
   * When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent ASCII value, useful for specifying unprintable characters, e.g. `^029` for _GS_, etc.
   * When the **parsefnc** option is specified, non-data function characters can be specified by `^FNC1` through `^FNC4`.
   * When the **parsefnc** option is specified, the special pseudo characters `^LNKA` and `^LNKC` at the end of the symbol indicate that a GS1-128 symbol includes a _CC-A/B_ or _CC-C_ GS1 composite 2D component.
-  * The **raw** option denotes that the data field is providing the input as a pre-encoded codewords in `^NNN` format, suitable for direct low-level encoding.
+  * The **raw** option denotes that the data field is providing the input as pre-encoded codewords in `^NNN` format, suitable for direct low-level encoding.
   * The mandatory check digit is calculated automatically.
 
 ### Example

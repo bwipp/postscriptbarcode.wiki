@@ -1,7 +1,7 @@
 Code 39
 -------
 
-The **Code 39** barcode symbology is discrete, variable length, and self-checking.
+The **Code 39** barcode symbology is discrete, variable length and self-checking.
 
 Also known as: Code 3 of 9, LOGMARS, Alpha39, USD-3, USS-39.
 

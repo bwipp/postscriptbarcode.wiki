@@ -11,8 +11,6 @@ PANDOC_DIR = __pandoc
 PANDOC_TEMPLATE = $(PANDOC_DIR)/templates/template.latex
 INTRO_FILE = $(PANDOC_DIR)/__introduction.txt
 
-# MD_FILES = $(shell find -type f -name '*.md')
-
 define MD_FILES =
   kb/Quick-Guide.md \
   \
@@ -111,8 +109,10 @@ define MD_FILES =
   kb/Developing-a-Frontend-to-BWIPP.md
 endef
 
+PDF_DOCS = $(PANDOC_DIR)/barcodewriter.pdf
 
-__pandoc/barcodewriter.pdf: $(MD_FILES) $(PANDOC_TEMPLATE) $(INTRO_FILE)
+
+$(PDF_DOCS): $(MD_FILES) $(PANDOC_TEMPLATE) $(INTRO_FILE)
 	pandoc \
   -f markdown_github -t latex \
   --data-dir=$(PANDOC_DIR) --template $(notdir $(PANDOC_TEMPLATE)) \
@@ -122,5 +122,4 @@ __pandoc/barcodewriter.pdf: $(MD_FILES) $(PANDOC_TEMPLATE) $(INTRO_FILE)
   --toc --toc-depth=2 \
   --chapters \
   -o $@ \
-  \
   $(MD_FILES)

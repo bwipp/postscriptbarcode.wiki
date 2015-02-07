@@ -11,7 +11,7 @@ Standards: ISO/IEC 16022, ANSI/AIM BC11 ISS, GS1 General Specifications.
   * The **columns** and **rows** options are used to specify the size of the symbol, either square or rectangular, one of:
     * Square: _10x10_, _12x12_, _14x14_, _16x16_, _18x18_, _20x20_, _22x22_, _24x24_, _26x26_, _32x32_, _36x36_, _40x40_, _44x44_, _48x48_, _52x52_, _64x64_, _72x72_, _80x80_, _88x88_, _96x96_, _104x104_, _120x120_, _132x132_, _144x144_
     * Rectangular: _8x18_, _8x32_, _12x26_, _12x36_, _16x36_, _16x48_
-  * If the **columns** and **rows** are unspecified, the encoder will default to creating a (non-rectangular) symbol that is the minimum size to represent the given data.
+  * If the **columns** and **rows** are unspecified the encoder will default to creating a (non-rectangular) symbol that is the minimum size to represent the given data.
 
 ### Example
 

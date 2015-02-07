@@ -20,7 +20,7 @@ Standards: ISO/IEC 15438, DD ENV 12925, AIM USS - PDF417.
   * The **eclevel** option is used to specify the error correction level, from 1 to 5. The default is to choose a standard level of error correction that is determined by the encoded data length.
   * The **columns** option specifies the number of columns (or groups of bars) in the output symbol, from 1 to 30.
   * The **rows** option specifies the minimum number of rows in the symbol, from 3 to 90.
-  * If **rows** is unspecified, the encoder will select a number that creates a symbol that is the minimum size to represent the given data.
+  * If **rows** is unspecified the encoder will select a number that creates a symbol that is the minimum size to represent the given data.
   * The **rowmult** option is used to specify how tall each bar is, with respect to the minimum module width. The default is 3.
   * The **raw** option denotes that the data field is providing the input as a pre-encoded codewords in `^NNN` format, suitable for direct low-level encoding.
 

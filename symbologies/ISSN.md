@@ -9,7 +9,7 @@ Standards: ISO 3297, ISO/IEC 15420, BS EN 797, GS1 General Specifications.
 
 ### Data and Options
 
-  * The data should contain the 7 or 8 digits ISSN separated by a dash characters _-_, followed by a two digit sequence variant, optionally followed by two or five digits if a [two digit add-on](EAN-2) or [five digit add-on](EAN-5) is required.
+  * The data should contain the seven or eight digits ISSN separated by a dash characters _-_, followed by a two-digit sequence variant, optionally followed by two or five digits if a [two-digit add-on](EAN-2) or [five-digit add-on](EAN-5) is required.
   * If the last digit of the ISSN data is not given then the ISSN check digit is calculated automatically.
   * The **includetext** option should normally be supplied.
   * The **guardwhitespace** option enables the display of white space guard marks.
@@ -19,7 +19,7 @@ Standards: ISO 3297, ISO/IEC 15420, BS EN 797, GS1 General Specifications.
     * **issntextxoffset**: Horizontal position of ISSN text, in points
     * **issntextyoffset**: Vertical position of ISSN text, in points
 
-A sequence variant is a two digit number that usually starts at zero and is incremented whenever the recommended retail price is amended, where applicable.
+A sequence variant is a two-digit number that usually starts at zero and is incremented whenever the recommended retail price is amended, where applicable.
 
 ### Example
 
@@ -37,7 +37,7 @@ Identical symbols, input provided with and without an ISSN check digit and havin
 
 ![](images/issn-1.png)
 
-An ISSN with sequence number _03_ and a [2 digit add-on](EAN-2) representing issue number _17_:
+An ISSN with sequence number _03_ and a [two-digit add-on](EAN-2) representing issue number _17_:
 
 ```
 0 0 moveto (0317-8471 03 17) (includetext guardwhitespace)

@@ -22,7 +22,7 @@ Standards: ANSI/AIM BC6 - USS Code 49.
     * `mode=6` - reserved
   * The **pos** option specifies this symbol to be part of multi-part structured data, i.e. selecting `mode=3`. For example `pos=25` specifies this to be the 2nd symbol in a group of 5 symbols.
   * The **rows** option specifies the number of rows in the symbol, between 2 and 8.
-  * If **rows** is unspecified, the encoder will default to the smallest number of rows that can hold the given data.
+  * If **rows** is unspecified the encoder will default to the smallest number of rows that can hold the given data.
   * The **rowheight** option specifies the height of the bars in each row in points. The default is 10.
   * The **sepheight** option specifies the height of the separator bars enclosing the rows in points. The default is 1.
 

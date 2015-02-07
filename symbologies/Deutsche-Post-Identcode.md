@@ -7,12 +7,12 @@ Also known as: DHL Identcode.
 
 ### Data and Options
 
-  * The data consists of a consecutive string of 11 or 12 numbers consisting of:
-    * 2 digit primary distribution centre identifier
-    * 3 digit customer identifier
-    * 6 digit mail piece identifier
-    * 1 digit check digit (may be omitted)
-  * If 11 digits are supplied then the check digit is calculated automatically. Otherwise the provided check digit must be correct.
+  * The data consists of a consecutive string of eleven or twelve digits consisting of:
+    * Two-digit primary distribution centre identifier
+    * Three-digit customer identifier
+    * Six-digit mail piece identifier
+    * One-digit check digit (may be omitted)
+  * If eleven digits are supplied then the check digit is calculated automatically. Otherwise the provided check digit must be correct.
 
 ### Example
 

@@ -7,8 +7,8 @@ Also known as: UCC-8, JAN-8.
 
 Variants:
 
-  * EAN-8+2 is an extension of EAN-8 that includes a [two digit add-on](EAN-2).
-  * EAN-8+5 is an extension of EAN-8 that includes a [five digit add-on](EAN-5).
+  * EAN-8+2 is an extension of EAN-8 that includes a [two-digit add-on](EAN-2).
+  * EAN-8+5 is an extension of EAN-8 that includes a [five-digit add-on](EAN-5).
   * EAN-Velocity is a special form of EAN-8 starting with `0` that is used for in-store coupons.
   * [EAN-13](EAN-13) is a longer variant of EAN-8.
   * [EAN-8 Composite](GS1-Composite-Symbols) is a variant of EAN-8 that should be used when a CC-A or CC-B GS1 composite 2D component is required.

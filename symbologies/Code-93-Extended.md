@@ -1,7 +1,7 @@
 Code 93 Extended
 ----------------
 
-The **Code 93 Extended** barcode symbology is continuous, variable length, and self-checking. It is based on [Code 93](Code-93) but can encode full 128 character ASCII using four additional shift characters: _($)_ _(%)_ _(/)_ _(+)_
+The **Code 93 Extended** barcode symbology is continuous, variable length and self-checking. It is based on [Code 93](Code-93) but can encode full 128 character ASCII using four additional shift characters: _($)_ _(%)_ _(/)_ _(+)_
 
 Also known as: Code 93 Full ASCII.
 

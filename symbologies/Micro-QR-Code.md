@@ -22,7 +22,7 @@ Standards: ISO/IEC 18004, JIS X 0510, ITS - QR Code, AIM ISS - QR Code.
     * `eclevel=L` - Low (default)
     * `eclevel=M` - Medium; Not compatible with M1 symbols
     * `eclevel=Q` - Quality; Only compatible with M4 symbols
-  * If unspecified, the encoder will select the version of the symbol that is the minimum size to represent the given data at the selected error correction level.
+  * If unspecified the encoder will select the version of the symbol that is the minimum size to represent the given data at the selected error correction level.
 
 ### Examples
 

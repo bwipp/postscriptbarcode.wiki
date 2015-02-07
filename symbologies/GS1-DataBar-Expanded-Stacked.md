@@ -14,7 +14,7 @@ Standards: ISO/IEC 24724, ITS Reduced Space Symbology (RSS), AIM ISS - Reduced S
 ### Data and Options
 
   * The data field input is provided in [GS1 Application Identifier standard format](GS1-Application-Identifier-Standard-Format).
-  * For maximal efficiency, if the data contains a number of application identifiers matching any of the specifications below then they should be provided in this given order:
+  * For maximum efficiency, if the data contains a number of application identifiers matching any of the specifications below then they should be provided in this given order:
     * `(01)9...(3103)...`
     * `(01)9...(3202)...`
     * `(01)9...(3203)...`
@@ -23,7 +23,7 @@ Standards: ISO/IEC 24724, ITS Reduced Space Symbology (RSS), AIM ISS - Reduced S
     * `(01)9...(392x)...`
     * `(01)9...(393x)...`
     * `(01)...`
-  * The **segments** options is used to specify the maximum number of segments per row. It must be an even number. The default is _4_.
+  * The **segments** option is used to specify the maximum number of segments per row which must be an even number. The default is _4_.
   * The **linkage** option signifies the presence of a GS1 composite 2D component.
 
 ### Examples

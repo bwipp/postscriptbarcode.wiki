@@ -9,8 +9,8 @@ Standards: ISO/IEC 16390, ANSI/AIM BC2-1995 USS, BS EN 801, GS1 General Specific
 
 ### Data and Options
 
-  * The data consists of either 13 or 14 digits.
-  * If 13 digits are supplied then the check digit is calculated automatically. Otherwise the provided check digit must be correct.
+  * The data consists of either thirteen or fourteen digits.
+  * If thirteen digits are supplied then the check digit is calculated automatically. Otherwise the provided check digit must be correct.
 
 ### Examples
 

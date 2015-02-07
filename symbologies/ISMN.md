@@ -13,8 +13,8 @@ Standards: ISO 10957, ISO/IEC 15420, BS EN 797, GS1 General Specifications.
 
 ### Data and Options
 
-  * The data should contain 12 or 13 digits separated appropriately by dash characters _-_.
-  * The data can also be provided in legacy ISMN-10 format start _M-_ then 8 or 9 digits separated appropriately by dash characters _-_. This will be automatically upgraded to the ISMN-13 format.
+  * The data should contain twelve or thirteen digits separated appropriately by dash characters _-_.
+  * The data can also be provided in legacy ISMN-10 format start _M-_ then eight or nine digits separated appropriately by dash characters _-_. This will be automatically upgraded to the ISMN-13 format.
   * The **legacy** option prevents ISMN-10 input from being upgraded to ISMN-13 and will result in a symbol that is obsolete and should not be used at point of sale.
   * If the last digit of the primary data is not given then the ISMN check digit is calculated automatically.
   * The primary data can optionally be followed by a space then two or five digits if an [EAN-2](EAN-2) or [EAN-5](EAN-5) add-on is required.

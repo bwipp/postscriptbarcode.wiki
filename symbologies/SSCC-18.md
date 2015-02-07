@@ -1,7 +1,7 @@
 SSCC-18
 -------
 
-**SSCC-18** is an implementation of the [GS1-128](GS1-128) barcode symbology with _AI (00)_ that is typically used to encode an 18 digit shipping container serial number.
+**SSCC-18** is an implementation of the [GS1-128](GS1-128) barcode symbology with _AI (00)_ that is typically used to encode an eighteen-digit shipping container serial number.
 
 Also known as: EAN-18, NVE.
 
@@ -9,7 +9,7 @@ Standards: ISO/IEC 15417, ANSI/AIM BC4-1999 ISS, BS EN 799, GS1 General Specific
 
 ### Data and Options
 
-  * The data field input is provided in [GS1 Application Identifier standard format](GS1-Application-Identifier-Standard-Format) and must be a solitary _AI (00)_ with 17 or 18 digits of a Serial Shipping Container Code, i.e. `(00)0...`.
+  * The data field input is provided in [GS1 Application Identifier standard format](GS1-Application-Identifier-Standard-Format) and must be a solitary _AI (00)_ with seventeen or eighteen digits of a Serial Shipping Container Code, i.e. `(00)0...`.
   * The mandatory check digit is calculated automatically and any user provided check digit is discarded.
 
 ### Example

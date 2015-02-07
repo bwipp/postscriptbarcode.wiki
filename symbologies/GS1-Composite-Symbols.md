@@ -26,7 +26,7 @@ Standards: ISO/IEC 24723, ITS EAN.UCC Composite Symbology, AIM ISS - EAN.UCC Com
   * The data field consists of a primary and secondary component separated by a pipe `|` character.
   * The data for the primary component (preceding the pipe) is entered in a format identical to the corresponding non-composite barcode symbology.
   * The data for the 2D component (following the pipe) is entered in [GS1 Application Identifier standard format](GS1-Application-Identifier-Standard-Format).
-  * For maximal efficiency, if the data for the 2D component contains a number of application identifiers matching any of the specifications below then they should be provided in this given order:
+  * For maximum efficiency, if the data for the 2D component contains a number of application identifiers matching any of the specifications below then they should be provided in this given order:
     * `(11)...(10)...`
     * `(17)...(10)...`
     * `(90){0-3 digits not starting 0}{upper alpha}...`

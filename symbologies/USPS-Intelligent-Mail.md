@@ -10,10 +10,10 @@ Standards: USPS-STD-11.
 ### Data and Options
 
   * The data contains 31 digits representing the following:
-    * Barcode Identifier - 2 digits
-    * Service Type Identifier - 3 digits
-    * Mailer ID, Sequence Number - either 6 then 9 digits respectively or 9 then 6 digits respectively
-    * Delivery Point ZIP Code - 11 digits
+    * Barcode Identifier - two digits
+    * Service Type Identifier - three digits
+    * Mailer ID, Sequence Number - either six then nine digits respectively or nine then six digits respectively
+    * Delivery Point ZIP Code - eleven digits
   * The mandatory checksum digit is calculated automatically and must not be included in the data field.
 
 ### Example

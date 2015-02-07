@@ -7,8 +7,8 @@ Also known as: EAN, UCC-13, European Article Number, International Article Numbe
 
 Variants:
 
-  * EAN-13+2 is an extension of EAN-13 that includes a [two digit add-on](EAN-2).
-  * EAN-13+5 is an extension of EAN-13 that includes a [five digit add-on](EAN-5).
+  * EAN-13+2 is an extension of EAN-13 that includes a [two-digit add-on](EAN-2).
+  * EAN-13+5 is an extension of EAN-13 that includes a [five-digit add-on](EAN-5).
   * EAN-99 is a special form of EAN-13 starting with `99` that is used as an in-store coupon.
   * [EAN-8](EAN-8) is a barcode symbology derived from EAN-13 that is designed for small packaging.
   * [ISBN](ISBN) is a variant of EAN-13 used to identify books.
@@ -43,7 +43,7 @@ Identical symbols, input provided with and without a check digit:
 
 ![](images/ean13-1.png)
 
-A symbol that includes a [five digit add-on](EAN-5):
+A symbol that includes a [five-digit add-on](EAN-5):
 
 <!-- BWIPP 1 5 69 78 ean13-2.png -->
 

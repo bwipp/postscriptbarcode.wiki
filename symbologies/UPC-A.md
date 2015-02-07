@@ -7,8 +7,8 @@ Also known as: UPC, UCC-12, Universal Product Code.
 
 Variants:
 
-  * UPC-A+2 is an extension of UPC-A that includes a [two digit add-on](EAN-2).
-  * UPC-A+5 is an extension of UPC-A that includes a [five digit add-on](EAN-5).
+  * UPC-A+2 is an extension of UPC-A that includes a [two-digit add-on](EAN-2).
+  * UPC-A+5 is an extension of UPC-A that includes a [five-digit add-on](EAN-5).
   * [UPC-E](UPC-E) is a barcode symbology derived from UPC-A that is designed for small packaging.
   * [UPC-A Composite](GS1-Composite-Symbols) is a variant of UPC-A that should be used when a CC-A or CC-B [GS1 composite](GS1-Composite-Symbols) 2D component is required.
 
@@ -37,7 +37,7 @@ Identical symbols, input provided with and without a check digit:
 
 ![](images/upca-1.png)
 
-A symbol that includes a [5 digit add-on](EAN-5):
+A symbol that includes a [five-digit add-on](EAN-5):
 
 ```
 0 0 moveto (788581014974 54499) (includetext guardwhitespace)
