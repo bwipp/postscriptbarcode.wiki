@@ -111,15 +111,16 @@ endef
 
 PDF_DOCS = $(PANDOC_DIR)/barcodewriter.pdf
 
-
 $(PDF_DOCS): $(MD_FILES) $(PANDOC_TEMPLATE) $(INTRO_FILE)
 	pandoc \
   -f markdown_github -t latex \
   --data-dir=$(PANDOC_DIR) --template $(notdir $(PANDOC_TEMPLATE)) \
   -M title="Barcode Writer in Pure PostScript" \
   -M author="http://bwipp.terryburton.co.uk" \
+  --variable=geometry:a4paper,margin=2cm \
   -B $(INTRO_FILE) \
   --toc --toc-depth=2 \
   --chapters \
   -o $@ \
   $(MD_FILES)
+
