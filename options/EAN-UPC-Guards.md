@@ -18,7 +18,9 @@ Display white space guards of the specified width and height, in points.
 ISBN-13 with tiny white space guard:
 
 ```
-0 0 moveto (978-1-873671-00) (includetext guardwhitespace guardwidth=3 guardheight=3)
+0 0 moveto
+(978-1-873671-00)
+(includetext guardwhitespace guardwidth=3 guardheight=3)
 /isbn /uk.co.terryburton.bwipp findresource exec
 ```
 

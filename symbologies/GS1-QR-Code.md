@@ -26,7 +26,9 @@ Standards: ISO/IEC 18004, ITS - QR Code, GS1 General Specifications.
 ![](images/gs1qrcode-1.png)
 
 ```
-0 0 moveto ((01)03453120000011(8200)http://www.abc.net(10)ABCD1234(410)9501101020917) ()
+0 0 moveto
+((01)03453120000011(8200)http://abc.net(10)XYZ(410)9501101020917)
+()
 /gs1qrcode /uk.co.terryburton.bwipp findresource exec
 ```
 

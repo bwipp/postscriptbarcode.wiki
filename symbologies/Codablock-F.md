@@ -31,14 +31,18 @@ Standards: USS Codablock F.
 ![](images/codablockf-1.png)
 
 ```
-0 0 moveto (CODABLOCK F 34567890123456789010040digit) (columns=8 rows=5)
+0 0 moveto
+(CODABLOCK F 34567890123456789010040digit)
+(columns=8 rows=5)
 /codablockf /uk.co.terryburton.bwipp findresource exec
 ```
 
 ![](images/codablockf-2.png)
 
 ```
-0 0 moveto (Short bars, fat seperators) (columns=10 rows=8 rowheight=6 sepheight=2)
+0 0 moveto
+(Short bars, fat seperators)
+(columns=10 rows=8 rowheight=6 sepheight=2)
 /codablockf /uk.co.terryburton.bwipp findresource exec
 ```
 

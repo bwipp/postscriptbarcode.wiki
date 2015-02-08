@@ -24,11 +24,11 @@ This is one example from the samples:
 The meaning of each component of the invocation is as follows:
 
 ```
-150 750 moveto              % defines the position on the canvas for the symbol
-(0123456789)                % the data field containing the information to encode
-(includetext height=0.75)   % the options field defining features of the symbol
-/interleaved2of5            % the name of the barcode type
-/uk.co.terryburton.bwipp findresource exec   % plot the symbol on the canvas
+150 750 moveto             % position on the canvas
+(0123456789)               % data field: information to encode
+(includetext height=0.75)  % options field: symbol properties
+/interleaved2of5           % the name of the barcode type
+/uk.co.terryburton.bwipp findresource exec  % plot on the canvas
 ```
 
 The acceptable contents of the data field varies between symbologies as defined in the symbologies reference.

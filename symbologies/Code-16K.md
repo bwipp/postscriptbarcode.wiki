@@ -44,7 +44,9 @@ Standards: ANSI/AIM BC7 - USS Code 16K, BS EN 12323.
 ![](images/code16k-2.png)
 
 ```
-0 0 moveto (Short bars, fat seperators) (rows=8 rowheight=5 sepheight=2)
+0 0 moveto
+(Short bars, fat seperators)
+(rows=8 rowheight=5 sepheight=2)
 /code16k /uk.co.terryburton.bwipp findresource exec
 ```
 

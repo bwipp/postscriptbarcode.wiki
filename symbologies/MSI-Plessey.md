@@ -33,7 +33,9 @@ Variants:
 ![](images/msi-1.png)
 
 ```
-0 0 moveto (0123456789) (includecheck checktype=mod1110 includetext includecheckintext)
+0 0 moveto
+(0123456789)
+(includecheck checktype=mod1110 includetext includecheckintext)
 /msi /uk.co.terryburton.bwipp findresource exec
 ```
 

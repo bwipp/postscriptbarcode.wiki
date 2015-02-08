@@ -43,7 +43,8 @@ Standards: ANSI/AIM BC6 - USS Code 49.
 ![](images/code49-2.png)
 
 ```
-0 0 moveto (Short bars, fat seperators) (rows=8 rowheight=6 sepheight=2)
+0 0 moveto
+(Short bars, fat seperators) (rows=8 rowheight=6 sepheight=2)
 /code49 /uk.co.terryburton.bwipp findresource exec
 ```
 

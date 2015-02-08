@@ -40,7 +40,8 @@ EAN-13 Composite
 ----------------
 
 ```
-0 0 moveto (331234567890|(99)1234-abcd) (includetext guardwhitespace)
+0 0 moveto
+(331234567890|(99)1234-abcd) (includetext guardwhitespace)
 /ean13composite /uk.co.terryburton.bwipp findresource exec
 ```
 
@@ -50,7 +51,8 @@ EAN-8 Composite
 ---------------
 
 ```
-0 0 moveto (12345670|(21)A12345678) (includetext guardwhitespace)
+0 0 moveto
+(12345670|(21)A12345678) (includetext guardwhitespace)
 /ean8composite /uk.co.terryburton.bwipp findresource exec
 ```
 
@@ -60,7 +62,8 @@ UPC-A Composite
 ---------------
 
 ```
-0 0 moveto (01600033610|(99)1234-abcd) (includetext)
+0 0 moveto
+(01600033610|(99)1234-abcd) (includetext)
 /upcacomposite /uk.co.terryburton.bwipp findresource exec
 ```
 
@@ -81,7 +84,8 @@ GS1 DataBar Omnidirectional Composite
 
 ```
 0 0 moveto ((01)03612345678904|(11)990102) ()
-/databaromnicomposite /uk.co.terryburton.bwipp findresource exec
+/databaromnicomposite
+/uk.co.terryburton.bwipp findresource exec
 ```
 
 ![](images/databaromnicomposite-1.png)
@@ -91,7 +95,8 @@ GS1 DataBar Stacked Composite
 
 ```
 0 0 moveto ((01)03412345678900|(17)010200) ()
-/databarstackedcomposite /uk.co.terryburton.bwipp findresource exec
+/databarstackedcomposite
+/uk.co.terryburton.bwipp findresource exec
 ```
 
 ![](images/databarstackedcomposite-1.png)
@@ -101,7 +106,8 @@ GS1 DataBar Stacked Omnidirectional Composite
 
 ```
 0 0 moveto ((01)03612345678904|(11)990102) ()
-/databarstackedomnicomposite /uk.co.terryburton.bwipp findresource exec
+/databarstackedomnicomposite
+/uk.co.terryburton.bwipp findresource exec
 ```
 
 ![](images/databarstackedomnicomposite-1.png)
@@ -111,7 +117,8 @@ GS1 DataBar Truncated Composite
 
 ```
 0 0 moveto ((01)03612345678904|(11)990102) ()
-/databartruncatedcomposite /uk.co.terryburton.bwipp findresource exec
+/databartruncatedcomposite
+/uk.co.terryburton.bwipp findresource exec
 ```
 
 ![](images/databartruncatedcomposite-1.png)
@@ -120,8 +127,11 @@ GS1 DataBar Limited Composite
 -----------------------------
 
 ```
-0 0 moveto ((01)03512345678907|(21)abcdefghijklmnopqrstuv) ()
-/databarlimitedcomposite /uk.co.terryburton.bwipp findresource exec
+0 0 moveto
+((01)03512345678907|(21)abcdefghijklmnopqrstuv)
+()
+/databarlimitedcomposite
+/uk.co.terryburton.bwipp findresource exec
 ```
 
 ![](images/databarlimitedcomposite-1.png)
@@ -130,8 +140,11 @@ GS1 DataBar Expanded Composite
 ------------------------------
 
 ```
-0 0 moveto ((01)93712345678904(3103)001234|(91)1A2B3C4D5E) ()
-/databarexpandedcomposite /uk.co.terryburton.bwipp findresource exec
+0 0 moveto
+((01)93712345678904(3103)001234|(91)1A2B3C4D5E)
+()
+/databarexpandedcomposite
+/uk.co.terryburton.bwipp findresource exec
 ```
 
 ![](images/databarexpandedcomposite-1.png)
@@ -140,8 +153,11 @@ GS1 DataBar Expanded Stacked Composite
 --------------------------------------
 
 ```
-0 0 moveto ((01)00012345678905(10)ABCDEF|(21)12345678) (segments=4)
-/databarexpandedstackedcomposite /uk.co.terryburton.bwipp findresource exec
+0 0 moveto
+((01)00012345678905(10)ABCDEF|(21)12345678)
+(segments=4)
+/databarexpandedstackedcomposite
+/uk.co.terryburton.bwipp findresource exec
 ```
 
 ![](images/databarexpandedstackedcomposite-1.png)
@@ -161,7 +177,9 @@ GS1-128 Composite with a CC-A 2D component:
 GS1-128 Composite with a CC-C 2D component:
 
 ```
-0 0 moveto ((00)030123456789012340|(02)13012345678909(37)24(10)1234567ABCDEFG) (ccversion=c)
+0 0 moveto
+((00)030123456789012340|(02)13012345678909(37)24(10)1234567ABCDEFG)
+(ccversion=c)
 /gs1-128composite /uk.co.terryburton.bwipp findresource exec
 ```
 
@@ -185,7 +203,8 @@ CC-B
 Isolated CC-B 2D component:
 
 ```
-0 0 moveto ((01)95012345678903(3103)000123) (ccversion=b cccolumns=4)
+0 0 moveto
+((01)95012345678903(3103)000123) (ccversion=b cccolumns=4)
 /gs1-cc /uk.co.terryburton.bwipp findresource exec
 ```
 
@@ -197,7 +216,9 @@ CC-C
 Isolated CC-C 2D component:
 
 ```
-0 0 moveto ((02)13012345678909(37)24(10)1234567ABCDEFG) (ccversion=c cccolumns=5)
+0 0 moveto
+((02)13012345678909(37)24(10)1234567ABCDEFG)
+(ccversion=c cccolumns=5)
 /gs1-cc /uk.co.terryburton.bwipp findresource exec
 ```
 

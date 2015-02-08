@@ -31,7 +31,9 @@ Standards: ISO/IEC 24778, ANSI/AIM BC13 - ISS Aztec Code.
 ![](images/aztec-1.png)
 
 ```
-0 0 moveto (This is ^065ztec Code) (parse eclevel=50 ecaddchars=0)
+0 0 moveto
+(This is ^065ztec Code)
+(parse eclevel=50 ecaddchars=0)
 /azteccode /uk.co.terryburton.bwipp findresource exec
 ```
 
@@ -52,7 +54,9 @@ Standards: ISO/IEC 24778, ANSI/AIM BC13 - ISS Aztec Code.
 ![](images/aztec-5.png)
 
 ```
-0 0 moveto (00100111001000000101001101111000010100111100101000000110) (raw)
+0 0 moveto
+(00100111001000000101001101111000010100111100101000000110)
+(raw)
 /azteccode /uk.co.terryburton.bwipp findresource exec
 ```
 
