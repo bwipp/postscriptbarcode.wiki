@@ -7,7 +7,7 @@ Also known as: ITF, Code 2 of 5 Interleaved, USD-1, USS-Interleaved 2 of 5.
 
 Variants:
 
-  * [ITF-14](itf-14) is a variant of Interleaved 2 of 5 that should be used when encoding a fourteen-digit GTIN.
+  * [ITF-14](ITF-14) is a variant of Interleaved 2 of 5 that should be used when encoding a fourteen-digit GTIN.
 
 Standards: ISO/IEC 16390, ANSI/AIM BC2 - USS Interleaved 2 of 5, BS EN 801.
 
