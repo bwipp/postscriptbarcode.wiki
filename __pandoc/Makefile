@@ -8,8 +8,10 @@
 # make -f __pandoc/Makefile
 
 PANDOC_DIR = __pandoc
-PANDOC_TEMPLATE = $(PANDOC_DIR)/templates/template.latex
-INTRO_FILE = $(PANDOC_DIR)/__introduction.txt
+PANDOC_TEMPLATE_LATEX = $(PANDOC_DIR)/templates/template.latex
+PANDOC_TEMPLATE_HTML = $(PANDOC_DIR)/templates/template.html
+INTRO_FILE_TXT = $(PANDOC_DIR)/__introduction.txt
+INTRO_FILE_HTML = $(PANDOC_DIR)/__introduction.html
 
 define MD_FILES =
   kb/Quick-Guide.md \
@@ -110,17 +112,28 @@ define MD_FILES =
 endef
 
 PDF_DOCS = $(PANDOC_DIR)/barcodewriter.pdf
+HTML_DOCS = $(PANDOC_DIR)/barcodewriter.html
 
 $(PDF_DOCS): $(MD_FILES) $(PANDOC_TEMPLATE) $(INTRO_FILE)
 	pandoc \
   -f markdown_github -t latex \
-  --data-dir=$(PANDOC_DIR) --template $(notdir $(PANDOC_TEMPLATE)) \
+  --data-dir=$(PANDOC_DIR) --template $(notdir $(PANDOC_TEMPLATE_LATEX)) \
   -M title="Barcode Writer in Pure PostScript" \
   -M author="http://bwipp.terryburton.co.uk" \
   --variable=geometry:a4paper,margin=2cm \
-  -B $(INTRO_FILE) \
+  -B $(INTRO_FILE_TXT) \
   --toc --toc-depth=2 \
   --chapters \
+  -o $@ \
+  $(MD_FILES)
+
+$(HTML_DOCS): $(MD_FILES) $(PANDOC_TEMPLATE) $(INTRO_FILE)
+	pandoc \
+  -f markdown_github -t html \
+  --data-dir=$(PANDOC_DIR) --template $(notdir $(PANDOC_TEMPLATE_HTML)) \
+  -B $(INTRO_FILE_HTML) \
+  --toc --toc-depth=2 \
+  --self-contained \
   -o $@ \
   $(MD_FILES)
 
