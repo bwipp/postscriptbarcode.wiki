@@ -118,6 +118,7 @@ $(PDF_DOCS): $(MD_FILES) $(PANDOC_TEMPLATE) $(INTRO_FILE)
 	pandoc \
   -f markdown_github -t latex \
   --data-dir=$(PANDOC_DIR) --template $(notdir $(PANDOC_TEMPLATE_LATEX)) \
+  --filter __pandoc/__rewritewikilinks.hs \
   -M title="Barcode Writer in Pure PostScript" \
   -M author="http://bwipp.terryburton.co.uk" \
   --variable=geometry:a4paper,margin=2cm \
@@ -131,6 +132,7 @@ $(HTML_DOCS): $(MD_FILES) $(PANDOC_TEMPLATE) $(INTRO_FILE)
 	pandoc \
   -f markdown_github -t html \
   --data-dir=$(PANDOC_DIR) --template $(notdir $(PANDOC_TEMPLATE_HTML)) \
+  --filter __pandoc/__rewritewikilinks.hs \
   -B $(INTRO_FILE_HTML) \
   --toc --toc-depth=2 \
   --self-contained \
