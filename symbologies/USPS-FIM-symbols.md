@@ -1,5 +1,5 @@
-USPS FIM
---------
+USPS FIM Symbols
+----------------
 
 The **USPS FIM** encoder is used to generate static predefined barcode symbols.
 
