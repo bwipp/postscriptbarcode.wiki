@@ -5,10 +5,6 @@ FAQs
 
 See this article on [resizing symbols](https://github.com/bwipp/postscriptbarcode/wiki/Resizing-Symbols).
 
-**Check digits**
-
-[Why does the final digit of my barcode differ from what I have specified?](https://groups.google.com/d/topic/postscriptbarcode/nYfxE19avtM/discussion)
-
 **Scanning ISBNs**
 
 When an ISBN symbol is read by a barcode scanner that echos digits to a PC, the data string that is returned is most likely going to be the plain contents of the EAN-13 encoded symbol, i.e. 9781565924796, not 1-56592-479-7. Whether the scanner returns the former string or the latter they nevertheless represent the one same value despite appearing somewhat different.
