@@ -92,6 +92,7 @@ define MD_FILES =
   symbologies/Raw.md \
   symbologies/EAN-2.md \
   symbologies/EAN-5.md \
+  symbologies/GS1-Application-Identifier-Standard-Format.md \
   \
   $(PANDOC_DIR)/__options-reference.md \
   options/Check-Digits.md \
