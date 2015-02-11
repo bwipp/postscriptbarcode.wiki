@@ -112,10 +112,13 @@ define MD_FILES =
   kb/Developing-a-Frontend-to-BWIPP.md
 endef
 
-PDF_DOCS = $(PANDOC_DIR)/barcodewriter.pdf
+PNG_IMAGES = $(wildcard images/*.png)
+EPS_IMAGES = $(wildcard images/*.eps)
+
+PDF_DOCS  = $(PANDOC_DIR)/barcodewriter.pdf
 HTML_DOCS = $(PANDOC_DIR)/barcodewriter.html
 
-$(PDF_DOCS): $(MD_FILES) $(PANDOC_TEMPLATE) $(INTRO_FILE)
+$(PDF_DOCS): $(MD_FILES) $(EPS_IMAGES) $(PANDOC_TEMPLATE) $(INTRO_FILE_LATEX)
 	pandoc \
   -f markdown_github -t latex \
   --data-dir=$(PANDOC_DIR) --template $(notdir $(PANDOC_TEMPLATE_LATEX)) \
@@ -130,7 +133,7 @@ $(PDF_DOCS): $(MD_FILES) $(PANDOC_TEMPLATE) $(INTRO_FILE)
   -o $@ \
   $(MD_FILES)
 
-$(HTML_DOCS): $(MD_FILES) $(PANDOC_TEMPLATE) $(INTRO_FILE)
+$(HTML_DOCS): $(MD_FILES) $(PNG_IMAGES) $(PANDOC_TEMPLATE) $(INTRO_FILE_HTML)
 	pandoc \
   -f markdown_github -t html \
   --data-dir=$(PANDOC_DIR) --template $(notdir $(PANDOC_TEMPLATE_HTML)) \

@@ -29,8 +29,6 @@ Standards: ISO/IEC 15420, BS EN 797, GS1 General Specifications.
 
 Identical symbols, input provided with and without a check digit:
 
-<!-- BWIPP 1 5 69 78 ean13-1.png -->
-
 ```
 0 0 moveto (9771473968012) (includetext guardwhitespace)
 /ean13 /uk.co.terryburton.bwipp findresource exec
@@ -44,8 +42,6 @@ Identical symbols, input provided with and without a check digit:
 ![](images/ean13-1.png)
 
 A symbol that includes a [five-digit add-on](EAN-5):
-
-<!-- BWIPP 1 5 69 78 ean13-2.png -->
 
 ```
 0 0 moveto (9771473968012 54499) (includetext guardwhitespace)
