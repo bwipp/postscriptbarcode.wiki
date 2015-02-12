@@ -11,7 +11,7 @@ The **USPS POSTNET** barcode symbology is used by the US Postal service to encod
 ### Example
 
 ```
-0 0 moveto (123451234122) ()
+0 0 moveto (12345123412) ()
 /postnet /uk.co.terryburton.bwipp findresource exec
 ```
 

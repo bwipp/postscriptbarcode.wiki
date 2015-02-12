@@ -18,8 +18,7 @@ Variants:
   * [GS1 DataBar Expanded Stacked Composite](#gs1-databar-expanded-stacked-composite) is a variant of [GS1 DataBar Expanded Stacked](GS1-DataBar-Expanded-Stacked).
   * [GS1-128 Composite](#gs1-128-composite) is a variant of [GS1-128](GS1-128).
 
-Standards: ISO/IEC 24723, ITS EAN.UCC Composite Symbology, AIM ISS - EAN.UCC Composite Symbology 
-, GS1 General Specifications.
+Standards: ISO/IEC 24723, ITS EAN.UCC Composite Symbology, AIM ISS - EAN.UCC Composite Symbology, GS1 General Specifications.
 
 ### Data and Options
 
