@@ -1,7 +1,7 @@
 MaxiCode
 --------
 
-The **MaxiCode** barcode symbology is 2D barcode based on a hexagonal matrix surrounding a bulls eye pattern. It can encode a structured carrier message and full 256 character extended-ASCII.
+The **MaxiCode** barcode symbology is a 2D barcode based on a hexagonal matrix surrounding a bulls eye pattern. It can encode a structured carrier message and full 256 character extended-ASCII.
 
 Also known as: UPS Code, Code 6.
 
@@ -10,11 +10,11 @@ Standards: ISO/IEC 16023, ANSI/AIM BC10 - ISS MaxiCode.
 ### Data and Options
 
   * The **mode** option is used to specify which how the data is structured in the symbol:
-    * `mode=2` - Formatted data containing a Structured Carrier Message with a numeric (US domestic) postal code
-    * `mode=3` - Formatted data containing a Structured Carrier Message with an alphanumeric (international) postal code
-    * `mode=4` - Unstructured data using standard error correction
-    * `mode=5` - Unstructured data using enhanced error correction
-    * `mode=6` - Barcode reader programming
+    * `mode=2` - Formatted data containing a Structured Carrier Message with a numeric (US domestic) postal code.
+    * `mode=3` - Formatted data containing a Structured Carrier Message with an alphanumeric (international) postal code.
+    * `mode=4` - Unstructured data using standard error correction.
+    * `mode=5` - Unstructured data using enhanced error correction.
+    * `mode=6` - Barcode reader programming.
   * If **mode** is unspecified the encoder will default to selecting `mode=5` if the encoded length of the input data permits enhanced error correction, otherwise it will select `mode=4` which provides standard error correction.
   * When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent ASCII value, useful for specifying unprintable characters.
   * If `mode=4`, `mode=5` or `mode=6` the data field may contain any extended ASCII data.
