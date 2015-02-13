@@ -14,6 +14,7 @@ INTRO_FILE_LATEX = $(PANDOC_DIR)/__introduction.latex
 INTRO_FILE_HTML = $(PANDOC_DIR)/__introduction.html
 
 define MD_FILES =
+  ../README.md \
   kb/Quick-Guide.md \
   ../src/README.monolithic \
   ../src/README.resource \
@@ -137,11 +138,11 @@ $(PDF_DOCS): $(MD_FILES) $(EPS_IMAGES) $(PANDOC_TEMPLATE_LATEX) $(INTRO_FILE_LAT
 	pandoc \
   -f markdown_github -t latex \
   --data-dir=$(PANDOC_DIR) --template $(notdir $(PANDOC_TEMPLATE_LATEX)) \
-  --filter __pandoc/__rewritewikilinks.hs \
-  --filter __pandoc/__rewritepngtoeps.hs \
+  -F __pandoc/__rewritewikilinks.hs \
+  -F __pandoc/__rewritepngtoeps.hs \
   -M title="Barcode Writer in Pure PostScript" \
   -M author="http://bwipp.terryburton.co.uk" \
-  --variable=geometry:a4paper,margin=2cm \
+  -V geometry:a4paper,margin=2cm \
   -B $(INTRO_FILE_LATEX) \
   --toc --toc-depth=2 \
   --chapters \
@@ -152,7 +153,7 @@ $(HTML_DOCS): $(MD_FILES) $(PNG_IMAGES) $(PANDOC_TEMPLATE_HTML) $(INTRO_FILE_HTM
 	pandoc \
   -f markdown_github -t html \
   --data-dir=$(PANDOC_DIR) --template $(notdir $(PANDOC_TEMPLATE_HTML)) \
-  --filter __pandoc/__rewritewikilinks.hs \
+  -F __pandoc/__rewritewikilinks.hs \
   -B $(INTRO_FILE_HTML) \
   --toc --toc-depth=2 \
   --self-contained \
