@@ -21,7 +21,7 @@ Variants:
     * `checktype=ncrmod11`
     * `checktype=mod1110`
     * `checktype=ncrmod1110`
-  * The **badmod11** option allows a `checktype=mod11` checksum value of 10 to be encoded with a pair of check digits _10_. Normally in `checktype=mod11`, any input whose checksum evaluates to 10 is considered invalid having no correct representation.
+  * The **badmod11** option allows a `checktype=mod11` checksum value of 10 to be encoded with a pair of check digits _10_. Normally in `checktype=mod11`, any input whose checksum evaluates to _10_ is considered invalid having no correct representation.
 
 ### Examples
 
