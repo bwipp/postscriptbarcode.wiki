@@ -9,7 +9,7 @@ Standards: ISO/IEC 16023, ANSI/AIM BC10 - ISS MaxiCode.
 
 ### Data and Options
 
-  * The **mode** option is used to specify which how the data is structured in the symbol:
+  * The **mode** option is used to specify how the data is structured in the symbol:
     * `mode=2` - Formatted data containing a Structured Carrier Message with a numeric (US domestic) postal code.
     * `mode=3` - Formatted data containing a Structured Carrier Message with an alphanumeric (international) postal code.
     * `mode=4` - Unstructured data using standard error correction.
