@@ -1,5 +1,5 @@
-Developer Notes
----------------
+Developing a Frontend to BWIPP
+------------------------------
 
 There are a number of frontends to BWIPP that vary in terms of the functionality that they expose and the way that they express this through their API or GUI, etc.
 
