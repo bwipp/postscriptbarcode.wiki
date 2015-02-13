@@ -7,7 +7,7 @@ Also known as: Truncated PDF417
 
 Variants:
 
-  * [PDF417](PDF417) is the more popular, larger variant.
+  * [PDF417](PDF417) is the larger, more popular variant.
   * [MicroPDF417](MicroPDF417) is a smaller variant of the PDF417 barcode.
   * [HIBC PDF417](HIBC-Symbols) is a variant of PDF417 that should be used when encoding HIBC formatted data.
 
