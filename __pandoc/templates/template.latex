@@ -128,6 +128,10 @@ $if(lang)$
 \fi
 $endif$
 
+% Avoid splitting inline code
+\let\temptt\texttt
+\renewcommand\texttt[1]{\mbox{\temptt{#1}}}
+
 $if(title)$
 \title{$title$}
 $endif$

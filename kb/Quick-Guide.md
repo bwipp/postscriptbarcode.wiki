@@ -10,8 +10,8 @@ This file consists of the following sections:
   * A PostScript indicator, beginning `%!PS`.
   * Comments, with lines beginning `%`.
   * A definition for the `uk.co.terryburton.bwipp` category for the named resources.
-  * Named resource definitions for the renderers delimited by `% --BEGIN RENDERER ...--` and `% --END RENDERER ...--`.
-  * Named resource definitions for the encoders delimited by `% --BEGIN ENCODER ...--` and `% --END ENCODER ...--`.
+  * A small set of named resource definitions for the renderers which generate the graphical output for the symbols delimited by `% --BEGIN RENDERER ...--` and `% --END RENDERER ...--`.
+  * A large set of named resource definitions for the encoders which convert the input into a structured symbol definition delimited by `% --BEGIN ENCODER ...--` and `% --END ENCODER ...--`.
   * A set of sample barcode invocations delimited by `% --BEGIN SAMPLE--` and `% --END SAMPLE--`.
 
 This is one example from the samples:
