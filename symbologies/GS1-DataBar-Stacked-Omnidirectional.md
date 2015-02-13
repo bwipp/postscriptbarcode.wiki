@@ -7,7 +7,7 @@ Also known as: RSS-14 Stacked Omnidirectional.
 
 Variants:
 
-  * [GS1 DataBar Stacked Omnidirectional Composite](GS1-Composite-Symbols) is a variant of GS1 DataBar Stacked Omnidirectional that should be used when a CC-A or CC-B [GS1 composite](GS1-Composite) 2D component is required.
+  * [GS1 DataBar Stacked Omnidirectional Composite](GS1-Composite-Symbols) is a variant of GS1 DataBar Stacked Omnidirectional that should be used when a CC-A or CC-B [GS1 composite](GS1-Composite-Symbols) 2D component is required.
 
 Standards: ISO/IEC 24724, ITS Reduced Space Symbology (RSS), AIM ISS - Reduced Space Symbology (RSS), GS1 General Specifications.
 
