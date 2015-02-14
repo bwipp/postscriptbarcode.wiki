@@ -70,7 +70,6 @@ define MD_FILES =
   symbologies/Two-track-Pharmacode.md \
   symbologies/PZN.md \
   symbologies/HIBC-Symbols.md \
-  symbologies/HIBC-Symbols.md \
   symbologies/BC412.md \
   symbologies/Channel-Code.md \
   symbologies/Codabar.md \
