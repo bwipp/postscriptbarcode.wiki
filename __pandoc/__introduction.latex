@@ -42,7 +42,7 @@ IN THE SOFTWARE.
 \let\thefootnote\relax\footnote{
 This documentation is auto-generated from the BWIPP wiki at
 \url{https://github.com/bwipp/postscriptbarcode/wiki} using the pandoc-based
-build system in the \texttt{wikidocs/\_\_pandoc} directory of the BWIPP repository:
+build system in the \texttt{wikidocs/\_\_pandoc/} directory of the BWIPP repository:
 \url{https://github.com/bwipp/postscriptbarcode.git}
 }
 
