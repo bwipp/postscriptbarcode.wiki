@@ -111,7 +111,9 @@ define MD_FILES =
   $(PANDOC_DIR)/__knowledge-base.md \
   kb/FAQs.md \
   kb/Resizing-Symbols.md \
-  kb/Developing-a-Frontend-to-BWIPP.md
+  kb/Developing-a-Frontend-to-BWIPP.md \
+  \
+  ../cited-by.md
 endef
 
 PNG_IMAGES = $(wildcard images/*.png)
