@@ -17,7 +17,7 @@ Contact the author of BWIPP whilst you're still experimenting.
 I'm [Terry Burton](https://github.com/terryburton). I will try not to insist on my own way as it's you that will end up supporting your creation so I want you to be happy with it, but it will help everyone if there is some consistency between your code and the next person's.
 
 
-### Refer users to the BWIPP documentation
+### Refer Users to the BWIPP Documentation
 
 Point your users at the online BWIPP symbologies and options references.
 
@@ -27,7 +27,7 @@ The reference is written these in a way that is fairly environment agnostic but 
   * https://github.com/bwipp/postscriptbarcode/wiki/Options-Reference
 
 
-### Safe argument passing
+### Safe Argument Passing
 
 Safely pass your arguments to BWIPP in an PostScript code injection-proof way.
 
@@ -70,7 +70,7 @@ sub hexify {
 }
 ```
 
-### Use the BWIPP metadata 
+### Use the BWIPP Metadata 
 
 Use the inline metadata rather than embedding a load of static data in your code.
 
@@ -94,12 +94,12 @@ The aim is that libraries and graphical frontends can be light on compiled-in da
 To fully meet this objective may require extending the barcode.ps metadata to describe the individual options that are available for each encoder. The BWIPP author is certainly interested in having such a discussion so please make contact regarding your requirements.
 
 
-### Let users drive BWIPP directly if they choose
+### Let Users Drive BWIPP Directly
 
 Allow advanced users to specify the data, options and encoder directly. This will allow them to access BWIPP functionality that you haven't anticipated or exposed via your API or GUI.
 
 
-### Use BWIPP's error reporting
+### Use BWIPP's Error Reporting
 
 Use the BWIPP error reporting mechanism to provide specific error messages to users so that they can understand why a given input is invalid. For example, the following PS procedure can be used to invoke `barcode.ps` and on error will halt with the descriptive text of the error (e.g. `BWIPP ERROR: EAN-13 must be 12 or 13 digits`) written to STDERR which can be intercepted and thrown or displayed in whatever manner is most appropriate.
 
@@ -130,7 +130,7 @@ end
 % 0 0 moveto (ABC) () /code39 /uk.co.terryburton.bwipp findresource exec
 ```
 
-### Locating the resource
+### Locating the Resource
 
 Allow the location of the `barcode.ps` file to be configured by the user so that non-admins users can provide a local version and distributions that deprecate bundled libraries can provide a separately packaged version.
 
@@ -143,7 +143,7 @@ In any case, use the following search order to locate the `barcode.ps` resource:
   5. `/usr/share/libpostscriptbarcode` (Debian's libpostscriptbarcode package)
 
 
-### Displaying the list of supported barcodes
+### Displaying the List of Supported Symbologies
 
 To make the presentation of the list of barcode formats manageable any such list of barcodes should be rendered in the same/similar way as the [web-based generator](http://www.terryburton.co.uk/barcodewriter/generator/).
 
