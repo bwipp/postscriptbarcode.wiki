@@ -9,18 +9,27 @@ The author would ideally like any language binding, library or graphical fronten
 
 **Author's commitment:** I will make a best efforts commitment to provide end user support and developer support for any library or application that makes an effort to adopt the principles given here. Such projects should also feel free to adopt the [BWIPP mailing list](https://groups.google.com/forum/#!forum/postscriptbarcode) if they are so inclined and to request access to extend this wiki.
 
-**Contact the author of BWIPP whilst you're still experimenting**
 
-I'm [Terry Burton](https://github.com/terryburton). I'm usually friendly and will try not to insist on my own way. It's you that will end up supporting your creation after all so I want you to be happy with it, but it will help everyone if there is some consistency between your code and the next person's.
+### Make Early Contact with the BWIPP Author
 
-**Point your users at the online BWIPP symbologies and options references**
+Contact the author of BWIPP whilst you're still experimenting.
+
+I'm [Terry Burton](https://github.com/terryburton). I will try not to insist on my own way as it's you that will end up supporting your creation so I want you to be happy with it, but it will help everyone if there is some consistency between your code and the next person's.
+
+
+### Refer users to the BWIPP documentation
+
+Point your users at the online BWIPP symbologies and options references.
 
 The reference is written these in a way that is fairly environment agnostic but if you have any idea or want to improve them then please contribute.
 
   * https://github.com/bwipp/postscriptbarcode/wiki/Symbologies-Reference
   * https://github.com/bwipp/postscriptbarcode/wiki/Options-Reference
 
-**Safely pass your arguments to BWIPP in an injection-proof way**
+
+### Safe argument passing
+
+Safely pass your arguments to BWIPP in an PostScript code injection-proof way.
 
 Hexify the data, options and encoder string input to BWIPP to prevent PostScript injection by means of un-escaped `)` or otherwise.
 
@@ -61,7 +70,9 @@ sub hexify {
 }
 ```
 
-**Use the BWIPP metadata rather than embedding a load of static data in your library**
+### Use the BWIPP metadata 
+
+Use the inline metadata rather than embedding a load of static data in your code.
 
 Support barcode formats automatically by scanning the barcode.ps metadata for `BEGIN/END ENCODER` blocks. From these extract descriptions, example data and example options using the `DESC`, `EXAM` and `EXOP` stanzas within the `BEGIN/ENCODER ENCODER` blocks.
 
@@ -83,12 +94,12 @@ The aim is that libraries and graphical frontends can be light on compiled-in da
 To fully meet this objective may require extending the barcode.ps metadata to describe the individual options that are available for each encoder. The BWIPP author is certainly interested in having such a discussion so please make contact regarding your requirements.
 
 
-**Do not prevent the user from driving BWIPP directly**
+### Let users drive BWIPP directly if they choose
 
 Allow advanced users to specify the data, options and encoder directly. This will allow them to access BWIPP functionality that you haven't anticipated or exposed via your API or GUI.
 
 
-**Interface with BWIPP's error reporting**
+### Use BWIPP's error reporting
 
 Use the BWIPP error reporting mechanism to provide specific error messages to users so that they can understand why a given input is invalid. For example, the following PS procedure can be used to invoke `barcode.ps` and on error will halt with the descriptive text of the error (e.g. `BWIPP ERROR: EAN-13 must be 12 or 13 digits`) written to STDERR which can be intercepted and thrown or displayed in whatever manner is most appropriate.
 
@@ -119,7 +130,7 @@ end
 % 0 0 moveto (ABC) () /code39 /uk.co.terryburton.bwipp findresource exec
 ```
 
-**Locating the resource**
+### Locating the resource
 
 Allow the location of the `barcode.ps` file to be configured by the user so that non-admins users can provide a local version and distributions that deprecate bundled libraries can provide a separately packaged version.
 
