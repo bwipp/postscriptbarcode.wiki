@@ -120,14 +120,14 @@ errordict begin
   end //handleerror exec
 } bind def
 end
-%
+
 % If necessary, set up anything else specific to the environment just here.
-%
+
 % Include the BWIPP resource, either directly or from PS
 (barcode.ps) run
-%
+
 % Now make the calls to BWIPP
-% 0 0 moveto (ABC) () /code39 /uk.co.terryburton.bwipp findresource exec
+0 0 moveto (ABC) () /code39 /uk.co.terryburton.bwipp findresource exec
 ```
 
 ### Locating the Resource
