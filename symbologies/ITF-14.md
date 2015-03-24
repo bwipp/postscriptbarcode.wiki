@@ -10,6 +10,7 @@ Standards: ISO/IEC 16390, ANSI/AIM BC2-1995 USS, BS EN 801, GS1 General Specific
 ### Data and Options
 
   * The data consists of either thirteen or fourteen digits.
+  * Arbitrary spacing may be placed between the digits to format the human readable text without interfering with the encoded data.
   * If thirteen digits are supplied then the check digit is calculated automatically. Otherwise the provided check digit must be correct.
 
 ### Examples
