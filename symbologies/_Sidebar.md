@@ -112,12 +112,12 @@
   * [UPC-A Composite](GS1-Composite-Symbols)
   * [UPC-E Composite](GS1-Composite-Symbols)
   * [GS1 DataBar Omnidirectional Composite](GS1-Composite-Symbols)
-  * [GS1 DataBar Stacked Composite](GS1-Composite-Symbols)
   * [GS1 DataBar Stacked Omnidirectional Composite](GS1-Composite-Symbols)
-  * [GS1 DataBar Truncated Composite](GS1-Composite-Symbols)
-  * [GS1 DataBar Limited Composite](GS1-Composite-Symbols)
   * [GS1 DataBar Expanded Composite](GS1-Composite-Symbols)
   * [GS1 DataBar Expanded Stacked Composite](GS1-Composite-Symbols)
+  * [GS1 DataBar Truncated Composite](GS1-Composite-Symbols)
+  * [GS1 DataBar Stacked Composite](GS1-Composite-Symbols)
+  * [GS1 DataBar Limited Composite](GS1-Composite-Symbols)
   * [GS1-128 Composite](GS1-Composite-Symbols)
 
 **Raw Symbols**
