@@ -1,12 +1,13 @@
 GS1 DataBar Truncated
 ---------------------
 
-**GS1 DataBar Truncated** is a fixed-length, linear barcode symbology that can be used to encode a fourteen-digit GTIN.
+**GS1 DataBar Truncated** is a fixed-length, linear barcode symbology that can be used to encode a GTIN-14 for in-house applications.
 
 Also known as: RSS-14 Truncated.
 
 Variants:
 
+  * [GS1 DataBar Stacked](GS1-DataBar-Stacked) is a variant of GS1 DataBar Truncated for use where a taller, narrower symbol is required.
   * [GS1 DataBar Truncated Composite](GS1-Composite-Symbols) is a variant of GS1 DataBar Truncated that should be used when a CC-A or CC-B GS1 composite 2D component is required.
 
 Standards: ISO/IEC 24724, ITS Reduced Space Symbology (RSS), AIM ISS - Reduced Space Symbology (RSS), GS1 General Specifications.
