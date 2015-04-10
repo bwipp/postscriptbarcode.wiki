@@ -10,12 +10,12 @@ Variants:
   * [UPC-A Composite](#upc-a-composite) is a variant of [UPC-A](UPC-A).
   * [UPC-E Composite](#upc-e-composite) is a variant of [UPC-E](UPC-E).
   * [GS1 DataBar Omnidirectional Composite](#gs1-databar-omnidirectional-composite) is a variant of [GS1 DataBar Omnidirectional](GS1-DataBar-Omnidirectional).
-  * [GS1 DataBar Stacked Composite](#gs1-databar-stacked-composite) is a variant of [GS1 DataBar Stacked Composite](GS1-DataBar-Stacked Composite).
   * [GS1 DataBar Stacked Omnidirectional Composite](#gs1-databar-stacked-omnidirectional-composite) is a variant of [GS1 DataBar Stacked Omnidirectional](GS1-DataBar-Stacked-Omnidirectional).
-  * [GS1 DataBar Truncated Composite](#gs1-databar-truncated-composite) is a variant of [GS1 DataBar Truncated Composite](GS1-DataBar-Truncated-Composite).
-  * [GS1 DataBar Limited Composite](#gs1-databar-limited-composite) is a variant of [GS1 DataBar Limited](GS1-DataBar-Limited).
   * [GS1 DataBar Expanded Composite](#gs1-databar-expanded-composite) is a variant of [GS1 DataBar Expanded](GS1-DataBar-Expanded).
   * [GS1 DataBar Expanded Stacked Composite](#gs1-databar-expanded-stacked-composite) is a variant of [GS1 DataBar Expanded Stacked](GS1-DataBar-Expanded-Stacked).
+  * [GS1 DataBar Truncated Composite](#gs1-databar-truncated-composite) is a variant of [GS1 DataBar Truncated Composite](GS1-DataBar-Truncated-Composite).
+  * [GS1 DataBar Stacked Composite](#gs1-databar-stacked-composite) is a variant of [GS1 DataBar Stacked Composite](GS1-DataBar-Stacked Composite).
+  * [GS1 DataBar Limited Composite](#gs1-databar-limited-composite) is a variant of [GS1 DataBar Limited](GS1-DataBar-Limited).
   * [GS1-128 Composite](#gs1-128-composite) is a variant of [GS1-128](GS1-128).
 
 Standards: ISO/IEC 24723, ITS EAN.UCC Composite Symbology, AIM ISS - EAN.UCC Composite Symbology, GS1 General Specifications.
@@ -89,17 +89,6 @@ GS1 DataBar Omnidirectional Composite
 
 ![](images/databaromnicomposite-1.png)
 
-GS1 DataBar Stacked Composite
------------------------------
-
-```
-0 0 moveto ((01)03412345678900|(17)010200) ()
-/databarstackedcomposite
-/uk.co.terryburton.bwipp findresource exec
-```
-
-![](images/databarstackedcomposite-1.png)
-
 GS1 DataBar Stacked Omnidirectional Composite
 ----------------------------------
 
@@ -110,30 +99,6 @@ GS1 DataBar Stacked Omnidirectional Composite
 ```
 
 ![](images/databarstackedomnicomposite-1.png)
-
-GS1 DataBar Truncated Composite
--------------------------------
-
-```
-0 0 moveto ((01)03612345678904|(11)990102) ()
-/databartruncatedcomposite
-/uk.co.terryburton.bwipp findresource exec
-```
-
-![](images/databartruncatedcomposite-1.png)
-
-GS1 DataBar Limited Composite
------------------------------
-
-```
-0 0 moveto
-((01)03512345678907|(21)abcdefghijklmnopqrstuv)
-()
-/databarlimitedcomposite
-/uk.co.terryburton.bwipp findresource exec
-```
-
-![](images/databarlimitedcomposite-1.png)
 
 GS1 DataBar Expanded Composite
 ------------------------------
@@ -160,6 +125,41 @@ GS1 DataBar Expanded Stacked Composite
 ```
 
 ![](images/databarexpandedstackedcomposite-1.png)
+
+GS1 DataBar Truncated Composite
+-------------------------------
+
+```
+0 0 moveto ((01)03612345678904|(11)990102) ()
+/databartruncatedcomposite
+/uk.co.terryburton.bwipp findresource exec
+```
+
+![](images/databartruncatedcomposite-1.png)
+
+GS1 DataBar Stacked Composite
+-----------------------------
+
+```
+0 0 moveto ((01)03412345678900|(17)010200) ()
+/databarstackedcomposite
+/uk.co.terryburton.bwipp findresource exec
+```
+
+![](images/databarstackedcomposite-1.png)
+
+GS1 DataBar Limited Composite
+-----------------------------
+
+```
+0 0 moveto
+((01)03512345678907|(21)abcdefghijklmnopqrstuv)
+()
+/databarlimitedcomposite
+/uk.co.terryburton.bwipp findresource exec
+```
+
+![](images/databarlimitedcomposite-1.png)
 
 GS1-128 Composite
 -----------------
