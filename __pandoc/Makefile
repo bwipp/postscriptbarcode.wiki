@@ -28,12 +28,12 @@ define MD_FILES =
   symbologies/ISMN.md \
   symbologies/ISSN.md \
   symbologies/GS1-DataBar-Omnidirectional.md \
-  symbologies/GS1-DataBar-Stacked.md \
   symbologies/GS1-DataBar-Stacked-Omnidirectional.md \
-  symbologies/GS1-DataBar-Truncated.md \
-  symbologies/GS1-DataBar-Limited.md \
   symbologies/GS1-DataBar-Expanded.md \
   symbologies/GS1-DataBar-Expanded-Stacked.md \
+  symbologies/GS1-DataBar-Truncated.md \
+  symbologies/GS1-DataBar-Stacked.md \
+  symbologies/GS1-DataBar-Limited.md \
   symbologies/GS1-DataMatrix.md \
   symbologies/GS1-QR-Code.md \
   symbologies/GS1-128.md \
