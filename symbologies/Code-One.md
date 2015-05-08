@@ -10,7 +10,7 @@ Standards: AIM USS - Code One.
 ### Data and Options
 
   * The data field can consist of any ASCII data for _standard_ and _T-type_ symbols.
-  * Note: _S-type_ symbols are special in that they represent a numeric value which must be binary encoded using `^NNN` notation.
+  * Note: _S-type_ symbols are special in that they represent a numeric value so may only contain digits.
   * When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent ASCII value, useful for specifying unprintable characters, e.g. `^029` for _GS_, etc.
   * The **version** option is used to specify the size and type of the symbol:
     * `A`, `B`, `C`, `D`, `E`, `F`, `G`, `H` - for standard format symbols (default automatic selection)
@@ -42,7 +42,7 @@ Standards: AIM USS - Code One.
 ![](images/codeone-3.png)
 
 ```
-0 0 moveto (^012^013^014^015) (version=S-10)
+0 0 moveto (406990) (version=S-10)
 /codeone /uk.co.terryburton.bwipp findresource exec
 ```
 
