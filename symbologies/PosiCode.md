@@ -8,7 +8,8 @@ Standards: ITS PosiCode.
 ### Data and Options
 
   * The data field can hold the following:
-    * For _standard_ symbols: Any ASCII data
+    * For _standard_ symbols: Any 256-bit extended ASCII data.
+      * _FNC4_ function characters will be inserted automatically to allow the encoding of extended ASCII characters.
     * For _limited_ symbols: letters `A-Z`, digits `0-9`, symbols `-` and `.`
   * The **version** option is used to specify the variant of the symbol, either:
     * `version=a` (default)
@@ -16,7 +17,7 @@ Standards: ITS PosiCode.
     * `version=limiteda`
     * `version=limitedb`
   * When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent ASCII value, useful for specifying unprintable characters, e.g. `^029` for _GS_, etc.
-  * When the **parsefnc** option is specified, non-data function characters can be specified by `^FNC1` through `^FNC4`.
+  * When the **parsefnc** option is specified, non-data function characters can be specified by `^FNC1` through `^FNC3`.
   * The **inkspread** option can be used to adjust the width of the bars.
 
 ### Example PosiCode
