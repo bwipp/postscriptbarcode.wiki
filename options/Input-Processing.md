@@ -35,17 +35,4 @@ Code 93 including a special shift combination `(/)A` representing _!_:
 
 ![](images/optparsefnc.png)
 
-raw
----
-
-In supporting barcode symbologies, the **raw** option denotes that the data field is providing the input as a pre-encoded codewords in `^NNN` format or as a pre-encoded bitstream, suitable for direct low-level encoding according to some barcode symbology specific encoding.
-
-### Example
-
-```
-0 0 moveto (000100000010000000001100010101100110000110000) (raw)
-/qrcode /uk.co.terryburton.bwipp findresource exec
-```
-
-![](images/optraw.png)
 
