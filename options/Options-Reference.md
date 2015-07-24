@@ -3,7 +3,7 @@ Note that besides these general options some encoders have additional options th
 Property                               | Options
 ---------------------------------------|-------------------------
 [Check digits](Check-Digits)           | includecheck, includecheckintext
-[Input processing](Input-Processing)   | parse, parsefnc, raw
+[Input processing](Input-Processing)   | parse, parsefnc
 [Symbol dimensions](Symbol-Dimensions) | height, width
 [Bar properties](Bar-Properties)       | inkspread
 [Text properties](Text-Properties)     | includetext, textfont, textsize, textgaps
