@@ -83,7 +83,6 @@ GS1 DataBar Stacked Omnidirectional, RSS-14 Stacked Omnidirectional, GS1 DataBar
 --------------------------------------------
 
 GS1 DataBar Expanded, RSS Expanded, GS1 DataBar Expanded Composite, RSS Expanded Composite
-databarexpanded-1.png
 
 [![GS1 DataBar Expanded](images/databarexpanded-1.png)](GS1-DataBar-Expanded) | [![GS1 DataBar Expanded Composite](images/databarexpandedcomposite-1.png)](GS1-Composite-Symbols)
 --- | --- | ---
