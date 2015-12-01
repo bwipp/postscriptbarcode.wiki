@@ -12,9 +12,14 @@ The author would ideally like any language binding, library or graphical fronten
 
 ### Make Early Contact with the BWIPP Author
 
-Contact the author of BWIPP whilst you're still experimenting.
+Contact the author of BWIPP whilst you're still experimenting. I will try not to insist on my own way as it's you that will end up supporting your creation so I want you to be happy with it, but it will help everyone if there is some consistency between your code and the next person's.
 
-I'm [Terry Burton](https://github.com/terryburton). I will try not to insist on my own way as it's you that will end up supporting your creation so I want you to be happy with it, but it will help everyone if there is some consistency between your code and the next person's.
+
+### The BWIPP C helper library and bindings
+
+Be aware that we have produced a C library with language-specific bindings to help with manipulating the BWIPP resources: https://github.com/bwipp/postscriptbarcode/tree/master/libs
+
+You should attempt to use these where possible rather than reinvent the wheel.
 
 
 ### Refer Users to the BWIPP Documentation
@@ -146,5 +151,3 @@ In any case, use the following search order to locate the `barcode.ps` resource:
 ### Displaying the List of Supported Symbologies
 
 To make the presentation of the list of barcode formats manageable any such list of barcodes should be rendered in the same/similar way as the [web-based generator](http://www.terryburton.co.uk/barcodewriter/generator/).
-
-Would it be helpful to extend the metadata to help group the supported barcodes into categories?
