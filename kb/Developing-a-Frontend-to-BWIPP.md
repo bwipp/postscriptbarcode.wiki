@@ -15,7 +15,7 @@ The author would ideally like any language binding, library or graphical fronten
 Contact the author of BWIPP whilst you're still experimenting. I will try not to insist on my own way as it's you that will end up supporting your creation so I want you to be happy with it, but it will help everyone if there is some consistency between your code and the next person's.
 
 
-### The BWIPP C helper library and bindings
+### Use the BWIPP C helper library and bindings
 
 Be aware that we have produced a C library with language-specific bindings to help with manipulating the BWIPP resources: https://github.com/bwipp/postscriptbarcode/tree/master/libs
 
