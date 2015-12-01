@@ -19,61 +19,8 @@ Contact the author of BWIPP whilst you're still experimenting. I will try not to
 
 Be aware that we have produced a C library with language-specific bindings to help with manipulating the BWIPP resources: https://github.com/bwipp/postscriptbarcode/tree/master/libs
 
-You should attempt to use these where possible rather than reinvent the wheel.
+You should attempt to use these where possible rather than reinvent the wheel. If it doesn't support something that you need then we can extend the interface as necessary.
 
-
-### Refer Users to the BWIPP Documentation
-
-Point your users at the online BWIPP symbologies and options references.
-
-The reference is written these in a way that is fairly environment agnostic but if you have any idea or want to improve them then please contribute.
-
-  * https://github.com/bwipp/postscriptbarcode/wiki/Symbologies-Reference
-  * https://github.com/bwipp/postscriptbarcode/wiki/Options-Reference
-
-
-### Safe Argument Passing
-
-Safely pass your arguments to BWIPP in an PostScript code injection-proof way.
-
-Hexify the data, options and encoder string input to BWIPP to prevent PostScript injection by means of un-escaped `)` or otherwise.
-
-**Not** like this:
-
-```
-0 0 moveto
-(02345673)
-(includetext)
-/ean8
-/uk.co.terryburton.bwipp findresource exec
-```
-
-But like this (obviously don't include the comments, at least not in production):
-
-```
-0 0 moveto
-<3032333435363733>                          % (02345673)
-<696e636c75646574657874>                    % (includetext)
-<65616e38> cvn                              % /ean8
-/uk.co.terryburton.bwipp findresource exec
-```
-
-Example Python:
-
-```python
-import binascii, textwrap
-def hexify(input):
-  return textwrap.TextWrapper(subsequent_indent=' ', width=72). \
-    fill('<' + binascii.hexlify(string) + '>')
-```
-
-Example Perl:
-
-```perl
-sub hexify {
-  return '<'.(join "\n ", unpack '(A72)*', unpack 'H*', shift).'>';
-}
-```
 
 ### Use the BWIPP Metadata 
 
@@ -151,3 +98,57 @@ In any case, use the following search order to locate the `barcode.ps` resource:
 ### Displaying the List of Supported Symbologies
 
 To make the presentation of the list of barcode formats manageable any such list of barcodes should be rendered in the same/similar way as the [web-based generator](http://www.terryburton.co.uk/barcodewriter/generator/).
+
+
+### Refer Users to the BWIPP Documentation
+
+Point your users at the online BWIPP symbologies and options references.
+
+The reference is written these in a way that is fairly environment agnostic but if you have any idea or want to improve them then please contribute.
+
+  * https://github.com/bwipp/postscriptbarcode/wiki/Symbologies-Reference
+  * https://github.com/bwipp/postscriptbarcode/wiki/Options-Reference
+
+
+### Safe Argument Passing
+
+Safely pass your arguments to BWIPP in an PostScript code injection-proof way.
+
+Hexify the data, options and encoder string input to BWIPP to prevent PostScript injection by means of un-escaped `)` or otherwise.
+
+**Not** like this:
+
+```
+0 0 moveto
+(02345673)
+(includetext)
+/ean8
+/uk.co.terryburton.bwipp findresource exec
+```
+
+But like this (obviously don't include the comments, at least not in production):
+
+```
+0 0 moveto
+<3032333435363733>                          % (02345673)
+<696e636c75646574657874>                    % (includetext)
+<65616e38> cvn                              % /ean8
+/uk.co.terryburton.bwipp findresource exec
+```
+
+Example Python:
+
+```python
+import binascii, textwrap
+def hexify(input):
+  return textwrap.TextWrapper(subsequent_indent=' ', width=72). \
+    fill('<' + binascii.hexlify(string) + '>')
+```
+
+Example Perl:
+
+```perl
+sub hexify {
+  return '<'.(join "\n ", unpack '(A72)*', unpack 'H*', shift).'>';
+}
+```
