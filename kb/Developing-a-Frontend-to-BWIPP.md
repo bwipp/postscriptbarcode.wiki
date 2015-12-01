@@ -7,26 +7,26 @@ It would be nice to unify some of these projects but in the meantime this docume
 
 The author would ideally like any language binding, library or graphical frontend to be representative of the complete functionality of the BWIPP resource and to be maintainable with minimal effort and these guideline help to achieve this goal.
 
-**Author's commitment:** I will make a best efforts commitment to provide end user support and developer support for any library or application that makes an effort to adopt the principles given here. Such projects should also feel free to adopt the [BWIPP mailing list](https://groups.google.com/forum/#!forum/postscriptbarcode) if they are so inclined and to request access to extend this wiki.
-
 
 ### Make Early Contact with the BWIPP Author
 
 Contact the author of BWIPP whilst you're still experimenting. I will try not to insist on my own way as it's you that will end up supporting your creation so I want you to be happy with it, but it will help everyone if there is some consistency between your code and the next person's.
 
-
-### Use the BWIPP C helper library and bindings
-
-Be aware that we have produced a C library with language-specific bindings to help with manipulating the BWIPP resources: https://github.com/bwipp/postscriptbarcode/tree/master/libs
-
-You should attempt to use these where possible rather than reinvent the wheel. If it doesn't support something that you need then we can extend the interface as necessary.
+**Author's commitment:** If I know about your project then I will make a best efforts commitment to assist with end user support and developer support for any library or application that makes a genuine attempt to adopt the principles given here. Such projects should also feel free to adopt the [BWIPP mailing list](https://groups.google.com/forum/#!forum/postscriptbarcode) if they are so inclined and to request access to extend this wiki.
 
 
-### Use the BWIPP Metadata 
+### Use the BWIPP C helper library and bindings...
 
-Use the inline metadata rather than embedding a load of static data in your code.
+Be aware that we have produced a C library and language-specific bindings with a common API to help with manipulating the BWIPP resources: https://github.com/bwipp/postscriptbarcode/tree/master/libs
 
-Support barcode formats automatically by scanning the barcode.ps metadata for `BEGIN/END ENCODER` blocks. From these extract descriptions, example data and example options using the `DESC`, `EXAM` and `EXOP` stanzas within the `BEGIN/ENCODER ENCODER` blocks.
+You should attempt to use these where possible as it takes most of the pain out of working with the PostScript. If the API doesn't support something that you need then we can extend the interface as necessary.
+
+
+### ... or at least use the BWIPP metadata 
+
+It you choose to work directly with the PostScript then it is better to parse the inline metadata rather than embedding a load of static data in your code.
+
+You should support new barcode formats automatically by scanning the barcode.ps metadata for `BEGIN/END ENCODER` blocks. From these extract descriptions, example data, options, etc. by using the `DESC`, `EXAM`, `EXOP`, ... stanzas within the `BEGIN/ENCODER ENCODER` blocks.
 
 Example BWIPP metadata for an encoder:
 
@@ -41,7 +41,7 @@ Example BWIPP metadata for an encoder:
 % --END ENCODER ean8--
 ```
 
-The aim is that libraries and graphical frontends can be light on compiled-in data and can therefore be enhanced by simply replacing the barcode.ps file.
+The best strategy is for libraries and graphical frontends to be light on compiled-in data and can therefore be enhanced by simply replacing the barcode.ps file.
 
 To fully meet this objective may require extending the barcode.ps metadata to describe the individual options that are available for each encoder. The BWIPP author is certainly interested in having such a discussion so please make contact regarding your requirements.
 
