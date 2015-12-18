@@ -24,7 +24,7 @@ You should attempt to use these where possible as it takes most of the pain out 
 
 ### ... or at least parse the BWIPP metadata 
 
-It you choose to work directly with the PostScript then it is better to parse the inline metadata rather than embedding a load of static data in your code.
+If you choose to work directly with the PostScript then it is better to parse the inline metadata rather than embedding a load of static data in your code.
 
 You should support new barcode formats automatically by scanning the barcode.ps metadata for `BEGIN/END ENCODER` blocks. From these extract descriptions, example data, options, etc. by using the `DESC`, `EXAM`, `EXOP`, ... stanzas within the `BEGIN/ENCODER ENCODER` blocks.
 
