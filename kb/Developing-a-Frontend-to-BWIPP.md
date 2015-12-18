@@ -48,7 +48,7 @@ To fully meet this objective may require extending the barcode.ps metadata to de
 
 ### Let Users Drive BWIPP Directly
 
-Allow advanced users to specify the data, options and encoder directly. This will allow them to access BWIPP functionality that you haven't anticipated or exposed via your API or GUI.
+Whether part of your design or as a fall back, allow advanced users to specify the data, options and encoder directly. This will allow them to access BWIPP functionality that you haven't anticipated or chosen to expose via your API or GUI.
 
 
 ### Use BWIPP's Error Reporting
