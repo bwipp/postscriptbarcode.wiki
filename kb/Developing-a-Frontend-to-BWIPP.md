@@ -112,27 +112,15 @@ The reference is written these in a way that is fairly environment agnostic but 
 
 ### Safe Argument Passing
 
-Safely pass your arguments to BWIPP in an PostScript code injection-proof way.
+Pass arguments to BWIPP in an injection-proof way that does not allow users to invoke arbitrary PostScript commands by means of un-escaped `)` or otherwise.
 
-Hexify the data, options and encoder string input to BWIPP to prevent PostScript injection by means of un-escaped `)` or otherwise.
-
-**Not** like this:
+The best way is to "hexify" the data, options and encoder string data in your output, for example:
 
 ```
 0 0 moveto
-(02345673)
-(includetext)
-/ean8
-/uk.co.terryburton.bwipp findresource exec
-```
-
-But like this (obviously don't include the comments, at least not in production):
-
-```
-0 0 moveto
-<3032333435363733>                          % (02345673)
-<696e636c75646574657874>                    % (includetext)
-<65616e38> cvn                              % /ean8
+<3032333435363733>                          <-- Instead of (02345673)
+<696e636c75646574657874>                    <-- Instead of (includetext)
+<65616e38> cvn                              <-- Instead of /ean8
 /uk.co.terryburton.bwipp findresource exec
 ```
 
