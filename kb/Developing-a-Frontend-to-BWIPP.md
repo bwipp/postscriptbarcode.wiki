@@ -22,7 +22,7 @@ Be aware that we have produced a C library and language-specific bindings with a
 You should attempt to use these where possible as it takes most of the pain out of working with the PostScript. If the API doesn't support something that you need then we can extend the interface as necessary.
 
 
-### ... or at least use the BWIPP metadata 
+### ... or at least parse the BWIPP metadata 
 
 It you choose to work directly with the PostScript then it is better to parse the inline metadata rather than embedding a load of static data in your code.
 
