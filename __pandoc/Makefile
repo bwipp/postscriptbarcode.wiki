@@ -9,16 +9,12 @@
 
 PANDOC_DIR = __pandoc
 PANDOC_TEMPLATE_LATEX = $(PANDOC_DIR)/templates/template.latex
+PANDOC_TEMPLATE_PSTBARCODE_LATEX = $(PANDOC_DIR)/templates/template-pst-barcode.latex
 PANDOC_TEMPLATE_HTML = $(PANDOC_DIR)/templates/template.html
 INTRO_FILE_LATEX = $(PANDOC_DIR)/__introduction.latex
 INTRO_FILE_HTML = $(PANDOC_DIR)/__introduction.html
 
-define MD_FILES =
-  ../README.md \
-  kb/Quick-Guide.md \
-  ../src/README.monolithic \
-  ../src/README.resource \
-  \
+define REF_FILES =
   $(PANDOC_DIR)/__symbology-reference.md \
   symbologies/EAN-13.md \
   symbologies/EAN-8.md \
@@ -106,7 +102,16 @@ define MD_FILES =
   options/Border-Properties.md \
   options/Symbol-Colors.md \
   options/EAN-UPC-Add-ons.md \
-  options/EAN-UPC-Guards.md \
+  options/EAN-UPC-Guards.md
+endef
+ 
+define MD_FILES =
+  ../README.md \
+  kb/Quick-Guide.md \
+  ../src/README.monolithic \
+  ../src/README.resource \
+  \
+  $(REF_FILES) \
   \
   $(PANDOC_DIR)/__knowledge-base.md \
   kb/FAQs.md \
@@ -121,6 +126,8 @@ EPS_IMAGES = $(wildcard images/*.eps)
 
 PDF_DOCS  = $(PANDOC_DIR)/barcodewriter.pdf
 HTML_DOCS = $(PANDOC_DIR)/barcodewriter.html
+
+PSTBARCODE_REF = $(PANDOC_DIR)/pst-barcode.latex
 
 TMP_PDFS = $(wildcard images/*-eps-converted-to.pdf)
 
@@ -160,4 +167,13 @@ $(HTML_DOCS): $(MD_FILES) $(PNG_IMAGES) $(PANDOC_TEMPLATE_HTML) $(INTRO_FILE_HTM
   --self-contained \
   -o $@ \
   $(MD_FILES)
+
+$(PSTBARCODE_REF): $(REF_FILES) $(EPS_IMAGES) $(PANDOC_TEMPLATE_PSTBARCODE_LATEX)
+	pandoc \
+  -f markdown_github -t latex \
+  --data-dir=$(PANDOC_DIR) --template $(notdir $(PANDOC_TEMPLATE_PSTBARCODE_LATEX)) \
+  -F $(PANDOC_DIR)/__rewritewikilinks.hs \
+  -F $(PANDOC_DIR)/__rewritepngtoeps.hs \
+  -o $@ \
+  $(REF_FILES)
 
