@@ -20,6 +20,4 @@ Encoders for barcode symbologies that expect data in GS1 Application Identifier 
 GS1 Application Identifier Definitions
 --------------------------------------
 
-ISO/IEC 15418 defines the Application Identifiers and limits associated with each AI. The Application Identifier definitions are also provided in the GS1 General Specifications.
-
-The list of AIs is available here: http://en.wikipedia.org/wiki/GS1-128#Full_list_of_Application_Identifiers
+The Application Identifier definitions are provided in the [GS1 General Specifications](http://www.gs1.org/barcodes-epcrfid-id-keys/gs1-general-specifications). A summary is available [here](http://en.wikipedia.org/wiki/GS1-128#Full_list_of_Application_Identifiers) however this may be out of date.
