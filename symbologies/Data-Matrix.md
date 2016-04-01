@@ -48,7 +48,7 @@ Standards: ISO/IEC 16022, ANSI/AIM BC11 - ISS Data Matrix.
 ![](images/datamatrix-2.png)
 
 ```
-0 0 moveto (Rectangular) (rows=16 columns=48)
+0 0 moveto (Rectangular) (format=rectangle version=16x48)
 /datamatrix /uk.co.terryburton.bwipp findresource exec
 ```
 
