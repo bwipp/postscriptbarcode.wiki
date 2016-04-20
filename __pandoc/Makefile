@@ -44,6 +44,7 @@ define REF_FILES =
   symbologies/Compact-PDF417.md \
   symbologies/QR-Code.md \
   symbologies/Micro-QR-Code.md \
+  symbologies/Han-Xin-Code.md \
   symbologies/Code-128.md \
   symbologies/Code-39.md \
   symbologies/Code-39-Extended.md \
