@@ -22,7 +22,7 @@ Also known as: Chinese Sensible.
 
 ```
 0 0 moveto (Han Xin Code) (version=10 eclevel=L4)
-/qrcode /uk.co.terryburton.bwipp findresource exec
+/hanxin /uk.co.terryburton.bwipp findresource exec
 ```
 
 ![](images/hanxin-1.png)
