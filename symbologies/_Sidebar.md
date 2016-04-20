@@ -46,6 +46,7 @@
   * [Compact PDF417](Compact-PDF417)
   * [QR Code](QR-Code)
   * [Micro QR Code](Micro-QR-Code)
+  * [Han Xin Code](Han-Xin-Code)
 
 **One-dimensional Symbols**
 
