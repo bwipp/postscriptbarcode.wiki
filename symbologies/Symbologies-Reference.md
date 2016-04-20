@@ -221,6 +221,13 @@ PDF417, Truncated PDF417
 --- | ---
     |    
 
+[Han Xin Code](Han-Xin-Code)
+----------------------------
+
+Han Xin Code, Chinese Sensible 
+
+[![Han Xin Code](images/hanxin-1.png)](Han-Xin-Code)
+
 [MaxiCode](MaxiCode)
 --------------------
 
