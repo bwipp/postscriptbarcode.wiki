@@ -5,6 +5,7 @@ The **Han Xin Code** symbology is a 2D matrix-style barcode symbology that can e
 
 Also known as: Chinese Sensible.
 
+Standards: GB/T 21049-2007.
 
 ### Data and Options
 
