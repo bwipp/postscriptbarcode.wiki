@@ -71,3 +71,4 @@ Once you are comfortable with amending the `barcode_with_sample.ps` file you may
   * If you intend to create an application whose purpose is to generate documents containing a variety of barcodes it is suggested that you start with the monolithic `barcode.ps` file and use the `% --BEGIN/END ENCODER ...--` and `% --BEGIN/END RENDERER ...--` delimiters to extract the relevant named resource definitions into your documents. This will allow you to simply update your project to the latest version of the BWIPP resource by just replacing your `barcode.ps` with the latest version.
   * BWIPP includes a C library with bindings for various languages to help with the above.
   * More information is available in the [Developer Notes](Developing-a-Frontend-to-BWIPP).
+
