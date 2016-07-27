@@ -119,6 +119,7 @@ define MD_FILES =
   kb/Resizing-Symbols.md \
   kb/Developing-a-Frontend-to-BWIPP.md \
   \
+  ../THANKS.md \
   ../cited-by.md
 endef
 
