@@ -22,15 +22,17 @@ Standards: ISO/IEC 16388, ANSI/AIM BC1 - USS Code 39, BS EN 800.
 ### Examples
 
 ```
-0 0 moveto (Code39 Ext!) (includetext includecheck)
-/code39ext /uk.co.terryburton.bwipp findresource exec
+Data:    Code39 Ext!
+Options: includetext includecheck
+Encoder: code39ext
 ```
 
 ![](images/code39ext-1.png)
 
 ```
-0 0 moveto (Code39^029Extended) (parse includecheck)
-/code39ext /uk.co.terryburton.bwipp findresource exec
+Data:    Code39^029Extended
+Options: parse includecheck
+Encoder: code39ext
 ```
 
 ![](images/code39ext-2.png)

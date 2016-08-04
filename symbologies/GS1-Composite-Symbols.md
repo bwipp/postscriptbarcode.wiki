@@ -39,9 +39,9 @@ EAN-13 Composite
 ----------------
 
 ```
-0 0 moveto
-(331234567890|(99)1234-abcd) (includetext guardwhitespace)
-/ean13composite /uk.co.terryburton.bwipp findresource exec
+Data:    331234567890|(99)1234-abcd
+Options: includetext guardwhitespace
+Encoder: ean13composite
 ```
 
 ![](images/ean13composite-1.png)
@@ -50,9 +50,9 @@ EAN-8 Composite
 ---------------
 
 ```
-0 0 moveto
-(12345670|(21)A12345678) (includetext guardwhitespace)
-/ean8composite /uk.co.terryburton.bwipp findresource exec
+Data:    12345670|(21)A12345678
+Options: includetext guardwhitespace
+Encoder: ean8composite
 ```
 
 ![](images/ean8composite-1.png)
@@ -61,9 +61,9 @@ UPC-A Composite
 ---------------
 
 ```
-0 0 moveto
-(01600033610|(99)1234-abcd) (includetext)
-/upcacomposite /uk.co.terryburton.bwipp findresource exec
+Data:    01600033610|(99)1234-abcd
+Options: includetext
+Encoder: upcacomposite
 ```
 
 ![](images/upcacomposite-1.png)
@@ -72,8 +72,9 @@ UPC-E Composite
 ---------------
 
 ```
-0 0 moveto (0121230|(15)021231) (includetext)
-/upcecomposite /uk.co.terryburton.bwipp findresource exec
+Data:    0121230|(15)021231
+Options: includetext
+Encoder: upcecomposite
 ```
 
 ![](images/upcecomposite-1.png)
@@ -82,9 +83,9 @@ GS1 DataBar Omnidirectional Composite
 -------------------------------------
 
 ```
-0 0 moveto ((01)03612345678904|(11)990102) ()
-/databaromnicomposite
-/uk.co.terryburton.bwipp findresource exec
+Data:    (01)03612345678904|(11)990102
+Options: 
+Encoder: databaromnicomposite
 ```
 
 ![](images/databaromnicomposite-1.png)
@@ -93,9 +94,9 @@ GS1 DataBar Stacked Omnidirectional Composite
 ----------------------------------
 
 ```
-0 0 moveto ((01)03612345678904|(11)990102) ()
-/databarstackedomnicomposite
-/uk.co.terryburton.bwipp findresource exec
+Data:    (01)03612345678904|(11)990102
+Options: 
+Encoder: databarstackedomnicomposite
 ```
 
 ![](images/databarstackedomnicomposite-1.png)
@@ -104,11 +105,9 @@ GS1 DataBar Expanded Composite
 ------------------------------
 
 ```
-0 0 moveto
-((01)93712345678904(3103)001234|(91)1A2B3C4D5E)
-()
-/databarexpandedcomposite
-/uk.co.terryburton.bwipp findresource exec
+Data:    (01)93712345678904(3103)001234|(91)1A2B3C4D5E
+Options: 
+Encoder: databarexpandedcomposite
 ```
 
 ![](images/databarexpandedcomposite-1.png)
@@ -117,11 +116,9 @@ GS1 DataBar Expanded Stacked Composite
 --------------------------------------
 
 ```
-0 0 moveto
-((01)00012345678905(10)ABCDEF|(21)12345678)
-(segments=4)
-/databarexpandedstackedcomposite
-/uk.co.terryburton.bwipp findresource exec
+Data:    (01)00012345678905(10)ABCDEF|(21)12345678
+Options: segments=4
+Encoder: databarexpandedstackedcomposite
 ```
 
 ![](images/databarexpandedstackedcomposite-1.png)
@@ -130,9 +127,9 @@ GS1 DataBar Truncated Composite
 -------------------------------
 
 ```
-0 0 moveto ((01)03612345678904|(11)990102) ()
-/databartruncatedcomposite
-/uk.co.terryburton.bwipp findresource exec
+Data:    (01)03612345678904|(11)990102
+Options: 
+Encoder: databartruncatedcomposite
 ```
 
 ![](images/databartruncatedcomposite-1.png)
@@ -141,9 +138,9 @@ GS1 DataBar Stacked Composite
 -----------------------------
 
 ```
-0 0 moveto ((01)03412345678900|(17)010200) ()
-/databarstackedcomposite
-/uk.co.terryburton.bwipp findresource exec
+Data:    (01)03412345678900|(17)010200
+Options: 
+Encoder: databarstackedcomposite
 ```
 
 ![](images/databarstackedcomposite-1.png)
@@ -152,11 +149,9 @@ GS1 DataBar Limited Composite
 -----------------------------
 
 ```
-0 0 moveto
-((01)03512345678907|(21)abcdefghijklmnopqrstuv)
-()
-/databarlimitedcomposite
-/uk.co.terryburton.bwipp findresource exec
+Data:    (01)03512345678907|(21)abcdefghijklmnopqrstuv
+Options: 
+Encoder: databarlimitedcomposite
 ```
 
 ![](images/databarlimitedcomposite-1.png)
@@ -167,8 +162,9 @@ GS1-128 Composite
 GS1-128 Composite with a CC-A 2D component:
 
 ```
-0 0 moveto ((01)03212345678906|(21)A1B2C3D4E5F6G7H8) ()
-/gs1-128composite /uk.co.terryburton.bwipp findresource exec
+Data:    (01)03212345678906|(21)A1B2C3D4E5F6G7H8
+Options: 
+Encoder: gs1-128composite
 ```
 
 ![](images/ean128composite-1.png)
@@ -176,10 +172,9 @@ GS1-128 Composite with a CC-A 2D component:
 GS1-128 Composite with a CC-C 2D component:
 
 ```
-0 0 moveto
-((00)030123456789012340|(02)13012345678909(37)24(10)1234567ABCDEFG)
-(ccversion=c)
-/gs1-128composite /uk.co.terryburton.bwipp findresource exec
+Data:    (00)030123456789012340|(02)13012345678909(37)24(10)1234567ABCDEFG
+Options: ccversion=c
+Encoder: gs1-128composite
 ```
 
 ![](images/ean128composite-2.png)
@@ -190,8 +185,9 @@ CC-A
 Isolated CC-A 2D component:
 
 ```
-0 0 moveto ((01)95012345678903) (ccversion=a cccolumns=3)
-/gs1-cc /uk.co.terryburton.bwipp findresource exec
+Data:    (01)95012345678903
+Options: ccversion=a cccolumns=3
+Encoder: gs1-cc
 ```
 
 ![](images/gs1composite-1.png)
@@ -202,9 +198,9 @@ CC-B
 Isolated CC-B 2D component:
 
 ```
-0 0 moveto
-((01)95012345678903(3103)000123) (ccversion=b cccolumns=4)
-/gs1-cc /uk.co.terryburton.bwipp findresource exec
+Data:    (01)95012345678903(3103)000123
+Options: ccversion=b cccolumns=4
+Encoder: gs1-cc
 ```
 
 ![](images/gs1composite-2.png)
@@ -215,10 +211,9 @@ CC-C
 Isolated CC-C 2D component:
 
 ```
-0 0 moveto
-((02)13012345678909(37)24(10)1234567ABCDEFG)
-(ccversion=c cccolumns=5)
-/gs1-cc /uk.co.terryburton.bwipp findresource exec
+Data:    (02)13012345678909(37)24(10)1234567ABCDEFG
+Options: ccversion=c cccolumns=5
+Encoder: gs1-cc
 ```
 
 ![](images/gs1composite-3.png)

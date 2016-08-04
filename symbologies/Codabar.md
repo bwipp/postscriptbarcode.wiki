@@ -22,10 +22,9 @@ Standards: ANSI/AIM BC3 - USS Codabar, BS EN 798.
 ### Example
 
 ```
-0 0 moveto
-(A0123456789B)
-(includecheck includetext includecheckintext)
-/rationalizedCodabar /uk.co.terryburton.bwipp findresource exec
+Data:    A0123456789B
+Options: includecheck includetext includecheckintext
+Encoder: rationalizedCodabar
 ```
 
 ![](images/codabar-1.png)

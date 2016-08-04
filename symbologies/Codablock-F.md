@@ -25,26 +25,25 @@ Standards: USS Codablock F.
 ### Examples
 
 ```
-0 0 moveto (Codablock F) ()
-/codablockf /uk.co.terryburton.bwipp findresource exec
+Data:    Codablock F
+Options: 
+Encoder: codablockf
 ```
 
 ![](images/codablockf-1.png)
 
 ```
-0 0 moveto
-(CODABLOCK F 34567890123456789010040digit)
-(columns=8 rows=5)
-/codablockf /uk.co.terryburton.bwipp findresource exec
+Data:    CODABLOCK F 34567890123456789010040digit
+Options: columns=8 rows=5
+Encoder: codablockf
 ```
 
 ![](images/codablockf-2.png)
 
 ```
-0 0 moveto
-(Short bars, fat seperators)
-(columns=10 rows=8 rowheight=6 sepheight=2)
-/codablockf /uk.co.terryburton.bwipp findresource exec
+Data:    Short bars, fat seperators
+Options: columns=10 rows=8 rowheight=6 sepheight=2
+Encoder: codablockf
 ```
 
 ![](images/codablockf-3.png)

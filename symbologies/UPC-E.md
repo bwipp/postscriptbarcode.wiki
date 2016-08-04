@@ -26,13 +26,15 @@ Standards: ISO/IEC 15420, BS EN 797, GS1 General Specifications.
 Identical symbols, input provided with and without a check digit:
 
 ```
-0 0 moveto (01234565) (includetext)
-/upce /uk.co.terryburton.bwipp findresource exec
+Data:    01234565
+Options: includetext
+Encoder: upce
 ```
 
 ```
-0 0 moveto (0123456) (includetext)
-/upce /uk.co.terryburton.bwipp findresource exec
+Data:    0123456
+Options: includetext
+Encoder: upce
 ```
 
 ![](images/upce-1.png)
@@ -40,8 +42,9 @@ Identical symbols, input provided with and without a check digit:
 A truncated symbol:
 
 ```
-0 0 moveto (01234565) (includetext height=0.5)
-/upce /uk.co.terryburton.bwipp findresource exec
+Data:    01234565
+Options: includetext height=0.5
+Encoder: upce
 ```
 
 ![](images/upce-2.png)

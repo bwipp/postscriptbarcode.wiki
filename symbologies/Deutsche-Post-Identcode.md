@@ -19,13 +19,15 @@ Also known as: DHL Identcode.
 Identical symbols, input provided with an without a check digit:
 
 ```
-0 0 moveto (563102430313) (includetext)
-/identcode /uk.co.terryburton.bwipp findresource exec
+Data:    563102430313
+Options: includetext
+Encoder: identcode
 ```
 
 ```
-0 0 moveto (56310243031) (includetext)
-/identcode /uk.co.terryburton.bwipp findresource exec
+Data:    56310243031
+Options: includetext
+Encoder: identcode
 ```
 
 ![](images/identcode-1.png)

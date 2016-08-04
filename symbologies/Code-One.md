@@ -21,29 +21,33 @@ Standards: AIM USS - Code One.
 ### Examples
 
 ```
-0 0 moveto (Code One) ()
-/codeone /uk.co.terryburton.bwipp findresource exec
+Data:    Code One
+Options: 
+Encoder: codeone
 ```
 
 ![](images/codeone-1.png)
 
 ```
-0 0 moveto (Code One) (version=C)
-/codeone /uk.co.terryburton.bwipp findresource exec
+Data:    Code One
+Options: version=C
+Encoder: codeone
 ```
 
 ![](images/codeone-2.png)
 
 ```
-0 0 moveto (Code One) (version=T-32)
-/codeone /uk.co.terryburton.bwipp findresource exec
+Data:    Code One
+Options: version=T-32
+Encoder: codeone
 ```
 
 ![](images/codeone-3.png)
 
 ```
-0 0 moveto (406990) (version=S-10)
-/codeone /uk.co.terryburton.bwipp findresource exec
+Data:    406990
+Options: version=S-10
+Encoder: codeone
 ```
 
 ![](images/codeone-4.png)

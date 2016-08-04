@@ -15,13 +15,15 @@ Also known as: Code 32, IMH, Radix 32.
 Identical symbols, input provided with and without a check digit:
 
 ```
-0 0 moveto (012345676) (includetext)
-/code32 /uk.co.terryburton.bwipp findresource exec
+Data:    012345676
+Options: includetext
+Encoder: code32
 ```
 
 ```
-0 0 moveto (01234567) (includetext)
-/code32 /uk.co.terryburton.bwipp findresource exec
+Data:    01234567
+Options: includetext
+Encoder: code32
 ```
 
 ![](images/code32-1.png)

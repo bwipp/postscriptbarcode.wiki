@@ -27,15 +27,17 @@ Standards: ISO/IEC 24728, AIM ISS - MicroPDF417.
 ### Examples
 
 ```
-0 0 moveto (MicroPDF417) ()
-/micropdf417 /uk.co.terryburton.bwipp findresource exec
+Data:    MicroPDF417
+Options: 
+Encoder: micropdf417
 ```
 
 ![](images/micropdf417-1.png)
 
 ```
-0 0 moveto (MicroP^068F417) (parse rows=15 columns=4)
-/micropdf417 /uk.co.terryburton.bwipp findresource exec
+Data:    MicroP^068F417
+Options: parse rows=15 columns=4
+Encoder: micropdf417
 ```
 
 ![](images/micropdf417-2.png)

@@ -30,13 +30,15 @@ Standards: ISO/IEC 15420, BS EN 797, GS1 General Specifications.
 Identical symbols, input provided with and without a check digit:
 
 ```
-0 0 moveto (9771473968012) (includetext guardwhitespace)
-/ean13 /uk.co.terryburton.bwipp findresource exec
+Data:    9771473968012
+Options: includetext guardwhitespace
+Encoder: ean13
 ```
 
 ```
-0 0 moveto (977147396801) (includetext guardwhitespace)
-/ean13 /uk.co.terryburton.bwipp findresource exec
+Data:    977147396801
+Options: includetext guardwhitespace
+Encoder: ean13
 ```
 
 ![](images/ean13-1.png)
@@ -44,8 +46,9 @@ Identical symbols, input provided with and without a check digit:
 A symbol that includes a [five-digit add-on](EAN-5):
 
 ```
-0 0 moveto (9771473968012 54499) (includetext guardwhitespace)
-/ean13 /uk.co.terryburton.bwipp findresource exec
+Data:    9771473968012 54499
+Options: includetext guardwhitespace
+Encoder: ean13
 ```
 
 ![](images/ean13-2.png)

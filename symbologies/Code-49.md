@@ -29,23 +29,25 @@ Standards: ANSI/AIM BC6 - USS Code 49.
 ### Examples
 
 ```
-0 0 moveto (MULTIPLE ROWS IN CODE 49) ()
-/code49 /uk.co.terryburton.bwipp findresource exec
+Data:    MULTIPLE ROWS IN CODE 49
+Options: 
+Encoder: code49
 ```
 
 ![](images/code49-1.png)
 
 ```
-0 0 moveto (CODE 49) (rows=8)
-/code49 /uk.co.terryburton.bwipp findresource exec
+Data:    CODE 49
+Options: rows=8
+Encoder: code49
 ```
 
 ![](images/code49-2.png)
 
 ```
-0 0 moveto
-(Short bars, fat seperators) (rows=8 rowheight=6 sepheight=2)
-/code49 /uk.co.terryburton.bwipp findresource exec
+Data:    Short bars, fat seperators
+Options: rows=8 rowheight=6 sepheight=2
+Encoder: code49
 ```
 
 ![](images/code49-3.png)

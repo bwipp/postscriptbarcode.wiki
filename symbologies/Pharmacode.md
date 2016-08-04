@@ -17,8 +17,9 @@ Variants:
 ### Example
 
 ```
-0 0 moveto (117480) ()
-/pharmacode /uk.co.terryburton.bwipp findresource exec
+Data:    117480
+Options: 
+Encoder: pharmacode
 ```
 
 ![](images/pharmacode-1.png)

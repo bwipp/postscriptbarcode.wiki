@@ -31,13 +31,15 @@ Standards: ISO 2108, ISO/IEC 15420, BS EN 797, GS1 General Specifications.
 Identical symbols, input provided with and without an ISBN check digit:
 
 ```
-0 0 moveto (978-1-873671-00-9) (includetext)
-/isbn /uk.co.terryburton.bwipp findresource exec
+Data:    978-1-873671-00-9
+Options: includetext
+Encoder: isbn
 ```
 
 ```
-0 0 moveto (978-1-873671-00) (includetext)
-/isbn /uk.co.terryburton.bwipp findresource exec
+Data:    978-1-873671-00
+Options: includetext
+Encoder: isbn
 ```
 
 ![](images/isbn-1.png)
@@ -45,8 +47,9 @@ Identical symbols, input provided with and without an ISBN check digit:
 An ISBN with a [five-digit add-on](EAN-5):
 
 ```
-0 0 moveto (978-1-873671-00-9 54499) (includetext guardwhitespace)
-/isbn /uk.co.terryburton.bwipp findresource exec
+Data:    978-1-873671-00-9 54499
+Options: includetext guardwhitespace
+Encoder: isbn
 ```
 
 ![](images/isbn-2.png)
@@ -54,13 +57,15 @@ An ISBN with a [five-digit add-on](EAN-5):
 The following ISBN-10 input will be automatically upgraded to a valid ISBN-13 symbol:
 
 ```
-0 0 moveto (1-86074-271-2) (includetext)
-/isbn /uk.co.terryburton.bwipp findresource exec
+Data:    1-86074-271-2
+Options: includetext
+Encoder: isbn
 ```
 
 ```
-0 0 moveto (1-86074-271) (includetext)
-/isbn /uk.co.terryburton.bwipp findresource exec
+Data:    1-86074-271
+Options: includetext
+Encoder: isbn
 ```
 
 ![](images/isbn-3.png)
@@ -72,13 +77,15 @@ Note that ISBN-10 is legacy format not for use at P.O.S.
 The following will generate an obsolete ISBN-10 symbol:
 
 ```
-0 0 moveto (1-86074-271-8) (legacy includetext guardwhitespace)
-/isbn /uk.co.terryburton.bwipp findresource exec
+Data:    1-86074-271-8
+Options: legacy includetext guardwhitespace
+Encoder: isbn
 ```
 
 ```
-0 0 moveto (1-86074-271) (legacy includetext guardwhitespace)
-/isbn /uk.co.terryburton.bwipp findresource exec
+Data:    1-86074-271
+Options: legacy includetext guardwhitespace
+Encoder: isbn
 ```
 
 ![](images/isbn-4.png)

@@ -26,13 +26,15 @@ A sequence variant is a two-digit number that usually starts at zero and is incr
 Identical symbols, input provided with and without an ISSN check digit and having sequence number _00_:
 
 ```
-0 0 moveto (0317-8471 00) (includetext guardwhitespace)
-/issn /uk.co.terryburton.bwipp findresource exec
+Data:    0317-8471 00
+Options: includetext guardwhitespace
+Encoder: issn
 ```
 
 ```
-0 0 moveto (0317-847 00) (includetext guardwhitespace)
-/issn /uk.co.terryburton.bwipp findresource exec
+Data:    0317-847 00
+Options: includetext guardwhitespace
+Encoder: issn
 ```
 
 ![](images/issn-1.png)
@@ -40,13 +42,15 @@ Identical symbols, input provided with and without an ISSN check digit and havin
 An ISSN with sequence number _03_ and a [two-digit add-on](EAN-2) representing issue number _17_:
 
 ```
-0 0 moveto (0317-8471 03 17) (includetext guardwhitespace)
-/issn /uk.co.terryburton.bwipp findresource exec
+Data:    0317-8471 03 17
+Options: includetext guardwhitespace
+Encoder: issn
 ```
 
 ```
-0 0 moveto (0317-847 03 17) (includetext guardwhitespace)
-/issn /uk.co.terryburton.bwipp findresource exec
+Data:    0317-847 03 17
+Options: includetext guardwhitespace
+Encoder: issn
 ```
 
 ![](images/issn-2.png)

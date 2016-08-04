@@ -22,13 +22,15 @@ Variants:
 Identical PZN7 symbols, input provided with and without a check digit:
 
 ```
-0 0 moveto (1234562) (includetext)
-/pzn /uk.co.terryburton.bwipp findresource exec
+Data:    1234562
+Options: includetext
+Encoder: pzn
 ```
 
 ```
-0 0 moveto (123456) (includetext)
-/pzn /uk.co.terryburton.bwipp findresource exec
+Data:    123456
+Options: includetext
+Encoder: pzn
 ```
 
 ![](images/pzn-1.png)
@@ -36,13 +38,15 @@ Identical PZN7 symbols, input provided with and without a check digit:
 Identical PZN8 symbols, input provided with and without a check digit:
 
 ```
-0 0 moveto (0275808) (pzn8 includetext)
-/pzn /uk.co.terryburton.bwipp findresource exec
+Data:    0275808
+Options: pzn8 includetext
+Encoder: pzn
 ```
 
 ```
-0 0 moveto (02758089) (pzn8 includetext)
-/pzn /uk.co.terryburton.bwipp findresource exec
+Data:    02758089
+Options: pzn8 includetext
+Encoder: pzn
 ```
 
 ![](images/pzn-2.png)

@@ -21,15 +21,17 @@ Standards: ISO/IEC 16390, ANSI/AIM BC2 - USS Interleaved 2 of 5, BS EN 801.
 ### Examples
 
 ```
-0 0 moveto (0123456789) ()
-/interleaved2of5 /uk.co.terryburton.bwipp findresource exec
+Data:    0123456789
+Options: 
+Encoder: interleaved2of5
 ```
 
 ![](images/itf-1.png)
 
 ```
-0 0 moveto (2401234567) (includecheck includetext includecheckintext)
-/interleaved2of5 /uk.co.terryburton.bwipp findresource exec
+Data:    2401234567
+Options: includecheck includetext includecheckintext
+Encoder: interleaved2of5
 ```
 
 ![](images/itf-2.png)

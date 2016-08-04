@@ -27,8 +27,9 @@ Standards: ISO/IEC 18004, JIS X 0510, ITS - QR Code, AIM ISS - QR Code.
 ### Examples
 
 ```
-0 0 moveto (01234567) ()
-/microqrcode /uk.co.terryburton.bwipp findresource exec
+Data:    01234567
+Options: 
+Encoder: microqrcode
 ```
 
 ![](images/qrcode-5.png)

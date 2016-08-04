@@ -31,24 +31,25 @@ Standards: ANSI/AIM BC7 - USS Code 16K, BS EN 12323.
 ### Examples
 
 ```
-0 0 moveto (Abcd-1234567890-wxyZ) ()
-/code16k /uk.co.terryburton.bwipp findresource exec
+Data:    Abcd-1234567890-wxyZ
+Options: 
+Encoder: code16k
 ```
 
 ![](images/code16k-1.png)
 
 ```
-0 0 moveto (Code 16K) (rows=10)
-/code16k /uk.co.terryburton.bwipp findresource exec
+Data:    Code 16K
+Options: rows=10
+Encoder: code16k
 ```
 
 ![](images/code16k-2.png)
 
 ```
-0 0 moveto
-(Short bars, fat seperators)
-(rows=8 rowheight=5 sepheight=2)
-/code16k /uk.co.terryburton.bwipp findresource exec
+Data:    Short bars, fat seperators
+Options: rows=8 rowheight=5 sepheight=2
+Encoder: code16k
 ```
 
 ![](images/code16k-3.png)

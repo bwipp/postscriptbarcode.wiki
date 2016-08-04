@@ -24,40 +24,41 @@ Standards: ISO/IEC 24778, ANSI/AIM BC13 - ISS Aztec Code.
 ### Examples
 
 ```
-0 0 moveto (This is Aztec Code) ()
-/azteccode /uk.co.terryburton.bwipp findresource exec
+Data:    This is Aztec Code
+Options: 
+Encoder: azteccode
 ```
 
 ![](images/aztec-1.png)
 
 ```
-0 0 moveto
-(This is ^065ztec Code)
-(parse eclevel=50 ecaddchars=0)
-/azteccode /uk.co.terryburton.bwipp findresource exec
+Data:    This is ^065ztec Code
+Options: parse eclevel=50 ecaddchars=0
+Encoder: azteccode
 ```
 
 ![](images/aztec-6.png)
 
 ```
-0 0 moveto (ABC123) (layers=3 format=full)
-/azteccode /uk.co.terryburton.bwipp findresource exec
+Data:    ABC123
+Options: layers=3 format=full
+Encoder: azteccode
 ```
 
 ![](images/aztec-2.png)
 
 ```
-0 0 moveto (ABC123) (format=compact)
-/azteccode /uk.co.terryburton.bwipp findresource exec
+Data:    ABC123
+Options: format=compact
+Encoder: azteccode
 ```
 
 ![](images/aztec-5.png)
 
 ```
-0 0 moveto
-(00100111001000000101001101111000010100111100101000000110)
-(raw)
-/azteccode /uk.co.terryburton.bwipp findresource exec
+Data:    00100111001000000101001101111000010100111100101000000110
+Options: raw
+Encoder: azteccode
 ```
 
 ![](images/aztec-4.png)

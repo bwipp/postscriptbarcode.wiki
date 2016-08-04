@@ -20,15 +20,17 @@ Standards: ANSI/AIM BC5 - USS Code 93, ITS 93i.
 ### Examples
 
 ```
-0 0 moveto (Code93Ext!) (includecheck)
-/code93ext /uk.co.terryburton.bwipp findresource exec
+Data:    Code93Ext!
+Options: includecheck
+Encoder: code93ext
 ```
 
 ![](images/code93ext-1.png)
 
 ```
-0 0 moveto (Code93^029Extended) (parse includecheck)
-/code93ext /uk.co.terryburton.bwipp findresource exec
+Data:    Code93^029Extended
+Options: parse includecheck
+Encoder: code93ext
 ```
 
 ![](images/code93ext-2.png)

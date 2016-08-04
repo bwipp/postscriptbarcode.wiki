@@ -25,8 +25,9 @@ HIBC Code 39
 ------------
 
 ```
-0 0 moveto (A123BJC5D6E71) (includetext)
-/hibccode39 /uk.co.terryburton.bwipp findresource exec
+Data:    A123BJC5D6E71
+Options: includetext
+Encoder: hibccode39
 ```
 
 ![](images/hibccode39-1.png)
@@ -35,8 +36,9 @@ HIBC Code 128
 -------------
 
 ```
-0 0 moveto (A123BJC5D6E71) (includetext)
-/hibccode128 /uk.co.terryburton.bwipp findresource exec
+Data:    A123BJC5D6E71
+Options: includetext
+Encoder: hibccode128
 ```
 
 ![](images/hibccode128-1.png)
@@ -45,8 +47,9 @@ HIBC PDF417
 -----------
 
 ```
-0 0 moveto (A123BJC5D6E71) ()
-/hibcpdf417 /uk.co.terryburton.bwipp findresource exec
+Data:    A123BJC5D6E71
+Options: 
+Encoder: hibcpdf417
 ```
 
 ![](images/hibcpdf417-1.png)
@@ -55,8 +58,9 @@ HIBC MicroPDF417
 ----------------
 
 ```
-0 0 moveto (A123BJC5D6E71) ()
-/hibcmicropdf417 /uk.co.terryburton.bwipp findresource exec
+Data:    A123BJC5D6E71
+Options: 
+Encoder: hibcmicropdf417
 ```
 
 ![](images/hibcmicropdf417-1.png)
@@ -65,8 +69,9 @@ HIBC QR Code
 ------------
 
 ```
-0 0 moveto (A123BJC5D6E71) ()
-/hibcqrcode /uk.co.terryburton.bwipp findresource exec
+Data:    A123BJC5D6E71
+Options: 
+Encoder: hibcqrcode
 ```
 
 ![](images/hibcqrcode-1.png)
@@ -75,8 +80,9 @@ HIBC Data Matrix
 ----------------
 
 ```
-0 0 moveto (A123BJC5D6E71) ()
-/hibcdatamatrix /uk.co.terryburton.bwipp findresource exec
+Data:    A123BJC5D6E71
+Options: 
+Encoder: hibcdatamatrix
 ```
 
 ![](images/hibcdatamatrix-1.png)
@@ -85,8 +91,9 @@ HIBC Codablock F
 ----------------
 
 ```
-0 0 moveto (A123BJC5D6E71) ()
-/hibccodablockf /uk.co.terryburton.bwipp findresource exec
+Data:    A123BJC5D6E71
+Options: 
+Encoder: hibccodablockf
 ```
 
 ![](images/hibccodablockf-1.png)

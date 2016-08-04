@@ -14,8 +14,9 @@ Flattermarken
 ### Example
 
 ```
-0 0 moveto (1304) (inkspread=-1)
-/flattermarken /uk.co.terryburton.bwipp findresource exec
+Data:    1304
+Options: inkspread=-1
+Encoder: flattermarken
 ```
 
 ![](images/flattermarken-1.png)

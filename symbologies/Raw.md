@@ -10,8 +10,9 @@ The **raw** encoder is used for directly specifying the space/bar succession of 
 ### Example
 
 ```
-0 0 moveto (331132131313411122131311333213114131131221323) (height=0.5)
-/raw /uk.co.terryburton.bwipp findresource exec
+Data:    331132131313411122131311333213114131131221323
+Options: height=0.5
+Encoder: raw
 ```
 
 ![](images/raw-1.png)

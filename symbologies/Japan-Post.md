@@ -13,8 +13,9 @@ The **Japan Post 4 state barcode** symbology is used by the Japan Post service t
 ### Example
 
 ```
-0 0 moveto (6540123789-A-K-Z) ()
-/japanpost /uk.co.terryburton.bwipp findresource exec
+Data:    6540123789-A-K-Z
+Options: 
+Encoder: japanpost
 ```
 
 ![](images/japanpost-1.png)

@@ -15,8 +15,9 @@ Also known as: RM4SCC, CBC.
 ### Example
 
 ```
-0 0 moveto (LE28HS9Z) (includetext)
-/royalmail /uk.co.terryburton.bwipp findresource exec
+Data:    LE28HS9Z
+Options: includetext
+Encoder: royalmail
 ```
 
 ![](images/rm4scc-1.png)

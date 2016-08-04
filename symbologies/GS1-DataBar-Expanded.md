@@ -29,8 +29,9 @@ Standards: ISO/IEC 24724, ITS Reduced Space Symbology (RSS), AIM ISS - Reduced S
 ### Examples
 
 ```
-0 0 moveto ((01)95012345678903(3103)000123) ()
-/databarexpanded /uk.co.terryburton.bwipp findresource exec
+Data:    (01)95012345678903(3103)000123
+Options: 
+Encoder: databarexpanded
 ```
 
 ![](images/databarexpanded-1.png)

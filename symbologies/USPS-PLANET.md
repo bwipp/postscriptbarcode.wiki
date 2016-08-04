@@ -11,8 +11,9 @@ The **USPS PLANET** barcode symbology is used by the US Postal service to encode
 ### Example
 
 ```
-0 0 moveto (01234567890) ()
-/planet /uk.co.terryburton.bwipp findresource
+Data:   01234567890
+Options: 
+Encoder: planet
 ```
 
 ![](images/planet-1.png)

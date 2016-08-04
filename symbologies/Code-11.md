@@ -15,9 +15,9 @@ Also known as: USD-8.
 ### Example
 
 ```
-0 0 moveto
-(0123456789) (includecheck includetext includecheckintext)
-/code11 /uk.co.terryburton.bwipp findresource exec
+Data:    0123456789
+Options: includecheck includetext includecheckintext
+Encoder: code11
 ```
 
 ![](images/code11-1.png)

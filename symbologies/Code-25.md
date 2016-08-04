@@ -27,8 +27,9 @@ Variants:
 ### Examples
 
 ```
-0 0 moveto (01234567) ()
-/code2of5 /uk.co.terryburton.bwipp findresource exec
+Data:    01234567
+Options: 
+Encoder: code2of5
 ```
 
 ![](images/code25-1.png)

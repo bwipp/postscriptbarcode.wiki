@@ -16,8 +16,9 @@ Standards: ISO/IEC 24778, ANSI/AIM BC13 - ISS Aztec Code.
 ### Examples
 
 ```
-0 0 moveto (25) ()
-/aztecrune /uk.co.terryburton.bwipp findresource exec
+Data:    25
+Options: 
+Encoder: aztecrune
 ```
 
 ![](images/aztec-3.png)

@@ -18,13 +18,15 @@ Standards: ISO/IEC 15417, ANSI/AIM BC4-1999 ISS, BS EN 799, GS1 General Specific
 Identical symbols, input provided with and without a check digit:
 
 ```
-0 0 moveto ((01)04601234567893) (includetext)
-/ean14 /uk.co.terryburton.bwipp findresource exec
+Data:    (01)04601234567893
+Options: includetext
+Encoder: ean14
 ```
 
 ```
-0 0 moveto ((01)0460123456789) (includetext)
-/ean14 /uk.co.terryburton.bwipp findresource exec
+Data:    (01)0460123456789
+Options: includetext
+Encoder: ean14
 ```
 
 ![](images/ean14-1.png)

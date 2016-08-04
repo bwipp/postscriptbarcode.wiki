@@ -26,13 +26,15 @@ Standards: ISO/IEC 15420, BS EN 797, GS1 General Specifications.
 Identical symbols, input provided with and without a check digit:
 
 ```
-0 0 moveto (788581014974) (includetext)
-/upca /uk.co.terryburton.bwipp findresource exec
+Data:    788581014974
+Options: includetext
+Encoder: upca
 ```
 
 ```
-0 0 moveto (78858101497) (includetext)
-/upca /uk.co.terryburton.bwipp findresource exec
+Data:    78858101497
+Options: includetext
+Encoder: upca
 ```
 
 ![](images/upca-1.png)
@@ -40,8 +42,9 @@ Identical symbols, input provided with and without a check digit:
 A symbol that includes a [five-digit add-on](EAN-5):
 
 ```
-0 0 moveto (788581014974 54499) (includetext guardwhitespace)
-/upca /uk.co.terryburton.bwipp findresource exec
+Data:    788581014974 54499
+Options: includetext guardwhitespace
+Encoder: upca
 ```
 
 ![](images/upca-2.png)

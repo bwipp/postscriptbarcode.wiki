@@ -25,8 +25,9 @@ Standards: ISO/IEC 15417, ANSI/AIM BC4 - ISS Code 128, BS EN 799.
 ### Example
 
 ```
-0 0 moveto (Count0123456789!) (includetext)
-/code128 /uk.co.terryburton.bwipp findresource exec
+Data:    Count0123456789!
+Options: includetext
+Encoder: code128
 ```
 
 ![](images/code128-1.png)

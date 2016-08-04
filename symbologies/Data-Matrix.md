@@ -31,27 +31,31 @@ Standards: ISO/IEC 16022, ANSI/AIM BC11 - ISS Data Matrix.
 ### Examples
 
 ```
-0 0 moveto (This is Data Matrix) ()
-/datamatrix /uk.co.terryburton.bwipp findresource exec
+Data:    This is Data Matrix
+Options: 
+Encoder: datamatrix
 ```
 
 ```
-0 0 moveto (This is ^068ata Matrix) (parse)
-/datamatrix /uk.co.terryburton.bwipp findresource exec
+Data:    This is ^068ata Matrix
+Options: parse
+Encoder: datamatrix
 ```
 
 ![](images/datamatrix-1.png)
 
 ```
-0 0 moveto (Fixed size) (rows=48 columns=48)
-/datamatrix /uk.co.terryburton.bwipp findresource exec
+Data:    Fixed size
+Options: rows=48 columns=48
+Encoder: datamatrix
 ```
 
 ![](images/datamatrix-2.png)
 
 ```
-0 0 moveto (Rectangular) (format=rectangle version=16x48)
-/datamatrix /uk.co.terryburton.bwipp findresource exec
+Data:    Rectangular
+Options: format=rectangle version=16x48
+Encoder: datamatrix
 ```
 
 ![](images/datamatrix-3.png)

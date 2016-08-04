@@ -25,40 +25,39 @@ Standards: ISO/IEC 16023, ANSI/AIM BC10 - ISS MaxiCode.
 ### Examples
 
 ```
-0 0 moveto (This is MaxiCode) ()
-/maxicode /uk.co.terryburton.bwipp findresource exec
+Data:    This is MaxiCode
+Options: 
+Encoder: maxicode
 ```
 
 ```
-0 0 moveto (This is Maxi^067ode) (parse)
-/maxicode /uk.co.terryburton.bwipp findresource exec
+Data:    This is Maxi^067ode
+Options: parse
+Encoder: maxicode
 ```
 
 ![](images/maxicode-1.png)
 
 ```
-0 0 moveto
-(152382802^029840^029001^0291Z00004951^029UPSN^02906X610^029159^0291234567^0291/1^029^029Y^029634 ALPHA DR^029PITTSBURGH^029PA^029^004)
-(mode=2 parse)
-/maxicode /uk.co.terryburton.bwipp findresource exec
+Data:    152382802^029840^029001^0291Z00004951^029UPSN^02906X610^029159^0291234567^0291/1^029^029Y^029634 ALPHA DR^029PITTSBURGH^029PA^029^004
+Options: mode=2 parse
+Encoder: maxicode
 ```
 
 ![](images/maxicode-2.png)
 
 ```
-0 0 moveto
-(ABC123^029840^029001^0291Z00004951^029UPSN^02906X610^029159^0291234567^0291/1^029^029Y^029634 ALPHA DR^029PITTSBURGH^029PA^029^004)
-(mode=3 parse)
-/maxicode /uk.co.terryburton.bwipp findresource exec
+Data:    ABC123^029840^029001^0291Z00004951^029UPSN^02906X610^029159^0291234567^0291/1^029^029Y^029634 ALPHA DR^029PITTSBURGH^029PA^029^004
+Options: mode=3 parse
+Encoder: maxicode
 ```
 
 ![](images/maxicode-3.png)
 
 ```
-0 0 moveto
-([\)>^03001^02996152382802^029840^029001^0291Z00004951^029UPSN^02906X610^029159^0291234567^0291/1^029^029Y^029634 ALPHA DR^029PITTSBURGH^029PA^029^004)
-(mode=2 parse)
-/maxicode /uk.co.terryburton.bwipp findresource exec
+Data:    [\)>^03001^02996152382802^029840^029001^0291Z00004951^029UPSN^02906X610^029159^0291234567^0291/1^029^029Y^029634 ALPHA DR^029PITTSBURGH^029PA^029^004
+Options: mode=2 parse
+Encoder: maxicode
 ```
 
 ![](images/maxicode-4.png)

@@ -16,8 +16,9 @@ The **USPS FIM** encoder is used to generate static predefined barcode symbols.
 A USPS FIM A symbol:
 
 ```
-0 0 moveto (fima) ()
-/symbol /uk.co.terryburton.bwipp findresource exec
+Data:    fima
+Options: 
+Encoder: symbol
 ```
 
 ![](images/fima-1.png)
@@ -25,8 +26,9 @@ A USPS FIM A symbol:
 A USPS FIM B symbol:
 
 ```
-0 0 moveto (fimb) ()
-/symbol /uk.co.terryburton.bwipp findresource exec
+Data:    fimb
+Options: 
+Encoder: symbol
 ```
 
 ![](images/fimb-1.png)
@@ -34,8 +36,9 @@ A USPS FIM B symbol:
 A USPS FIM C symbol:
 
 ```
-0 0 moveto (fimc) ()
-/symbol /uk.co.terryburton.bwipp findresource exec
+Data:    fimc
+Options: 
+Encoder: symbol
 ```
 
 ![](images/fimc-1.png)
@@ -43,8 +46,9 @@ A USPS FIM C symbol:
 A USPS FIM D symbol:
 
 ```
-0 0 moveto (fimd) ()
-/symbol /uk.co.terryburton.bwipp findresource exec
+Data:    fimd
+Options: 
+Encoder: symbol
 ```
 
 ![](images/fimd-1.png)

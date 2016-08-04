@@ -20,8 +20,9 @@ Variants:
 ### Examples
 
 ```
-0 0 moveto (01234567) (includetext includecheck includecheckintext)
-/iata2of5 /uk.co.terryburton.bwipp findresource exec
+Data:    01234567
+Options: includetext includecheck includecheckintext
+Encoder: iata2of5
 ```
 
 ![](images/code25-2.png)

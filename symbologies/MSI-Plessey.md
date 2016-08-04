@@ -26,25 +26,25 @@ Variants:
 ### Examples
 
 ```
-0 0 moveto (0123456789) (includecheck includetext)
-/msi /uk.co.terryburton.bwipp findresource exec
+Data:    0123456789
+Options: includecheck includetext
+Encoder: msi
 ```
 
 ![](images/msi-1.png)
 
 ```
-0 0 moveto
-(0123456789)
-(includecheck checktype=mod1110 includetext includecheckintext)
-/msi /uk.co.terryburton.bwipp findresource exec
+Data:    0123456789
+Options: includecheck checktype=mod1110 includetext includecheckintext
+Encoder: msi
 ```
 
 ![](images/msi-2.png)
 
 ```
-0 0 moveto (0123456785)
-(includecheck checktype=mod11 badmod11 includetext includecheckintext)
-/msi /uk.co.terryburton.bwipp findresource exec
+Data:    0123456785
+Options: includecheck checktype=mod11 badmod11 includetext includecheckintext
+Encoder: msi
 ```
 
 ![](images/msi-3.png)

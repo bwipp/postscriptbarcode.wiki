@@ -19,8 +19,9 @@ Standards: USPS-STD-11.
 ### Example
 
 ```
-0 0 moveto (0123456709498765432101234567891) (includetext)
-/onecode /uk.co.terryburton.bwipp findresource exec
+Data:    0123456709498765432101234567891
+Options: includetext
+Encoder: onecode
 ```
 
 ![](images/onecode-1.png)

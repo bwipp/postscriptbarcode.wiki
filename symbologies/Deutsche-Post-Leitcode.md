@@ -20,13 +20,15 @@ Also known as: DHL Leitcode.
 Identical symbols, input provided with and without a check digit:
 
 ```
-0 0 moveto (21348075016401) (includetext)
-/leitcode /uk.co.terryburton.bwipp findresource exec
+Data:    21348075016401
+Options: includetext
+Encoder: leitcode
 ```
 
 ```
-0 0 moveto (2134807501640) (includetext)
-/leitcode /uk.co.terryburton.bwipp findresource exec
+Data:    2134807501640
+Options: includetext
+Encoder: leitcode
 ```
 
 ![](images/leitcode-1.png)

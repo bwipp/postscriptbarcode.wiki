@@ -10,8 +10,9 @@ DAFT
 ### Example
 
 ```
-0 0 moveto (FATDAFTDAD) ()
-/daft /uk.co.terryburton.bwipp findresource exec
+Data:    FATDAFTDAD
+Options: 
+Encoder: daft
 ```
 
 ![](images/daft-1.png)

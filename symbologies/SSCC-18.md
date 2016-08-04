@@ -18,13 +18,15 @@ Standards: ISO/IEC 15417, ANSI/AIM BC4-1999 ISS, BS EN 799, GS1 General Specific
 Identical symbols, input provided with and without a check digit:
 
 ```
-0 0 moveto ((00)006141411234567890) (includetext)
-/sscc18 /uk.co.terryburton.bwipp findresource exec
+Data:    (00)006141411234567890
+Options: includetext
+Encoder: sscc18
 ```
 
 ```
-0 0 moveto ((00)00614141123456789) (includetext)
-/sscc18 /uk.co.terryburton.bwipp findresource exec
+Data:    (00)00614141123456789
+Options: includetext
+Encoder: sscc18
 ```
 
 ![](images/sscc18-1.png)

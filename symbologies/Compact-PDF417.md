@@ -27,8 +27,9 @@ Standards: ISO/IEC 15438, DD ENV 12925, AIM USS - PDF417.
 ### Examples
 
 ```
-0 0 moveto (A truncated PDF417) (columns=4)
-/pdf417compact /uk.co.terryburton.bwipp findresource exec
+Data:    A truncated PDF417
+Options: columns=4
+Encoder: pdf417compact
 ```
 
 ![](images/pdf417-3.png)

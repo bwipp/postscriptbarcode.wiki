@@ -27,13 +27,15 @@ Standards: ISO/IEC 15420, BS EN 797, GS1 General Specifications.
 Identical symbols, input provided with and without a check digit:
 
 ```
-0 0 moveto (01335583) (includetext)
-/ean8 /uk.co.terryburton.bwipp findresource exec
+Data:    01335583
+Options: includetext
+Encoder: ean8
 ```
 
 ```
-0 0 moveto (0133558) (includetext)
-/ean8 /uk.co.terryburton.bwipp findresource exec
+Data:    0133558
+Options: includetext
+Encoder: ean8
 ```
 
 ![](images/ean8-1.png)
@@ -41,8 +43,9 @@ Identical symbols, input provided with and without a check digit:
 Truncated with white space guards:
 
 ```
-0 0 moveto (01335583) (includetext height=0.5 guardwhitespace)
-/ean8 /uk.co.terryburton.bwipp findresource exec
+Data:    01335583
+Options: includetext height=0.5 guardwhitespace
+Encoder: ean8
 ```
 
 ![](images/ean8-2.png)

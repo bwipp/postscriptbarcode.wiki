@@ -30,20 +30,23 @@ Standards: ISO/IEC 18004, JIS X 0510, ITS - QR Code, AIM ISS - QR Code.
 ### Examples
 
 ```
-0 0 moveto (QR Code) ()
-/qrcode /uk.co.terryburton.bwipp findresource exec
+Data:    QR Code
+Options: 
+Encoder: qrcode
 ```
 
 ```
-0 0 moveto (QR ^067ode) (parse)
-/qrcode /uk.co.terryburton.bwipp findresource exec
+Data:    QR ^067ode
+Options: parse
+Encoder: qrcode
 ```
 
 ![](images/qrcode-1.png)
 
 ```
-0 0 moveto (QR CODE 1234) (version=10 eclevel=Q)
-/qrcode /uk.co.terryburton.bwipp findresource exec
+Data:    QR CODE 1234
+Options: version=10 eclevel=Q
+Encoder: qrcode
 ```
 
 ![](images/qrcode-2.png)

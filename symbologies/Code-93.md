@@ -23,8 +23,9 @@ Standards: ANSI/AIM BC5 - USS Code 93, ITS 93i.
 ### Examples
 
 ```
-0 0 moveto (CODE93) (includecheck)
-/code93 /uk.co.terryburton.bwipp findresource exec
+Data:    CODE93
+Options: includecheck
+Encoder: code93
 ```
 
 ![](images/code93-1.png)
@@ -32,8 +33,9 @@ Standards: ANSI/AIM BC5 - USS Code 93, ITS 93i.
 Code 93 including a special shift combination `(/)A` representing _!_:
 
 ```
-0 0 moveto (CODE93^SFT/A) (parsefnc includecheck)
-/code93 /uk.co.terryburton.bwipp findresource exec
+Data:    CODE93^SFT/A
+Options: parsefnc includecheck
+Encoder: code93
 ```
 
 ![](images/code93-2.png)

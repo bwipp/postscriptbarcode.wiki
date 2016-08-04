@@ -22,13 +22,15 @@ Standards: ISO/IEC 24724, ITS Reduced Space Symbology (RSS), AIM ISS - Reduced S
 Identical symbols, input provided with and without a check digit:
 
 ```
-0 0 moveto ((01)15012345678907) ()
-/databarlimited /uk.co.terryburton.bwipp findresource exec
+Data:    (01)15012345678907
+Options: 
+Encoder: databarlimited
 ```
 
 ```
-0 0 moveto ((01)1501234567890) ()
-/databarlimited /uk.co.terryburton.bwipp findresource exec
+Data:    (01)1501234567890
+Options: 
+Encoder: databarlimited
 ```
 
 ![](images/databarlimited-1.png)

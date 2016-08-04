@@ -13,8 +13,9 @@ Also known as: Two-Digit Add-On, Two-Digit Supplement, UPC-2
 ### Example
 
 ```
-0 0 moveto (05) (includetext guardwhitespace)
-/ean2 /uk.co.terryburton.bwipp findresource exec
+Data:    05
+Options: includetext guardwhitespace
+Encoder: ean2
 ```
 
 ![](images/ean2-1.png)

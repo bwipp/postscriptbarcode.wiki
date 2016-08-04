@@ -18,8 +18,9 @@ Standards: ISO/IEC 16022, ANSI/AIM BC11 ISS, GS1 General Specifications.
 ### Example
 
 ```
-0 0 moveto ((01)95012345678903(3103)000123) ()
-/gs1datamatrix /uk.co.terryburton.bwipp findresource exec
+Data:    (01)95012345678903(3103)000123
+Options: 
+Encoder: gs1datamatrix
 ```
 
 ![](images/gs1datamatrix-1.png)

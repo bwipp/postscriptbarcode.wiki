@@ -23,8 +23,9 @@ Standards: ANSI/AIM BC12 - USS Channel Code.
 A channel 3 symbol holding the value five:
 
 ```
-0 0 moveto (05) (includetext)
-/channelcode /uk.co.terryburton.bwipp findresource exec
+Data:    05
+Options: includetext
+Encoder: channelcode
 ```
 
 ![](images/channelcode-1.png)
@@ -32,8 +33,9 @@ A channel 3 symbol holding the value five:
 A channel 4 symbol holding the value 123:
 
 ```
-0 0 moveto (123) (includetext)
-/channelcode /uk.co.terryburton.bwipp findresource exec
+Data:    123
+Options: includetext
+Encoder: channelcode
 ```
 
 ![](images/channelcode-2.png)
@@ -41,8 +43,9 @@ A channel 4 symbol holding the value 123:
 A channel 4 symbol holding the value five including optional check bars:
 
 ```
-0 0 moveto (005) (includetext includecheck)
-/channelcode /uk.co.terryburton.bwipp findresource exec
+Data:    005
+Options: includetext includecheck
+Encoder: channelcode
 ```
 
 ![](images/channelcode-3.png)
@@ -50,8 +53,9 @@ A channel 4 symbol holding the value five including optional check bars:
 A channel 3 symbol holding the value 26 with a shorteded finder pattern:
 
 ```
-0 0 moveto (26) (shortfinder includetext)
-/channelcode /uk.co.terryburton.bwipp findresource exec
+Data:    26
+Options: shortfinder includetext
+Encoder: channelcode
 ```
 
 ![](images/channelcode-4.png)

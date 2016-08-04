@@ -26,22 +26,25 @@ Standards: ISO/IEC 16388, ANSI/AIM BC1 - USS Code 39, BS EN 800, MIL STD 1189.
 ### Examples
 
 ```
-0 0 moveto (CODE39) (includetext)
-/code39 /uk.co.terryburton.bwipp findresource exec
+Data:    CODE39
+Options: includetext
+Encoder: code39
 ```
 
 ![](images/code39-1.png)
 
 ```
-0 0 moveto (CODE39) (includecheck includetext includecheckintext)
-/code39 /uk.co.terryburton.bwipp findresource exec
+Data:    CODE39
+Options: includecheck includetext includecheckintext
+Encoder: code39
 ```
 
 ![](images/code39-2.png)
 
 ```
-0 0 moveto (CODE39) (hidestars includecheck includetext)
-/code39 /uk.co.terryburton.bwipp findresource exec
+Data:    CODE39
+Options: hidestars includecheck includetext
+Encoder: code39
 ```
 
 ![](images/code39-3.png)

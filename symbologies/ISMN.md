@@ -31,13 +31,15 @@ Standards: ISO 10957, ISO/IEC 15420, BS EN 797, GS1 General Specifications.
 Identical symbols, input provided with and without an ISMN check digit:
 
 ```
-0 0 moveto (979-0-2600-0043-8) (includetext)
-/ismn /uk.co.terryburton.bwipp findresource exec
+Data:    979-0-2600-0043-8
+Options: includetext
+Encoder: ismn
 ```
 
 ```
-0 0 moveto (979-0-2600-0043) (includetext)
-/ismn /uk.co.terryburton.bwipp findresource exec
+Data:    979-0-2600-0043
+Options: includetext
+Encoder: ismn
 ```
 
 ![](images/ismn-1.png)
@@ -45,13 +47,15 @@ Identical symbols, input provided with and without an ISMN check digit:
 The following ISMN-10 input will be automatically upgraded to a valid ISMN-13 symbol:
 
 ```
-0 0 moveto (M-345-24680-5) (includetext)
-/ismn /uk.co.terryburton.bwipp findresource exec
+Data:    M-345-24680-5
+Options: includetext
+Encoder: ismn
 ```
 
 ```
-0 0 moveto (M-345-24680) (includetext)
-/ismn /uk.co.terryburton.bwipp findresource exec
+Data:    M-345-24680
+Options: includetext
+Encoder: ismn
 ```
 
 ![](images/ismn-2.png)
@@ -63,13 +67,15 @@ Note that ISMN-10 is a legacy format not for use at P.O.S.
 The following will generate an obsolete ISMN-10 symbol:
 
 ```
-0 0 moveto (M-345-24680-5) (legacy includetext guardwhitespace)
-/ismn /uk.co.terryburton.bwipp findresource exec
+Data:    M-345-24680-5
+Options: legacy includetext guardwhitespace
+Encoder: ismn
 ```
 
 ```
-0 0 moveto (M-345-24680) (legacy includetext guardwhitespace)
-/ismn /uk.co.terryburton.bwipp findresource exec
+Data:    M-345-24680
+Options: legacy includetext guardwhitespace
+Encoder: ismn
 ```
 
 ![](images/ismn-3.png)

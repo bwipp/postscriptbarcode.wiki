@@ -21,15 +21,17 @@ Standards: USS Telepen.
 ### Examples
 
 ```
-0 0 moveto (Telepen) (includetext)
-/telepen /uk.co.terryburton.bwipp findresource exec
+Data:    Telepen
+Options: includetext
+Encoder: telepen
 ```
 
 ![](images/telepen-1.png)
 
 ```
-0 0 moveto (Telepen^013) (parse)
-/telepen /uk.co.terryburton.bwipp findresource exec
+Data:    Telepen^013
+Options: parse
+Encoder: telepen
 ```
 
 ![](images/telepen-2.png)

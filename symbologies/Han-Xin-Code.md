@@ -22,8 +22,9 @@ Standards: GB/T 21049-2007.
 ### Examples
 
 ```
-0 0 moveto (Han Xin Code) (version=10 eclevel=L4)
-/hanxin /uk.co.terryburton.bwipp findresource exec
+Data:    Han Xin Code
+Options: version=10 eclevel=L4
+Encoder: hanxin
 ```
 
 ![](images/hanxin-1.png)

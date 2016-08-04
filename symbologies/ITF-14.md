@@ -18,13 +18,15 @@ Standards: ISO/IEC 16390, ANSI/AIM BC2-1995 USS, BS EN 801, GS1 General Specific
 Identical symbols, input provided with and without a check digit:
 
 ```
-0 0 moveto (04601234567893) (includetext)
-/itf14 /uk.co.terryburton.bwipp findresource exec
+Data:    04601234567893
+Options: includetext
+Encoder: itf14
 ```
 
 ```
-0 0 moveto (0460123456789) (includetext)
-/itf14 /uk.co.terryburton.bwipp findresource exec
+Data:    0460123456789
+Options: includetext
+Encoder: itf14
 ```
 
 ![](images/itf-14-1.png)

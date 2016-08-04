@@ -13,8 +13,9 @@ Also known as: Five-Digit Add-On, Five-Digit Supplement, UPC-5
 ### Example
 
 ```
-0 0 moveto (90200) (includetext guardwhitespace)
-/ean5 /uk.co.terryburton.bwipp findresource exec
+Data:    90200
+Options: includetext guardwhitespace
+Encoder: ean5
 ```
 
 ![](images/ean5-1.png)

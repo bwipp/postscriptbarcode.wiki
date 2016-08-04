@@ -25,13 +25,15 @@ Standards: ITS PosiCode.
 Equivalent ways to generate a PosiCode A symbol:
 
 ```
-0 0 moveto (Abc123) ()
-/posicode /uk.co.terryburton.bwipp findresource exec
+Data:    Abc123
+Options: 
+Encoder: posicode
 ```
 
 ```
-0 0 moveto (Abc123) (version=a)
-/posicode /uk.co.terryburton.bwipp findresource exec
+Data:    Abc123
+Options: version=a
+Encoder: posicode
 ```
 
 ![](images/posicode-1.png)
@@ -39,8 +41,9 @@ Equivalent ways to generate a PosiCode A symbol:
 PosiCode A including a _GS_ (ASCII 29) character:
 
 ```
-0 0 moveto (AB^029CD) (parse)
-/posicode /uk.co.terryburton.bwipp findresource exec
+Data:    AB^029CD
+Options: parse
+Encoder: posicode
 ```
 
 ![](images/posicode-2.png)
@@ -48,8 +51,9 @@ PosiCode A including a _GS_ (ASCII 29) character:
 PosiCode A including an _FNC2_ special character:
 
 ```
-0 0 moveto (AB^FNC2CD) (parsefnc)
-/posicode /uk.co.terryburton.bwipp findresource exec
+Data:    AB^FNC2CD
+Options: parsefnc
+Encoder: posicode
 ```
 
 ![](images/posicode-3.png)
@@ -57,8 +61,9 @@ PosiCode A including an _FNC2_ special character:
 PosiCode B symbol with widened bars:
 
 ```
-0 0 moveto (Abc123) (version=b inkspread=-1)
-/posicode /uk.co.terryburton.bwipp findresource exec
+Data:    Abc123
+Options: version=b inkspread=-1
+Encoder: posicode
 ```
 
 ![](images/posicode-4.png)
@@ -68,8 +73,9 @@ PosiCode B symbol with widened bars:
 Limited PosiCode A with narrowed bars:
 
 ```
-0 0 moveto (ABC-12.3) (version=limiteda)
-/posicode /uk.co.terryburton.bwipp findresource exec
+Data:    ABC-12.3
+Options: version=limiteda
+Encoder: posicode
 ```
 
 ![](images/posicode-5.png)
@@ -77,8 +83,9 @@ Limited PosiCode A with narrowed bars:
 Limited PosiCode B:
 
 ```
-0 0 moveto (ABC-12.3) (version=limitedb)
-/posicode /uk.co.terryburton.bwipp findresource exec
+Data:    ABC-12.3
+Options: version=limitedb
+Encoder: posicode
 ```
 
 ![](images/posicode-6.png)

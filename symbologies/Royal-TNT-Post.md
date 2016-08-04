@@ -14,8 +14,9 @@ Also known as: KIX.
 ### Example
 
 ```
-0 0 moveto (1231FZ13XHS) (includetext)
-/kix /uk.co.terryburton.bwipp findresource exec
+Data:    1231FZ13XHS
+Options: includetext
+Encoder: kix
 ```
 
 ![](images/kix-1.png)

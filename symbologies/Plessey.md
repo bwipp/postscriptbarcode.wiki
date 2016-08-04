@@ -23,15 +23,17 @@ Variants:
 Equivalent symbols, the latter displaying the two mandatory check characters:
 
 ```
-0 0 moveto (01234ABCD) (includetext)
-/plessey /uk.co.terryburton.bwipp findresource exec
+Data:    01234ABCD
+Options: includetext
+Encoder: plessey
 ```
 
 ![](images/plessey-1.png)
 
 ```
-0 0 moveto (01234ABCD) (includetext includecheckintext)
-/plessey /uk.co.terryburton.bwipp findresource exec
+Data:    01234ABCD
+Options: includetext includecheckintext
+Encoder: plessey
 ```
 
 ![](images/plessey-2.png)
@@ -39,8 +41,9 @@ Equivalent symbols, the latter displaying the two mandatory check characters:
 A unidirectional symbol:
 
 ```
-0 0 moveto (01234ABCD) (unidirectional)
-/plessey /uk.co.terryburton.bwipp findresource exec
+Data:    01234ABCD
+Options: unidirectional
+Encoder: plessey
 ```
 
 ![](images/plessey-3.png)
