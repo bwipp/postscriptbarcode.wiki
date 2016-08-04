@@ -21,8 +21,9 @@ The **Australia Post 4 State Customer Code** is a barcode used by the Australian
 FCC 62 symbol with character customer data:
 
 ```
-0 0 moveto (6279438541AaaB 155) (custinfoenc=character)
-/auspost /uk.co.terryburton.bwipp findresource exec
+Data:    6279438541AaaB 155
+Options: custinfoenc=character
+Encoder: auspost
 ```
 
 ![](images/auspost-1.png)
@@ -30,8 +31,9 @@ FCC 62 symbol with character customer data:
 FCC 59 symbol with numeric customer data:
 
 ```
-0 0 moveto (593221132401234567) (custinfoenc=numeric)
-/auspost /uk.co.terryburton.bwipp findresource exec
+Data:    593221132401234567
+Options: custinfoenc=numeric
+Encoder: auspost
 ```
 
 ![](images/auspost-2.png)
