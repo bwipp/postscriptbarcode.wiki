@@ -12,8 +12,9 @@ Show human readable text for data in symbol.
 Display the text encoded in this Code 39 symbol:
 
 ```
-0 0 moveto (SEE ME) (includetext)
-/code39 /uk.co.terryburton.bwipp findresource exec
+Data:    SEE ME
+Options: includetext
+Encoder: code39
 ```
 
 ![](images/optincludetext.png)
@@ -33,8 +34,9 @@ The font name for text.
 Customise the human readable text of this USPS POSTNET symbol
 
 ```
-0 0 moveto (64501) (includetext textfont=Times textsize=9)
-/postnet /uk.co.terryburton.bwipp findresource exec
+Data:    64501
+Options: includetext textfont=Times textsize=9
+Encoder: postnet
 ```
 
 ![](images/opttextfont.png)
@@ -53,8 +55,9 @@ The font size of the text in points.
 Customise the human readable text of this USPS POSTNET symbol
 
 ```
-0 0 moveto (64501) (includetext textfont=Times textsize=9)
-/postnet /uk.co.terryburton.bwipp findresource exec
+Data:    64501
+Options: includetext textfont=Times textsize=9
+Encoder: postnet
 ```
 
 ![](images/opttextfont.png)

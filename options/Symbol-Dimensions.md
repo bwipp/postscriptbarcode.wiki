@@ -8,8 +8,9 @@ Height of longest bar, in inches.
 A 1/2 inch tall EAN-13:
 
 ```
-0 0 moveto (977147396801) (includetext height=0.5)
-/ean13 /uk.co.terryburton.bwipp findresource exec
+Data:    977147396801
+Options: includetext height=0.5
+Encoder: ean13
 ```
 
 ![](images/optheight.png)
@@ -29,8 +30,9 @@ Stretch the symbol to precisely this width, in inches.
 A 2 inch wide Code 93 symbol:
 
 ```
-0 0 moveto (TERRY) (width=2)
-/code93 /uk.co.terryburton.bwipp findresource exec
+Data:    TERRY
+Options: width=2
+Encoder: code93
 ```
 
 ![](images/optwidth.png)

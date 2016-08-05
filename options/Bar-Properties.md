@@ -12,8 +12,9 @@ Amount by which to reduce the bar widths to compensate for inkspread, in points.
 Code 39 for a printer with very runny ink:
 
 ```
-0 0 moveto (TEZ) (inkspread=0.6)
-/code39 /uk.co.terryburton.bwipp findresource exec
+Data:    TEZ
+Options: inkspread=0.6
+Encoder: code39
 ```
 
 ![](images/optinkspread.png)

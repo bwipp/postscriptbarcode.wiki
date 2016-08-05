@@ -16,8 +16,9 @@ The font name and size of the add on text in points
 Customise the human readable text of this USPS POSTNET symbol
 
 ```
-0 0 moveto (64501) (includetext textfont=Times textsize=9)
-/postnet /uk.co.terryburton.bwipp findresource exec
+Data:    64501
+Options: includetext textfont=Times textsize=9
+Encoder: postnet
 ```
 
 ![](images/opttextfont.png)

@@ -23,8 +23,9 @@ Display a border around the symbol of the specified width with the specified mar
 Display a customised border around this Codabar symbol:
 
 ```
-0 0 moveto (A3+14-63B) (includetext showborder borderwidth=2 borderbottom=8)
-/rationalizedCodabar /uk.co.terryburton.bwipp findresource exec
+Data:    A3+14-63B
+Options: includetext showborder borderwidth=2 borderbottom=8
+Encoder: rationalizedCodabar
 ```
 
 ![](images/optborder.png)

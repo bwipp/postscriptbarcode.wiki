@@ -8,13 +8,15 @@ In supporting barcode symbologies, when the *parse* option is specified, any ins
 Equivalent symbols:
 
 ```
-0 0 moveto (This is Data Matrix) ()
-/datamatrix /uk.co.terryburton.bwipp findresource exec
+Data:    This is Data Matrix
+Options: 
+Encoder: datamatrix
 ```
 
 ```
-0 0 moveto (This is ^068ata Matrix) (parse)
-/datamatrix /uk.co.terryburton.bwipp findresource exec
+Data:    This is ^068ata Matrix
+Options: parse
+Encoder: datamatrix
 ```
 
 ![](images/optparse.png)
@@ -29,8 +31,9 @@ In supporting barcode symbologies, when the **parsefnc** option is specified, no
 Code 93 including a special shift combination `(/)A` representing _!_:
 
 ```
-0 0 moveto (TERRY^SFT/A) (parsefnc includecheck)
-/code93 /uk.co.terryburton.bwipp findresource exec
+Data:    TERRY^SFT/A
+Options: parsefnc includecheck
+Encoder: code93
 ```
 
 ![](images/optparsefnc.png)
