@@ -1,5 +1,4 @@
-Han Xin Code
-------------
+## Han Xin Code
 
 The **Han Xin Code** symbology is a 2D matrix-style barcode symbology that can encode full 256 character extended-ASCII.
 

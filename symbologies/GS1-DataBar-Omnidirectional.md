@@ -1,5 +1,4 @@
-GS1 DataBar Omnidirectional
----------------------------
+## GS1 DataBar Omnidirectional
 
 **GS1 DataBar Omnidirectional** is a fixed-length, linear barcode symbology that can be used to encode a GTIN-14 for use at point of sale.
 

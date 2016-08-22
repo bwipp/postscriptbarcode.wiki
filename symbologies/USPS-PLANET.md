@@ -1,5 +1,4 @@
-USPS PLANET
------------
+## USPS PLANET
 
 The **USPS PLANET** barcode symbology is used by the US Postal service to encode the ZIP code information on letter mail.
 

@@ -1,5 +1,4 @@
-GS1 QR Code
------------
+## GS1 QR Code
 
 **GS1 QR Code** is an implementation of the [QR Code](QR-Code) barcode symbology with [GS1 formatted data](GS1-Application-Identifier-Standard-Format).
 

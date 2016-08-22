@@ -1,5 +1,4 @@
-Codablock F
------------
+## Codablock F
 
 The **Codablock F** barcode symbology is 2D stacked-linear barcode that consists of a number of stacked [Code 128](Code-128) symbols. It can encode full 256 character extended-ASCII. 
 

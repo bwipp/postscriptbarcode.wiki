@@ -1,5 +1,4 @@
-GS1 DataBar Limited
--------------------
+## GS1 DataBar Limited
 
 **GS1 DataBar Limited** is fixed-length, linear barcode symbology that can be used to encode a GTIN-14 beginning with _0_ or _1_ for in-house applications.
 

@@ -1,5 +1,4 @@
-Data Matrix
------------
+## Data Matrix
 
 The **Data Matrix** symbology is 2D matrix-style barcode that can encode full 256 character extended-ASCII.
 

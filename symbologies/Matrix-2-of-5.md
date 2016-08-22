@@ -1,5 +1,4 @@
-Matrix 2 of 5
--------------
+## Matrix 2 of 5
 
 **Matrix 2 of 5** is a variant of the [Code 2 of 5](Code-25) barcode symbology.
 

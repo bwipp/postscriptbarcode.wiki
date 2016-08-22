@@ -1,5 +1,4 @@
-ITF-14
-------
+## ITF-14
 
 **ITF-14** is an implementation of the [Interleaved 2 of 5](Interleaved-2-of-5) barcode symbology that is typically used to encode a GTIN-14, GTIN-13 or GTIN-12.
 

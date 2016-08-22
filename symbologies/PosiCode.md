@@ -1,5 +1,4 @@
-PosiCode
---------
+## PosiCode
 
 **PosiCode** is a continuous, variable length, non-self-checking, bidirectional barcode symbology that is designed for use within printing processes where it is difficult to precisely control the width of a bar.
 

@@ -1,5 +1,4 @@
-Japan Post 4 State Barcode
---------------------------
+## Japan Post 4 State Barcode
 
 The **Japan Post 4 state barcode** symbology is used by the Japan Post service to encode the delivery point identifier on letter mail.
 

@@ -1,5 +1,4 @@
-QR Code
--------
+## QR Code
 
 The **QR Code** symbology is a 2D matrix-style barcode symbology that can encode full 256 character extended-ASCII.
 

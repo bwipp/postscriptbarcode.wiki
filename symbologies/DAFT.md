@@ -1,5 +1,4 @@
-DAFT
-----
+## DAFT
 
 **DAFT** is an encoder for directly specifying the descender, ascender, full-height, tracker-bar succession for a custom 4 state barcode symbol.
 

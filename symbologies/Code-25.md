@@ -1,5 +1,4 @@
-Code 25
--------
+## Code 25
 
 **Code 2 of 5** is a simple low density numeric barcode symbology.
 

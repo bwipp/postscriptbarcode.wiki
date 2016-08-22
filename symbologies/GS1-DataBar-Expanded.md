@@ -1,5 +1,4 @@
-GS1 DataBar Expanded
---------------------
+## GS1 DataBar Expanded
 
 **GS1 DataBar Expanded** is a variable-length, linear barcode symbology that can be used to encode a  GTIN-14 alongside a number of other application identifiers for use at point of sale.
 

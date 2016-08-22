@@ -1,5 +1,4 @@
-Two-Track Pharmacode
---------------------
+## Two-Track Pharmacode
 
 **Two-Track Pharmacode** is a binary barcode symbology used by the Pharmaceutical industry.
 

@@ -1,5 +1,4 @@
-Aztec Runes
------------
+## Aztec Runes
 
 **Aztec Runes** are a set of small barcode symbols that are used for special applications.
 

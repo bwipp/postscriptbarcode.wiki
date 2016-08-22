@@ -1,5 +1,4 @@
-Raw
----
+## Raw
 
 The **raw** encoder is used for directly specifying the space/bar succession of a custom barcode symbol.
 

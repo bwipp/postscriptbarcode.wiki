@@ -1,5 +1,4 @@
-Code One
---------
+## Code One
 
 **Code One** was the earliest public domain 2D matrix-style barcode. It is used by the health care and recycling industry and can encode full 256 character extended-ASCII.
 

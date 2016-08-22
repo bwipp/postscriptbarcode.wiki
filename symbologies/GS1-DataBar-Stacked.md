@@ -1,5 +1,4 @@
-GS1 DataBar Stacked
--------------------
+## GS1 DataBar Stacked
 
 **GS1 DataBar Stacked** is a fixed-length, stacked linear barcode symbology that can be used to encode a GTIN-14 for in-house applications.
 

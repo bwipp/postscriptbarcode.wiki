@@ -1,5 +1,4 @@
-EAN-5
------
+## EAN-5
 
 **EAN-5** is the five-digit add-on code that accompanies an EAN or UPC type barcode symbol such as an [ISBN](ISBN) or [ISSN](ISSN).
 

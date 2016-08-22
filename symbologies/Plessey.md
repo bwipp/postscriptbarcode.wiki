@@ -1,5 +1,4 @@
-Plessey
--------
+## Plessey
 
 **Plessey** is a continuous, arbitrary length barcode symbology for encoding hexadecimal data.
 

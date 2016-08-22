@@ -1,5 +1,4 @@
-EAN-2
------
+## EAN-2
 
 **EAN-2** is the two-digit add-on code that accompanies a EAN or UPC type barcode symbol such as an [ISBN](ISBN) or [ISSN](ISSN).
 

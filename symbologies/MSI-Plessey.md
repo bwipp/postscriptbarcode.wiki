@@ -1,5 +1,4 @@
-MSI Plessey
------------
+## MSI Plessey
 
 **MSI Plessey** is a continuous, non-self-checking, arbitrary length, numeric barcode symbology.
 

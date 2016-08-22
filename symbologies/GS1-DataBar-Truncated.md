@@ -1,5 +1,4 @@
-GS1 DataBar Truncated
----------------------
+## GS1 DataBar Truncated
 
 **GS1 DataBar Truncated** is a fixed-length, linear barcode symbology that can be used to encode a GTIN-14 for in-house applications.
 

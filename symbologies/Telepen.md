@@ -1,5 +1,4 @@
-Telepen
--------
+## Telepen
 
 **Telepen** is an arbitrary length barcode symbology for encoding all 128 ASCII characters without the need for shift characters.
 

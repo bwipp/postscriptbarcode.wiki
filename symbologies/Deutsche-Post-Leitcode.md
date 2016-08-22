@@ -1,5 +1,4 @@
-Deutsche Post Leitcode
-----------------------
+## Deutsche Post Leitcode
 
 The **Deutsche Post Leitcode** barcode symbology is an implementation of the [Interleaved 2 of 5](Interleaved-2-of-5) barcode that is used by German Post for mail routing.
 

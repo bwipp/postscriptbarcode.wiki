@@ -1,5 +1,4 @@
-Codabar
--------
+## Codabar
 
 **Codabar** is a linear, discrete, self-checking, bidirectional barcode symbology that can encode digits, six symbols and four delimiter characters. It is primarily used by libraries and blood banks, photo labs and FedEx airbills.
 

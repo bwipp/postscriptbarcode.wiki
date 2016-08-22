@@ -1,5 +1,4 @@
-Flattermarken
--------------
+## Flattermarken
 
 **Flattermarken** are identification marks used in book production that facilitate the proper arrangement of bound sections by a book binder.
 

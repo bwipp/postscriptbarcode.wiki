@@ -1,5 +1,4 @@
-Italian Pharmacode
-------------------
+## Italian Pharmacode
 
 **Italian Pharmacode** is a discrete, fixed length, self-checking barcode symbology used for pharmaceutical products in Italy.
 

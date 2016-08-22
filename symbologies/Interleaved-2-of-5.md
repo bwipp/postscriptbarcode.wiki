@@ -1,5 +1,4 @@
-Interleaved 2 of 5
-------------------
+## Interleaved 2 of 5
 
 **Interleaved 2 of 5** is a high-density numeric barcode symbology.
 

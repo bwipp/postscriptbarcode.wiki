@@ -1,5 +1,4 @@
-USPS Intelligent Mail
----------------------
+## USPS Intelligent Mail
 
 The **USPS Intelligent Mail** barcode is used by the US Postal service to encode the delivery and sender information on letter mail.
 

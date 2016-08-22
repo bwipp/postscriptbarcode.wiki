@@ -1,5 +1,4 @@
-Pharmacode
-----------
+## Pharmacode
 
 **Pharmacode** is a binary barcode symbology that is used by the Pharmaceutical industry.
 

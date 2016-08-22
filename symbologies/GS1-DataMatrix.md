@@ -1,5 +1,4 @@
-GS1 DataMatrix
---------------
+## GS1 DataMatrix
 
 **GS1 DataMatrix** is an implementation of the [Data Matrix](Data-Matrix) (ECC 200) barcode symbology with [GS1 formatted](GS1-Application-Identifier-Standard-Format) data.
 

@@ -1,5 +1,4 @@
-ISSN
-----
+## ISSN
 
 An **ISSN** barcode is an [EAN-13](EAN-13) with prefix _977_ used to identify periodicals.
 

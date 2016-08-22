@@ -1,5 +1,4 @@
-Royal TNT Post 4 state barcode
-------------------------------
+## Royal TNT Post 4 state barcode
 
 The **Royal TNT Post 4 state barcode** symbology is used by the Dutch Postal Service to encode the delivery point identifier on letter mail.
 

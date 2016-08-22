@@ -1,5 +1,4 @@
-HIBC Symbols
-------------
+## HIBC Symbols
 
 **HIBC barcodes** use a number of general symbologies as carrier symbols for data structured according to the LIC and PAS structured data definitions.
 

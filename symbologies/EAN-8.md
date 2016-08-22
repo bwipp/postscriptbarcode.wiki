@@ -1,5 +1,4 @@
-EAN-8
------
+## EAN-8
 
 **EAN-8** is a shortened form of the [EAN-13](EAN-13) barcode symbology holding less data that usually carries a GTIN-8.
 

@@ -1,5 +1,4 @@
-Aztec Code
-----------
+## Aztec Code
 
 **Aztec Code** is a 2D matrix-style barcode symbology. It can encode full 256-character extended-ASCII.
 

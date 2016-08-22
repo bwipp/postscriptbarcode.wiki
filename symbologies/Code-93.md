@@ -1,5 +1,4 @@
-Code 93
--------
+## Code 93
 
 **Code 93** is a continuous, variable length, self-checking barcode symbology.
 

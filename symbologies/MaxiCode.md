@@ -1,5 +1,4 @@
-MaxiCode
---------
+## MaxiCode
 
 The **MaxiCode** barcode symbology is a 2D barcode based on a hexagonal matrix surrounding a bulls eye pattern. It can encode a structured carrier message and full 256 character extended-ASCII.
 

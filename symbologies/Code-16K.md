@@ -1,5 +1,4 @@
-Code 16K
---------
+## Code 16K
 
 The **Code 16K** barcode symbology is 2D stacked-linear barcode that can encode full 256 character extended-ASCII with the use of the _FNC4_ shift character.
 

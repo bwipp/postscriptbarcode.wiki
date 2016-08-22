@@ -1,5 +1,4 @@
-ISBN
-----
+## ISBN
 
 An **ISBN** barcode is a variant of [EAN-13](EAN-13) that is used to identify books.
 

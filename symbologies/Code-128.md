@@ -1,5 +1,4 @@
-Code 128
---------
+## Code 128
 
 **Code 128** is an arbitrarily long, high-density barcode symbology that can be used to encode full 256 character extended-ASCII.
 

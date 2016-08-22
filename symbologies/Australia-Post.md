@@ -1,5 +1,4 @@
-Australia Post 4 State Customer Code
-------------------------------------
+## Australia Post 4 State Customer Code
 
 The **Australia Post 4 State Customer Code** is a barcode used by the Australian Postal Service to encode the data on letter mail.
 

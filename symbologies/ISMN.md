@@ -1,5 +1,4 @@
-ISMN
-----
+## ISMN
 
 An **ISMN** barcode is a variant of [EAN-13](EAN-13) with a prefix _979_ that is used to identify printed music.
 

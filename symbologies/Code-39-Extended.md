@@ -1,5 +1,4 @@
-Code 39 Extended
-----------------
+## Code 39 Extended
 
 The **Code 39 Extended** barcode symbology is discrete, variable length and self-checking. It is based on [Code 39](Code-39) but can encode full 128 character ASCII by using shift combinations.
 

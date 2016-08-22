@@ -1,5 +1,4 @@
-Code 49
--------
+## Code 49
 
 The **Code 49** barcode symbology is 2D stacked-linear barcode that can encode 128 character ASCII.
 

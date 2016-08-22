@@ -1,5 +1,4 @@
-EAN-14
-------
+## EAN-14
 
 **EAN-14** is an implementation of the [GS1-128](GS1-128) barcode symbology with _AI (01)_ that is typically used to encode a GTIN-14.
 

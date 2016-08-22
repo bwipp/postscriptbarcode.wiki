@@ -1,5 +1,4 @@
-PZN
----
+## PZN
 
 **PZN** is a discrete, fixed length, self-checking barcode symbology used for pharmaceutical products in Germany.
 

@@ -1,5 +1,4 @@
-Channel Code
-------------
+## Channel Code
 
 **Channel Code** is a linear, continuous, self-checking, bidirectional barcode symbology that encodes between two and seven digits in a short space.
 

@@ -1,5 +1,4 @@
-Code 39
--------
+## Code 39
 
 The **Code 39** barcode symbology is discrete, variable length and self-checking.
 

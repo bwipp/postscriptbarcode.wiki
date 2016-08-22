@@ -1,5 +1,4 @@
-Compact PDF417
---------------
+## Compact PDF417
 
 **Compact PDF417** is a shortened form of the [PDF417](PDF417) barcode that is used in applications where the space for the symbol is restricted.
 

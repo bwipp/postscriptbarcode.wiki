@@ -1,5 +1,4 @@
-Code 11
--------
+## Code 11
 
 **Code 11** is a linear, discrete, non-self-checking, bidirectional, numeric barcode symbology that is primarily used for labelling telecommunication equipment.
 

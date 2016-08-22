@@ -1,5 +1,4 @@
-UPC-E
------
+## UPC-E
 
 **UPC-E** is a compacted form of the [UPC-A](UPC-A) barcode symbology that usually carries a GTIN-12 with a number system of _0_ or _1_ that has been zero compressed.
 

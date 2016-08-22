@@ -1,5 +1,4 @@
-Royal Mail 4 State Customer Code
---------------------------------
+## Royal Mail 4 State Customer Code
 
 The **Royal Mail 4 State Customer Code** is a barcode symbology used by the British Postal Service to encode the postcode and delivery point identifier on letter mail.
 

@@ -1,5 +1,4 @@
-Telepen Numeric
----------------
+## Telepen Numeric
 
 **Telepen Numeric** is a variant of the Telepen symbology for efficient encoding of numeric data.
 

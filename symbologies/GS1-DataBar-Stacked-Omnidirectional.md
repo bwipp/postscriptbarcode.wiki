@@ -1,5 +1,4 @@
-GS1 DataBar Stacked Omnidirectional
------------------------------------
+## GS1 DataBar Stacked Omnidirectional
 
 **GS1 DataBar Stacked Omnidirectional** is a fixed-length, stacked linear barcode symbology that can be used to encode a GTIN-14 for use a point of sale.
 

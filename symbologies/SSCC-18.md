@@ -1,5 +1,4 @@
-SSCC-18
--------
+## SSCC-18
 
 **SSCC-18** is an implementation of the [GS1-128](GS1-128) barcode symbology with _AI (00)_ that is typically used to encode an eighteen-digit shipping container serial number.
 
