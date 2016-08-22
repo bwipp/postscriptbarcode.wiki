@@ -1,17 +1,17 @@
-addontextfont
--------------
+## EAN-UPC Add Ons
 
-addontextsize
--------------
+### addontextfont
+
+### addontextsize
 
 The font name and size of the add on text in points
 
-### Notes
+#### Notes
 
   * The font name must be the literal name of a PostScript available font.
   * These options must be used in combination with the **includetext** option.
 
-### Example
+#### Example
 
 Customise the human readable text of this USPS POSTNET symbol
 
@@ -23,11 +23,9 @@ Encoder: postnet
 
 ![](images/opttextfont.png)
 
-addontextxoffset
-----------------
+### addontextxoffset
 
-addontextyoffset
-----------------
+### addontextyoffset
 
 Overrides the default positioning algorithm for the add on text.
 

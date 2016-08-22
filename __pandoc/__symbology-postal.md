@@ -1,2 +1,2 @@
-## Postal
+## Postal Symbols
 

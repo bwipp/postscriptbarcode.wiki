@@ -1,18 +1,16 @@
-barcolor
---------
+## Symbol Colors
 
-backgroundcolor
----------------
+### barcolor
 
-bordercolor
------------
+### backgroundcolor
 
-textcolor
----------
+### bordercolor
+
+### textcolor
 
 Color of the respective component, either as a hex `RRGGBB` value or a hex `CCMMYYKK` value.
 
-### Examples
+#### Examples
 
 Colorized Code 11 symbol using the RGB colour space:
 

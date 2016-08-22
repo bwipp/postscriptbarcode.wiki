@@ -1,24 +1,21 @@
-showborder
-----------
+## Border Properties
 
-borderwidth
------------
 
-borderleft
-----------
+### showborder
 
-borderright
------------
+### borderwidth
 
-bordertop
----------
+### borderleft
 
-borderbottom
-------------
+### borderright
+
+### bordertop
+
+### borderbottom
 
 Display a border around the symbol of the specified width with the specified margin gap, in points.
 
-### Example
+#### Example
 
 Display a customised border around this Codabar symbol:
 

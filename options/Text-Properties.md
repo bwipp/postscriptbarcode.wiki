@@ -1,13 +1,14 @@
-includetext
------------
+## Text Properties
+
+### includetext
 
 Show human readable text for data in symbol.
 
-### Notes
+#### Notes
 
   * If a character in the data does not have a printable representation then it is not displayed
 
-### Example
+#### Example
 
 Display the text encoded in this Code 39 symbol:
 
@@ -19,17 +20,16 @@ Encoder: code39
 
 ![](images/optincludetext.png)
 
-textfont
---------
+### textfont
 
 The font name for text.
 
-### Notes
+#### Notes
 
   * The font name must be the literal name of a PostScript font that is available to the system.
   * This option should be used in combination with the **includetext** option.
 
-### Example
+#### Example
 
 Customise the human readable text of this USPS POSTNET symbol
 
@@ -41,16 +41,15 @@ Encoder: postnet
 
 ![](images/opttextfont.png)
 
-textsize
---------
+### textsize
 
 The font size of the text in points.
 
-### Note
+#### Note
 
   * This option should be used in combination with the **includetext** option.
 
-### Example
+#### Example
 
 Customise the human readable text of this USPS POSTNET symbol
 
@@ -62,12 +61,11 @@ Encoder: postnet
 
 ![](images/opttextfont.png)
 
-textgaps
---------
+### textgaps
 
 The inter-character spacing of the text.
 
-### Note
+#### Note
 
   * This option should be used in combination with the **textxalign** option.
 

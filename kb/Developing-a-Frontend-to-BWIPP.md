@@ -8,21 +8,21 @@ It would be nice to unify some of these projects but in the meantime this docume
 The author would ideally like any language binding, library or graphical frontend to be representative of the complete functionality of the BWIPP resource and to be maintainable with minimal effort and these guideline help to achieve this goal.
 
 
-### Make Early Contact with the BWIPP Author
+#### Make Early Contact with the BWIPP Author
 
 Contact the author of BWIPP whilst you're still experimenting. I will try not to insist on my own way as it's you that will end up supporting your creation so I want you to be happy with it, but it will help everyone if there is some consistency between your code and the next person's.
 
 **Author's commitment:** If I know about your project then I will make a best efforts commitment to assist with end user support and developer support for any library or application that makes a genuine attempt to adopt the principles given here. Such projects should also feel free to adopt the [BWIPP mailing list](https://groups.google.com/forum/#!forum/postscriptbarcode) if they are so inclined and to request access to extend this wiki.
 
 
-### Use the BWIPP C helper library and bindings...
+#### Use the BWIPP C helper library and bindings...
 
 Be aware that we have produced a C library and language-specific bindings with a common API to help with manipulating the BWIPP resources: https://github.com/bwipp/postscriptbarcode/tree/master/libs
 
 You should attempt to use these where possible as it takes most of the pain out of working with the PostScript. If the API doesn't support something that you need then we can extend the interface as necessary.
 
 
-### ... or at least parse the BWIPP metadata 
+#### ... or at least parse the BWIPP metadata 
 
 If you choose to work directly with the PostScript then it is better to parse the inline metadata rather than embedding a load of static data in your code.
 
@@ -46,12 +46,12 @@ The best strategy is for libraries and graphical frontends to be light on compil
 To fully meet this objective may require extending the barcode.ps metadata to describe the individual options that are available for each encoder. The BWIPP author is certainly interested in having such a discussion so please make contact regarding your requirements.
 
 
-### Let Users Drive BWIPP Directly
+#### Let Users Drive BWIPP Directly
 
 Whether part of your design or as a fall back, allow advanced users to specify the data, options and encoder directly. This will allow them to access BWIPP functionality that you haven't anticipated or chosen to expose via your API or GUI.
 
 
-### Use BWIPP's Error Reporting
+#### Use BWIPP's Error Reporting
 
 Use the BWIPP error reporting mechanism to provide specific error messages to users so that they can understand why a given input is invalid. For example, the following PS procedure can be used to invoke `barcode.ps` and on error will halt with the descriptive text of the error (e.g. `BWIPP ERROR: EAN-13 must be 12 or 13 digits`) written to STDERR which can be intercepted and thrown or displayed in whatever manner is most appropriate.
 
@@ -82,7 +82,7 @@ end
 0 0 moveto (ABC) () /code39 /uk.co.terryburton.bwipp findresource exec
 ```
 
-### Locating the Resource
+#### Locating the Resource
 
 Allow the location of the `barcode.ps` file to be configured by the user so that non-admins users can provide a local version and distributions that deprecate bundled libraries can provide a separately packaged version.
 
@@ -95,12 +95,12 @@ In any case, use the following search order to locate the `barcode.ps` resource:
   5. `/usr/share/libpostscriptbarcode` (Debian's libpostscriptbarcode package)
 
 
-### Displaying the List of Supported Symbologies
+#### Displaying the List of Supported Symbologies
 
 To make the presentation of the list of barcode formats manageable any such list of barcodes should be rendered in the same/similar way as the [web-based generator](http://the-burtons.xyz/barcode-generator/).
 
 
-### Refer Users to the BWIPP Documentation
+#### Refer Users to the BWIPP Documentation
 
 Point your users at the online BWIPP symbologies and options references.
 
@@ -110,7 +110,7 @@ The reference is written these in a way that is fairly environment agnostic but 
   * https://github.com/bwipp/postscriptbarcode/wiki/Options-Reference
 
 
-### Safe Argument Passing
+#### Safe Argument Passing
 
 Pass arguments to BWIPP in an injection-proof way that does not allow users to invoke arbitrary PostScript commands by means of un-escaped `)` or otherwise.
 

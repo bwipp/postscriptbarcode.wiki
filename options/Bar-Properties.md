@@ -1,5 +1,6 @@
-inkspread
----------
+## Bar Properties
+
+### inkspread
 
 Amount by which to reduce the bar widths to compensate for inkspread, in points.
 

@@ -1,2 +1,2 @@
-## Less-used symbols
+## Less-used Symbols
 

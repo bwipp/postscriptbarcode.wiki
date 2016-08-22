@@ -1,5 +1,6 @@
-textxalign
-----------
+## Text Positioning
+
+### textxalign
 
 The **textxalign** option is used to specify where to horizontally position the text.
 
@@ -10,14 +11,13 @@ The **textxalign** option is used to specify where to horizontally position the 
   * `textxalign=offright`
   * `textxalign=justify`
 
-### Notes
+#### Notes
 
   * By default (in the absence of **textxalign** or **textyalign**), each character of text is placed immediately below the corresponding modules where this is possible.
   * Where there isn't such a direct relationship then the default is to position the text centrally beneath the symbol.
 
 
-textyalign
-----------
+### textyalign
 
 The **textyalign** option is used to specify where to vertically position the text.
 
@@ -25,18 +25,16 @@ The **textyalign** option is used to specify where to vertically position the te
   * `textyalign=center`
   * `textyalign=above`
 
-### Notes
+#### Notes
 
   * By default (in the absence of **textxalign** or **textyalign**), each character of text is placed immediately below the corresponding modules where this is possible.
   * Where there isn't such a direct relationship then the default is to position the text centrally beneath the symbol.
 
-textxoffset
------------
+### textxoffset
 
 The horizontal position of the text in points relative to the default position.
 
-textyoffset
------------
+### textyoffset
 
 The vertical position of the text in points relative to the default position.
 
