@@ -16,6 +16,7 @@ INTRO_FILE_HTML = $(PANDOC_DIR)/__introduction.html
 
 define REF_FILES =
   $(PANDOC_DIR)/__symbology-reference.md \
+  __pandoc/__symbology-pos.md \
   symbologies/EAN-13.md \
   symbologies/EAN-8.md \
   symbologies/UPC-A.md \
@@ -23,6 +24,31 @@ define REF_FILES =
   symbologies/ISBN.md \
   symbologies/ISMN.md \
   symbologies/ISSN.md \
+  __pandoc/__symbology-2d.md \
+  symbologies/Aztec-Code.md \
+  symbologies/Aztec-Runes.md \
+  symbologies/Data-Matrix.md \
+  symbologies/Han-Xin-Code.md \
+  symbologies/MicroPDF417.md \
+  symbologies/PDF417.md \
+  symbologies/Compact-PDF417.md \
+  symbologies/QR-Code.md \
+  symbologies/Micro-QR-Code.md \
+  __pandoc/__symbology-1d.md \
+  symbologies/Code-128.md \
+  symbologies/Code-39.md \
+  symbologies/Code-39-Extended.md \
+  symbologies/Code-93.md \
+  symbologies/Code-93-Extended.md \
+  symbologies/Interleaved-2-of-5.md \
+  __pandoc/__symbology-supplychain.md \
+  symbologies/GS1-DataMatrix.md \
+  symbologies/GS1-QR-Code.md \
+  symbologies/GS1-128.md \
+  symbologies/EAN-14.md \
+  symbologies/ITF-14.md \
+  symbologies/SSCC-18.md \
+  __pandoc/__symbology-gs1db.md \
   symbologies/GS1-DataBar-Omnidirectional.md \
   symbologies/GS1-DataBar-Stacked-Omnidirectional.md \
   symbologies/GS1-DataBar-Expanded.md \
@@ -30,27 +56,7 @@ define REF_FILES =
   symbologies/GS1-DataBar-Truncated.md \
   symbologies/GS1-DataBar-Stacked.md \
   symbologies/GS1-DataBar-Limited.md \
-  symbologies/GS1-DataMatrix.md \
-  symbologies/GS1-QR-Code.md \
-  symbologies/GS1-128.md \
-  symbologies/EAN-14.md \
-  symbologies/ITF-14.md \
-  symbologies/SSCC-18.md \
-  symbologies/Aztec-Code.md \
-  symbologies/Aztec-Runes.md \
-  symbologies/Data-Matrix.md \
-  symbologies/MicroPDF417.md \
-  symbologies/PDF417.md \
-  symbologies/Compact-PDF417.md \
-  symbologies/QR-Code.md \
-  symbologies/Micro-QR-Code.md \
-  symbologies/Han-Xin-Code.md \
-  symbologies/Code-128.md \
-  symbologies/Code-39.md \
-  symbologies/Code-39-Extended.md \
-  symbologies/Code-93.md \
-  symbologies/Code-93-Extended.md \
-  symbologies/Interleaved-2-of-5.md \
+  __pandoc/__symbology-postal.md \
   symbologies/Australia-Post.md \
   symbologies/Deutsche-Post-Identcode.md \
   symbologies/Deutsche-Post-Leitcode.md \
@@ -62,11 +68,13 @@ define REF_FILES =
   symbologies/USPS-POSTNET.md \
   symbologies/USPS-PLANET.md \
   symbologies/USPS-FIM-symbols.md \
+  __pandoc/__symbology-pharma.md \
   symbologies/Italian-Pharmacode.md \
   symbologies/Pharmacode.md \
   symbologies/Two-track-Pharmacode.md \
   symbologies/PZN.md \
   symbologies/HIBC-Symbols.md \
+  __pandoc/__symbology-lessused.md \
   symbologies/BC412.md \
   symbologies/Channel-Code.md \
   symbologies/Codabar.md \
@@ -85,10 +93,13 @@ define REF_FILES =
   symbologies/PosiCode.md \
   symbologies/Telepen.md \
   symbologies/Telepen-Numeric.md \
+  __pandoc/__symbology-gs1comp.md \
   symbologies/GS1-Composite-Symbols.md \
+  __pandoc/__symbology-rawtype.md \
   symbologies/DAFT.md \
   symbologies/Flattermarken.md \
   symbologies/Raw.md \
+  __pandoc/__symbology-partial.md \
   symbologies/EAN-2.md \
   symbologies/EAN-5.md \
   symbologies/GS1-Application-Identifier-Standard-Format.md \
@@ -105,7 +116,7 @@ define REF_FILES =
   options/EAN-UPC-Add-ons.md \
   options/EAN-UPC-Guards.md
 endef
- 
+
 define MD_FILES =
   ../README.md \
   kb/Quick-Guide.md \
@@ -154,7 +165,7 @@ $(PDF_DOCS): $(MD_FILES) $(EPS_IMAGES) $(PANDOC_TEMPLATE_LATEX) $(INTRO_FILE_LAT
   -M author="http://bwipp.terryburton.co.uk" \
   -V geometry:a4paper,margin=2cm \
   -B $(INTRO_FILE_LATEX) \
-  --toc --toc-depth=2 \
+  --toc --toc-depth=3 \
   --chapters \
   -o $@ \
   $(MD_FILES)
@@ -165,7 +176,7 @@ $(HTML_DOCS): $(MD_FILES) $(PNG_IMAGES) $(PANDOC_TEMPLATE_HTML) $(INTRO_FILE_HTM
   --data-dir=$(PANDOC_DIR) --template $(notdir $(PANDOC_TEMPLATE_HTML)) \
   -F $(PANDOC_DIR)/__rewritewikilinks.hs \
   -B $(INTRO_FILE_HTML) \
-  --toc --toc-depth=2 \
+  --toc --toc-depth=3 \
   --self-contained \
   -o $@ \
   $(MD_FILES)
