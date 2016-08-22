@@ -1,16 +1,16 @@
-## Royal TNT Post 4 state barcode
+### Royal TNT Post 4 state barcode
 
 The **Royal TNT Post 4 state barcode** symbology is used by the Dutch Postal Service to encode the delivery point identifier on letter mail.
 
 Also known as: KIX.
 
-### Data and Options
+#### Data and Options
 
   * The data may contain any of the following characters from the DPID:
     * Capital letters `A-Z`
     * Digits `0-9`
 
-### Example
+#### Example
 
 ```
 Data:    1231FZ13XHS

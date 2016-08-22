@@ -1,4 +1,4 @@
-## Interleaved 2 of 5
+### Interleaved 2 of 5
 
 **Interleaved 2 of 5** is a high-density numeric barcode symbology.
 
@@ -10,14 +10,14 @@ Variants:
 
 Standards: ISO/IEC 16390, ANSI/AIM BC2 - USS Interleaved 2 of 5, BS EN 801.
 
-### Data and Options
+#### Data and Options
 
   * The data can consist of any number of digits.
   * The **includecheck** option calculates the check digit.
   * The **includecheckintext** option makes the calculated checksum appear in the human readable text.
   * If the length of the symbol including the possible check digit would be odd then the data is prefixed by _0_.
 
-### Examples
+#### Examples
 
 ```
 Data:    0123456789

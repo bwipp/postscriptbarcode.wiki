@@ -1,10 +1,10 @@
-## GS1 DataMatrix
+### GS1 DataMatrix
 
 **GS1 DataMatrix** is an implementation of the [Data Matrix](Data-Matrix) (ECC 200) barcode symbology with [GS1 formatted](GS1-Application-Identifier-Standard-Format) data.
 
 Standards: ISO/IEC 16022, ANSI/AIM BC11 ISS, GS1 General Specifications.
 
-### Data and Options
+#### Data and Options
 
   * The data field input is provided in [GS1 Application Identifier standard format](GS1-Application-Identifier-Standard-Format) starting with the mandatory _(01)_ Application Identifier.
   * The **format** option is used to specify the shape of the symbol, either `square` (default) or `rectangle`. 
@@ -14,7 +14,7 @@ Standards: ISO/IEC 16022, ANSI/AIM BC11 ISS, GS1 General Specifications.
     * With `format=rectangle`: _8x18_, _8x32_, _12x26_, _12x36_, _16x36_, _16x48_
   * If **columns**, **rows** and **version** are unspecified the encoder will default to creating a symbol of the specified **format** that is the minimum size to represent the given data.
 
-### Example
+#### Example
 
 ```
 Data:    (01)95012345678903(3103)000123

@@ -1,4 +1,4 @@
-## Compact PDF417
+### Compact PDF417
 
 **Compact PDF417** is a shortened form of the [PDF417](PDF417) barcode that is used in applications where the space for the symbol is restricted.
 
@@ -12,7 +12,7 @@ Variants:
 
 Standards: ISO/IEC 15438, DD ENV 12925, AIM USS - PDF417.
 
-### Data and Options
+#### Data and Options
 
   * The data field can contain any extended ASCII data.
   * When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent ASCII value, useful for specifying unprintable characters.
@@ -23,7 +23,7 @@ Standards: ISO/IEC 15438, DD ENV 12925, AIM USS - PDF417.
   * The **rowmult** option is used to specify how tall each bar is, with respect to the minimum module width. The default is 3.
   * The **raw** option denotes that the data field is providing the input as a pre-encoded codewords in `^NNN` format, suitable for direct low-level encoding.
 
-### Examples
+#### Examples
 
 ```
 Data:    A truncated PDF417

@@ -1,4 +1,4 @@
-## Pharmacode
+### Pharmacode
 
 **Pharmacode** is a binary barcode symbology that is used by the Pharmaceutical industry.
 
@@ -8,12 +8,12 @@ Variants:
 
   * [Two-track Pharmacode](Two-Track-Pharmacode) is a variant of the Pharmacode barcode.
 
-### Data and Options
+#### Data and Options
 
   * The data field must contain a number between `3` and `131070` inclusive.
   * The **nwidth**, **wwidth** and **swidth** options can be used to specify a custom width (in points) for the narrow bars, wide bars and inter-bar spaces respectively.
 
-### Example
+#### Example
 
 ```
 Data:    117480

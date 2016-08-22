@@ -1,4 +1,4 @@
-## ISMN
+### ISMN
 
 An **ISMN** barcode is a variant of [EAN-13](EAN-13) with a prefix _979_ that is used to identify printed music.
 
@@ -10,7 +10,7 @@ Variants:
 
 Standards: ISO 10957, ISO/IEC 15420, BS EN 797, GS1 General Specifications.
 
-### Data and Options
+#### Data and Options
 
   * The data should contain twelve or thirteen digits separated appropriately by dash characters _-_.
   * The data can also be provided in legacy ISMN-10 format start _M-_ then eight or nine digits separated appropriately by dash characters _-_. This will be automatically upgraded to the ISMN-13 format.
@@ -25,7 +25,7 @@ Standards: ISO 10957, ISO/IEC 15420, BS EN 797, GS1 General Specifications.
     * **ismntextxoffset**: Horizontal position of ISMN text, in points
     * **ismntextyoffset**: Vertical position of ISMN text, in points
 
-### Example ISMN
+#### Example ISMN
 
 Identical symbols, input provided with and without an ISMN check digit:
 
@@ -59,7 +59,7 @@ Encoder: ismn
 
 ![](images/ismn-2.png)
 
-### Example ISMN-10
+#### Example ISMN-10
 
 Note that ISMN-10 is a legacy format not for use at P.O.S.
 

@@ -1,4 +1,4 @@
-## Data Matrix
+### Data Matrix
 
 The **Data Matrix** symbology is 2D matrix-style barcode that can encode full 256 character extended-ASCII.
 
@@ -12,7 +12,7 @@ Variants:
 Standards: ISO/IEC 16022, ANSI/AIM BC11 - ISS Data Matrix.
 
 
-### Data and Options
+#### Data and Options
 
   * The data field can contain any extended ASCII data.
   * When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent ASCII value. This is useful for specifying unprintable characters.
@@ -27,7 +27,7 @@ Standards: ISO/IEC 16022, ANSI/AIM BC11 - ISS Data Matrix.
   * If **columns**, **rows** and **version** are unspecified the encoder will default to creating a symbol of the specified **format** that is the minimum size to represent the given data.
 
 
-### Examples
+#### Examples
 
 ```
 Data:    This is Data Matrix

@@ -1,4 +1,4 @@
-## EAN-8
+### EAN-8
 
 **EAN-8** is a shortened form of the [EAN-13](EAN-13) barcode symbology holding less data that usually carries a GTIN-8.
 
@@ -14,14 +14,14 @@ Variants:
 
 Standards: ISO/IEC 15420, BS EN 797, GS1 General Specifications.
 
-### Data and Options
+#### Data and Options
 
   * The data field takes either seven or eight digits, optionally followed by a space then two or five digits if an [EAN-2](EAN-2) or [EAN-5](EAN-5) add-on is required.
   * If seven digits of primary data are supplied then the check digit is calculated automatically. Otherwise the provided check digit must be correct.
   * The **includetext** option should normally be supplied.
   * The **guardwhitespace** option enables the display of white space guard marks.
 
-### Examples
+#### Examples
 
 Identical symbols, input provided with and without a check digit:
 

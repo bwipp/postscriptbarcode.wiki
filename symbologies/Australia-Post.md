@@ -1,8 +1,8 @@
-## Australia Post 4 State Customer Code
+### Australia Post 4 State Customer Code
 
 The **Australia Post 4 State Customer Code** is a barcode used by the Australian Postal Service to encode the data on letter mail.
 
-### Data and Options
+#### Data and Options
 
   * The first two characters of the data field are digits used to specify the manditory FCC type of the symbols, either `11`, `45`, `59` or `67`.
   * The next eight characters are digits that specify the manditory DPID.
@@ -15,7 +15,7 @@ The **Australia Post 4 State Customer Code** is a barcode used by the Australian
       * Symbols `space` and `#`
   * The maditory Reed-Solomon check bars are calculated automatically.
 
-### Examples
+#### Examples
 
 FCC 62 symbol with character customer data:
 

@@ -1,4 +1,4 @@
-## ISBN
+### ISBN
 
 An **ISBN** barcode is a variant of [EAN-13](EAN-13) that is used to identify books.
 
@@ -10,7 +10,7 @@ Variants:
 
 Standards: ISO 2108, ISO/IEC 15420, BS EN 797, GS1 General Specifications.
 
-### Data and Options
+#### Data and Options
 
   * The data should contain twelve or thirteen digits separated appropriately by dash characters _-_.
   * The data can also be provided in legacy ISBN-10 format as nine or ten digits separated appropriately by dash characters _-_. This will be automatically upgraded to the ISBN-13 format.
@@ -25,7 +25,7 @@ Standards: ISO 2108, ISO/IEC 15420, BS EN 797, GS1 General Specifications.
     * **isbntextxoffset**: Horizontal position of ISBN text, in points
     * **isbntextyoffset**: Vertical position of ISBN text, in points
 
-### Example ISBN
+#### Example ISBN
 
 Identical symbols, input provided with and without an ISBN check digit:
 
@@ -69,7 +69,7 @@ Encoder: isbn
 
 ![](images/isbn-3.png)
 
-### Example ISBN-10 
+#### Example ISBN-10 
 
 Note that ISBN-10 is legacy format not for use at P.O.S.
 

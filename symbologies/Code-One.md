@@ -1,4 +1,4 @@
-## Code One
+### Code One
 
 **Code One** was the earliest public domain 2D matrix-style barcode. It is used by the health care and recycling industry and can encode full 256 character extended-ASCII.
 
@@ -6,7 +6,7 @@ Also known as: Code 1, Code 1S.
 
 Standards: AIM USS - Code One.
 
-### Data and Options
+#### Data and Options
 
   * The data field can consist of any ASCII data for _standard_ and _T-type_ symbols.
   * Note: _S-type_ symbols are special in that they represent a numeric value so may only contain digits.
@@ -17,7 +17,7 @@ Standards: AIM USS - Code One.
     * `version=T-16`, `version=T-32`, `version=T-48` - _T-type_ symbols
     * `version=S-10`, `version=S-20`, `version=S-30` - _S-type_ symbols
 
-### Examples
+#### Examples
 
 ```
 Data:    Code One

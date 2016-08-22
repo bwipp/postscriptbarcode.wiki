@@ -1,4 +1,4 @@
-## Code 49
+### Code 49
 
 The **Code 49** barcode symbology is 2D stacked-linear barcode that can encode 128 character ASCII.
 
@@ -6,7 +6,7 @@ Also known as: USS-49.
 
 Standards: ANSI/AIM BC6 - USS Code 49.
 
-### Data and Options
+#### Data and Options
 
   * The input can consist of any ASCII data.
   * When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent ASCII value, useful for specifying unprintable characters.
@@ -25,7 +25,7 @@ Standards: ANSI/AIM BC6 - USS Code 49.
   * The **rowheight** option specifies the height of the bars in each row in points. The default is _10_.
   * The **sepheight** option specifies the height of the separator bars enclosing the rows in points. The default is _1_.
 
-### Examples
+#### Examples
 
 ```
 Data:    MULTIPLE ROWS IN CODE 49

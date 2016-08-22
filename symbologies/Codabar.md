@@ -1,4 +1,4 @@
-## Codabar
+### Codabar
 
 **Codabar** is a linear, discrete, self-checking, bidirectional barcode symbology that can encode digits, six symbols and four delimiter characters. It is primarily used by libraries and blood banks, photo labs and FedEx airbills.
 
@@ -6,7 +6,7 @@ Also known as: Rationalized Codabar, Ames Code, NW-7, USD-4, USS-Codabar, ABC Co
 
 Standards: ANSI/AIM BC3 - USS Codabar, BS EN 798.
 
-### Data and Options
+#### Data and Options
 
   * The data field must start and stop with one of the following delimiters
     * `ABCD`
@@ -18,7 +18,7 @@ Standards: ANSI/AIM BC3 - USS Codabar, BS EN 798.
   * The **includecheck** option calculates the check digit.
   * The **includecheckintext** option makes the calculated check characters appear in the human readable text.
 
-### Example
+#### Example
 
 ```
 Data:    A0123456789B

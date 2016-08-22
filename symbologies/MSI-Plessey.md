@@ -1,4 +1,4 @@
-## MSI Plessey
+### MSI Plessey
 
 **MSI Plessey** is a continuous, non-self-checking, arbitrary length, numeric barcode symbology.
 
@@ -8,7 +8,7 @@ Variants:
 
   * [Plessey (UK)](Plessey) is the original barcode upon which MSI Modified Plessey was based.
 
-### Data and Options
+#### Data and Options
 
   * The data can consist of any number of digits.
   * The **includecheck** option calculates the check digit or check digits.
@@ -22,7 +22,7 @@ Variants:
     * `checktype=ncrmod1110`
   * The **badmod11** option allows a `checktype=mod11` checksum value of 10 to be encoded with a pair of check digits _10_. Normally in `checktype=mod11`, any input whose checksum evaluates to _10_ is considered invalid having no correct representation.
 
-### Examples
+#### Examples
 
 ```
 Data:    0123456789

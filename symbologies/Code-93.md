@@ -1,4 +1,4 @@
-## Code 93
+### Code 93
 
 **Code 93** is a continuous, variable length, self-checking barcode symbology.
 
@@ -10,7 +10,7 @@ Variants:
 
 Standards: ANSI/AIM BC5 - USS Code 93, ITS 93i.
 
-### Data and Options
+#### Data and Options
 
   * The data field can hold any of the following:
     * Numbers 0-9
@@ -19,7 +19,7 @@ Standards: ANSI/AIM BC5 - USS Code 93, ITS 93i.
   * The **parsefnc** option allows the special shift characters to be supplied as `^SFT$`, `^SFT%`, `^SFT/` and `^SFT+`.
   * The **includecheck** option calculates the two check digits.
 
-### Examples
+#### Examples
 
 ```
 Data:    CODE93

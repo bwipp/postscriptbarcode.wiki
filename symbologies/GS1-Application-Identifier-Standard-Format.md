@@ -1,4 +1,4 @@
-## GS1 Application Identifier Standard Format
+### GS1 Application Identifier Standard Format
 
 Certain barcode symbologies (including [GS1-128](GS1-128), [GS1 DataBar Omnidirectional](GS1-DataBar-Omnidirectional), [GS1 DataMatrix](GS1-DataMatrix), [GS1 QR Code](GS1-QR-Code) and [GS1 Composite Symbols](GS1-Composite-Symbols)) represent standardized GS1 data and require that their data field is provided in GS1 Application Identifier standard format, consisting of a concatenated string of _AIs_ along with their corresponding values.
 

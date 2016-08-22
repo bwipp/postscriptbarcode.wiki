@@ -1,4 +1,4 @@
-## GS1 Composite Symbols
+### GS1 Composite Symbols
 
 **GS1 Composite** barcode symbologies consist of a primary component beneath a 2D component (variations of [MicroPDF417](MicroPDF417) and [PDF417](PDF417)) used to encode supplementary [GS1 formatted data](GS1-Application-Identifier-Standard-Format).
 
@@ -19,7 +19,7 @@ Variants:
 
 Standards: ISO/IEC 24723, ITS EAN.UCC Composite Symbology, AIM ISS - EAN.UCC Composite Symbology, GS1 General Specifications.
 
-### Data and Options
+#### Data and Options
 
   * The data field consists of a primary and secondary component separated by a pipe `|` character.
   * The data for the primary component (preceding the pipe) is entered in a format identical to the corresponding non-composite barcode symbology.
