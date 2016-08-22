@@ -1,4 +1,4 @@
-### HIBC Symbols
+## HIBC Symbols
 
 **HIBC barcodes** use a number of general symbologies as carrier symbols for data structured according to the LIC and PAS structured data definitions.
 
@@ -20,8 +20,7 @@ Standards: ANSI/HIBC Provider Applications Standard, ANSI/HIBC Supplier Labellin
   * The HIBC _+_ character is prefixed automatically.
   * The mandatory HIBC check character is automatically appended to the input.
 
-HIBC Code 39
-------------
+### HIBC Code 39
 
 ```
 Data:    A123BJC5D6E71
@@ -31,8 +30,7 @@ Encoder: hibccode39
 
 ![](images/hibccode39-1.png)
 
-HIBC Code 128
--------------
+### HIBC Code 128
 
 ```
 Data:    A123BJC5D6E71
@@ -42,8 +40,7 @@ Encoder: hibccode128
 
 ![](images/hibccode128-1.png)
 
-HIBC PDF417
------------
+### HIBC PDF417
 
 ```
 Data:    A123BJC5D6E71
@@ -53,8 +50,7 @@ Encoder: hibcpdf417
 
 ![](images/hibcpdf417-1.png)
 
-HIBC MicroPDF417
-----------------
+### HIBC MicroPDF417
 
 ```
 Data:    A123BJC5D6E71
@@ -64,8 +60,7 @@ Encoder: hibcmicropdf417
 
 ![](images/hibcmicropdf417-1.png)
 
-HIBC QR Code
-------------
+### HIBC QR Code
 
 ```
 Data:    A123BJC5D6E71
@@ -75,8 +70,7 @@ Encoder: hibcqrcode
 
 ![](images/hibcqrcode-1.png)
 
-HIBC Data Matrix
-----------------
+### HIBC Data Matrix
 
 ```
 Data:    A123BJC5D6E71
@@ -86,8 +80,7 @@ Encoder: hibcdatamatrix
 
 ![](images/hibcdatamatrix-1.png)
 
-HIBC Codablock F
-----------------
+### HIBC Codablock F
 
 ```
 Data:    A123BJC5D6E71

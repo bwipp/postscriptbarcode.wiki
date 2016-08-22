@@ -1,4 +1,4 @@
-### GS1 Composite Symbols
+## GS1 Composite Symbols
 
 **GS1 Composite** barcode symbologies consist of a primary component beneath a 2D component (variations of [MicroPDF417](MicroPDF417) and [PDF417](PDF417)) used to encode supplementary [GS1 formatted data](GS1-Application-Identifier-Standard-Format).
 
@@ -34,8 +34,7 @@ Standards: ISO/IEC 24723, ITS EAN.UCC Composite Symbology, AIM ISS - EAN.UCC Com
     * `ccversion=c` - [CC-C](#cc-c) ([GS1-128 Composite](#gs1-128-composite) only)
   * If **ccversion** is not specified a CC-A component will be selected if the data will fit, otherwise a CC-B component will be used. In the case of [GS1-128 Composite](#gs1-128-composite) a CC-C component will be used if the data does not fit within either a CC-A or CC-B component.
 
-EAN-13 Composite
-----------------
+### EAN-13 Composite
 
 ```
 Data:    331234567890|(99)1234-abcd
@@ -45,8 +44,7 @@ Encoder: ean13composite
 
 ![](images/ean13composite-1.png)
 
-EAN-8 Composite
----------------
+### EAN-8 Composite
 
 ```
 Data:    12345670|(21)A12345678
@@ -56,8 +54,7 @@ Encoder: ean8composite
 
 ![](images/ean8composite-1.png)
 
-UPC-A Composite
----------------
+### UPC-A Composite
 
 ```
 Data:    01600033610|(99)1234-abcd
@@ -67,8 +64,7 @@ Encoder: upcacomposite
 
 ![](images/upcacomposite-1.png)
 
-UPC-E Composite
----------------
+### UPC-E Composite
 
 ```
 Data:    0121230|(15)021231
@@ -78,8 +74,7 @@ Encoder: upcecomposite
 
 ![](images/upcecomposite-1.png)
 
-GS1 DataBar Omnidirectional Composite
--------------------------------------
+### GS1 DataBar Omnidirectional Composite
 
 ```
 Data:    (01)03612345678904|(11)990102
@@ -89,8 +84,7 @@ Encoder: databaromnicomposite
 
 ![](images/databaromnicomposite-1.png)
 
-GS1 DataBar Stacked Omnidirectional Composite
-----------------------------------
+### GS1 DataBar Stacked Omnidirectional Composite
 
 ```
 Data:    (01)03612345678904|(11)990102
@@ -100,8 +94,7 @@ Encoder: databarstackedomnicomposite
 
 ![](images/databarstackedomnicomposite-1.png)
 
-GS1 DataBar Expanded Composite
-------------------------------
+### GS1 DataBar Expanded Composite
 
 ```
 Data:    (01)93712345678904(3103)001234|(91)1A2B3C4D5E
@@ -111,8 +104,7 @@ Encoder: databarexpandedcomposite
 
 ![](images/databarexpandedcomposite-1.png)
 
-GS1 DataBar Expanded Stacked Composite
---------------------------------------
+### GS1 DataBar Expanded Stacked Composite
 
 ```
 Data:    (01)00012345678905(10)ABCDEF|(21)12345678
@@ -122,8 +114,7 @@ Encoder: databarexpandedstackedcomposite
 
 ![](images/databarexpandedstackedcomposite-1.png)
 
-GS1 DataBar Truncated Composite
--------------------------------
+### GS1 DataBar Truncated Composite
 
 ```
 Data:    (01)03612345678904|(11)990102
@@ -133,8 +124,7 @@ Encoder: databartruncatedcomposite
 
 ![](images/databartruncatedcomposite-1.png)
 
-GS1 DataBar Stacked Composite
------------------------------
+### GS1 DataBar Stacked Composite
 
 ```
 Data:    (01)03412345678900|(17)010200
@@ -144,8 +134,7 @@ Encoder: databarstackedcomposite
 
 ![](images/databarstackedcomposite-1.png)
 
-GS1 DataBar Limited Composite
------------------------------
+### GS1 DataBar Limited Composite
 
 ```
 Data:    (01)03512345678907|(21)abcdefghijklmnopqrstuv
@@ -155,8 +144,7 @@ Encoder: databarlimitedcomposite
 
 ![](images/databarlimitedcomposite-1.png)
 
-GS1-128 Composite
------------------
+### GS1-128 Composite
 
 GS1-128 Composite with a CC-A 2D component:
 
@@ -178,8 +166,7 @@ Encoder: gs1-128composite
 
 ![](images/ean128composite-2.png)
 
-CC-A
-----
+### CC-A
 
 Isolated CC-A 2D component:
 
@@ -191,8 +178,7 @@ Encoder: gs1-cc
 
 ![](images/gs1composite-1.png)
 
-CC-B
-----
+### CC-B
 
 Isolated CC-B 2D component:
 
@@ -204,8 +190,7 @@ Encoder: gs1-cc
 
 ![](images/gs1composite-2.png)
 
-CC-C
-----
+### CC-C
 
 Isolated CC-C 2D component:
 

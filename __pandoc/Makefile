@@ -93,7 +93,6 @@ define REF_FILES =
   symbologies/PosiCode.md \
   symbologies/Telepen.md \
   symbologies/Telepen-Numeric.md \
-  __pandoc/__symbology-gs1comp.md \
   symbologies/GS1-Composite-Symbols.md \
   __pandoc/__symbology-rawtype.md \
   symbologies/DAFT.md \
