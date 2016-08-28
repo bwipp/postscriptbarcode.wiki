@@ -2,15 +2,7 @@
 
 ### guardwhitespace
 
-### guardwidth
-
-### guardheight
-
-Display white space guards of the specified width and height, in points.
-
-#### Note
-
-  * Usually the encoder specific default value of **guardwidth** and **guardheight** are sufficient.
+Display white space guards.
 
 #### Example
 
@@ -24,19 +16,29 @@ Encoder: isbn
 
 ![](images/optguardsize.png)
 
+### guardwidth
+
+Width of the whitespace guards, in points.
+
+### guardheight
+
+Height of the whitespace guards, in points.
+
 ### guardleftpos
+
+Override the default horizontal position of the left whitespace guard.
 
 ### guardrightpos
 
+Override the default horizontal position of the right whitespace guard.
+
 ### guardleftypos
+
+Override the default vertical position of the left whitespace guard.
 
 ### guardrightypos
 
-Amount of white space to guard to left and right of the symbol and vertical position of the guard symbols, in points.
-
-#### Note
-
-  * The encoder specific default value of each of these parameters is normally sufficient.
+Override the default vertical position of the right whitespace guard.
 
 #### Example
 
@@ -49,4 +51,3 @@ Encoder: ean8
 ```
 
 ![](images/optguardpos.png)
-
