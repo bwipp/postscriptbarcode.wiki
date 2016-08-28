@@ -2,9 +2,15 @@
 
 ### barcolor
 
+Color of the bars or dark modules, either as a hex `RRGGBB` value or a hex `CCMMYYKK` value.
+
 ### backgroundcolor
 
+Color of the light background or light modules, either as a hex `RRGGBB` value or a hex `CCMMYYKK` value.
+
 ### bordercolor
+
+Color of the border, either as a hex `RRGGBB` value or a hex `CCMMYYKK` value.
 
 ### textcolor
 
