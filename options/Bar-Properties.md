@@ -2,7 +2,9 @@
 
 ### inkspread
 
-Amount by which to reduce the bar widths to compensate for inkspread, in points.
+For linear barcodes, the amount by which to reduce the bar widths to compensate for inkspread, in points.
+
+For matrix barcodes, the amount by which the reduce the width and height of dark modules to compensate for inkspread, in points.
 
 #### Notes
 
@@ -20,3 +22,14 @@ Encoder: code39
 
 ![](images/optinkspread.png)
 
+
+### inkspreadh
+
+For matrix barcodes, the amount by which the reduce the width of dark modules to compensate for inkspread, in points.
+
+Note: inkspreadh is most useful for stacked-linear type barcodes such as PDF417 and Codablock F.
+
+
+### inkspreadv
+
+For matrix barcodes, the amount by which the reduce the height of dark modules to compensate for inkspread, in points.
