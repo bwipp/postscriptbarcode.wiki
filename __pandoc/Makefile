@@ -14,6 +14,11 @@ PANDOC_TEMPLATE_HTML = $(PANDOC_DIR)/templates/template.html
 INTRO_FILE_LATEX = $(PANDOC_DIR)/__introduction.latex
 INTRO_FILE_HTML = $(PANDOC_DIR)/__introduction.html
 
+PANDOC_VERSION := $(shell [ "`pandoc -v | head -1 | cut -f2 -d'.'`" -lt "16" ] && echo ".pre1.16" )
+
+PANDOC_FILTER_LINKS  := $(PANDOC_DIR)/__rewritewikilinks$(PANDOC_VERSION).hs
+PANDOC_FILTER_IMAGES := $(PANDOC_DIR)/__rewritepngtoeps$(PANDOC_VERSION).hs
+
 define REF_FILES =
   $(PANDOC_DIR)/__symbology-reference.md \
   __pandoc/__symbology-pos.md \
@@ -158,8 +163,8 @@ $(PDF_DOCS): $(MD_FILES) $(EPS_IMAGES) $(PANDOC_TEMPLATE_LATEX) $(INTRO_FILE_LAT
 	pandoc \
   -f markdown_github -t latex \
   --data-dir=$(PANDOC_DIR) --template $(notdir $(PANDOC_TEMPLATE_LATEX)) \
-  -F $(PANDOC_DIR)/__rewritewikilinks.hs \
-  -F $(PANDOC_DIR)/__rewritepngtoeps.hs \
+  -F $(PANDOC_FILTER_LINKS) \
+  -F $(PANDOC_FILTER_IMAGES) \
   -M title="Barcode Writer in Pure PostScript" \
   -M author="http://bwipp.terryburton.co.uk" \
   -V geometry:a4paper,margin=2cm \
@@ -173,7 +178,7 @@ $(HTML_DOCS): $(MD_FILES) $(PNG_IMAGES) $(PANDOC_TEMPLATE_HTML) $(INTRO_FILE_HTM
 	pandoc \
   -f markdown_github -t html \
   --data-dir=$(PANDOC_DIR) --template $(notdir $(PANDOC_TEMPLATE_HTML)) \
-  -F $(PANDOC_DIR)/__rewritewikilinks.hs \
+  -F $(PANDOC_FILTER_LINKS) \
   -B $(INTRO_FILE_HTML) \
   --toc --toc-depth=3 \
   --self-contained \
@@ -184,8 +189,8 @@ $(PSTBARCODE_REF): $(REF_FILES) $(EPS_IMAGES) $(PANDOC_TEMPLATE_PSTBARCODE_LATEX
 	pandoc \
   -f markdown_github -t latex \
   --data-dir=$(PANDOC_DIR) --template $(notdir $(PANDOC_TEMPLATE_PSTBARCODE_LATEX)) \
-  -F $(PANDOC_DIR)/__rewritewikilinks.hs \
-  -F $(PANDOC_DIR)/__rewritepngtoeps.hs \
+  -F $(PANDOC_FILTER_LINKS) \
+  -F $(PANDOC_FILTER_IMAGES) \
   -o $@ \
   $(REF_FILES)
 
