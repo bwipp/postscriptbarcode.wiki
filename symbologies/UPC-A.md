@@ -10,6 +10,7 @@ Variants:
   * UPC-A+5 is an extension of UPC-A that includes a [five-digit add-on](EAN-5).
   * [UPC-E](UPC-E) is a barcode symbology derived from UPC-A that is designed for small packaging.
   * [UPC-A Composite](GS1-Composite-Symbols) is a variant of UPC-A that should be used when a CC-A or CC-B [GS1 composite](GS1-Composite-Symbols) 2D component is required.
+  * A UPC-A symbol can be converted to an [EAN-13](EAN-13) symbol by prefixing the GTIN-12 with 0 to make the equivalent GTIN-13.
 
 Standards: ISO/IEC 15420, BS EN 797, GS1 General Specifications.
 
