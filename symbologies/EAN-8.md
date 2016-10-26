@@ -1,6 +1,6 @@
 ### EAN-8
 
-**EAN-8** is a shortened form of the [EAN-13](EAN-13) barcode symbology holding less data that usually carries a GTIN-8.
+**EAN-8** is derived from the [EAN-13](EAN-13) barcode symbology and is designed for small packaging. It usually carries a GTIN-8.
 
 Also known as: UCC-8, JAN-8.
 
