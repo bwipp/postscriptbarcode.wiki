@@ -9,7 +9,7 @@ Variants:
   * EAN-13+2 is an extension of EAN-13 that includes a [two-digit add-on](EAN-2).
   * EAN-13+5 is an extension of EAN-13 that includes a [five-digit add-on](EAN-5).
   * EAN-99 is a special form of EAN-13 starting with `99` that is used as an in-store coupon.
-  * [EAN-8](EAN-8) is a barcode symbology derived from EAN-13 that is designed for small packaging.
+  * [EAN-8](EAN-8) is a barcode symbology derived from EAN-13 that is designed for small packaging. It uses a distinct numbering system based on GTIN-8.
   * [ISBN](ISBN) is a variant of EAN-13 used to identify books.
   * [ISMN](ISMN) is a variant of EAN-13 used to identify printed music.
   * [ISSN](ISSN) is a variant of EAN-13 used to identify periodicals.
