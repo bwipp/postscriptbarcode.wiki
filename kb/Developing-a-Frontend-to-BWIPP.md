@@ -53,7 +53,30 @@ Whether part of your design or as a fall back, allow advanced users to specify t
 
 #### Use BWIPP's Error Reporting
 
-Use the BWIPP error reporting mechanism to provide specific error messages to users so that they can understand why a given input is invalid. For example, the following PS procedure can be used to invoke `barcode.ps` and on error will halt with the descriptive text of the error (e.g. `BWIPP ERROR: EAN-13 must be 12 or 13 digits`) written to STDERR which can be intercepted and thrown or displayed in whatever manner is most appropriate.
+Use the BWIPP error reporting mechanism to provide specific error messages to users so that they can understand why a given input is invalid.
+
+The preferred way to do this is to wrap the BWIPP invocation in a "stopped context" which allows you to handle BWIPP-specific exceptions. For example, the following will invoke BWIPP and on error will emit formatted, descriptive text of the error (e.g. `BWIPP ERROR: EAN-13 must be 12 or 13 digits`) to STDERR which the calling program can recognise as an error and prompt the user:
+
+```
+{  % "try" BWIPP invocation
+  0 0 moveto (ABC) () /code39 /uk.co.terryburton.bwipp findresource exec
+  showpage
+} stopped {  % "catch" all exceptions
+  $error /errorname get dup length string cvs 0 6 getinterval (bwipp.) ne {
+    stop  % Rethrow non-BWIPP exceptions
+  } if
+  % Handle BWIPP exceptions, e.g. emit formatted error to stderr
+  (%stderr) (w) file
+  dup (\nBWIPP ERROR: ) writestring
+  dup $error /errorname get dup length string cvs writestring
+  dup ( ) writestring
+  dup $error /errorinfo get dup length string cvs writestring
+  dup (\n) writestring
+  dup flushfile
+} if
+```
+
+Less advised, but which may be useful in some circumstances, it is possible to override the PostScript VM's default handleerror procedure to recognise and take some special action when handling BWIPP-specific exceptions. For example, the following will invoke `barcode.ps` and on error will emit formatted, descriptive text of the error (e.g. `BWIPP ERROR: EAN-13 must be 12 or 13 digits`) to STDERR which the calling program can recognise as an error and prompt the user:
 
 ```
 %!PS
