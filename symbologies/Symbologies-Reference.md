@@ -43,7 +43,7 @@ ISBN, ISBN-13, ISBN-10, Bookland EAN-13
 ISMN, ISMN-13, ISMN-10
 
 [![ISMN](images/ismn-1.png)](ISMN) | [![ISMN-10](images/ismn-3.png)](ISMN)
---- | --- | ---
+--- | ---
 
 [ISSN](ISSN)
 ------------
