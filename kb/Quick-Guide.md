@@ -31,7 +31,7 @@ The meaning of each component of the invocation is as follows:
 /uk.co.terryburton.bwipp findresource exec  % A call to plot the symbol on the canvas
 ```
 
-The acceptable contents of the data field varies between symbologies as defined in the [symbology reference](Symbology-Reference).
+The acceptable contents of the data field varies between symbologies as defined in the [symbology reference](Symbologies-Reference).
 
 The acceptable contents of the options field is for the most part common across all of the symbologies as defined in the [options reference](Options-Reference), however encoder-specific options do exist in many cases and the default values of options vary across symbologies.
 
