@@ -59,7 +59,7 @@ ISSN
 GS1 DataBar Omnidirectional, RSS-14, GS1 DataBar Omnidirectional Composite, RSS-14 Composite
 
 [![GS1 DataBar Omnidirectional](images/databaromni-1.png)](GS1-DataBar-Omnidirectional) | [![GS1 DataBar Omnidirectional Composite](images/databaromnicomposite-1.png)](GS1-Composite-Symbols)
---- | --- | ---
+--- | ---
 
 [GS1 DataBar Stacked Omnidirectional](GS1-DataBar-Stacked-Omnidirectional)
 --------------------------------------------------------------------------
@@ -67,7 +67,7 @@ GS1 DataBar Omnidirectional, RSS-14, GS1 DataBar Omnidirectional Composite, RSS-
 GS1 DataBar Stacked Omnidirectional, RSS-14 Stacked Omnidirectional, GS1 DataBar Stacked Omnidirectional Composite, RSS-14 Stacked Omnidirectional Composite
 
 [![GS1 DataBar Stacked Omnidirectional](images/databarstackedomni-1.png)](GS1-DataBar-Stacked-Omnidirectional) | [![GS1 DataBar Stacked Omnidirectional Composite](images/databarstackedomnicomposite-1.png)](GS1-Composite-Symbols)
---- | --- | ---
+--- | ---
 
 [GS1 DataBar Expanded](GS1 DataBar Expanded)
 --------------------------------------------
@@ -75,7 +75,7 @@ GS1 DataBar Stacked Omnidirectional, RSS-14 Stacked Omnidirectional, GS1 DataBar
 GS1 DataBar Expanded, RSS Expanded, GS1 DataBar Expanded Composite, RSS Expanded Composite
 
 [![GS1 DataBar Expanded](images/databarexpanded-1.png)](GS1-DataBar-Expanded) | [![GS1 DataBar Expanded Composite](images/databarexpandedcomposite-1.png)](GS1-Composite-Symbols)
---- | --- | ---
+--- | ---
 
 [GS1 DataBar Expanded Stacked](GS1 DataBar Expanded Stacked)
 ------------------------------------------------------------
@@ -83,7 +83,7 @@ GS1 DataBar Expanded, RSS Expanded, GS1 DataBar Expanded Composite, RSS Expanded
 GS1 DataBar Expanded Stacked, RSS Expanded Stacked, GS1 DataBar Expanded Stacked Composite, RSS Expanded Stacked Composite
 
 [![GS1 DataBar Expanded Stacked](images/databarexpandedstacked-1.png)](GS1-DataBar-Expanded-Stacked) | [![GS1 DataBar Expanded Stacked Composite](images/databarexpandedstackedcomposite-1.png)](GS1-Composite-Symbols)
---- | --- | ---
+--- | ---
 
 [GS1 DataBar Truncated](GS1-DataBar-Truncated)
 ----------------------------------------------
@@ -91,7 +91,7 @@ GS1 DataBar Expanded Stacked, RSS Expanded Stacked, GS1 DataBar Expanded Stacked
 GS1 DataBar Truncated, RSS-14 Truncated, GS1 DataBar Truncated Composite, RSS-14 Truncated Composite
 
 [![GS1 DataBar Truncated](images/databartruncated-1.png)](GS1-DataBar-Truncated) | [![GS1 DataBar Truncated Composite](images/databartruncatedcomposite-1.png)](GS1-Composite-Symbols)
---- | --- | ---
+--- | ---
 
 [GS1 DataBar Stacked](GS1-DataBar-Stacked)
 ------------------------------------------
@@ -99,7 +99,7 @@ GS1 DataBar Truncated, RSS-14 Truncated, GS1 DataBar Truncated Composite, RSS-14
 GS1 DataBar Stacked, RSS-14 Stacked, GS1 DataBar Stacked Composite, RSS-14 Stacked Composite
 
 [![GS1 DataBar Stacked](images/databarstacked-1.png)](GS1-DataBar-Stacked) | [![GS1 DataBar Stacked Composite](images/databarstackedcomposite-1.png)](GS1-Composite-Symbols)
---- | --- | ---
+--- | ---
 
 [GS1 DataBar Limited](GS1-DataBar-Limited)
 ------------------------------------------
@@ -107,7 +107,7 @@ GS1 DataBar Stacked, RSS-14 Stacked, GS1 DataBar Stacked Composite, RSS-14 Stack
 GS1 DataBar Limited, RSS Limited, GS1 DataBar Limited Composite, RSS Limited Composite
 
 [![GS1-DataBar-Limited](images/databarlimited-1.png)](GS1-DataBar-Limited) | [![GS1-DataBar-Limited Composite](images/databarlimitedcomposite-1.png)](GS1-Composite-Symbols)
---- | --- | ---
+--- | ---
 
 [GS1-128](GS1-128)
 ------------------
@@ -294,7 +294,7 @@ Royal TNT Post, KIX
 --------------------------------
 
 [![Australia Post alpha customer information field](images/auspost-1.png)](Australia-Post) | [![Australia Post numeric customer information field](images/auspost-2.png)](Australia-Post)
---- | --- | ---
+--- | ---
 
 [Deutsche Post Identcode](Deutsche-Post-Identcode)
 --------------------------------------------------
