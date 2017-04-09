@@ -4,7 +4,6 @@ EAN-13, EAN, UCC-13, JAN, JAN-13, EAN-13+2, EAN-13+5, EAN-99, EAN-13 Composite
 
 [![EAN-13](images/ean13-1.png)](EAN-13) | [![EAN-13+5](images/ean13-2.png)](EAN-13) | [![EAN-13 Composite](images/ean13composite-1.png)](GS1-Composite-Symbols)
 --- | --- | ---
-    |     |
 
 [EAN-8](EAN-8)
 --------------
@@ -13,7 +12,6 @@ EAN-8, UCC-8, JAN-8, EAN-8+2, EAN-8+5, EAN-Velocity, EAN-8 Composite
 
 [![EAN-8](images/ean8-1.png)](EAN-8) | [![EAN-8 short](images/ean8-2.png)](EAN-8) | [![EAN-8 Composite](images/ean8composite-1.png)](GS1-Composite-Symbols)
 --- | --- | ---
-    |     |
 
 [UPC-A](UPC-A)
 --------------
@@ -22,7 +20,6 @@ UPC-A, UPC, UCC-12, UPC-A+2, UPC-A+5, UPC-A Composite
 
 [![UPC-A](images/upca-1.png)](UPC-A) | [![UPC-A short](images/upca-2.png)](UPC-A) | [![UPC-A Composite](images/upcacomposite-1.png)](GS1-Composite-Symbols)
 --- | --- | ---
-    |     |
 
 [UPC-E](UPC-E)
 --------------
@@ -31,7 +28,6 @@ UPC-E, UPC-E0, UPC-E1, UPC-E+2, UPC-E+5, UPC-E Composite
 
 [![UPC-E](images/upce-1.png)](UPC-E) | [![UPC-E short](images/upce-2.png)](UPC-E) | [![UPC-E Composite](images/upcecomposite-1.png)](GS1-Composite-Symbols)
 --- | --- | ---
-    |     |
 
 [ISBN](ISBN)
 ------------
@@ -40,7 +36,6 @@ ISBN, ISBN-13, ISBN-10, Bookland EAN-13
 
 [![ISBN](images/isbn-1.png)](ISBN) | [![ISBN+5](images/isbn-2.png)](ISBN) | [![ISBN-10](images/isbn-4.png)](ISBN)
 --- | --- | ---
-    |     |
 
 [ISMN](ISMN)
 ------------
@@ -49,7 +44,6 @@ ISMN, ISMN-13, ISMN-10
 
 [![ISMN](images/ismn-1.png)](ISMN) | [![ISMN-10](images/ismn-3.png)](ISMN)
 --- | --- | ---
-    |     |
 
 [ISSN](ISSN)
 ------------
@@ -58,7 +52,6 @@ ISSN
 
 [![ISSN](images/issn-1.png)](ISSN) | [![ISSN+2](images/issn-2.png)](ISSN)
 --- | --- | ---
-    |     |
 
 [GS1 DataBar Omnidirectional](GS1-DataBar-Omnidirectional)
 ----------------------------------------------------------
@@ -67,7 +60,6 @@ GS1 DataBar Omnidirectional, RSS-14, GS1 DataBar Omnidirectional Composite, RSS-
 
 [![GS1 DataBar Omnidirectional](images/databaromni-1.png)](GS1-DataBar-Omnidirectional) | [![GS1 DataBar Omnidirectional Composite](images/databaromnicomposite-1.png)](GS1-Composite-Symbols)
 --- | --- | ---
-    |     |
 
 [GS1 DataBar Stacked Omnidirectional](GS1-DataBar-Stacked-Omnidirectional)
 --------------------------------------------------------------------------
@@ -76,7 +68,6 @@ GS1 DataBar Stacked Omnidirectional, RSS-14 Stacked Omnidirectional, GS1 DataBar
 
 [![GS1 DataBar Stacked Omnidirectional](images/databarstackedomni-1.png)](GS1-DataBar-Stacked-Omnidirectional) | [![GS1 DataBar Stacked Omnidirectional Composite](images/databarstackedomnicomposite-1.png)](GS1-Composite-Symbols)
 --- | --- | ---
-    |     |
 
 [GS1 DataBar Expanded](GS1 DataBar Expanded)
 --------------------------------------------
@@ -85,7 +76,6 @@ GS1 DataBar Expanded, RSS Expanded, GS1 DataBar Expanded Composite, RSS Expanded
 
 [![GS1 DataBar Expanded](images/databarexpanded-1.png)](GS1-DataBar-Expanded) | [![GS1 DataBar Expanded Composite](images/databarexpandedcomposite-1.png)](GS1-Composite-Symbols)
 --- | --- | ---
-    |     |
 
 [GS1 DataBar Expanded Stacked](GS1 DataBar Expanded Stacked)
 ------------------------------------------------------------
@@ -94,7 +84,6 @@ GS1 DataBar Expanded Stacked, RSS Expanded Stacked, GS1 DataBar Expanded Stacked
 
 [![GS1 DataBar Expanded Stacked](images/databarexpandedstacked-1.png)](GS1-DataBar-Expanded-Stacked) | [![GS1 DataBar Expanded Stacked Composite](images/databarexpandedstackedcomposite-1.png)](GS1-Composite-Symbols)
 --- | --- | ---
-    |     |
 
 [GS1 DataBar Truncated](GS1-DataBar-Truncated)
 ----------------------------------------------
@@ -103,7 +92,6 @@ GS1 DataBar Truncated, RSS-14 Truncated, GS1 DataBar Truncated Composite, RSS-14
 
 [![GS1 DataBar Truncated](images/databartruncated-1.png)](GS1-DataBar-Truncated) | [![GS1 DataBar Truncated Composite](images/databartruncatedcomposite-1.png)](GS1-Composite-Symbols)
 --- | --- | ---
-    |     |
 
 [GS1 DataBar Stacked](GS1-DataBar-Stacked)
 ------------------------------------------
@@ -112,7 +100,6 @@ GS1 DataBar Stacked, RSS-14 Stacked, GS1 DataBar Stacked Composite, RSS-14 Stack
 
 [![GS1 DataBar Stacked](images/databarstacked-1.png)](GS1-DataBar-Stacked) | [![GS1 DataBar Stacked Composite](images/databarstackedcomposite-1.png)](GS1-Composite-Symbols)
 --- | --- | ---
-    |     |
 
 [GS1 DataBar Limited](GS1-DataBar-Limited)
 ------------------------------------------
@@ -121,7 +108,6 @@ GS1 DataBar Limited, RSS Limited, GS1 DataBar Limited Composite, RSS Limited Com
 
 [![GS1-DataBar-Limited](images/databarlimited-1.png)](GS1-DataBar-Limited) | [![GS1-DataBar-Limited Composite](images/databarlimitedcomposite-1.png)](GS1-Composite-Symbols)
 --- | --- | ---
-    |     |
 
 [GS1-128](GS1-128)
 ------------------
@@ -130,11 +116,9 @@ GS1-128, UCC/EAN-128, EAN-128, UCC-128, GS1-128 Composite
 
 | [![GS1-128](images/ean128-1.png)](GS1-128) |
 | --- |
-|     |
 
 [![GS1-128 Composite CC-A](images/ean128composite-1.png)](GS1-Composite-Symbols) | [![GS1-128 Composite CC-C](images/ean128composite-2.png)](GS1-Composite-Symbols)
 --- | ---
-    |
 
 [SSCC-18](SSCC-18)
 ------------------
@@ -143,7 +127,6 @@ SSCC-18, EAN-18, NVE
 
 | [![SSCC-18](images/sscc18-1.png)](SSCC-18) |
 | --- |
-|     |
 
 [EAN-14](EAN-14)
 ----------------
@@ -152,7 +135,6 @@ EAN-14, UCC-14
 
 | [![EAN-14](images/ean14-1.png)](EAN-14) |
 | --- |
-|     |
 
 [ITF-14](ITF-14)
 ----------------
@@ -161,7 +143,6 @@ ITF-14, SCC-14, UPC Case Code
 
 | [![ITF-14](images/itf-14-1.png)](ITF-14) |
 | --- |
-|     |
 
 [QR Code](QR-Code) and [Micro QR Code](Micro-QR-Code)
 -----------------------------------------------------
@@ -177,7 +158,6 @@ Full | Micro
 
 | [![GS1 QR Code](images/gs1qrcode-1.png)](GS1-QR-Code) |
 | --- |
-|     |
 
 [Data Matrix](Data-Matrix)
 --------------------------
@@ -186,14 +166,12 @@ Data Matrix, Data Matrix ECC 200
 
 [![Data Matrix](images/datamatrix-1.png)](Data-Matrix) | [![Data Matrix rectangular](images/datamatrix-3.png)](Data-Matrix) |
 --- | ---
-    |
 
 [GS1 Data Matrix](GS1-Data-Matrix)
 ----------------------------------
 
 | [![GS1 Data Matrix](images/gs1datamatrix-1.png)](GS1-Data-Matrix) |
 | --- |
-|     |
 
 [Aztec Code](Aztec-Code)
 ------------------------
@@ -210,15 +188,13 @@ Full | Compact | Rune
 PDF417, Truncated PDF417
 
 [![PDF147](images/pdf417-1.png)](PDF147) | [![PDF147 truncated](images/pdf417-3.png)](PDF147)
---- | ---
-    |    
+--- | ---  
 
 [Micro PDF417](Micro-PDF417)
 ----------------------------
 
 [![Micro PDF417](images/micropdf417-1.png)](Micro-PDF417) | [![Micro PDF417](images/micropdf417-2.png)](Micro-PDF417)
 --- | ---
-    |    
 
 [Han Xin Code](Han-Xin-Code)
 ----------------------------
@@ -234,14 +210,12 @@ MaxiCode, UPS Code, Code 6
 
 | [![MaxiCode](images/maxicode-1.png)](MaxiCode) |
 | --- |
-|     |
 
 [Codablock-F](Codablock-F)
 --------------------------
 
 | [![Codablock-F](images/codablockf-2.png)](Codablock-F) |
 | --- |
-|     |
 
 [Code 16K](Code-16K)
 --------------------
@@ -250,7 +224,6 @@ Code 16K, USS-16K
 
 | [![Code 16K](images/code16k-1.png)](Code-16K) |
 | --- |
-|     |
 
 [Code 49](Code-49)
 ------------------
@@ -259,7 +232,6 @@ Code 49, USS-49
 
 | [![Code 49](images/code49-1.png)](Code-49) |
 | --- |
-|     |
 
 [Code One](Code-One)
 --------------------
@@ -268,21 +240,18 @@ Code One, Code 1, Code 1S
 
 [![Code One](images/codeone-1.png)](Code-One) | [![Code One T-type](images/codeone-3.png)](Code-One) | [![Code One S-type](images/codeone-4.png)](Code-One)
 --- | --- | ---
-    |     |
 
 [USPS POSTNET](USPS-POSTNET)
 ----------------------------
 
 | [![USPS POSTNET](images/postnet-1.png)](USPS-POSTNET) |
 | --- |
-|     |
 
 [USPS PLANET](USPS-PLANET)
 --------------------------
 
 | [![USPS PLANET](images/planet-1.png)](USPS-PLANET) |
 | --- |
-|     |
 
 [USPS Intelligent Mail](USPS-Intelligent-Mail)
 ----------------------------------------------
@@ -291,7 +260,6 @@ USPS Intelligent Mail, USPS OneCode
 
 | [![USPS Intelligent Mail](images/onecode-1.png)](USPS-Intelligent-Mail) |
 | --- |
-|     |
 
 [USPS FIM](USPS-FIM)
 --------------------
@@ -307,7 +275,6 @@ Royal Mail, RM4SCC, CBC
 
 | [![Royal Mail](images/rm4scc-1.png)](Royal-Mail) |
 | --- |
-|     |
 
 [Royal TNT Post](Royal-TNT-Post)
 --------------------------------
