@@ -283,21 +283,18 @@ Royal TNT Post, KIX
 
 | [![Royal TNT Post](images/kix-1.png)](Royal-TNT-Post) |
 | --- |
-|     |
 
 [Japan Post](Japan-Post)
 ------------------------
 
 | [![Japan Post](images/japanpost-1.png)](JapanPost) |
 | --- |
-|     |
 
 [Australia Post](Australia-Post)
 --------------------------------
 
 [![Australia Post alpha customer information field](images/auspost-1.png)](Australia-Post) | [![Australia Post numeric customer information field](images/auspost-2.png)](Australia-Post)
 --- | --- | ---
-    |     |
 
 [Deutsche Post Identcode](Deutsche-Post-Identcode)
 --------------------------------------------------
@@ -306,7 +303,6 @@ Deutsche Post Identcode, DHL Identcode
 
 | [![Deutsche Post Identcode](images/identcode-1.png)](Deutsche-Post-Identcode) |
 | --- |
-|     |
 
 [Deutsche Post Leitcode](Deutsche-Post-Leitcode)
 ------------------------------------------------
@@ -315,7 +311,6 @@ Deutsche Post Leitcode, DHL Leitcode
 
 | [![Deutsche Post Leitcode](images/leitcode-1.png)](Deutsche-Post-Leitcode) |
 | --- |
-|     |
 
 [Pharmacode](Pharmacode)
 ------------------------
@@ -324,7 +319,6 @@ Pharmacode, Pharmaceutical Binary Code
 
 | [![Pharmacode](images/pharmacode-1.png)](Pharmacode) |
 | --- |
-|     |
 
 [Two-track Pharmacode](Two-track-Pharmacode)
 --------------------------------------------
@@ -333,7 +327,6 @@ Two-track Pharmacode, Two-track Pharmaceutical Binary Code
 
 | [![Two-track Pharmacode](images/pharmacode2-1.png)](Two-track-Pharmacode) |
 | --- |
-|     |
 
 [Code 32](Italian-Pharmacode)
 ------------------
@@ -342,7 +335,6 @@ Code 32, Italian Pharmacode, IMH
 
 | [![Code 32](images/code32-1.png)](Italian-Pharmacode) |
 | --- |
-|     |
 
 [Pharmazentralnummer](Pharmazentralnummer)
 ------------------------------------------
@@ -360,7 +352,6 @@ Code 39, Code 3 of 9, LOGMARS, Alpha39, USD-3, USD-2, USS-39
 
 | [![Code 39](images/code39-1.png)](Code-39) |
 | --- |
-|     |
 
 [Code 39 Extended](Code-39-Extended)
 ------------------------------------
@@ -369,7 +360,6 @@ Code 39 Extended, Code 39 Full ASCII
 
 | [![Code 39 Extended](images/code39ext-1.png)](Code-39-Extended) |
 | --- |
-|     |
 
 [Code 93](Code-93)
 ------------------
@@ -378,7 +368,6 @@ Code 93, USD-7, USS-93
 
 | [![Code 93](images/code93-1.png)](Code-93) |
 | --- |
-|     |
 
 [Code 93 Extended](Code-93-Extended)
 ------------------------------------
@@ -387,7 +376,6 @@ Code 93 Extended, Code 93 Full ASCII
 
 | [![Code 93 Extended](images/code93ext-1.png)](Code-93-Extended) |
 | --- |
-|     |
 
 [Code 128](Code-128)
 --------------------
@@ -396,7 +384,6 @@ Code 128, Code 128A, Code 128B, Code 128C, USD-6, USS-128
 
 | [![Code 128](images/code128-1.png)](Code-128) |
 | --- |
-|     |
 
 [Code 2 of 5](Code-2-of-5)
 --------------------------
@@ -406,7 +393,6 @@ Matrix 2 of 5, COOP 2 of 5
 
 | [![Code 2 of 5](images/code25-1.png)](Code-2-of-5) |
 | --- |
-|     |
 
 [Interleaved 2 of 5](Interleaved-2-of-5)
 ----------------------------------------
@@ -415,7 +401,6 @@ Interleaved 2 of 5, ITF, Code 2 of 5 Interleaved, USD-1, USS-Interleaved 2 of 5
 
 | [![Interleaved 2 of 5](images/itf-2.png)](Interleaved-2-of-5) |
 | --- |
-|     |
 
 [Code 11](Code-11)
 ------------------
@@ -424,7 +409,6 @@ Code 11, USD-8
 
 | [![Code 11](images/code11-1.png)](Code-11) |
 | --- |
-|     |
 
 [Codabar](Codabar)
 ------------------
@@ -433,7 +417,6 @@ Codabar, Rationalized Codabar, Ames Code, NW-7, USD-4, USS-Codabar, Monarch, Cod
 
 | [![Codabar](images/codabar-1.png)](Codabar) |
 | --- |
-|     |
 
 [Plessey](Plessey)
 ------------------
@@ -442,7 +425,6 @@ Plessey, Anker Code
 
 | [![Plessey](images/plessey-1.png)](Plessey) |
 | --- |
-|     |
 
 [MSI Plessey](MSI-Plessey)
 --------------------------
@@ -451,7 +433,6 @@ MSI Plessey, MSI, MSI Modified Plessey
 
 | [![MSI Plessey](images/msi-1.png)](MSI-Plessey) |
 | --- |
-|     |
 
 [Telepen](Telepen)
 ------------------
@@ -467,7 +448,6 @@ Telepen Alpha | Telepen Numeric
 
 | [![Channel Code](images/channelcode-3.png)](Channel-Code) |
 | --- |
-|     |
 
 [PosiCode](PosiCode)
 --------------------
@@ -485,7 +465,6 @@ BC412, BC412 SEMI, BC412 IBM
 
 [![BC412](images/bc412-1.png)](BC412) | [![BC412](images/bc412-2.png)](BC412)
 --- | ---
-    |    
 
 [GS1 Composite Components](Gs1Composite-GS1-Composite-Symbols)
 -----------------------------------------------------------------
@@ -496,7 +475,6 @@ EAN-13 Composite, EAN-8 Composite, UPC-A Composite, UPC-E Composite, GS1 DataBar
 
 [![EAN-8 Composite](images/ean8composite-1.png)](Gs1Composite-GS1-Composite-Symbols) | [![GS1 DataBar Expanded Composite](images/databarexpandedcomposite-1.png)](GS1-Composite-Symbols) | [![GS1-128 Composite](images/ean128composite-1.png)](GS1-Composite-Symbols)
 --- | --- | ---
-    |     |
 
 [HIBC Barcodes](HIBC-Barcodes)
 ------------------------------
