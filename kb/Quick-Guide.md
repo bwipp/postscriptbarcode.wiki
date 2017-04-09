@@ -10,8 +10,8 @@ This file consists of the following sections:
   * A PostScript language indicator beginning `%!PS`.
   * Comments as lines beginning `%`.
   * A definition for the `uk.co.terryburton.bwipp` category of named resources.
-  * A small set of named resource definitions for the renderers which generate the graphical output for the symbols delimited by `% --BEGIN RENDERER ...--` and `% --END RENDERER ...--`.
-  * A large set of named resource definitions for the encoders which convert the input into a structured symbol definition delimited by `% --BEGIN ENCODER ...--` and `% --END ENCODER ...--`.
+  * A small set of named resource definitions for the renderers which generate the graphical output for the symbols, delimited by `% --BEGIN RENDERER ...--` and `% --END RENDERER ...--`.
+  * A large set of named resource definitions for the encoders which convert the input into a data structure suitable for printing using a PostScript renderer or importing into a frontend application, delimited by `% --BEGIN ENCODER ...--` and `% --END ENCODER ...--`.
   * A set of sample barcode invocations delimited by `% --BEGIN SAMPLE--` and `% --END SAMPLE--`.
 
 This is one example from the samples:
@@ -25,15 +25,15 @@ The meaning of each component of the invocation is as follows:
 
 ```
 150 750 moveto             % The position of the symbol on the canvas
-(0123456789)               % The data field: Contents to encode in the barcode
+(0123456789)               % The data field: Data content represented by the symbol
 (includetext height=0.75)  % The options field: Properties of the symbol
 /interleaved2of5           % The type of barcode, often called the "symbology"
-/uk.co.terryburton.bwipp findresource exec  % Call to plot symbol on the canvas
+/uk.co.terryburton.bwipp findresource exec  % A call to plot the symbol on the canvas
 ```
 
 The acceptable contents of the data field varies between symbologies as defined in the [symbology reference](Symbology-Reference).
 
-The acceptable contents of the options field is for the most part common across all of the symbologies as defined in the [options reference](Options-Reference), however encoder-specific options do exist in some cases and the default values of permitted options varies across symbologies.
+The acceptable contents of the options field is for the most part common across all of the symbologies as defined in the [options reference](Options-Reference), however encoder-specific options do exist in many cases and the default values of options vary across symbologies.
 
 Using the references mentioned above you should now be able to experiment by carefully amending the sample section of the file and observing the effect on the graphical output.
 
