@@ -51,7 +51,7 @@ ISMN, ISMN-13, ISMN-10
 ISSN
 
 [![ISSN](images/issn-1.png)](ISSN) | [![ISSN+2](images/issn-2.png)](ISSN)
---- | --- | ---
+--- | ---
 
 [GS1 DataBar Omnidirectional](GS1-DataBar-Omnidirectional)
 ----------------------------------------------------------
