@@ -69,6 +69,6 @@ Once you are comfortable with amending the `barcode_with_sample.ps` file you may
 
   * You need only include the named resource definitions for the symbologies of the symbols that you are actually intending to create and must include any dependencies as specified in the resource file by the `% --REQUIRES ...` metadata. Examining the contents of the PS files created by the web-based generator at http://the-burtons.xyz/barcode-generator/ illustrates this point. If you have downloaded the source distribution of BWIPP you can create a standalone file containing only the resources required for a particular symbology by running something like `make build/standalone/code39.ps` or `make build/standalone_package/code39.ps`.
   * If you intend to create an application whose purpose is to generate documents containing a variety of barcodes it is suggested that you start with the monolithic `barcode.ps` file and use the `% --BEGIN/END ENCODER ...--` and `% --BEGIN/END RENDERER ...--` delimiters to extract the relevant named resource definitions into your documents. This will allow you to simply update your project to the latest version of the BWIPP resource by just replacing your `barcode.ps` with the latest version.
-  * BWIPP includes a C library with bindings for various languages to help with the above.
+  * BWIPP includes a [C library](https://github.com/bwipp/postscriptbarcode/tree/master/libs) with bindings for various languages specifically for this purpose.
   * More information is available in the [Developer Notes](Developing-a-Frontend-to-BWIPP).
 
