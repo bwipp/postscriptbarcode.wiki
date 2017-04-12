@@ -144,7 +144,7 @@ EPS_IMAGES = $(wildcard images/*.eps)
 PDF_DOCS  = $(PANDOC_DIR)/barcodewriter.pdf
 HTML_DOCS = $(PANDOC_DIR)/barcodewriter.html
 
-PSTBARCODE_REF = $(PANDOC_DIR)/pst-barcode.tex.inc
+PSTBARCODE_REF = $(PANDOC_DIR)/pst-barcode-doc.tex
 
 TMP_PDFS = $(wildcard images/*-eps-converted-to.pdf)
 
