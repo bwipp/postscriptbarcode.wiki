@@ -23,7 +23,7 @@ Customise the human readable text of this USPS POSTNET symbol
 
 ```
 Data:    64501
-Options: includetext textfont=Times textsize=9
+Options: includetext textfont=Times-Roman textsize=9
 Encoder: postnet
 ```
 
