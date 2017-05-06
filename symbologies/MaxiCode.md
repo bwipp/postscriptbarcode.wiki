@@ -2,7 +2,7 @@
 
 The **MaxiCode** barcode symbology is a 2D barcode based on a hexagonal matrix surrounding a bulls eye pattern. It can encode a structured carrier message and full 256 character extended-ASCII.
 
-Also known as: UPS Code, Code 6.
+Also known as: UPS Code, Code 6, Dense Code.
 
 Standards: ISO/IEC 16023, ANSI/AIM BC10 - ISS MaxiCode.
 
