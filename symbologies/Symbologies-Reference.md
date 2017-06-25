@@ -241,6 +241,12 @@ Code One, Code 1, Code 1S
 [![Code One](images/codeone-1.png)](Code-One) | [![Code One T-type](images/codeone-3.png)](Code-One) | [![Code One S-type](images/codeone-4.png)](Code-One)
 --- | --- | ---
 
+[DotCode](DotCode)
+--------------------------
+
+| [![DotCode](images/dotcode-1.png)](DotCode) |
+| --- |
+
 [USPS POSTNET](USPS-POSTNET)
 ----------------------------
 
