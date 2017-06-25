@@ -94,6 +94,7 @@
   * [Code 11](Code-11)
   * [Code 16K](Code-16K)
   * [Code 25](Code-25)
+  * [DotCode](DotCode)
   * [IATA 2 of 5](IATA-2-of-5)
   * [Matrix 2 of 5](Matrix-2-of-5)
   * [Datalogic 2 of 5](Datalogic-2-of-5)
