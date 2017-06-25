@@ -14,3 +14,13 @@ Standards: AIM - ISS DotCode.
   * The **ratio** is used to specify the aspect ratio of the symbol. The default is 1.5.
   * The **columns** and **rows** options are used to specify the size of the symbol. When these are not specified a symbol is generated that maintains the selected aspect ratio.
 
+
+#### Examples
+
+```
+Data:    This is DotCode
+Options: 
+Encoder: fast inkspread=0.3
+```
+
+![](images/dotcode-1.png)
