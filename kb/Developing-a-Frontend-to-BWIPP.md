@@ -120,7 +120,7 @@ In any case, use the following search order to locate the `barcode.ps` resource:
 
 #### Displaying the List of Supported Symbologies
 
-To make the presentation of the list of barcode formats manageable any such list of barcodes should be rendered in the same/similar way as the [web-based generator](http://the-burtons.xyz/barcode-generator/).
+To make the presentation of the list of barcode formats manageable any such list of barcodes should be rendered in the same/similar way as the [web-based generator](https://the-burtons.xyz/barcode-generator/).
 
 
 #### Refer Users to the BWIPP Documentation
