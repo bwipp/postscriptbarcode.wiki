@@ -127,7 +127,7 @@ To make the presentation of the list of barcode formats manageable any such list
 
 Point your users at the online BWIPP symbologies and options references.
 
-The reference is written these in a way that is fairly environment agnostic but if you have any idea or want to improve them then please contribute.
+The reference is written these in a way that is intended to be fairly environment agnostic but if you have any ideas or want to improve them in some way then please contribute.
 
   * https://github.com/bwipp/postscriptbarcode/wiki/Symbologies-Reference
   * https://github.com/bwipp/postscriptbarcode/wiki/Options-Reference
