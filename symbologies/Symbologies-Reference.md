@@ -247,6 +247,12 @@ Code One, Code 1, Code 1S
 | [![DotCode](images/dotcode-1.png)](DotCode) |
 | --- |
 
+[Ultracode](Ultracode)
+--------------------------
+
+| [![Ultracode](images/ultracode-1.png)](Ultracode) |
+| --- |
+
 [USPS POSTNET](USPS-POSTNET)
 ----------------------------
 
