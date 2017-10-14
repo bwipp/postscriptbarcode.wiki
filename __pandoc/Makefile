@@ -88,6 +88,7 @@ define REF_FILES =
   symbologies/Code-16K.md \
   symbologies/Code-25.md \
   symbologies/DotCode.md \
+  symbologies/Ultracode.md \
   symbologies/IATA-2-of-5.md \
   symbologies/Matrix-2-of-5.md \
   symbologies/Datalogic-2-of-5.md \
