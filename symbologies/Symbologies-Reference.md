@@ -69,7 +69,7 @@ GS1 DataBar Stacked Omnidirectional, RSS-14 Stacked Omnidirectional, GS1 DataBar
 [![GS1 DataBar Stacked Omnidirectional](images/databarstackedomni-1.png)](GS1-DataBar-Stacked-Omnidirectional) | [![GS1 DataBar Stacked Omnidirectional Composite](images/databarstackedomnicomposite-1.png)](GS1-Composite-Symbols)
 --- | ---
 
-[GS1 DataBar Expanded](GS1 DataBar Expanded)
+[GS1 DataBar Expanded](GS1-DataBar-Expanded)
 --------------------------------------------
 
 GS1 DataBar Expanded, RSS Expanded, GS1 DataBar Expanded Composite, RSS Expanded Composite
@@ -77,7 +77,7 @@ GS1 DataBar Expanded, RSS Expanded, GS1 DataBar Expanded Composite, RSS Expanded
 [![GS1 DataBar Expanded](images/databarexpanded-1.png)](GS1-DataBar-Expanded) | [![GS1 DataBar Expanded Composite](images/databarexpandedcomposite-1.png)](GS1-Composite-Symbols)
 --- | ---
 
-[GS1 DataBar Expanded Stacked](GS1 DataBar Expanded Stacked)
+[GS1 DataBar Expanded Stacked](GS1-DataBar-Expanded-Stacked)
 ------------------------------------------------------------
 
 GS1 DataBar Expanded Stacked, RSS Expanded Stacked, GS1 DataBar Expanded Stacked Composite, RSS Expanded Stacked Composite
@@ -245,6 +245,12 @@ Code One, Code 1, Code 1S
 --------------------------
 
 | [![DotCode](images/dotcode-1.png)](DotCode) |
+| --- |
+
+[Ultracode](Ultracode)
+--------------------------
+
+| [![Ultracode](images/ultracode-1.png)](Ultracode) |
 | --- |
 
 [USPS POSTNET](USPS-POSTNET)
