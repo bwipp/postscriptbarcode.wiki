@@ -8,7 +8,7 @@ Standards: GB/T 21049-2007.
 
 #### Data and Options
 
-  * The data field can contain any extended ASCII data.
+  * The data field can contain any extended ASCII data. The default interpretation of data by readers is in accordance with ISO/IEC 8859-1.
   * When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent ASCII value, useful for specifying unprintable characters.
   * The **eclevel** option is used to specify the error correction level:
     * `eclevel=L1` - Lowest
