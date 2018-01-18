@@ -7,7 +7,7 @@ Standards: ITS PosiCode.
 #### Data and Options
 
   * The data field can hold the following:
-    * For _standard_ symbols: Any 256-bit extended ASCII data.
+    * For _standard_ symbols: Any extended ASCII data. The default interpretation of data by readers is in accordance with ISO/IEC 8859-1.
       * _FNC4_ function characters will be inserted automatically to allow the encoding of extended ASCII characters.
     * For _limited_ symbols: letters `A-Z`, digits `0-9`, symbols `-` and `.`
   * The **version** option is used to specify the variant of the symbol, either:
