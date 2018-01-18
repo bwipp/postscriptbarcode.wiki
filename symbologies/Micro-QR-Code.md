@@ -12,7 +12,8 @@ Standards: ISO/IEC 18004, JIS X 0510, ITS - QR Code, AIM ISS - QR Code.
 
 #### Data and Options
 
-  * The data field can contain any extended ASCII data and will select the appropriate size symbol to work around the following restrictions:
+  * The data field can contain any extended ASCII data. The default interpretation of data by readers is in accordance with ISO/IEC 8859-1.
+  * An appropriate size will be selected to work around the following restrictions:
     * An M1 symbol is only compatible with numeric data.
     * An M2 symbol is only compatible with alphanumeric data.
   * When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent ASCII value, useful for specifying unprintable characters.
