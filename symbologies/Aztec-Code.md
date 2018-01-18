@@ -10,7 +10,7 @@ Standards: ISO/IEC 24778, ANSI/AIM BC13 - ISS Aztec Code.
 
 #### Data and Options
 
-  * The data field can contain any extended ASCII data.
+  * The data field can contain any extended ASCII data. The default interpretation of data by readers is in accordance with ISO/IEC 8859-1.
   * When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent ASCII value, useful for specifying unprintable characters.
   * The **eclevel** option is used to specify the percentage of error correction to be applied when expanding the data, by default `23`.
   * The **ecaddchars** option is used to specify how many additional error correction characters to apply the data once expanded by the eclevel percentage, by default `3`.
