@@ -11,10 +11,11 @@ Standards: ISO/IEC 16023, ANSI/AIM BC10 - ISS MaxiCode.
   * The **mode** option is used to specify how the data is structured in the symbol:
     * `mode=2` - Formatted data containing a Structured Carrier Message with a numeric (US domestic) postal code.
     * `mode=3` - Formatted data containing a Structured Carrier Message with an alphanumeric (international) postal code.
-    * `mode=4` - Unstructured data using standard error correction.
-    * `mode=5` - Unstructured data using enhanced error correction.
+    * `mode=4` - Unstructured extended ASCII data using standard error correction.
+    * `mode=5` - Unstructured extended ASCII data using enhanced error correction.
     * `mode=6` - Barcode reader programming.
   * If **mode** is unspecified the encoder will default to selecting `mode=5` if the encoded length of the input data permits enhanced error correction, otherwise it will select `mode=4` which provides standard error correction.
+  * The default interpretation of data by readers is in accordance with ISO/IEC 8859-1.
   * When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent ASCII value, useful for specifying unprintable characters.
   * If `mode=4`, `mode=5` or `mode=6` the data field may contain any extended ASCII data.
   * If `mode=2` or `mode=3` the data field must begin with a properly structured carrier message, followed by any extended ASCII data.
