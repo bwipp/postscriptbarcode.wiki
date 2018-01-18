@@ -497,7 +497,7 @@ HIBC Code 39, HIBC Code 128, HIBC Data Matrix, HIBC PDF417, HIBC MicroPDF417, HI
 ------------ | -------------
 HIBC Code 39 | HIBC Code 128
 
-[![HIBC PDF417](images/hibcpdf417-1.png)](HIBC-Symbolss) | [![HIBC MicroPDF417](images/hibcmicropdf417-1.png)](HIBC-Symbols) | [![HIBC QR Code](images/hibcqrcode-1.png)](HIBC-Symbols)
+[![HIBC PDF417](images/hibcpdf417-1.png)](HIBC-Symbols) | [![HIBC MicroPDF417](images/hibcmicropdf417-1.png)](HIBC-Symbols) | [![HIBC QR Code](images/hibcqrcode-1.png)](HIBC-Symbols)
 ----------- | ---------------- | ------------
 HIBC PDF417 | HIBC MicroPDF417 | HIBC QR Code
 
