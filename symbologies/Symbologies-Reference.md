@@ -182,12 +182,12 @@ Aztec Code, Compact Aztec Code, Aztec Runes
 ---- | ------- | ----
 Full | Compact | Rune
 
-[PDF147](PDF147)
+[PDF417](PDF417)
 ----------------
 
 PDF417, Truncated PDF417
 
-[![PDF147](images/pdf417-1.png)](PDF147) | [![PDF147 truncated](images/pdf417-3.png)](PDF147)
+[![PDF147](images/pdf417-1.png)](PDF147) | [![PDF417 truncated](images/pdf417-3.png)](PDF417)
 --- | ---  
 
 [Micro PDF417](Micro-PDF417)
