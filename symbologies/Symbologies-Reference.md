@@ -478,7 +478,7 @@ BC412, BC412 SEMI, BC412 IBM
 [![BC412](images/bc412-1.png)](BC412) | [![BC412](images/bc412-2.png)](BC412)
 --- | ---
 
-[GS1 Composite Components](Gs1Composite-GS1-Composite-Symbols)
+[GS1 Composite Components](GS1-Composite-Symbols)
 -----------------------------------------------------------------
 
 CC-A, CC-B, CC-C
