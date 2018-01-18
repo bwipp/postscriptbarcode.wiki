@@ -13,7 +13,7 @@ Standards: ISO/IEC 15417, ANSI/AIM BC4 - ISS Code 128, BS EN 799.
 
 #### Data and Options
 
-  * The input can consist of any extended ASCII data.
+  * The input can consist of any extended ASCII data. The default interpretation of data by readers is in accordance with ISO/IEC 8859-1.
   * When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent ASCII or extended-ASCII value, useful for specifying unprintable characters, e.g. `^029` for _GS_, `^209` for _Ñ_, etc.
   * _FNC4_ function characters will be inserted automatically to allow the encoding of extended ASCII characters.
   * When the **parsefnc** option is specified, non-data function characters can be specified by `^FNC1` through `^FNC3`.
