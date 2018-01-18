@@ -190,7 +190,7 @@ PDF417, Truncated PDF417
 [![PDF147](images/pdf417-1.png)](PDF417) | [![PDF417 truncated](images/pdf417-3.png)](PDF417)
 --- | ---  
 
-[Micro PDF417](MicroPDF417)
+[MicroPDF417](MicroPDF417)
 ----------------------------
 
 [![Micro PDF417](images/micropdf417-1.png)](MicroPDF417) | [![Micro PDF417](images/micropdf417-2.png)](MicroPDF417)
