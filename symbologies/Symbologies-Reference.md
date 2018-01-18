@@ -488,19 +488,19 @@ EAN-13 Composite, EAN-8 Composite, UPC-A Composite, UPC-E Composite, GS1 DataBar
 [![EAN-8 Composite](images/ean8composite-1.png)](Gs1Composite-GS1-Composite-Symbols) | [![GS1 DataBar Expanded Composite](images/databarexpandedcomposite-1.png)](GS1-Composite-Symbols) | [![GS1-128 Composite](images/ean128composite-1.png)](GS1-Composite-Symbols)
 --- | --- | ---
 
-[HIBC Barcodes](HIBC-Barcodes)
+[HIBC Symbols](HIBC-Symbols)
 ------------------------------
 
 HIBC Code 39, HIBC Code 128, HIBC Data Matrix, HIBC PDF417, HIBC MicroPDF417, HIBC QR Code, HIBC CodablockF
 
-[![HIBC Code 39](images/hibccode39-1.png)](HIBC-Barcodes) | [![HIBC Code 128](images/hibccode128-1.png)](HIBC-Barcodes)
+[![HIBC Code 39](images/hibccode39-1.png)](HIBC-Symbols) | [![HIBC Code 128](images/hibccode128-1.png)](HIBC-Symbols)
 ------------ | -------------
 HIBC Code 39 | HIBC Code 128
 
-[![HIBC PDF417](images/hibcpdf417-1.png)](HIBC-Barcodes) | [![HIBC MicroPDF417](images/hibcmicropdf417-1.png)](HIBC-Barcodes) | [![HIBC QR Code](images/hibcqrcode-1.png)](HIBC-Barcodes)
+[![HIBC PDF417](images/hibcpdf417-1.png)](HIBC-Symbolss) | [![HIBC MicroPDF417](images/hibcmicropdf417-1.png)](HIBC-Symbols) | [![HIBC QR Code](images/hibcqrcode-1.png)](HIBC-Symbols)
 ----------- | ---------------- | ------------
 HIBC PDF417 | HIBC MicroPDF417 | HIBC QR Code
 
-[![HIBC Data Matrix](images/hibcdatamatrix-1.png)](HIBC-Barcodes) | [![HIBC CodablockF](images/hibccodablockf-1.png)](HIBC-Barcodes)
+[![HIBC Data Matrix](images/hibcdatamatrix-1.png)](HIBC-Symbols) | [![HIBC CodablockF](images/hibccodablockf-1.png)](HIBC-Symbols)
 ---------------- | ---------------
 HIBC Data Matrix | HIBC CodablockF
