@@ -485,7 +485,7 @@ CC-A, CC-B, CC-C
 
 EAN-13 Composite, EAN-8 Composite, UPC-A Composite, UPC-E Composite, GS1 DataBar Omnidirectional Composite, GS1 DataBar Stacked Composite, GS1 DataBar Stacked Omni Composite, GS1 DataBar Truncated Composite, GS1 DataBar Limited Composite, GS1 DataBar Expanded Composite, GS1 DataBar Expanded Stacked Composite, GS1-128 Composite
 
-[![EAN-8 Composite](images/ean8composite-1.png)](Gs1Composite-GS1-Composite-Symbols) | [![GS1 DataBar Expanded Composite](images/databarexpandedcomposite-1.png)](GS1-Composite-Symbols) | [![GS1-128 Composite](images/ean128composite-1.png)](GS1-Composite-Symbols)
+[![EAN-8 Composite](images/ean8composite-1.png)](GS1-Composite-Symbols) | [![GS1 DataBar Expanded Composite](images/databarexpandedcomposite-1.png)](GS1-Composite-Symbols) | [![GS1-128 Composite](images/ean128composite-1.png)](GS1-Composite-Symbols)
 --- | --- | ---
 
 [HIBC Symbols](HIBC-Symbols)
