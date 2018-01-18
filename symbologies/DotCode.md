@@ -7,7 +7,7 @@ Standards: AIM - ISS DotCode.
 
 #### Data and Options
 
-  * The data field can contain any extended ASCII data.
+  * The data field can contain any extended ASCII data. The default interpretation of data by readers is in accordance with ISO/IEC 8859-1.
   * When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent ASCII value. This is useful for specifying unprintable characters.
   * When the **parsefnc** option is specified, non-data function characters can be specified by `^FNC1`, `^FNC2`, `^FNC3`.
   * The **fast** option is used to enable the optional high-speed symbol masking algorithm.
