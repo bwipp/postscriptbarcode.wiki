@@ -6,38 +6,7 @@ This is the main resource for the project providing the latest downloads of code
 
 To make it as easy as possible to incorporate this project into your own
 systems, whether they be freely available or proprietary, the software is
-licensed under the permissive MIT/X-Consortium License:
-
-\begin{verbatim}
-Barcode Writer in Pure PostScript
-http://bwipp.terryburton.co.uk
-
-Copyright (c) 2004-2015 Terry Burton
-
-Permission is hereby granted, free of charge, to any
-person obtaining a copy of this software and associated
-documentation files (the "Software"), to deal in the
-Software without restriction, including without
-limitation the rights to use, copy, modify, merge,
-publish, distribute, sublicense, and/or sell copies of
-the Software, and to permit persons to whom the Software
-is furnished to do so, subject to the following
-conditions:
-
-The above copyright notice and this permission notice
-shall be included in all copies or substantial portions
-of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
-KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO
-THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
-PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL
-THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,
-DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF
-CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
-CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS
-IN THE SOFTWARE.
-\end{verbatim}
+licensed under the permissive MIT/X-Consortium License.
 
 \let\thefootnote\relax\footnote{
 This documentation is auto-generated from the BWIPP wiki at
