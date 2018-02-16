@@ -1,5 +1,5 @@
 # Barcode Writer in Pure PostScript
-# http://bwipp.terryburton.co.uk
+# https://bwipp.terryburton.co.uk
 #
 # Copyright (c) 2004-2015 Terry Burton
 #
@@ -170,7 +170,7 @@ $(PDF_DOCS): $(MD_FILES) $(EPS_IMAGES) $(PANDOC_TEMPLATE_LATEX) $(INTRO_FILE_LAT
   -F $(PANDOC_FILTER_IMAGES) \
   -F $(PANDOC_FILTER_SHIELDS) \
   -M title="Barcode Writer in Pure PostScript" \
-  -M author="http://bwipp.terryburton.co.uk" \
+  -M author="https://bwipp.terryburton.co.uk" \
   -V geometry:a4paper,margin=2cm \
   -B $(INTRO_FILE_LATEX) \
   --toc --toc-depth=3 \
