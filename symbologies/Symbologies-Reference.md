@@ -182,18 +182,18 @@ Aztec Code, Compact Aztec Code, Aztec Runes
 ---- | ------- | ----
 Full | Compact | Rune
 
-[PDF147](PDF147)
+[PDF417](PDF417)
 ----------------
 
 PDF417, Truncated PDF417
 
-[![PDF147](images/pdf417-1.png)](PDF147) | [![PDF147 truncated](images/pdf417-3.png)](PDF147)
+[![PDF147](images/pdf417-1.png)](PDF417) | [![PDF417 truncated](images/pdf417-3.png)](PDF417)
 --- | ---  
 
-[Micro PDF417](Micro-PDF417)
+[MicroPDF417](MicroPDF417)
 ----------------------------
 
-[![Micro PDF417](images/micropdf417-1.png)](Micro-PDF417) | [![Micro PDF417](images/micropdf417-2.png)](Micro-PDF417)
+[![Micro PDF417](images/micropdf417-1.png)](MicroPDF417) | [![Micro PDF417](images/micropdf417-2.png)](MicroPDF417)
 --- | ---
 
 [Han Xin Code](Han-Xin-Code)
@@ -397,13 +397,13 @@ Code 128, Code 128A, Code 128B, Code 128C, USD-6, USS-128
 | [![Code 128](images/code128-1.png)](Code-128) |
 | --- |
 
-[Code 2 of 5](Code-2-of-5)
+[Code 2 of 5](Code-25)
 --------------------------
 
 Code 2 of 5, Code 25, Industrial 2 of 5, IATA 2 of 5, Data Logic 2 of 5, 
 Matrix 2 of 5, COOP 2 of 5
 
-| [![Code 2 of 5](images/code25-1.png)](Code-2-of-5) |
+| [![Code 2 of 5](images/code25-1.png)](Code-25) |
 | --- |
 
 [Interleaved 2 of 5](Interleaved-2-of-5)
@@ -478,29 +478,29 @@ BC412, BC412 SEMI, BC412 IBM
 [![BC412](images/bc412-1.png)](BC412) | [![BC412](images/bc412-2.png)](BC412)
 --- | ---
 
-[GS1 Composite Components](Gs1Composite-GS1-Composite-Symbols)
+[GS1 Composite Components](GS1-Composite-Symbols)
 -----------------------------------------------------------------
 
 CC-A, CC-B, CC-C
 
 EAN-13 Composite, EAN-8 Composite, UPC-A Composite, UPC-E Composite, GS1 DataBar Omnidirectional Composite, GS1 DataBar Stacked Composite, GS1 DataBar Stacked Omni Composite, GS1 DataBar Truncated Composite, GS1 DataBar Limited Composite, GS1 DataBar Expanded Composite, GS1 DataBar Expanded Stacked Composite, GS1-128 Composite
 
-[![EAN-8 Composite](images/ean8composite-1.png)](Gs1Composite-GS1-Composite-Symbols) | [![GS1 DataBar Expanded Composite](images/databarexpandedcomposite-1.png)](GS1-Composite-Symbols) | [![GS1-128 Composite](images/ean128composite-1.png)](GS1-Composite-Symbols)
+[![EAN-8 Composite](images/ean8composite-1.png)](GS1-Composite-Symbols) | [![GS1 DataBar Expanded Composite](images/databarexpandedcomposite-1.png)](GS1-Composite-Symbols) | [![GS1-128 Composite](images/ean128composite-1.png)](GS1-Composite-Symbols)
 --- | --- | ---
 
-[HIBC Barcodes](HIBC-Barcodes)
+[HIBC Symbols](HIBC-Symbols)
 ------------------------------
 
 HIBC Code 39, HIBC Code 128, HIBC Data Matrix, HIBC PDF417, HIBC MicroPDF417, HIBC QR Code, HIBC CodablockF
 
-[![HIBC Code 39](images/hibccode39-1.png)](HIBC-Barcodes) | [![HIBC Code 128](images/hibccode128-1.png)](HIBC-Barcodes)
+[![HIBC Code 39](images/hibccode39-1.png)](HIBC-Symbols) | [![HIBC Code 128](images/hibccode128-1.png)](HIBC-Symbols)
 ------------ | -------------
 HIBC Code 39 | HIBC Code 128
 
-[![HIBC PDF417](images/hibcpdf417-1.png)](HIBC-Barcodes) | [![HIBC MicroPDF417](images/hibcmicropdf417-1.png)](HIBC-Barcodes) | [![HIBC QR Code](images/hibcqrcode-1.png)](HIBC-Barcodes)
+[![HIBC PDF417](images/hibcpdf417-1.png)](HIBC-Symbols) | [![HIBC MicroPDF417](images/hibcmicropdf417-1.png)](HIBC-Symbols) | [![HIBC QR Code](images/hibcqrcode-1.png)](HIBC-Symbols)
 ----------- | ---------------- | ------------
 HIBC PDF417 | HIBC MicroPDF417 | HIBC QR Code
 
-[![HIBC Data Matrix](images/hibcdatamatrix-1.png)](HIBC-Barcodes) | [![HIBC CodablockF](images/hibccodablockf-1.png)](HIBC-Barcodes)
+[![HIBC Data Matrix](images/hibcdatamatrix-1.png)](HIBC-Symbols) | [![HIBC CodablockF](images/hibccodablockf-1.png)](HIBC-Symbols)
 ---------------- | ---------------
 HIBC Data Matrix | HIBC CodablockF
