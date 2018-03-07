@@ -2,7 +2,7 @@
 
 The **Royal TNT Post 4 state barcode** symbology is used by the Dutch Postal Service to encode the delivery point identifier on letter mail.
 
-Also known as: KIX.
+Also known as: KIX, Klant IndeX.
 
 #### Data and Options
 
