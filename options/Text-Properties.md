@@ -69,3 +69,6 @@ The inter-character spacing of the text.
 
   * This option should be used in combination with the **textxalign** option.
 
+### alttext
+
+Specify text to display other than what is provided in the data field.
