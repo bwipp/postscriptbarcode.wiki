@@ -72,3 +72,7 @@ The inter-character spacing of the text.
 ### alttext
 
 Specify text to display other than what is provided in the data field.
+
+#### Note
+
+  * This option should be used in combination with the includetext option.
