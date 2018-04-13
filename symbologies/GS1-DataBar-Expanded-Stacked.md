@@ -24,7 +24,7 @@ Standards: ISO/IEC 24724, ITS Reduced Space Symbology (RSS), AIM ISS - Reduced S
     * `(01)9...(393x)...`
     * `(01)...`
   * The **segments** option is used to specify the maximum number of segments per row which must be an even number. The default is _4_.
-  * The **linkage** option signifies the presence of a GS1 composite 2D component.
+  * _Deprecated: For internal use._ The **linkage** option signifies the presence of a GS1 composite 2D component.
 
 #### Examples
 
