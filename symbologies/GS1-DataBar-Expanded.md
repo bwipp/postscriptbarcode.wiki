@@ -23,7 +23,7 @@ Standards: ISO/IEC 24724, ITS Reduced Space Symbology (RSS), AIM ISS - Reduced S
     * `(01)9...(392x)...`
     * `(01)9...(393x)...`
     * `(01)...`
-  * The **linkage** option signifies the presence of a GS1 composite 2D component.
+  * _Deprecated: For internal use._ The **linkage** option signifies the presence of a GS1 composite 2D component.
 
 #### Examples
 
