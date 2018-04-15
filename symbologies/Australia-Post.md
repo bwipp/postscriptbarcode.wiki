@@ -13,7 +13,7 @@ The **Australia Post 4 State Customer Code** is a barcode used by the Australian
       * Lower case letters `a-z`
       * Digits `0-9`
       * Symbols `space` and `#`
-  * The maditory Reed-Solomon check bars are calculated automatically.
+
 
 #### Examples
 
