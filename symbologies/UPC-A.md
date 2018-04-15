@@ -18,7 +18,7 @@ Standards: ISO/IEC 15420, BS EN 797, GS1 General Specifications.
 
   * The data field for a UPC-A may contain eleven or twelve digits, optionally followed by a space then two or five digits if an [EAN-2](EAN-2) or [EAN-5](EAN-5) add-on is required.
   * Alternatively, the data field may contain seven or eight digits of a [UPC-E](UPC-E) to produce the equivalent UPC-A symbol.
-  * If eleven digits of primary data are supplied then the check digit is calculated automatically. Otherwise the provided check digit must be correct.
+  * If eleven digits of primary data are supplied then the check digit is calculated automatically. Otherwise the provided check digit will be verified.
   * The **includetext** option should normally be supplied.
 
 #### Examples
