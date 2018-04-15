@@ -6,8 +6,8 @@ Also known as: Pharmazentralnummer.
 
 Variants:
 
-  * PZN-7.
-  * PZN-8.
+  * PZN7 is the seven-digit format.
+  * PZN8 is the eight-digit format.
 
 #### Data and Options
 
