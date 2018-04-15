@@ -16,7 +16,8 @@ Standards: ISO/IEC 16022, ANSI/AIM BC11 - ISS Data Matrix.
 
   * The data field can contain any extended ASCII data. The default interpretation of data by readers is in accordance with ISO/IEC 8859-1.
   * When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent ASCII value. This is useful for specifying unprintable characters.
-  * When the **parsefnc** option is specified, non-data function characters can be specified by `^FNC1`, `^PROG`, `^MAC5`, `^MAC6`.
+  * When the **parsefnc** option is specified, non-data function characters can be specified by `^FNC1`, `^PROG`.
+  * _Deprecated: For internal use._ When the **parsefnc** option is specified, non-data function characters can be specified by `^MAC5`, `^MAC6`.
   * The **format** option is used to specify the shape of the symbol, either `square` (default) or `rectangle`. 
   * The **dmre** option enable Data Matrix Rectangular Extension with increases the number of rectangular symbol sizes available.
   * The **columns** and **rows** options are used to specify the size of the symbol.
