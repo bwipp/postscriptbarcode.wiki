@@ -65,6 +65,7 @@ define REF_FILES =
   symbologies/GS1-DataBar-Truncated.md \
   symbologies/GS1-DataBar-Stacked.md \
   symbologies/GS1-DataBar-Limited.md \
+  symbologies/GS1-North-American-Coupon-Code.md \
   __pandoc/__symbology-postal.md \
   symbologies/Australia-Post.md \
   symbologies/Deutsche-Post-Identcode.md \

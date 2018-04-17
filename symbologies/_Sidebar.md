@@ -26,6 +26,7 @@
   * [GS1 DataBar Truncated](GS1-DataBar-Truncated)
   * [GS1 DataBar Stacked](GS1-DataBar-Stacked)
   * [GS1 DataBar Limited](GS1-DataBar-Limited)
+  * [GS1 North American Coupon](GS1-North-American-Coupon)
 
 **Supply Chain**
 
@@ -54,7 +55,7 @@
   * [Code 39](Code-39)
   * [Code 39 Extended](Code-39-Extended)
   * [Code 93](Code-93)
-  * [Code 93 Extended](Code-93-Extended)     
+  * [Code 93 Extended](Code-93-Extended)
   * [Interleaved 2 of 5](Interleaved-2-of-5)
 
 **Postal Symbols**
