@@ -26,7 +26,7 @@
   * [GS1 DataBar Truncated](GS1-DataBar-Truncated)
   * [GS1 DataBar Stacked](GS1-DataBar-Stacked)
   * [GS1 DataBar Limited](GS1-DataBar-Limited)
-  * [GS1 North American Coupon](GS1-North-American-Coupon)
+  * [GS1 North American Coupon Code](GS1-North-American-Coupon-Code)
 
 **Supply Chain**
 
