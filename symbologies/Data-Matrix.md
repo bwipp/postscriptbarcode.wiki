@@ -20,6 +20,7 @@ Standards: ISO/IEC 16022, ANSI/AIM BC11 - ISS Data Matrix.
   * _Deprecated: For internal use._ When the **parsefnc** option is specified, non-data function characters can be specified by `^MAC5`, `^MAC6`.
   * Whenever the data field contains suitable input, the encoder will compress ISO/IEC 15434 structured data (internally using the 05 Macro and 06 Macro codewords.)
   * The **format** option is used to specify the shape of the symbol, either `square` (default) or `rectangle`. 
+  * When the **dotty** option is specified the modules are rendered as dots rather than squares. The dot radius can be adjusted using the **inkspread** option.
   * The **dmre** option enable Data Matrix Rectangular Extension with increases the number of rectangular symbol sizes available.
   * The **columns** and **rows** options are used to specify the size of the symbol.
   * The **version** option can also be used to specify the symbol size, as `version=RxC`. Valid options are:
@@ -27,9 +28,6 @@ Standards: ISO/IEC 16022, ANSI/AIM BC11 - ISS Data Matrix.
     * With `format=rectangle`: _8x18_, _8x32_, _12x26_, _12x36_, _16x36_, _16x48_
     * With `format=rectangle` and `dmre`: _8x18_, _8x32_, _8x48_, _8x64_, _12x26_, _12x36_, _12x64_, _16x36_, _16x48_, _16x64_, _24x32_, _24x36_, _24x48_, _24x64_, _26x32_, _26x40_, _26x48_, _26x64_
   * If **columns**, **rows** and **version** are unspecified the encoder will default to creating a symbol of the specified **format** that is the minimum size to represent the given data.
-  * When the **dotty** option is specified the modules are rendered as dots rather than squares. The dot radius can be adjusted using the **inkspread** option.
-
-
 
 
 #### Examples
