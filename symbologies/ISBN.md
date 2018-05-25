@@ -14,8 +14,8 @@ Standards: ISO 2108, ISO/IEC 15420, BS EN 797, GS1 General Specifications.
 
   * The data should contain twelve or thirteen digits separated appropriately by dash characters _-_.
   * The data can also be provided in legacy ISBN-10 format as nine or ten digits separated appropriately by dash characters _-_. This will be automatically upgraded to the ISBN-13 format.
-  * If the last digit of the primary data is not given then the ISBN check digit is calculated automatically.
-  * The **legacy** option prevents ISBN-10 input from being upgraded to ISBN-13 and will result in a symbol that is obsolete and should not be used at point of sale.
+  * If the last digit of the primary data is not given then the ISBN check digit is calculated automatically, otherwise it will be verified.
+  * _Deprecated._ The **legacy** option prevents ISBN-10 input from being upgraded to ISBN-13 and will result in a symbol that is obsolete and should not be used at point of sale.
   * The primary data can optionally be followed by a space then two or five digits if an [EAN-2](EAN-2) or [EAN-5](EAN-5) add-on is required.
   * The **includetext** option should normally be supplied.
   * The **guardwhitespace** option enables the display of white space guard marks.

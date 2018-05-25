@@ -1,18 +1,21 @@
 # Barcode Writer in Pure PostScript
 # https://bwipp.terryburton.co.uk
 #
-# Copyright (c) 2004-2015 Terry Burton
+# Copyright (c) 2004-2018 Terry Burton
 #
 # $Id$
 
 # make -f __pandoc/Makefile
 
 PANDOC_DIR = __pandoc
-PANDOC_TEMPLATE_LATEX = $(PANDOC_DIR)/templates/template.latex
+
+PANDOC_TEMPLATE_LATEX            = $(PANDOC_DIR)/templates/template.latex
 PANDOC_TEMPLATE_PSTBARCODE_LATEX = $(PANDOC_DIR)/templates/template-pst-barcode.latex
-PANDOC_TEMPLATE_HTML = $(PANDOC_DIR)/templates/template.html
+PANDOC_TEMPLATE_SCRIBUS_HTML     = $(PANDOC_DIR)/templates/template-scribus.html
+PANDOC_TEMPLATE_HTML             = $(PANDOC_DIR)/templates/template.html
+
 INTRO_FILE_LATEX = $(PANDOC_DIR)/__introduction.latex
-INTRO_FILE_HTML = $(PANDOC_DIR)/__introduction.html
+INTRO_FILE_HTML  = $(PANDOC_DIR)/__introduction.html
 
 PANDOC_VERSION := $(shell [ "`pandoc -v | head -1 | cut -f2 -d'.'`" -lt "16" ] && echo ".pre1.16" )
 
@@ -62,6 +65,7 @@ define REF_FILES =
   symbologies/GS1-DataBar-Truncated.md \
   symbologies/GS1-DataBar-Stacked.md \
   symbologies/GS1-DataBar-Limited.md \
+  symbologies/GS1-North-American-Coupon-Code.md \
   __pandoc/__symbology-postal.md \
   symbologies/Australia-Post.md \
   symbologies/Deutsche-Post-Identcode.md \
@@ -148,6 +152,7 @@ PDF_DOCS  = $(PANDOC_DIR)/barcodewriter.pdf
 HTML_DOCS = $(PANDOC_DIR)/barcodewriter.html
 
 PSTBARCODE_REF = $(PANDOC_DIR)/pst-barcode-doc.tex
+SCRIBUS_REF    = $(PANDOC_DIR)/scribus.html
 
 TMP_PDFS = $(wildcard images/*-eps-converted-to.pdf)
 
@@ -197,6 +202,16 @@ $(PSTBARCODE_REF): $(REF_FILES) $(EPS_IMAGES) $(PANDOC_TEMPLATE_PSTBARCODE_LATEX
   -F $(PANDOC_FILTER_LINKS) \
   -F $(PANDOC_FILTER_IMAGES) \
   -F $(PANDOC_FILTER_SHIELDS) \
+  -o $@ \
+  $(REF_FILES)
+
+$(SCRIBUS_REF): $(REF_FILES) $(PNG_IMAGES) $(PANDOC_TEMPLATE_SCRIBUS_HTML)
+	pandoc \
+  -f markdown_github -t html \
+  --data-dir=$(PANDOC_DIR) --template $(notdir $(PANDOC_TEMPLATE_SCRIBUS_HTML)) \
+  -F $(PANDOC_FILTER_LINKS) \
+  -F $(PANDOC_FILTER_SHIELDS) \
+  --self-contained \
   -o $@ \
   $(REF_FILES)
 

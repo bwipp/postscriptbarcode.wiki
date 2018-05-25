@@ -28,7 +28,7 @@ Standards: ISO/IEC 24723, ITS EAN.UCC Composite Symbology, AIM ISS - EAN.UCC Com
     * `(11)...(10)...`
     * `(17)...(10)...`
     * `(90){0-3 digits not starting 0}{upper alpha}...`
-  * The **ccversion** option is used to select a specific 2D component:
+  * _Deprecated: Default is best unless your application dictates otherwise._ The **ccversion** option is used to select a specific 2D component:
     * `ccversion=a` - [CC-A](#cc-a)
     * `ccversion=b` - [CC-B](#cc-b)
     * `ccversion=c` - [CC-C](#cc-c) ([GS1-128 Composite](#gs1-128-composite) only)

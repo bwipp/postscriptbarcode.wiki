@@ -12,7 +12,7 @@ Also known as: DHL Leitcode.
     * Three-digit house number
     * Two-digit product code
     * One-digit check digit (may be omitted)
-  * If thirteen digits are supplied then the check digit is calculated automatically. Otherwise the provided check digit must be correct.
+  * If thirteen digits are supplied then the check digit is calculated automatically. Otherwise the provided check digit will be verified.
 
 #### Examples
 

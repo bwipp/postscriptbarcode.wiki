@@ -11,7 +11,7 @@ Also known as: DHL Identcode.
     * Three-digit customer identifier
     * Six-digit mail piece identifier
     * One-digit check digit (may be omitted)
-  * If eleven digits are supplied then the check digit is calculated automatically. Otherwise the provided check digit must be correct.
+  * If eleven digits are supplied then the check digit is calculated automatically. Otherwise the provided check digit will be verified.
 
 #### Example
 

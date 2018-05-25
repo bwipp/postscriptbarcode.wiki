@@ -8,6 +8,7 @@ Variants:
 
   * [GS1 DataBar Expanded Stacked](GS1-DataBar-Expanded-Stacked) is a variant of GS1 DataBar Expanded for use where a taller, narrower symbol is required.
   * [GS1 DataBar Expanded Composite](GS1-Composite-Symbols) is a variant of GS1 DataBar Expanded that should be used when a CC-A or CC-B GS1 composite 2D component is required.
+  * [GS1 North American Coupon Code](GS1-North-American-Coupon-Code) is an applicaiton of GS1 DataBar Expanded for use with a paperless coupon system.
 
 Standards: ISO/IEC 24724, ITS Reduced Space Symbology (RSS), AIM ISS - Reduced Space Symbology (RSS), GS1 General Specifications.
 
@@ -23,7 +24,7 @@ Standards: ISO/IEC 24724, ITS Reduced Space Symbology (RSS), AIM ISS - Reduced S
     * `(01)9...(392x)...`
     * `(01)9...(393x)...`
     * `(01)...`
-  * The **linkage** option signifies the presence of a GS1 composite 2D component.
+  * _Deprecated: For internal use._ The **linkage** option signifies the presence of a GS1 composite 2D component.
 
 #### Examples
 
