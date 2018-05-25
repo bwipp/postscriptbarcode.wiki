@@ -19,7 +19,7 @@ Standards: AIM - ISS DotCode.
 
 ```
 Data:    This is DotCode
-Options: fast inkspread=0.3
+Options: inkspread=0.16
 Encoder: dotcode
 ```
 
