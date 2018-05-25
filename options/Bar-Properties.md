@@ -33,3 +33,8 @@ Note: inkspreadh is most useful for stacked-linear type barcodes such as PDF417 
 ### inkspreadv
 
 For matrix barcodes, the amount by which the reduce the height of dark modules to compensate for inkspread, in points.
+
+
+### dotty
+
+For matrix barcodes, render the modules as dots rather than squares. The dot radius can be adjusted using the **inkspread** option.
