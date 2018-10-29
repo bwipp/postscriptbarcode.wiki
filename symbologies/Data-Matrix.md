@@ -33,6 +33,8 @@ Standards: ISO/IEC 16022, ANSI/AIM BC11 - ISS Data Matrix.
 
 #### Examples
 
+Identical symbols, automatically sized, the latter showing use of the parse option:
+
 ```
 Data:    This is Data Matrix
 Options: 
@@ -47,6 +49,8 @@ Encoder: datamatrix
 
 ![](images/datamatrix-1.png)
 
+Identical symbols with a fixed size:
+
 ```
 Data:    Fixed size
 Options: version=48x48
@@ -60,6 +64,8 @@ Encoder: datamatrix
 ```
 
 ![](images/datamatrix-2.png)
+
+A rectangular symbol with a fixed size:
 
 ```
 Data:    Rectangular
