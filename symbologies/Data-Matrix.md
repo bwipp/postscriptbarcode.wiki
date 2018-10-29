@@ -49,6 +49,12 @@ Encoder: datamatrix
 
 ```
 Data:    Fixed size
+Options: version=48x48
+Encoder: datamatrix
+```
+
+```
+Data:    Fixed size
 Options: rows=48 columns=48
 Encoder: datamatrix
 ```
