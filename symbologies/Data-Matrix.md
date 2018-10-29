@@ -74,3 +74,11 @@ Encoder: datamatrix
 ```
 
 ![](images/datamatrix-3.png)
+
+An advanced use containing "hidden data" in the padding codewords as used by some non-standard, "high-security" applications. The technique works by filling the symbol using raw codewords formed from the standard data immediately followed by the non-standard padding data beginning with `^129`:
+
+```
+Data:    ^066^067^068^142^052^129^161^056^206^101^251^147
+Options: version=16x16 raw
+Encoder: datamatrix
+```
