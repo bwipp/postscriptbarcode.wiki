@@ -175,10 +175,10 @@ Data Matrix, Data Matrix ECC 200
 [![Data Matrix](images/datamatrix-1.png)](Data-Matrix) | [![Data Matrix rectangular](images/datamatrix-3.png)](Data-Matrix) |
 --- | ---
 
-[GS1 Data Matrix](GS1-Data-Matrix)
+[GS1 DataMatrix](GS1-Data-Matrix)
 ----------------------------------
 
-| [![GS1 Data Matrix](images/gs1datamatrix-1.png)](GS1-Data-Matrix) |
+| [![GS1 DataMatrix](images/gs1datamatrix-1.png)](GS1-Data-Matrix) |
 | --- |
 
 [Aztec Code](Aztec-Code)
