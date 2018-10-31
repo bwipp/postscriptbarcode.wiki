@@ -7,6 +7,7 @@ Standards: ISO/IEC 18004, ITS - QR Code, GS1 General Specifications.
 #### Data and Options
 
   * The data field input is provided in [GS1 Application Identifier standard format](GS1-Application-Identifier-Standard-Format) starting with the mandatory _(01)_ and _(8200)_ Application Identifiers.
+  * Note that it is not necessary to specify _FNC1_ characters since the encoder will insert these automatically where necessary.
   * The **eclevel** option is used to specify the error correction level:
     * `eclevel=L` - Low
     * `eclevel=M` - Medium (default)
