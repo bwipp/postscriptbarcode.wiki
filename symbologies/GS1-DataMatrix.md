@@ -7,6 +7,7 @@ Standards: ISO/IEC 16022, ANSI/AIM BC11 ISS, GS1 General Specifications.
 #### Data and Options
 
   * The data field input is provided in [GS1 Application Identifier standard format](GS1-Application-Identifier-Standard-Format) starting with the mandatory _(01)_ Application Identifier.
+  * Note that it is not necessary to specify _FNC1_ characters since the encoder will insert these automatically where necessary.
   * The **format** option is used to specify the shape of the symbol, either `square` (default) or `rectangle`. 
   * The **columns** and **rows** options are used to specify the size of the symbol.
   * The **version** option can also be used to specify the symbol size, as `version=RxC`. Valid options are:
