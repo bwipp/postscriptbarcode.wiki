@@ -1,5 +1,7 @@
 ## Bar Properties
 
+These are options that allow you to compensate for print gain or print loss resulting from the properties of the printing process or substrate. 
+
 ### inkspread
 
 For linear barcodes, the amount by which to reduce the bar widths to compensate for inkspread, in points.
