@@ -356,12 +356,12 @@ Code 32, Italian Pharmacode, IMH
 | [![Code 32](images/code32-1.png)](Italian-Pharmacode) |
 | --- |
 
-[Pharmazentralnummer](Pharmazentralnummer)
+[Pharmazentralnummer](PZN)
 ------------------------------------------
 
 Pharmazentralnummer, PZN, PZN-8, PZN-7
 
-[![PZN-8](images/pzn-2.png)](Pharmazentralnummer) | [![PZN-7](images/pzn-1.png)](Pharmazentralnummer)
+[![PZN-8](images/pzn-2.png)](PZN) | [![PZN-7](images/pzn-1.png)](PZN)
 ----- | -----
 PZN-8 | PZN-7    
 
