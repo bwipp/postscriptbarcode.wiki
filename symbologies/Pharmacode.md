@@ -2,7 +2,7 @@
 
 **Pharmacode** is a binary barcode symbology that is used by the Pharmaceutical industry.
 
-Also known as: Pharmaceutical Binary Code.
+Also known as: Pharmaceutical Binary Code. Laetus Code.
 
 Variants:
 
