@@ -22,12 +22,14 @@ Encoder: code39
 
 ### textfont
 
-The font name for text.
+The PostScript font name for text.
 
 #### Notes
 
   * The font name must be the literal name of a PostScript font that is available to the system.
   * This option should be used in combination with the **includetext** option.
+  * The PostScript font name for a font file can be determined with the following command from the fontconfig library:
+    * `fc-scan --format "%{postscriptname}\n" /usr/share/fonts/truetype/somefont.ttf`
 
 #### Example
 
