@@ -20,7 +20,7 @@ Standards: ISO 10957, ISO/IEC 15420, BS EN 797, GS1 General Specifications.
   * The **includetext** option should normally be supplied.
   * The **guardwhitespace** option enables the display of white space guard marks.
   * The following options are also relevant to this barcode symbology:
-    * **ismntextfont**: Font name for text above symbol
+    * **ismntextfont**: PostScript font name for text above symbol
     * **ismntextsize**: Font size for the text above symbol, in points
     * **ismntextxoffset**: Horizontal position of ISMN text, in points
     * **ismntextyoffset**: Vertical position of ISMN text, in points
