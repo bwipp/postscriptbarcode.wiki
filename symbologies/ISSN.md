@@ -13,7 +13,7 @@ Standards: ISO 3297, ISO/IEC 15420, BS EN 797, GS1 General Specifications.
   * The **includetext** option should normally be supplied.
   * The **guardwhitespace** option enables the display of white space guard marks.
   * The following options are also relevant to this barcode symbology:
-    * **issntextfont**: Font name for text above symbol
+    * **issntextfont**: PostScript font name for text above symbol
     * **issntextsize**: Font size for the text above symbol, in points
     * **issntextxoffset**: Horizontal position of ISSN text, in points
     * **issntextyoffset**: Vertical position of ISSN text, in points
