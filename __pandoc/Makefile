@@ -74,6 +74,7 @@ define REF_FILES =
   symbologies/Japan-Post.md \
   symbologies/MaxiCode.md \
   symbologies/Royal-Mail.md \
+  symbologies/Mailmark.md \
   symbologies/Royal-TNT-Post.md \
   symbologies/USPS-Intelligent-Mail.md \
   symbologies/USPS-POSTNET.md \

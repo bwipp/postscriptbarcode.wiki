@@ -296,6 +296,14 @@ Royal Mail, RM4SCC, CBC
 | [![Royal Mail](images/rm4scc-1.png)](Royal-Mail) |
 | --- |
 
+[Royal Mail Mailmark](Mailmark)
+------------------------
+
+Royal Mail Mailmark
+
+| [![Royal Mail Mailmark](images/mailmark.png)](Mailmark) |
+| --- |
+
 [Royal TNT Post](Royal-TNT-Post)
 --------------------------------
 

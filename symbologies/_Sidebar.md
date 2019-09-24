@@ -66,6 +66,7 @@
   * [Japan Post](Japan-Post)
   * [MaxiCode](MaxiCode)
   * [Royal Mail](Royal-Mail)
+  * [Royal Mail Mailmark](Mailmark)
   * [Royal TNT Post](Royal-TNT-Post)
   * [USPS Intelligent Mail](USPS-Intelligent-Mail)
   * [USPS POSTNET](USPS-POSTNET)
