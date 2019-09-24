@@ -2,12 +2,13 @@
 
 The **Data Matrix** symbology is 2D matrix-style barcode that can encode full 256 character extended-ASCII.
 
-Also known as: Data Matrix ECC 200.
+Also known as: Data Matrix ECC 200, DataMatrix.
 
 Variants:
 
   * [GS1 DataMatrix](GS1-DataMatrix) is a variant of Data Matrix that should be used when encoding data that is in [GS1 Application Identifier standard format](GS1-Application-Identifier-Standard-Format).
   * [HIBC Data Matrix](HIBC-Symbols) is a variant of Data Matrix that should be used when encoding HIBC formatted data.
+  * [Royal Mail Mailmark](Mailmark) is a variant of Data Matrix that is used by the Royal Mail postal service on letters and other small mailpieces.
 
 Standards: ISO/IEC 16022, ANSI/AIM BC11 - ISS Data Matrix.
 
@@ -29,7 +30,7 @@ Standards: ISO/IEC 16022, ANSI/AIM BC11 - ISS Data Matrix.
     * With `format=rectangle` and `dmre`: _8x18_, _8x32_, _8x48_, _8x64_, _12x26_, _12x36_, _12x64_, _16x36_, _16x48_, _16x64_, _24x32_, _24x36_, _24x48_, _24x64_, _26x32_, _26x40_, _26x48_, _26x64_
   * If **columns**, **rows** and **version** are unspecified the encoder will default to creating a symbol of the specified **format** that is the minimum size to represent the given data.
   * The **raw** option denotes that the data field is providing the input as pre-encoded codewords in `^NNN` format, suitable for direct low-level encoding.
-
+  * _Deprecated: For internal use._ The **mailmark** option signifies the requirement to use Mailmark-specific encoding.
 
 #### Examples
 
