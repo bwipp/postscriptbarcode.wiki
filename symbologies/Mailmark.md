@@ -1,6 +1,6 @@
 ### Royal Mail Mailmark
 
-**Royal Mail Mailmark** is an implementation of the [Data Matrix](Data-Matrix) (ECC 200) barcode symbology for application without the Royal Mail postage system.
+**Royal Mail Mailmark** is an implementation of the [Data Matrix](Data-Matrix) (ECC 200) barcode symbology for application within the Royal Mail postage system.
 
 Standards: Royal Mail Mailmark Barcode Definition Document
 
