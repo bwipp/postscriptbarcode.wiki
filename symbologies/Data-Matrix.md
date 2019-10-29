@@ -22,8 +22,8 @@ Standards: ISO/IEC 16022, ANSI/AIM BC11 - ISS Data Matrix.
   * Whenever the data field contains suitable input, the encoder will compress ISO/IEC 15434 structured data (internally using the 05 Macro and 06 Macro codewords.)
   * The **format** option is used to specify the shape of the symbol, either `square` (default) or `rectangle`. 
   * When the **dotty** option is specified the modules are rendered as dots rather than squares. The dot radius can be adjusted using the **inkspread** option.
-  * The **dmre** option enables Data Matrix Rectangular Extension symbols based on the ISO/IEC standard, which increases the number of rectangular symbol sizes available. The **isodmre** option is synonymous.
-  * The **dindmre** option enables Data Matrix Rectangular Extension symbols based on the AIM + DIN standard, which increases the number of rectangular symbol sizes available.
+  * The **dmre** option enables Data Matrix Rectangular Extension (DMRE) symbols based on the ISO/IEC standard, which increases the number of rectangular symbol sizes available. The **isodmre** option is synonymous.
+  * The **dindmre** option enables Data Matrix Rectangular Extension (DMRE) symbols based on the AIM + DIN standard, which increases the number of rectangular symbol sizes available.
   * The **columns** and **rows** options are used to specify the size of the symbol.
   * The **version** option can also be used to specify the symbol size, as `version=RxC`. Valid options are:
     * With `format=square`: _10x10_, _12x12_, _14x14_, _16x16_, _18x18_, _20x20_, _22x22_, _24x24_, _26x26_, _32x32_, _36x36_, _40x40_, _44x44_, _48x48_, _52x52_, _64x64_, _72x72_, _80x80_, _88x88_, _96x96_, _104x104_, _120x120_, _132x132_, _144x144_
