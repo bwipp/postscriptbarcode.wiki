@@ -22,7 +22,7 @@ Standards: ISO/IEC 16022, ANSI/AIM BC11 - ISS Data Matrix.
   * Whenever the data field contains suitable input, the encoder will compress ISO/IEC 15434 structured data (internally using the 05 Macro and 06 Macro codewords.)
   * The **format** option is used to specify the shape of the symbol, either `square` (default) or `rectangle`. 
   * When the **dotty** option is specified the modules are rendered as dots rather than squares. The dot radius can be adjusted using the **inkspread** option.
-  * The **dmre** option enables Data Matrix Rectangular Extension (DMRE) symbols based on the ISO/IEC standard, which increases the number of rectangular symbol sizes available. The **isodmre** option is synonymous.
+  * The **dmre** option enables Data Matrix Rectangular Extension (DMRE) symbols based on the ISO/IEC standard, which increases the number of rectangular symbol sizes available.
   * The **dindmre** option enables Data Matrix Rectangular Extension (DMRE) symbols based on the AIM + DIN standard, which increases the number of rectangular symbol sizes available.
   * The **columns** and **rows** options are used to specify the size of the symbol.
   * The **version** option can also be used to specify the symbol size, as `version=RxC`. Valid options are:
