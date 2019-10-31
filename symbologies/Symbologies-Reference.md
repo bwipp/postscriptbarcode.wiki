@@ -172,8 +172,8 @@ Full | Micro
 
 Data Matrix, Data Matrix ECC 200, Data Matrix Rectangular, Data Matrix Rectangular Extension (DMRE)
 
-[![Data Matrix](images/datamatrix-1.png)](Data-Matrix) | [![Data Matrix rectangular](images/datamatrix-3.png)](Data-Matrix-Rectanular) | [![Data Matrix rectangular_extension](images/datamatrix-3.png)](Data-Matrix-Rectangular-Extension)
-Square | Rectangular | DMRE
+| [![Data Matrix](images/datamatrix-1.png)](Data-Matrix) | [![Data Matrix rectangular](images/datamatrix-3.png)](Data-Matrix-Rectanular) | [![Data Matrix rectangular_extension](images/datamatrix-3.png)](Data-Matrix-Rectangular-Extension) |
+| Square | Rectangular | DMRE |
 
 [GS1 DataMatrix](GS1-DataMatrix)
 ----------------------------------
