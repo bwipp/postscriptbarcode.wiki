@@ -27,7 +27,7 @@ Standards: ISO/IEC 16022, ANSI/AIM BC11 - ISS Data Matrix.
     * `rectangle` - _Deprecated: Use [Data Matrix Rectangular Extension](Data-Matrix-Rectangular-Extension)._
   * When the **dotty** option is specified the modules are rendered as dots rather than squares. The dot radius can be adjusted using the **inkspread** option.
   * _Deprecated: Use [Data Matrix Rectangular Extension](Data-Matrix-Rectangular-Extension)._ The **dmre** option enables Data Matrix Rectangular Extension symbols based on the ISO/IEC standard, which increases the number of rectangular symbol sizes available.
-  * _Deprecated: Use [Data Matrix Rectangular Extension](Data-Matrix-Rectangular-Extension) with the same option._ The **dindmre** option enables Data Matrix Rectangular Extension symbols based on the AIM + DIN standard, which increases the number of rectangular symbol sizes available.
+  * _Deprecated: Use [Data Matrix Rectangular Extension](Data-Matrix-Rectangular-Extension) with dimdmre option._ The **dindmre** option enables Data Matrix Rectangular Extension symbols based on the AIM + DIN standard, which increases the number of rectangular symbol sizes available.
   * The **columns** and **rows** options are used to specify the size of the symbol.
   * The **version** option can also be used to specify the symbol size, as `version=RxC`. Valid options are:
     * With `format=square`: _10x10_, _12x12_, _14x14_, _16x16_, _18x18_, _20x20_, _22x22_, _24x24_, _26x26_, _32x32_, _36x36_, _40x40_, _44x44_, _48x48_, _52x52_, _64x64_, _72x72_, _80x80_, _88x88_, _96x96_, _104x104_, _120x120_, _132x132_, _144x144_
