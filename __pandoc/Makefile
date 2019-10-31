@@ -38,6 +38,8 @@ define REF_FILES =
   symbologies/Aztec-Code.md \
   symbologies/Aztec-Runes.md \
   symbologies/Data-Matrix.md \
+  symbologies/Data-Rectangular.md \
+  symbologies/Data-Rectangular-Extension.md \
   symbologies/Han-Xin-Code.md \
   symbologies/MicroPDF417.md \
   symbologies/PDF417.md \

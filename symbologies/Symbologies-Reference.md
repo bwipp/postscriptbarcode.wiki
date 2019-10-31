@@ -155,11 +155,11 @@ ITF-14, SCC-14, UPC Case Code
 [QR Code](QR-Code) and [Micro QR Code](Micro-QR-Code)
 -----------------------------------------------------
 
-QR Code, Quick Response Code, Micro QR Code 
+QR Code, Quick Response Code, Micro QR Code
 
 [![QR Code](images/qrcode-1.png)](QR-Code) | [![Micro QR Code](images/qrcode-5.png)](Micro-QR-Code) |
 --- | ---
-Full | Micro    
+Full | Micro
 
 [GS1 QR Code](GS1-QR-Code)
 --------------------------
@@ -172,8 +172,8 @@ Full | Micro
 
 Data Matrix, Data Matrix ECC 200
 
-[![Data Matrix](images/datamatrix-1.png)](Data-Matrix) | [![Data Matrix rectangular](images/datamatrix-3.png)](Data-Matrix) |
---- | ---
+[![Data Matrix](images/datamatrix-1.png)](Data-Matrix) | [![Data Matrix rectangular](images/datamatrix-3.png)](Data-Matrix-Rectanular) | [![Data Matrix rectangular_extension](images/datamatrix-3.png)](Data-Matrix-Rectangular-Extension)
+Square | Rectangular | DMRE
 
 [GS1 DataMatrix](GS1-DataMatrix)
 ----------------------------------
@@ -196,7 +196,7 @@ Full | Compact | Rune
 PDF417, Truncated PDF417
 
 [![PDF147](images/pdf417-1.png)](PDF417) | [![PDF417 truncated](images/pdf417-3.png)](PDF417)
---- | ---  
+--- | ---
 
 [MicroPDF417](MicroPDF417)
 ----------------------------
@@ -207,7 +207,7 @@ PDF417, Truncated PDF417
 [Han Xin Code](Han-Xin-Code)
 ----------------------------
 
-Han Xin Code, Chinese Sensible 
+Han Xin Code, Chinese Sensible
 
 [![Han Xin Code](images/hanxin-1.png)](Han-Xin-Code)
 
@@ -371,7 +371,7 @@ Pharmazentralnummer, PZN, PZN-8, PZN-7
 
 [![PZN-8](images/pzn-2.png)](PZN) | [![PZN-7](images/pzn-1.png)](PZN)
 ----- | -----
-PZN-8 | PZN-7    
+PZN-8 | PZN-7
 
 [Code 39](Code-39)
 ------------------
@@ -469,7 +469,7 @@ Telepen, Telepen Alpha, Telepen Full ASCII, Telepen Numeric
 
 [![Telepen Alpha](images/telepen-1.png)](Telepen) | [![Telepen Numeric](images/telepen-3.png)](Telepen)
 ------------- | ---------------
-Telepen Alpha | Telepen Numeric    
+Telepen Alpha | Telepen Numeric
 
 [Channel Code](Channel-Code)
 ----------------------------
@@ -484,7 +484,7 @@ PosiCode, PosiCode A, PosiCode B
 
 [![PosiCode A](images/posicode-1.png)](PosiCode) | [![PosiCode B](images/posicode-5.png)](PosiCode)
 ---------- | ----------
-PosiCode A | PosiCode B    
+PosiCode A | PosiCode B
 
 [BC412](BC412)
 --------------

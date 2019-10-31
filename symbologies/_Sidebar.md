@@ -42,6 +42,8 @@
   * [Aztec Code](Aztec-Code)
   * [Aztec Runes](Aztec-Runes)
   * [Data Matrix](Data-Matrix)
+  * [Data Matrix Rectangular](Data-Matrix-Rectangular)
+  * [Data Matrix_Rectangular_Extension](Data-Matrix-Rectangular-Extension)
   * [MicroPDF417](MicroPDF417)
   * [PDF417](PDF417)
   * [Compact PDF417](Compact-PDF417)
