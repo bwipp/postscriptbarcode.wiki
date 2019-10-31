@@ -7,7 +7,7 @@ Also known as: DMRE.
 Variants:
 
   * [Data Matrix](Data-Matrix) is the standard square variant of the symbology.
-  * [Data Matrix Rectangular](DataMatrix-Rectangular) is the original rectangular variant of Data Matrix that provides a limited range of symbol dimensions.
+  * [Data Matrix Rectangular](Data-Matrix-Rectangular) is the original rectangular variant of Data Matrix that provides a limited range of symbol dimensions.
 
 Standards: ISO/IEC 21471.
 
