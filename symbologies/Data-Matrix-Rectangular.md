@@ -5,7 +5,7 @@ The **Data Matrix Rectangular** symbology is a rectangular variant of [Data Matr
 Variants:
 
   * [Data Matrix](Data-Matrix) is the standard square variant of the symbology.
-  * [Data Matrix Rectangular Extension](DataMatrix-Rectangular-Extension) is a variant of Data Matrix Rectangular that provides a greater range of symbol dimensions.
+  * [Data Matrix Rectangular Extension](Data-Matrix-Rectangular-Extension) is a variant of Data Matrix Rectangular that provides a greater range of symbol dimensions.
 
 Standards: ISO/IEC 16022, ANSI/AIM BC11 - ISS Data Matrix.
 
