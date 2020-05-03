@@ -27,6 +27,6 @@ When an ISBN symbol is read by a barcode scanner that echos digits to a PC, the 
 
 **How do I integrate barcodes into my website or application?**
 
-BWIPP is essentially a versatile library and is not necessarily a "turn key" solution by itself. https://groups.google.com/d/topic/postscriptbarcode/UOmONFc6cGQ/discussion
+BWIPP is essentially a versatile library and is not necessarily a "turn key" solution by itself.
 
 If you are a programmer then there are several language bindings that allow you to work with BWIPP without direct knowledge of PostScript. If you are not a programmer then there are a number of frontends that may be useful.
