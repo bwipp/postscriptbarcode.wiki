@@ -2,7 +2,7 @@ Welcome to **Barcode Writer in Pure PostScript** documentation.
 
 The [wiki](https://github.com/bwipp/postscriptbarcode/wiki) is the primary source of documentation for BWIPP users and developers.
 
-This documentation is also made available in [PDF format](https://drive.google.com/viewerng/viewer?url=https://github.com/bwipp/postscriptbarcode/blob/master/docs/barcodewriter.pdf?raw=true&embedded=true) suitable for print.
+This documentation is also made available in [PDF format](https://drive.google.com/viewerng/viewer?url=https://github.com/bwipp/postscriptbarcode/releases/latest/download/postscriptbarcode-manual.pdf&embedded=true) suitable for print.
 
 To find out more see the Barcode Writer in Pure PostScript [homepage](https://bwipp.terryburton.co.uk).
 
