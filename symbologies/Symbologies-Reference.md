@@ -167,6 +167,12 @@ Full | Micro
 | [![GS1 QR Code](images/gs1qrcode-1.png)](GS1-QR-Code) |
 | --- |
 
+[Swiss QR Code](Swiss-QR-Code)
+------------------------------
+
+| [![Swiss QR Code](images/swissqrcode-1.png)](Swiss-QR-Code) |
+| --- |
+
 [Data Matrix](Data-Matrix)
 --------------------------
 

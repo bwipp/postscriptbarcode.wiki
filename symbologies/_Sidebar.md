@@ -44,12 +44,14 @@
   * [Data Matrix](Data-Matrix)
   * [Data Matrix Rectangular](Data-Matrix-Rectangular)
   * [Data Matrix Rectangular Extension](Data-Matrix-Rectangular-Extension)
-  * [MicroPDF417](MicroPDF417)
+  * [DotCode](DotCode)
+  * [Han Xin Code](Han-Xin-Code)
   * [PDF417](PDF417)
   * [Compact PDF417](Compact-PDF417)
+  * [MicroPDF417](MicroPDF417)
   * [QR Code](QR-Code)
   * [Micro QR Code](Micro-QR-Code)
-  * [Han Xin Code](Han-Xin-Code)
+  * [Swiss QR Code](Swiss-QR-Code)
 
 **One-dimensional Symbols**
 
@@ -98,7 +100,6 @@
   * [Code 11](Code-11)
   * [Code 16K](Code-16K)
   * [Code 25](Code-25)
-  * [DotCode](DotCode)
   * [Ultracode](Ultracode)
   * [IATA 2 of 5](IATA-2-of-5)
   * [Matrix 2 of 5](Matrix-2-of-5)

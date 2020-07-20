@@ -9,6 +9,7 @@ Variants:
   * [Micro QR Code](Micro-QR-Code) is a small QR Code that is used in applications that require a small symbol space.
   * [GS1 QR Code](GS1-QR-Code) is a variant of Data Matrix that should be used when encoding data that is in [GS1 Application Identifier standard format](GS1-Application-Identifier-Standard-Format).
   * [HIBC QR Code](HIBC-Symbols) is a variant of QR Code that should be used when encoding HIBC formatted data.
+  * [Swiss QR Code](Swiss-QR-Code) is an variant of the QR Code for use with the QR-bill application supporting Swiss payments.
 
 Standards: ISO/IEC 18004, JIS X 0510, ITS - QR Code, AIM ISS - QR Code.
 
