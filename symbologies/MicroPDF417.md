@@ -13,6 +13,7 @@ Standards: ISO/IEC 24728, AIM ISS - MicroPDF417.
 
   * The data field can contain any extended ASCII data. The default interpretation of data by readers is in accordance with ISO/IEC 8859-1.
   * When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent ASCII value, useful for specifying unprintable characters.
+  * When the **parsefnc** option is specified, non-data function characters can be specified by `^ECI000000` to `^ECI811799`.
   * The **columns** and **rows** options are used to specify the size of the symbol. Valid values are:
     * _1x11_, _1x14_, _1x17_, _1x20_, _1x24_, _1x28_, _2x8_, _2x11_, _2x14_, _2x17_, _2x20_, _2x23_, _2x26_, _3x6_, _3x8_, _3x10_, _3x12_, _3x15_, _3x20_, _3x26_, _3x32_, _3x38_, _3x44_, _4x4_, _4x6_, _4x8_, _4x10_, _4x12_, _4x15_, _4x20_, _4x26_, _4x32_, _4x38_, _4x44_
   * If the **columns** and **rows** are unspecified the encoder will default to creating a symbol that is the minimum size to represent the given data.
