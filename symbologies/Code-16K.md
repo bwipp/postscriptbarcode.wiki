@@ -11,7 +11,7 @@ Standards: ANSI/AIM BC7 - USS Code 16K, BS EN 12323.
   * The data field can consist of any extended ASCII data. The default interpretation of data by readers is in accordance with ISO/IEC 8859-1.
   * _FNC4_ function characters will be inserted automatically to allow the encoding of extended ASCII characters.
   * When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent ASCII value, useful for specifying unprintable characters.
-  * When the **parsefnc** option is specified, non-data function characters can be specified by `^FNC1` through `^FNC3`.
+  * When the **parsefnc** option is specified, non-data function characters can be specified by `^FNC1`, `FNC2`, `^FNC3`.
   * The **mode** option specifies the mode for the symbol. It is usual to leave this unspecified in which case the most appropriate mode that results in the shortest symbol is automatically selected based in the input data.
     * `mode=0` - Starting code set A
     * `mode=1` - Starting code set B
