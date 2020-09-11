@@ -10,7 +10,7 @@ Standards: ANSI/AIM BC6 - USS Code 49.
 
   * The input can consist of any ASCII data.
   * When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent ASCII value, useful for specifying unprintable characters.
-  * When the **parsefnc** option is specified, non-data function characters can be specified by `^FNC1` through `^FNC3`.
+  * When the **parsefnc** option is specified, non-data function characters can be specified by `^FNC1`, `^FNC2`, `^FNC3`.
   * The **mode** option specifies the mode for the symbol. It is usual to leave this unspecified in which case the most appropriate mode that results in the shortest symbol is automatically selected based in the input data.
     * `mode=0` - regular alphanumeric mode
     * `mode=1` - append mode
