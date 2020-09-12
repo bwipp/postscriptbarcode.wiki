@@ -11,7 +11,7 @@ Standards: ISO/IEC 24728, AIM ISS - MicroPDF417.
 
 #### Data and Options
 
-  * The data field can contain any extended ASCII data. The default interpretation of data by readers is in accordance with ISO/IEC 8859-1.
+  * The data field can contain any extended ASCII data. The default interpretation of data by readers is in accordance with ISO/IEC 8859-1. When supported by the receiver characters from other code pages can be encoded using Extended Channel Interpretation (ECI).
   * When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent ASCII value, useful for specifying unprintable characters.
   * When the **parsefnc** option is specified, non-data function characters can be specified by `^ECI000000` to `^ECI811799`.
   * The **columns** and **rows** options are used to specify the size of the symbol. Valid values are:
