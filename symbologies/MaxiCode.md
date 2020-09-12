@@ -15,7 +15,7 @@ Standards: ISO/IEC 16023, ANSI/AIM BC10 - ISS MaxiCode.
     * `mode=5` - Unstructured extended ASCII data using enhanced error correction.
     * `mode=6` - Barcode reader programming.
   * If **mode** is unspecified the encoder will default to selecting `mode=5` if the encoded length of the input data permits enhanced error correction, otherwise it will select `mode=4` which provides standard error correction.
-  * The default interpretation of data by readers is in accordance with ISO/IEC 8859-1.
+  * The default interpretation of data by readers is in accordance with ISO/IEC 8859-1. When supported by the receiver characters from other code pages can be encoded using Extended Channel Interpretation (ECI).
   * When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent ASCII value, useful for specifying unprintable characters.
   * When the **parsefnc** option is specified, non-data function characters can be specified by `^ECI000000` to `^ECI999999`.
   * If `mode=4`, `mode=5` or `mode=6` the data field may contain any extended ASCII data.
