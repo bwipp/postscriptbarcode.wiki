@@ -8,10 +8,10 @@ Standards: AIM USS - Code One.
 
 #### Data and Options
 
-  * The data field can consist of any ASCII data for _standard_ and _T-type_ symbols.
+  * The data field can consist of any ASCII data for _standard_ and _T-type_ symbols. The default interpretation of data by readers is in accordance with ISO/IEC 8859-1. When supported by the receiver characters from other code pages can be encoded using Extended Channel Interpretation (ECI).
   * Note: _S-type_ symbols are special in that they represent a numeric value so may only contain digits.
   * When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent ASCII value, useful for specifying unprintable characters, e.g. `^029` for _GS_, etc.
-  * When the **parsefnc** option is specified, non-data function characters can be specified by `^FNC1`, `^FNC3`.
+  * When the **parsefnc** option is specified, non-data function characters can be specified by `^FNC1`, `^FNC3`, `^ECI000000` to `^ECI999999`.
   * The **version** option is used to specify the size and type of the symbol:
     * `A`, `B`, `C`, `D`, `E`, `F`, `G`, `H` - for standard format symbols (default automatic selection)
     * `version=T-16`, `version=T-32`, `version=T-48` - _T-type_ symbols
