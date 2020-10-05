@@ -21,12 +21,7 @@ Standards: ISO/IEC 16022, ANSI/AIM BC11 - ISS Data Matrix.
   * When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent ASCII value. This is useful for specifying unprintable characters.
   * When the **parsefnc** option is specified, non-data function characters can be specified by `^FNC1`, `^PROG`, `^ECI000000` to `^ECI999999`.
   * Whenever the data field contains suitable input, the encoder will compress ISO/IEC 15434 structured data (internally using the 05 Macro and 06 Macro codewords.)
-  * The **format** option is used to specify the shape of the symbol, either:
-    * `square` (default)
-    * `rectangle` - _Deprecated: Use [Data Matrix Rectangular](Data-Matrix-Rectangular)._
   * When the **dotty** option is specified the modules are rendered as dots rather than squares. The dot radius can be adjusted using the **inkspread** option.
-  * _Deprecated: Use [Data Matrix Rectangular Extension](Data-Matrix-Rectangular-Extension)._ The **dmre** option enables Data Matrix Rectangular Extension symbols based on the ISO/IEC standard, which increases the number of rectangular symbol sizes available.
-  * _Deprecated: Use [Data Matrix Rectangular Extension](Data-Matrix-Rectangular-Extension) with dimdmre option._ The **dindmre** option enables Data Matrix Rectangular Extension symbols based on the obsolete DIN standard.
   * The **columns** and **rows** options are used to specify the size of the symbol.
   * The **version** option can also be used to specify the symbol size, as `version=RxC`. Valid options are:
     * With `format=square`: _10x10_, _12x12_, _14x14_, _16x16_, _18x18_, _20x20_, _22x22_, _24x24_, _26x26_, _32x32_, _36x36_, _40x40_, _44x44_, _48x48_, _52x52_, _64x64_, _72x72_, _80x80_, _88x88_, _96x96_, _104x104_, _120x120_, _132x132_, _144x144_
@@ -35,6 +30,11 @@ Standards: ISO/IEC 16022, ANSI/AIM BC11 - ISS Data Matrix.
     * With `format=rectangle` and `dindmre`: _8x18_, _8x32_, _8x48_, _8x64_, _12x26_, _12x36_, _12x64_, _16x36_, _16x48_, _16x64_, _24x32_, _24x36_, _24x48_, _24x64_, _26x32_, _26x40_, _26x48_, _26x64_
   * If **columns**, **rows** and **version** are unspecified the encoder will default to creating a symbol of the specified **format** that is the minimum size to represent the given data.
   * The **raw** option denotes that the data field is providing the input as pre-encoded codewords in `^NNN` format, suitable for direct low-level encoding.
+  * _Deprecated: Use [Data Matrix Rectangular](Data-Matrix-Rectangular) for rectangular symbols._ The **format** option is used to specify the shape of the symbol, either:
+    * `square` (default)
+    * `rectangle`
+  * _Deprecated: Use [Data Matrix Rectangular Extension](Data-Matrix-Rectangular-Extension)._ The **dmre** option enables Data Matrix Rectangular Extension symbols based on the ISO/IEC standard, which increases the number of rectangular symbol sizes available.
+  * _Deprecated: Use [Data Matrix Rectangular Extension](Data-Matrix-Rectangular-Extension) with dimdmre option._ The **dindmre** option enables Data Matrix Rectangular Extension symbols based on the obsolete DIN standard.
   * _Deprecated: For internal use._ The **mailmark** option signifies the requirement to use Mailmark-specific encoding.
 
 #### Examples
