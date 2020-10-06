@@ -16,7 +16,7 @@ Variants:
 
   * The data consists of any number of digits.
   * The **includecheck** option calculates the check digit.
-  * The **version** option determines which variant to use:
+  * _Deprecated_: The **version** option determines which variant to use:
     * `version=industrial` (default) - Industrial 2 of 5.
     * `version=iata` - _Deprecated: Use [IATA 2 of 5](IATA-2-of-5)_
     * `version=datalogic` - _Deprecated: Use [Datalogic 2 of 5](Datalogic-2-of-5)_
