@@ -33,7 +33,7 @@ Standards: ISO/IEC 24723, ITS EAN.UCC Composite Symbology, AIM ISS - EAN.UCC Com
     * `ccversion=a` - [CC-A](#cc-a)
     * `ccversion=b` - [CC-B](#cc-b)
     * `ccversion=c` - [CC-C](#cc-c) ([GS1-128 Composite](#gs1-128-composite) only)
-  * If **ccversion** is not specified a CC-A component will be selected if the data will fit, otherwise a CC-B component will be used. In the case of [GS1-128 Composite](#gs1-128-composite) a CC-C component will be used if the data does not fit within either a CC-A or CC-B component.
+    * If **ccversion** is not specified a CC-A component will be selected if the data will fit, otherwise a CC-B component will be used. In the case of [GS1-128 Composite](#gs1-128-composite) a CC-C component will be used if the data does not fit within either a CC-A or CC-B component.
 
 ### EAN-13 Composite
 
