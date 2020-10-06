@@ -25,8 +25,11 @@ Standards: ISO/IEC 18004, JIS X 0510, ITS - QR Code, AIM ISS - QR Code.
     * `eclevel=H` - High
   * The **version** option is used to specify the size of the symbol, 1 to 40.
   * If unspecified the encoder will select the version of the symbol that is the minimum size to represent the given data at the selected error correction level.
-  * The **format** option is used to select between `format=full` and `format=micro` (deprecated) symbol types. Alternatively, `format=any` will select the optimal symbol format for the given data. By default _full_ format symbols will be generated.
-  * Note: It is recommended that the [Micro QR Code](Micro-QR-Code) encoder is used for such symbols.
+  * _Deprecated_: The **format** option is used to specify the symbol type, either:
+    * `full` (default)
+    * `micro`: Use [Micro QR Code](Micro-QR-Code) for Micro QR Code symbols.
+    * `rmqr`: The standard is still in draft.
+
 
 #### Examples
 
