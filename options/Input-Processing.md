@@ -4,6 +4,8 @@
 
 In supporting barcode symbologies, when the *parse* option is specified, any instances of `^NNN` in the data field are replaced with their equivalent ASCII value, useful for specifying unprintable characters.
 
+Note: When this option is enabled, literal instances of `^` in the input data can be escaped as `^^`.
+
 #### Example
 
 Equivalent symbols:
@@ -25,6 +27,8 @@ Encoder: datamatrix
 ### parsefnc
 
 In supporting barcode symbologies, when the **parsefnc** option is specified, non-data function characters can be specified by escaped combinations such as `^FNC1`, `^FNC4`, `^SFT/` and `^ECI000003`.
+
+Note: When this option is enabled, literal instances of `^` in the input data can be escaped as `^^`.
 
 #### Example
 
