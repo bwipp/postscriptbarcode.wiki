@@ -28,7 +28,7 @@ In supporting barcode symbologies, when the **parsefnc** option is specified, no
 
 #### Example
 
-Code 93 including a special shift combination `(/)A` representing _!_:
+Manually-composed Code 93 Extended demonstrating use of the special shift combination `(/)A` to represent _!_:
 
 ```
 Data:    TERRY^SFT/A
