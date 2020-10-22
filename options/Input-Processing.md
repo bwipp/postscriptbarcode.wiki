@@ -4,7 +4,7 @@
 
 In supporting barcode symbologies, when the *parse* option is specified, any instances of `^NNN` in the data field are replaced with their equivalent ASCII value, useful for specifying unprintable characters.
 
-Note: When this option is enabled, literal instances of `^` in the input data can be escaped as `^^`.
+Note: When this option is enabled, literal instances of `^NNN` in the input data can be escaped as `^094NNN`.
 
 #### Example
 
