@@ -19,7 +19,10 @@ Standards: ISO/IEC 16022, ANSI/AIM BC11 - ISS Data Matrix.
 
   * The data field can contain any extended ASCII data. The default interpretation of data by readers is in accordance with ISO/IEC 8859-1. When supported by the receiver characters from other code pages can be encoded using Extended Channel Interpretation (ECI).
   * When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent ASCII value. This is useful for specifying unprintable characters.
-  * When the **parsefnc** option is specified, non-data function characters can be specified by `^FNC1`, `^PROG`, `^ECI000000` to `^ECI999999`.
+  * When the **parsefnc** option is specified, non-data function characters can be specified by escape sequences:
+    * `^FNC1`: FNC1
+    * `^PROG`: Reader programming
+    * `^ECI000000` to `^ECI999999`: ECI indicators
   * Whenever the data field contains suitable input, the encoder will compress ISO/IEC 15434 structured data (internally using the 05 Macro and 06 Macro codewords.)
   * When the **dotty** option is specified the modules are rendered as dots rather than squares. The dot radius can be adjusted using the **inkspread** option.
   * The **columns** and **rows** options are used to specify the size of the symbol.

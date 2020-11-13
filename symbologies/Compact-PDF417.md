@@ -16,7 +16,8 @@ Standards: ISO/IEC 15438, DD ENV 12925, AIM USS - PDF417.
 
   * The data field can contain any extended ASCII data. The default interpretation of data by readers is in accordance with ISO/IEC 8859-1. When supported by the receiver characters from other code pages can be encoded using Extended Channel Interpretation (ECI).
   * When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent ASCII value, useful for specifying unprintable characters.
-  * When the **parsefnc** option is specified, non-data function characters can be specified by `^ECI000000` to `^ECI811799`.
+  * When the **parsefnc** option is specified, non-data function characters can be specified by escape sequences:
+    * `^ECI000000` to `^ECI811799`: ECI indicators
   * The **eclevel** option is used to specify the error correction level, from 1 to 5. The default is to choose a standard level of error correction that is determined by the encoded data length.
   * The **columns** option specifies the number of columns (or groups of bars) in the output symbol, from 1 to 30.
   * The **rows** option specifies the minimum number of rows in the symbol, from 3 to 90.

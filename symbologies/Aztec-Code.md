@@ -12,7 +12,9 @@ Standards: ISO/IEC 24778, ANSI/AIM BC13 - ISS Aztec Code.
 
   * The data field can contain any extended ASCII data. The default interpretation of data by readers is in accordance with ISO/IEC 8859-1. When supported by the receiver characters from other code pages can be encoded using Extended Channel Interpretation (ECI).
   * When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent ASCII value, useful for specifying unprintable characters.
-  * When the **parsefnc** option is specified, non-data function characters can be specified by `^FNC1`, `^ECI000000` to `^ECI999999`.
+  * When the **parsefnc** option is specified, non-data function characters can be specified by escape sequences:
+    * `^FNC1`: FNC1
+    * `^ECI000000` to `^ECI999999`: ECI indicators
   * The **eclevel** option is used to specify the percentage of error correction to be applied when expanding the data, by default `23`.
   * The **ecaddchars** option is used to specify how many additional error correction characters to apply the data once expanded by the eclevel percentage, by default `3`.
   * The **layers** option is used to specify a particular number of layers in which to encode the data, between `1` and `32`. By default the encoder will create a symbol with be minimal number of layers to encode the given data.

@@ -13,7 +13,11 @@ Standards: USS Codablock F.
   * The data field can consist of any extended-ASCII data. The default interpretation of data by readers is in accordance with ISO/IEC 8859-1.
   * _FNC4_ function characters will be inserted automatically to allow the encoding of extended ASCII characters.
   * When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent ASCII value, useful for specifying unprintable characters.
-  * When the **parsefnc** option is specified, non-data function characters can be specified by `^FNC1` or `^FNC3`.
+  * When the **parsefnc** option is specified, non-data function characters can be specified by escape sequences:
+    * `^FNC1`: FNC1
+    * `^FNC2`: FNC2
+    * `^FNC3`: FNC3
+    * `^ECI000000` to `^ECI999999`: ECI indicators
   * The **columns** option specifies the number of columns in the symbol, default 8.
   * The **rows** option specifies the number of rows in the symbol, between 2 and 44.
   * If **rows** is unspecified the encoder will default to the smallest number of rows that can hold the given data.

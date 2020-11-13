@@ -17,7 +17,11 @@ Standards: ANSI/AIM BC5 - USS Code 93, ITS 93i.
     * Capital letters A-Z
     * Symbols `-.$/+%*` and _space_
   * The **includecheck** option calculates the two check digits.
-  * _Deprecated: For internal use._ The **parsefnc** option allows the special shift characters to be supplied as `^SFT$`, `^SFT%`, `^SFT/` and `^SFT+`.
+  * _Deprecated: For internal use._ The **parsefnc** option allows the special shift characters to be supplied as escape sequences:
+    * `^SFT$`: ($)
+    * `^SFT%`: (%)
+    * `^SFT/`: (/)
+    * `^SFT+`: (+)
 
 #### Examples
 

@@ -17,7 +17,9 @@ Standards: ISO/IEC 18004, JIS X 0510, ITS - QR Code, AIM ISS - QR Code.
 
   * The data field can contain any extended ASCII data. The default interpretation of data by readers is in accordance with ISO/IEC 8859-1. When supported by the receiver characters from other code pages can be encoded using Extended Channel Interpretation (ECI).
   * When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent ASCII value, useful for specifying unprintable characters.
-  * When the **parsefnc** option is specified, non-data function characters can be specified by `^FNC1`, `^ECI000000` to `^ECI999999`.
+  * When the **parsefnc** option is specified, non-data function characters can be specified by escape sequences:
+    * `^FNC1`: FNC1
+    * `^ECI000000` to `^ECI999999`: ECI indicators
   * The **eclevel** option is used to specify the error correction level:
     * `eclevel=L` - Low
     * `eclevel=M` - Medium (default)

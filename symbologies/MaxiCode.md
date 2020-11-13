@@ -17,7 +17,8 @@ Standards: ISO/IEC 16023, ANSI/AIM BC10 - ISS MaxiCode.
   * If **mode** is unspecified the encoder will default to selecting `mode=5` if the encoded length of the input data permits enhanced error correction, otherwise it will select `mode=4` which provides standard error correction.
   * The default interpretation of data by readers is in accordance with ISO/IEC 8859-1. When supported by the receiver characters from other code pages can be encoded using Extended Channel Interpretation (ECI).
   * When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent ASCII value, useful for specifying unprintable characters.
-  * When the **parsefnc** option is specified, non-data function characters can be specified by `^ECI000000` to `^ECI999999`.
+  * When the **parsefnc** option is specified, non-data function characters can be specified by escape sequences:
+    * `^ECI000000` to `^ECI999999`: ECI indicators
   * If `mode=4`, `mode=5` or `mode=6` the data field may contain any extended ASCII data.
   * If `mode=2` or `mode=3` the data field must begin with a properly structured carrier message, followed by any extended ASCII data.
   * The structured carrier message contains a postal code, three-digit class of service and a three-digit ISO country code separated by _GS_ (ASCII 29) characters. It is formatted in the data field as follows: `[postal code]^029[country code]^029[service class]^029`. If `mode=2` the postcode must be numeric, whilst if `mode=3` the postcode may contain up to six digits, upper case letters and spaces.
