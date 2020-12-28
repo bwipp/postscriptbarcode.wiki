@@ -16,11 +16,11 @@ The following input represents GTIN _0061414199996_; Expiration Date _1 January 
 
 Encoders for barcode symbologies that expect data in GS1 Application Identifier standard format will take care of parsing the input and inserting any necessary _FNC1_ characters to delimit variable length fields.
 
-Additionally, a check against the structural rules for GS1 Application Identifiers will be performed unless the **dontlint** option is given.
-
 Note: Instances of parentheses, `(` and `)`, within Application Identifier values in the input must be escaped using the [`parse` option](Input-Processing#parse) as `^040` and `^041`, respectively.
 
 
 #### GS1 Application Identifier Definitions
 
-The Application Identifier definitions are provided in the [GS1 General Specifications](http://www.gs1.org/barcodes-epcrfid-id-keys/gs1-general-specifications). A summary is available [here](http://en.wikipedia.org/wiki/GS1-128#Full_list_of_Application_Identifiers) however this may be out of date.
+The Application Identifier definitions are provided in the [GS1 General Specifications](http://www.gs1.org/barcodes-epcrfid-id-keys/gs1-general-specifications).
+
+The input is checked against the structural rules for the GS1 Application Identifiers unless the **dontlint** option is given.
