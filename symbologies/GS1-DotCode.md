@@ -13,3 +13,12 @@ Standards: AIM - ISS DotCode, GS1 General Specifications.
   * The **columns** and **rows** options are used to specify the size of the symbol. When these are not specified a symbol is generated that maintains the selected aspect ratio.
   * _Deprecated: Use only if performance is a concern._ The **fast** option is used to enable the optional high-speed symbol masking algorithm.
 
+#### Examples
+
+```
+Data:    (235)5vBZIF%!<B;?oa%(01)01234567890128(8008)19052001
+Options: rows=16
+Encoder: gs1dotcode
+```
+
+![](images/gs1dotcode-1.png)
