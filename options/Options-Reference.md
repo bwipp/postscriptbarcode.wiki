@@ -5,7 +5,7 @@ Property                               | Options
 [Check digits](Check-Digits)           | includecheck, includecheckintext
 [Input processing](Input-Processing)   | parse, parsefnc
 [Symbol dimensions](Symbol-Dimensions) | height, width
-[Bar properties](Bar-Properties)       | inkspread, inkspreadh, inkspreadv, dotty
+[Element properties](Bar-Properties)   | inkspread, inkspreadh, inkspreadv, dotty
 [Text properties](Text-Properties)     | includetext, textfont, textsize, textgaps, alttext
 [Text positioning](Text-Positioning)   | textxalign, textyalign, textxoffset, textyoffset
 [Border properties](Border-Properties) | showborder, borderwidth, borderleft, borderright, bordertop, borderbottom
