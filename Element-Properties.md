@@ -1,4 +1,4 @@
-## Bar Properties
+## Element Properties
 
 These are options that allow you to compensate for print gain or print loss resulting from the properties of the printing process or substrate. 
 
