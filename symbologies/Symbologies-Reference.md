@@ -265,7 +265,7 @@ Code One, Code 1, Code 1S
 [GS1 DotCode](GS1-DotCode)
 ----------------------------------
 
-| [![GS1 DotCode](images/dotcode-1.png)](GS1-DotCode) |
+| [![GS1 DotCode](images/gs1dotcode-1.png)](GS1-DotCode) |
 | --- |
 
 [Ultracode](Ultracode)
