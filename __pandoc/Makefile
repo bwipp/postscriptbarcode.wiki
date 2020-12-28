@@ -55,12 +55,13 @@ define REF_FILES =
   symbologies/Code-93-Extended.md \
   symbologies/Interleaved-2-of-5.md \
   __pandoc/__symbology-supplychain.md \
-  symbologies/GS1-DataMatrix.md \
-  symbologies/GS1-QR-Code.md \
-  symbologies/GS1-128.md \
   symbologies/EAN-14.md \
   symbologies/ITF-14.md \
   symbologies/SSCC-18.md \
+  symbologies/GS1-DataMatrix.md \
+  symbologies/GS1-QR-Code.md \
+  symbologies/GS1-128.md \
+  symbologies/GS1-DotCode.md \
   __pandoc/__symbology-gs1db.md \
   symbologies/GS1-DataBar-Omnidirectional.md \
   symbologies/GS1-DataBar-Stacked-Omnidirectional.md \
