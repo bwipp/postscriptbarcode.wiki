@@ -19,7 +19,7 @@ Encoders for barcode symbologies that expect data in GS1 Application Identifier 
 Note: Instances of parentheses, `(` and `)`, within Application Identifier values in the input must be escaped using the [`parse` option](Input-Processing#parse) as `^040` and `^041`, respectively.
 
 
-#### GS1 Application Identifier Definitions
+#### GS1 Application Identifier Linting
 
 The Application Identifier definitions are provided in the [GS1 General Specifications](http://www.gs1.org/barcodes-epcrfid-id-keys/gs1-general-specifications).
 
