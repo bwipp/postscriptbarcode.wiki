@@ -125,7 +125,7 @@ define REF_FILES =
   options/Check-Digits.md \
   options/Input-Processing.md \
   options/Symbol-Dimensions.md \
-  options/Bar-Properties.md \
+  options/Element-Properties.md \
   options/Text-Properties.md \
   options/Text-Positioning.md \
   options/Border-Properties.md \

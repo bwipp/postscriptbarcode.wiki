@@ -10,7 +10,7 @@
 * [Check Digits](Check-Digits)
 * [Input Processing](Input-Processing)
 * [Symbol Dimensions](Symbol-Dimensions)
-* [Bar Properties](Bar-Properties)
+* [Element Properties](Element-Properties)
 * [Text Properties](Text-Properties)
 * [Text Positioning](Text-Positioning)
 * [Border Properties](Border-Properties)
