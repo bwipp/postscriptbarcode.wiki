@@ -2,6 +2,8 @@
 
 The **DotCode** symbology is 2D matrix-style barcode that can encode full 256 character extended-ASCII.
 
+Also known as: Ribbon Code
+
 Variants:
 
   * [GS1 DotCode](GS1-DotCode) is a variant of DotCode that should be used when encoding data that is in [GS1 Application Identifier standard format](GS1-Application-Identifier-Standard-Format).
