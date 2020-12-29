@@ -18,7 +18,7 @@ Standards: ISO/IEC 21471.
   * When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent ASCII value. This is useful for specifying unprintable characters.
   * When the **parsefnc** option is specified, non-data function characters can be specified by escape sequences:
     * `^FNC1`: FNC1
-    * `^PROG`: Reader programming
+    * `^PROG`: PROG - Reader programming
     * `^ECI000000` to `^ECI999999`: ECI indicators
   * Whenever the data field contains suitable input, the encoder will compress ISO/IEC 15434 structured data (internally using the 05 Macro and 06 Macro codewords.)
   * When the **dotty** option is specified the modules are rendered as dots rather than squares. The dot radius can be adjusted using the **inkspread** option.
