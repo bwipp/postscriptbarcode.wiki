@@ -21,7 +21,7 @@ Standards: ISO/IEC 24778, ANSI/AIM BC13 - ISS Aztec Code.
   * The **format** option is used to select between `format=full` and `format=compact` symbol types. By default the encoder will choose the most appropriate format to create a symbol of minimal size.
   * The **readerinit** option denotes that the symbol is used for programming the barcode reader.
   * The **raw** option denotes that the data field is providing the input as a pre-encoded bitstream suitable for direct low-level encoding.
-  * _Deprecated: Use [Aztec Runes](Aztec-Runes) instead. The **format** option can also be used to create Aztec Code "runes", using `format=rune`. In this case the rune symbol number should be given in the data field._
+  * _Deprecated: Use [Aztec Runes](Aztec-Runes) instead._ The **format** option can also be used to create Aztec Code "runes", using `format=rune`. In this case the rune symbol number should be given in the data field.
 
 #### Examples
 
