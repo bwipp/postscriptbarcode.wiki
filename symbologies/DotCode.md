@@ -15,7 +15,7 @@ Standards: AIM - ISS DotCode.
   * The data field can contain any extended ASCII data. The default interpretation of data by readers is in accordance with ISO/IEC 8859-1.
   * When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent ASCII value. This is useful for specifying unprintable characters.
   * When the **parsefnc** option is specified, non-data function characters can be specified by escape sequences:
-    * `^FNC1`: FNC1
+    * `^FNC1`: FNC1. _Recommendation: Use [GS1 DotCode](GS1-DotCode) for encoding GS1 AI syntax data._
     * `^FNC2`: FNC2
     * `^FNC3`: FNC3
   * The **ratio** is used to specify the aspect ratio of the symbol. The default is 1.5.
