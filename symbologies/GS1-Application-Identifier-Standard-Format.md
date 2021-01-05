@@ -24,3 +24,4 @@ Note: Instances of parentheses, `(` and `)`, within Application Identifier value
 The Application Identifier definitions are provided in the [GS1 General Specifications](http://www.gs1.org/barcodes-epcrfid-id-keys/gs1-general-specifications).
 
 The input is checked against the structural rules for the GS1 Application Identifiers unless the **dontlint** option is given.
+
