@@ -6,7 +6,7 @@ Standards: AIM - ISS DotCode, GS1 General Specifications.
 
 #### Data and Options
 
-  * The data field input is provided in [GS1 Application Identifier standard format](GS1-Application-Identifier-Standard-Format) starting with the mandatory _(01)_ Application Identifier.
+  * The data field input is provided in [GS1 Application Identifier standard format](GS1-Application-Identifier-Standard-Format).
   * Note that it is not necessary to specify _FNC1_ characters since the encoder will insert these automatically where necessary.
   * _Deprecated._ The **dontlint** option disables GS1 Application Identifier syntax validation allowing images to be generated for input that does not comply with GS1 standards.
   * The **ratio** is used to specify the aspect ratio of the symbol. The default is 1.5.
