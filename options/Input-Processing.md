@@ -42,7 +42,7 @@ Additionally, control character names can be used to specify equivalent ASCII va
 | `^RS`    |          30 |
 | `^US`    |          31 |
 
-Note: ASCII control characters `SO` and `SI` cannot be encoded by name (since `SO` would prefix clash with `SOH`.
+Note: ASCII control characters `SO` and `SI` cannot be encoded by name (since `SO` would prefix clash with `SOH`).
 
 #### Example
 
