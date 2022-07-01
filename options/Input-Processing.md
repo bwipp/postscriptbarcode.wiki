@@ -4,9 +4,6 @@
 
 In supporting barcode symbologies, when the *parse* option is specified, any instances of `^NNN` in the data field are replaced with their equivalent ASCII value, useful for specifying unprintable characters.
 
-
-Note: When this option is enabled, literal instances of `^NNN` in the input data can be escaped as `^094NNN`.
-
 Additionally, control character names can be used to specify equivalent ASCII values, as follows:
 
 | Sequence | ASCII value |
@@ -42,7 +39,10 @@ Additionally, control character names can be used to specify equivalent ASCII va
 | `^RS`    |          30 |
 | `^US`    |          31 |
 
-Note: ASCII control characters `SO` and `SI` cannot be encoded by name (since `SO` would prefix clash with `SOH`).
+ASCII control characters `SO` and `SI` cannot be encoded by name (since `SO` would prefix clash with `SOH`).
+
+Note: When this option is enabled, literal instances of "^" in the data should be escaped as `^094` to avoid replacement if the subsequent data characters represent a valid substitution. For example, literal "^123" in the input data can be escaped as `^094123`, literal "^RS" in the data can be escaped as `^094RS`, and literal "^ABC" in the data cam be escaped as `^094ABC` (in case `^ABC` becomes a valid substitution in the future).
+
 
 #### Example
 
