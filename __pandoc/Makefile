@@ -60,6 +60,8 @@ define REF_FILES =
   symbologies/SSCC-18.md \
   symbologies/GS1-DataMatrix.md \
   symbologies/GS1-QR-Code.md \
+  symbologies/GS1-Digital-Link-Data-Matrix.md \
+  symbologies/GS1-Digital-Link-QR-Code.md \
   symbologies/GS1-128.md \
   symbologies/GS1-DotCode.md \
   __pandoc/__symbology-gs1db.md \

@@ -9,6 +9,7 @@ Variants:
   * [Data Matrix Rectangular](Data-Matrix-Rectangular) is a variant of Data Matrix that uses rectangular symbols.
   * [Data Matrix Rectangular Extension](Data-Matrix-Rectangular-Extension) is a variant of Data Matrix Rectangular that provides a greater range of symbol dimensions.
   * [GS1 DataMatrix](GS1-DataMatrix) is a variant of Data Matrix that should be used when encoding data that is in [GS1 Application Identifier standard format](GS1-Application-Identifier-Standard-Format).
+  * [GS1 Digital Link Data Matrix](GS1-Digital-Link-Data-Matrix) is a variant of Data Matrix that should be used when encoding a GS1 Digital Link URI.
   * [HIBC Data Matrix](HIBC-Symbols) is a variant of Data Matrix that should be used when encoding HIBC formatted data.
   * [Royal Mail Mailmark](Mailmark) is a variant of Data Matrix that is used by the Royal Mail postal service on letters and other small mailpieces.
 
