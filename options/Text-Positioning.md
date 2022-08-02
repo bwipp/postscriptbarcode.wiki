@@ -19,11 +19,6 @@ The **textyalign** option is used to specify where to vertically position the te
   * `textyalign=center`
   * `textyalign=above`
 
-#### Notes
-
-  * By default (in the absence of **textxalign** or **textyalign**), each character of text is placed immediately below the corresponding modules where this is possible.
-  * Where there isn't such a direct relationship then the default is to position the text centrally beneath the symbol.
-
 ### textxoffset
 
 The horizontal position of the text in points relative to the default position.
@@ -32,3 +27,7 @@ The horizontal position of the text in points relative to the default position.
 
 The vertical position of the text in points relative to the default position.
 
+#### Notes
+
+  * By default (in the absence of **textxalign** or **textyalign**), each character of text is placed immediately below the corresponding modules where this is possible.
+  * Where there isn't such a direct relationship then the default is to position the text centrally beneath the symbol.
