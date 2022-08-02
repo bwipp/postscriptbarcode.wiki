@@ -11,7 +11,7 @@ Standards: ISO 3297, ISO/IEC 15420, BS EN 797, GS1 General Specifications.
   * The data should contain the seven or eight digits ISSN separated by a dash characters _-_, followed by a two-digit sequence variant, optionally followed by two or five digits if a [two-digit add-on](EAN-2) or [five-digit add-on](EAN-5) is required.
   * If the last digit of the ISSN data is not given then the ISSN check digit is calculated automatically, otherwise it will be verified.
   * The **includetext** option should normally be supplied.
-  * The **guardwhitespace** option enables the display of white space guard marks.
+  * The **guardwhitespace** option enables the display of whitespace guard marks.
   * The following options are also relevant to this barcode symbology:
     * **issntextfont**: PostScript font name for text above symbol
     * **issntextsize**: Font size for the text above symbol, in points

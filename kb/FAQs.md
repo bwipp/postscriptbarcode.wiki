@@ -25,7 +25,7 @@ It may occasionally be necessary to wrap the BWIPP resource definitions using th
 
 When an ISBN symbol is read by a barcode scanner that echos digits to a PC, the data string that is returned is most likely going to be the plain contents of the EAN-13 encoded symbol, i.e. 9781565924796, not 1-56592-479-7. Whether the scanner returns the former string or the latter they nevertheless represent the one same value despite appearing somewhat different.
 
-**How do I integrate barcodes into my website or application?**
+**How do I integrate barcodes into my web site or application?**
 
 BWIPP is essentially a versatile library and is not necessarily a "turn key" solution by itself.
 

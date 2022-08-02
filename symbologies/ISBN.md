@@ -17,7 +17,7 @@ Standards: ISO 2108, ISO/IEC 15420, BS EN 797, GS1 General Specifications.
   * If the last digit of the primary data is not given then the ISBN check digit is calculated automatically, otherwise it will be verified.
   * The primary data can optionally be followed by a space then two or five digits if an [EAN-2](EAN-2) or [EAN-5](EAN-5) add-on is required.
   * The **includetext** option should normally be supplied.
-  * The **guardwhitespace** option enables the display of white space guard marks.
+  * The **guardwhitespace** option enables the display of whitespace guard marks.
   * The following options are also relevant to this barcode symbology:
     * **isbntextfont**: PostScript font name for text above symbol
     * **isbntextsize**: Font size for the text above symbol, in points

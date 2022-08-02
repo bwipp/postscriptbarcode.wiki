@@ -2,11 +2,11 @@
 
 ### guardwhitespace
 
-Display white space guards.
+Display whitespace guards.
 
 #### Example
 
-ISBN-13 with tiny white space guard:
+ISBN-13 with tiny whitespace guard:
 
 ```
 Data:    978-1-873671-00
@@ -42,7 +42,7 @@ Override the default vertical position of the right whitespace guard.
 
 #### Example
 
-EAN-8 with very mangled white space guards:
+EAN-8 with very mangled whitespace guards:
 
 ```
 Data:    01335583

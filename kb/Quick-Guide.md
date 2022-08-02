@@ -40,10 +40,10 @@ Using the references mentioned above you should now be able to experiment by car
 You will want to view the result of your changes regularly (since bugs may be hard to track down once introduced) either by using a software PostScript interpreter alongside a viewer or by sending the file to a PostScript-enabled printer. Alternatively you can use the [web-based generator](https://the-burtons.xyz/barcode-generator/).
 
   * GhostScript is an open source PostScript interpreter that is available for both Windows and Linux.
-  * Adobe Distiller is a commercial PostScript interpreter that is available for Windows and MacOS.
+  * Adobe Distiller is a commercial PostScript interpreter that is available for Windows and macOS.
   * gsview is a viewer for PostScript files on Windows which requires that GhostScript be installed.
   * gv is a viewer for PostScript files on Linux which requires that GhostScript be installed.
-  * The Preview application on Mac OS X is able to view PostScript files.
+  * The Preview application on macOS is able to view PostScript files.
   * Most laser printers have native support for PostScript. Look for either Adobe PostScript Level 2 or Adobe PostScript 3 compatibility.
   * CUPS, the Common Unix Printing System, adds PostScript support for non-PostScript printers by filtering PostScript documents through GhostScript.
 
