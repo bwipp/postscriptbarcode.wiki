@@ -11,12 +11,6 @@ The **textxalign** option is used to specify where to horizontally position the 
   * `textxalign=offright`
   * `textxalign=justify`
 
-#### Notes
-
-  * By default (in the absence of **textxalign** or **textyalign**), each character of text is placed immediately below the corresponding modules where this is possible.
-  * Where there isn't such a direct relationship then the default is to position the text centrally beneath the symbol.
-
-
 ### textyalign
 
 The **textyalign** option is used to specify where to vertically position the text.
