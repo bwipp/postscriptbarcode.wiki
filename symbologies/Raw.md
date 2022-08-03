@@ -4,7 +4,7 @@ The **raw** encoder is used for directly specifying the space/bar succession of 
 
 #### Data and Options
 
-  * The data field contains an alternating sequence of widths (1 to 9) for the bars and spaces of a custom symbol.
+* The data field contains an alternating sequence of widths (1 to 9) for the bars and spaces of a custom symbol.
 
 #### Example
 

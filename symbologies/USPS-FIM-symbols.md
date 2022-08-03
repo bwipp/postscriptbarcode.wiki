@@ -4,11 +4,11 @@ The **USPS FIM** encoder is used to generate static predefined barcode symbols.
 
 #### Data and Options
 
-  * The data field accepts one of the following values:
-    * `fima` - US Postal Service FIM-A symbol
-    * `fimb` - US Postal Service FIM-B symbol
-    * `fimc` - US Postal Service FIM-C symbol
-    * `fimd` - US Postal Service FIM-D symbol
+* The data field accepts one of the following values:
+  * `fima` - US Postal Service FIM-A symbol
+  * `fimb` - US Postal Service FIM-B symbol
+  * `fimc` - US Postal Service FIM-C symbol
+  * `fimd` - US Postal Service FIM-D symbol
 
 #### Examples
 

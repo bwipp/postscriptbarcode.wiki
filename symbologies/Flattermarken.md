@@ -4,11 +4,11 @@
 
 #### Data and Options
 
-  * The data field can holding any sequence of digits corresponds to a 9 module width with the following meaning:
-    * `1-9`: a single mark exists in the corresponding module position
-    * `0`: unmarked sequence of modules
-  * The **inkspread** option can be used to adjust the width of the bars.
-  * If greater fidelity is required then the [raw](Raw) encoder should be used instead. 
+* The data field can holding any sequence of digits corresponds to a 9 module width with the following meaning:
+  * `1-9`: a single mark exists in the corresponding module position
+  * `0`: unmarked sequence of modules
+* The **inkspread** option can be used to adjust the width of the bars.
+* If greater fidelity is required then the [raw](Raw) encoder should be used instead.
 
 #### Example
 

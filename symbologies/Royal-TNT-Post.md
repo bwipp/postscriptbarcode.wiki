@@ -6,9 +6,9 @@ Also known as: KIX, Klant IndeX.
 
 #### Data and Options
 
-  * The data may contain any of the following characters from the DPID:
-    * Capital letters `A-Z`
-    * Digits `0-9`
+* The data may contain any of the following characters from the DPID:
+  * Capital letters `A-Z`
+  * Digits `0-9`
 
 #### Example
 

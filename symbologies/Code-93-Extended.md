@@ -6,15 +6,15 @@ Also known as: Code 93 Full ASCII.
 
 Variants:
 
-  * [Code 93](Code-93) is a simpler variant of the Code 93 Extended barcode symbology.
+* [Code 93](Code-93) is a simpler variant of the Code 93 Extended barcode symbology.
 
 Standards: ANSI/AIM BC5 - USS Code 93, ITS 93i.
 
 #### Data and Options
 
-  * The data field can consist of any ASCII data.
-  * When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent ASCII value, useful for specifying unprintable characters, e.g. `^029` for _GS_, etc.
-  * The **includecheck** option calculates the two check digits.
+* The data field can consist of any ASCII data.
+* When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent ASCII value, useful for specifying unprintable characters, e.g. `^029` for _GS_, etc.
+* The **includecheck** option calculates the two check digits.
 
 #### Examples
 

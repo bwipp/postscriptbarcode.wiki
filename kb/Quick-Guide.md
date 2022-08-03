@@ -7,12 +7,12 @@ The best way to get familiar with using the code is to download the _monolithic_
 
 This file consists of the following sections:
 
-  * A PostScript language indicator beginning `%!PS`.
-  * Comments as lines beginning `%`.
-  * A definition for the `uk.co.terryburton.bwipp` category of named resources.
-  * A small set of named resource definitions for the renderers which generate the graphical output for the symbols, delimited by `% --BEGIN RENDERER ...--` and `% --END RENDERER ...--`.
-  * A large set of named resource definitions for the encoders which convert the input into a data structure suitable for printing using a PostScript renderer or importing into a frontend application, delimited by `% --BEGIN ENCODER ...--` and `% --END ENCODER ...--`.
-  * A set of sample barcode invocations delimited by `% --BEGIN SAMPLE--` and `% --END SAMPLE--`.
+* A PostScript language indicator beginning `%!PS`.
+* Comments as lines beginning `%`.
+* A definition for the `uk.co.terryburton.bwipp` category of named resources.
+* A small set of named resource definitions for the renderers which generate the graphical output for the symbols, delimited by `% --BEGIN RENDERER ...--` and `% --END RENDERER ...--`.
+* A large set of named resource definitions for the encoders which convert the input into a data structure suitable for printing using a PostScript renderer or importing into a frontend application, delimited by `% --BEGIN ENCODER ...--` and `% --END ENCODER ...--`.
+* A set of sample barcode invocations delimited by `% --BEGIN SAMPLE--` and `% --END SAMPLE--`.
 
 This is one example from the samples:
 
@@ -39,13 +39,13 @@ Using the references mentioned above you should now be able to experiment by car
 
 You will want to view the result of your changes regularly (since bugs may be hard to track down once introduced) either by using a software PostScript interpreter alongside a viewer or by sending the file to a PostScript-enabled printer. Alternatively you can use the [web-based generator](https://the-burtons.xyz/barcode-generator/).
 
-  * GhostScript is an open source PostScript interpreter that is available for both Windows and Linux.
-  * Adobe Distiller is a commercial PostScript interpreter that is available for Windows and macOS.
-  * gsview is a viewer for PostScript files on Windows which requires that GhostScript be installed.
-  * gv is a viewer for PostScript files on Linux which requires that GhostScript be installed.
-  * The Preview application on macOS is able to view PostScript files.
-  * Most laser printers have native support for PostScript. Look for either Adobe PostScript Level 2 or Adobe PostScript 3 compatibility.
-  * CUPS, the Common Unix Printing System, adds PostScript support for non-PostScript printers by filtering PostScript documents through GhostScript.
+* GhostScript is an open source PostScript interpreter that is available for both Windows and Linux.
+* Adobe Distiller is a commercial PostScript interpreter that is available for Windows and macOS.
+* gsview is a viewer for PostScript files on Windows which requires that GhostScript be installed.
+* gv is a viewer for PostScript files on Linux which requires that GhostScript be installed.
+* The Preview application on macOS is able to view PostScript files.
+* Most laser printers have native support for PostScript. Look for either Adobe PostScript Level 2 or Adobe PostScript 3 compatibility.
+* CUPS, the Common Unix Printing System, adds PostScript support for non-PostScript printers by filtering PostScript documents through GhostScript.
 
 To directly print a file to an installed, PostScript-enabled printer in Windows by printer name use the following command:
 
@@ -73,8 +73,8 @@ gs -dBATCH -dSAFER -sDEVICE=png16m -dGraphicsAlphaBits=1 -dTextAlphaBits=4 -sOut
 
 Once you are comfortable with amending the `barcode_with_sample.ps` file you may want to simplify the file by removing definitions for barcode formats that you do not require bearing in mind the following points:
 
-  * You need only include the named resource definitions for the symbologies of the symbols that you are actually intending to create and must include any dependencies as specified in the resource file by the `% --REQUIRES ...` metadata. Examining the contents of the PS files created by the web-based generator at https://the-burtons.xyz/barcode-generator/ illustrates this point. If you have downloaded the source distribution of BWIPP you can create a standalone file containing only the resources required for a particular symbology by running something like `make build/standalone/code39.ps` or `make build/standalone_package/code39.ps`.
-  * If you intend to create an application whose purpose is to generate documents containing a variety of barcodes it is suggested that you start with the monolithic `barcode.ps` file and use the `% --BEGIN/END ENCODER ...--` and `% --BEGIN/END RENDERER ...--` delimiters to extract the relevant named resource definitions into your documents. This will allow you to simply update your project to the latest version of the BWIPP resource by just replacing your `barcode.ps` with the latest version.
-  * BWIPP includes a [C library](https://github.com/bwipp/postscriptbarcode/tree/master/libs) with bindings for various languages specifically for this purpose.
-  * More information is available in the [Developer Notes](Developing-a-Frontend-to-BWIPP).
+* You need only include the named resource definitions for the symbologies of the symbols that you are actually intending to create and must include any dependencies as specified in the resource file by the `% --REQUIRES ...` metadata. Examining the contents of the PS files created by the web-based generator at https://the-burtons.xyz/barcode-generator/ illustrates this point. If you have downloaded the source distribution of BWIPP you can create a standalone file containing only the resources required for a particular symbology by running something like `make build/standalone/code39.ps` or `make build/standalone_package/code39.ps`.
+* If you intend to create an application whose purpose is to generate documents containing a variety of barcodes it is suggested that you start with the monolithic `barcode.ps` file and use the `% --BEGIN/END ENCODER ...--` and `% --BEGIN/END RENDERER ...--` delimiters to extract the relevant named resource definitions into your documents. This will allow you to simply update your project to the latest version of the BWIPP resource by just replacing your `barcode.ps` with the latest version.
+* BWIPP includes a [C library](https://github.com/bwipp/postscriptbarcode/tree/master/libs) with bindings for various languages specifically for this purpose.
+* More information is available in the [Developer Notes](Developing-a-Frontend-to-BWIPP).
 

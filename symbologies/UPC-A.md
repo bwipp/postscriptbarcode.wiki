@@ -6,20 +6,20 @@ Also known as: UPC, UCC-12, Universal Product Code.
 
 Variants:
 
-  * UPC-A+2 is an extension of UPC-A that includes a [two-digit add-on](EAN-2).
-  * UPC-A+5 is an extension of UPC-A that includes a [five-digit add-on](EAN-5).
-  * [UPC-E](UPC-E) is a barcode symbology derived from UPC-A that is designed for small packaging.
-  * [UPC-A Composite](GS1-Composite-Symbols) is a variant of UPC-A that should be used when a CC-A or CC-B [GS1 composite](GS1-Composite-Symbols) 2D component is required.
-  * A UPC-A symbol can be converted to an [EAN-13](EAN-13) symbol by prefixing the GTIN-12 with 0 to make the equivalent GTIN-13.
+* UPC-A+2 is an extension of UPC-A that includes a [two-digit add-on](EAN-2).
+* UPC-A+5 is an extension of UPC-A that includes a [five-digit add-on](EAN-5).
+* [UPC-E](UPC-E) is a barcode symbology derived from UPC-A that is designed for small packaging.
+* [UPC-A Composite](GS1-Composite-Symbols) is a variant of UPC-A that should be used when a CC-A or CC-B [GS1 composite](GS1-Composite-Symbols) 2D component is required.
+* A UPC-A symbol can be converted to an [EAN-13](EAN-13) symbol by prefixing the GTIN-12 with 0 to make the equivalent GTIN-13.
 
 Standards: ISO/IEC 15420, BS EN 797, GS1 General Specifications.
 
 #### Data and Options
 
-  * The data field for a UPC-A may contain eleven or twelve digits, optionally followed by a space then two or five digits if an [EAN-2](EAN-2) or [EAN-5](EAN-5) add-on is required.
-  * Alternatively, the data field may contain seven or eight digits of a [UPC-E](UPC-E) to produce the equivalent UPC-A symbol.
-  * If eleven digits of primary data are supplied then the check digit is calculated automatically. Otherwise the provided check digit will be verified.
-  * The **includetext** option should normally be supplied.
+* The data field for a UPC-A may contain eleven or twelve digits, optionally followed by a space then two or five digits if an [EAN-2](EAN-2) or [EAN-5](EAN-5) add-on is required.
+* Alternatively, the data field may contain seven or eight digits of a [UPC-E](UPC-E) to produce the equivalent UPC-A symbol.
+* If eleven digits of primary data are supplied then the check digit is calculated automatically. Otherwise the provided check digit will be verified.
+* The **includetext** option should normally be supplied.
 
 #### Examples
 

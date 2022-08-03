@@ -4,8 +4,8 @@ The **USPS POSTNET** barcode symbology is used by the US Postal service to encod
 
 #### Data and Options
 
-  * The data field contains the digits from the ZIP code, without dashes.
-  * The mandatory checksum is calculated automatically and must not be included in the data field.
+* The data field contains the digits from the ZIP code, without dashes.
+* The mandatory checksum is calculated automatically and must not be included in the data field.
 
 #### Example
 

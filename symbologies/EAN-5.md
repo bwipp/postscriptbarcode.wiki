@@ -6,8 +6,8 @@ Also known as: Five-Digit Add-On, Five-Digit Supplement, UPC-5
 
 #### Data and Options
 
-  * The data field must contain five digits.
-  * The **includetext** option should normally be supplied.
+* The data field must contain five digits.
+* The **includetext** option should normally be supplied.
 
 #### Example
 

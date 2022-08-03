@@ -10,7 +10,7 @@ For matrix barcodes, the amount by which the reduce the width and height of dark
 
 #### Notes
 
-  * Negative values will increase the bar width.
+* Negative values will increase the bar width.
 
 #### Example
 

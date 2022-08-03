@@ -6,8 +6,8 @@ Also known as: Code 32, IMH, Radix 32.
 
 #### Data and Options
 
-  * The data field must contain either eight or nine digits from the code. The leading _A_ which is provided in some applications must be omitted.
-  * The mandatory check digit is calculated automatically if it is not provided, otherwise the provided check digit is verified.
+* The data field must contain either eight or nine digits from the code. The leading _A_ which is provided in some applications must be omitted.
+* The mandatory check digit is calculated automatically if it is not provided, otherwise the provided check digit is verified.
 
 #### Examples
 

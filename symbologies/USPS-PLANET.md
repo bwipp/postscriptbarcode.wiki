@@ -4,8 +4,8 @@ The **USPS PLANET** barcode symbology is used by the US Postal service to encode
 
 #### Data and Options
 
-  * The data field contains eleven or thirteen digits, without dashes.
-  * The mandatory checksum is calculated automatically and must not be included in the data field.
+* The data field contains eleven or thirteen digits, without dashes.
+* The mandatory checksum is calculated automatically and must not be included in the data field.
 
 #### Example
 

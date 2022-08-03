@@ -6,8 +6,8 @@ The font name of the add on text.
 
 #### Notes
 
-  * The font name must be the literal name of a PostScript available font.
-  * These options must be used in combination with the **includetext** option.
+* The font name must be the literal name of a PostScript available font.
+* These options must be used in combination with the **includetext** option.
 
 ### addontextsize
 
@@ -15,7 +15,7 @@ The size of the add on text, in points
 
 #### Notes
 
-  * These options must be used in combination with the **includetext** option.
+* These options must be used in combination with the **includetext** option.
 
 #### Example
 

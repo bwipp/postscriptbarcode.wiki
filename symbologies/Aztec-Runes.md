@@ -10,7 +10,7 @@ Standards: ISO/IEC 24778, ANSI/AIM BC13 - ISS Aztec Code.
 
 #### Data and Options
 
-  * The data field contains the rune number `0` to `255`.
+* The data field contains the rune number `0` to `255`.
 
 #### Examples
 

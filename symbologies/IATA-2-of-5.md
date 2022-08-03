@@ -6,15 +6,15 @@ Also known as: Computer Identics 2 of 5.
 
 Variants:
 
-  * [Industrial 2 of 5](Code-25), Standard 2 of 5.
-  * [Datalogic 2 of 5](Datalogic-2-of-5).
-  * [Matrix 2 of 5](Matrix-2-of-5).
-  * [COOP 2 of 5](COOP-2-of-5).
+* [Industrial 2 of 5](Code-25), Standard 2 of 5.
+* [Datalogic 2 of 5](Datalogic-2-of-5).
+* [Matrix 2 of 5](Matrix-2-of-5).
+* [COOP 2 of 5](COOP-2-of-5).
 
 #### Data and Options
 
-  * The data consists of any number of digits.
-  * The **includecheck** option calculates the check digit.
+* The data consists of any number of digits.
+* The **includecheck** option calculates the check digit.
 
 #### Examples
 

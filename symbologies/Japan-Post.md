@@ -4,10 +4,10 @@ The **Japan Post 4 state barcode** symbology is used by the Japan Post service t
 
 #### Data and Options
 
-  * The data may contain any of the following characters:
-    * Capital letters `A-Z`
-    * Digits `0-9`
-    * Hyphen `-`
+* The data may contain any of the following characters:
+  * Capital letters `A-Z`
+  * Digits `0-9`
+  * Hyphen `-`
 
 #### Example
 

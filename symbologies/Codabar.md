@@ -8,15 +8,15 @@ Standards: ANSI/AIM BC3 - USS Codabar, BS EN 798.
 
 #### Data and Options
 
-  * The data field must start and stop with one of the following delimiters
-    * `ABCD`
-    * `TNE*` (with the *altstartstop* option)
-  * The data field can otherwise hold any of the following
-    * Digits 0-9
-    * Symbols `-$:/.+`
-  * The **altstartstop** option specifies that the alternative set of delimiter characters is in use.
-  * The **includecheck** option calculates the check digit.
-  * The **includecheckintext** option makes the calculated check characters appear in the human readable text.
+* The data field must start and stop with one of the following delimiters
+  * `ABCD`
+  * `TNE*` (with the *altstartstop* option)
+* The data field can otherwise hold any of the following
+  * Digits 0-9
+  * Symbols `-$:/.+`
+* The **altstartstop** option specifies that the alternative set of delimiter characters is in use.
+* The **includecheck** option calculates the check digit.
+* The **includecheckintext** option makes the calculated check characters appear in the human readable text.
 
 #### Example
 

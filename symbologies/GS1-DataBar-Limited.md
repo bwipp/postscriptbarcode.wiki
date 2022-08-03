@@ -6,15 +6,15 @@ Also known as: RSS Limited.
 
 Variants:
 
-  * [GS1 DataBar Limited Composite](GS1-Composite-Symbols) is a variant of GS1 DataBar Limited that should be used when a CC-A or CC-B GS1 composite 2D component is required.
+* [GS1 DataBar Limited Composite](GS1-Composite-Symbols) is a variant of GS1 DataBar Limited that should be used when a CC-A or CC-B GS1 composite 2D component is required.
 
 Standards: ISO/IEC 24724, ITS Reduced Space Symbology (RSS), AIM ISS - Reduced Space Symbology (RSS), GS1 General Specifications.
 
 #### Data and Options
 
-  * The data field input must be a solitary _AI (01)_ with thirteen or fourteen digits of a GTIN starting with _0_ or _1_, i.e. `(01)0...` or `(01)1...`.
-  * If thirteen digits of _AI (01)_ data are supplied then the check digit is calculated automatically, otherwise the provided check digit will be verified.
-  * _Deprecated: For internal use._ The **linkage** option signifies the presence of a GS1 composite 2D component.
+* The data field input must be a solitary _AI (01)_ with thirteen or fourteen digits of a GTIN starting with _0_ or _1_, i.e. `(01)0...` or `(01)1...`.
+* If thirteen digits of _AI (01)_ data are supplied then the check digit is calculated automatically, otherwise the provided check digit will be verified.
+* _Deprecated: For internal use._ The **linkage** option signifies the presence of a GS1 composite 2D component.
 
 #### Examples
 

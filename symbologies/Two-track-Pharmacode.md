@@ -6,11 +6,11 @@ Also known as: Two-track Pharmaceutical Binary Code, Two-track Laetus Code.
 
 Variants:
 
-  * [Pharmacode](Pharmacode) is a variant of the Two-track Pharmacode barcode.
+* [Pharmacode](Pharmacode) is a variant of the Two-track Pharmacode barcode.
 
 #### Data and Options
 
-  * The data field must contain a number between `4` and `64570080` inclusive.
+* The data field must contain a number between `4` and `64570080` inclusive.
 
 #### Example
 

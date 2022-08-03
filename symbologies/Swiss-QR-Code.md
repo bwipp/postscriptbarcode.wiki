@@ -6,9 +6,9 @@ Standards: Swiss Implementation Guidelines QR-bill, ISO/IEC 18004, ITS - QR Code
 
 #### Data and Options
 
-  * The data field input is provided in the format described in the Swiss Implementation Guidelines QR-bill document.
-  * The **version** option is used to specify the size of the symbol, 5 to 25. This is not typically specified.
-  * If the **version** is unspecified the encoder will default to creating a symbol that is the minimum size to represent the given data at the selected error correction level.
+* The data field input is provided in the format described in the Swiss Implementation Guidelines QR-bill document.
+* The **version** option is used to specify the size of the symbol, 5 to 25. This is not typically specified.
+* If the **version** is unspecified the encoder will default to creating a symbol that is the minimum size to represent the given data at the selected error correction level.
 
 Note: Swiss QR Code specifies that the image shall be 46mm x 46mm (excluding
 quiet zone), irrespective of QR Code version, and is overlayed with a fixed 7mm

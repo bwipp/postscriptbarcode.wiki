@@ -6,16 +6,16 @@ Standards: ANSI/AIM BC12 - USS Channel Code.
 
 #### Data and Options
 
-  * The data field can hold zero prefixed values from any of the following ranges:
-    * Channel 3: `00-26`
-    * Channel 4: `000-292`
-    * Channel 5: `0000-3493`
-    * Channel 6: `00000-44072`
-    * Channel 7: `000000-576688`
-    * Channel 8: `0000000-7742862`
-  * The channel is determined to be one more than the number of digits given in the data field.
-  * The **shortfinder** option generates a symbol with a shortened finder pattern.
-  * The **includecheck** option appends an optional check bar suffix.
+* The data field can hold zero prefixed values from any of the following ranges:
+  * Channel 3: `00-26`
+  * Channel 4: `000-292`
+  * Channel 5: `0000-3493`
+  * Channel 6: `00000-44072`
+  * Channel 7: `000000-576688`
+  * Channel 8: `0000000-7742862`
+* The channel is determined to be one more than the number of digits given in the data field.
+* The **shortfinder** option generates a symbol with a shortened finder pattern.
+* The **includecheck** option appends an optional check bar suffix.
 
 #### Examples
 

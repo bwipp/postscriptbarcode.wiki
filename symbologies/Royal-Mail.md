@@ -6,10 +6,10 @@ Also known as: RM4SCC, CBC, BPO 4 State Code
 
 #### Data and Options
 
-  * The data may contain any of the following characters from the postcode and DPID:
-    * Capital letters A-Z
-    * Digits 0-9
-  * The maditory checksum digit is calculated automatically and must not be included in the data field
+* The data may contain any of the following characters from the postcode and DPID:
+  * Capital letters A-Z
+  * Digits 0-9
+* The maditory checksum digit is calculated automatically and must not be included in the data field
 
 #### Example
 

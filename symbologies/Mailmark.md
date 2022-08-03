@@ -6,9 +6,9 @@ Standards: Royal Mail Mailmark Barcode Definition Document
 
 #### Data and Options
 
-  * The data field input consists of 45 characters of Mailmark structured data (including required space padding) followed by variable-length, free-formatted customer data.
-  * Note: Due to the fixed-length field format of the message data it is important to carefully preserve spaces in the data field.
-  * The mandatory **type** option is used to specify the size of the symbol, either `7`, `9` or `29`.
+* The data field input consists of 45 characters of Mailmark structured data (including required space padding) followed by variable-length, free-formatted customer data.
+* Note: Due to the fixed-length field format of the message data it is important to carefully preserve spaces in the data field.
+* The mandatory **type** option is used to specify the size of the symbol, either `7`, `9` or `29`.
 
 #### Example
 

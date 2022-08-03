@@ -129,8 +129,8 @@ Point your users at the online BWIPP symbologies and options references.
 
 The reference is written these in a way that is intended to be fairly environment agnostic but if you have any ideas or want to improve them in some way then please contribute.
 
-  * https://github.com/bwipp/postscriptbarcode/wiki/Symbologies-Reference
-  * https://github.com/bwipp/postscriptbarcode/wiki/Options-Reference
+* https://github.com/bwipp/postscriptbarcode/wiki/Symbologies-Reference
+* https://github.com/bwipp/postscriptbarcode/wiki/Options-Reference
 
 
 #### Safe Argument Passing
