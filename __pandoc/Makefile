@@ -24,7 +24,7 @@ PANDOC_FILTER_LINKS   := $(PANDOC_DIR)/__rewritewikilinks$(PANDOC_VERSION).hs
 PANDOC_FILTER_IMAGES  := $(PANDOC_DIR)/__rewritepngtoeps$(PANDOC_VERSION).hs
 PANDOC_FILTER_SHIELDS := $(PANDOC_DIR)/__rewriteshieldstonull$(PANDOC_VERSION).hs
 
-define REF_FILES =
+define REF_FILES
   $(PANDOC_DIR)/__symbology-reference.md \
   __pandoc/__symbology-pos.md \
   symbologies/EAN-13.md \
@@ -136,7 +136,7 @@ define REF_FILES =
   options/EAN-UPC-Guards.md
 endef
 
-define MD_FILES =
+define MD_FILES
   ../README.md \
   kb/Quick-Guide.md \
   ../src/README.monolithic \
