@@ -1,13 +1,20 @@
 #!/usr/bin/env runhaskell
+{-# LANGUAGE OverloadedStrings #-}
+
 -- rewritewikilinks.hs
+
 import Text.Pandoc.JSON
-import Data.Char
+import Data.Text (Text,cons,isPrefixOf,toLower)
 
 main = toJSONFilter rewritewikilinks
 
 rewritewikilinks :: Inline -> [Inline]
-rewritewikilinks ( Link attr txt ('#':url,title) ) = [ ( Link attr txt ("#"++url,title) ) ]
-rewritewikilinks ( Link attr txt ('h':'t':'t':'p':':':url,title) ) = [ ( Link attr txt ("http:"++url,title) ) ]
-rewritewikilinks ( Link attr txt ('h':'t':'t':'p':'s':':':url,title) ) = [ ( Link attr txt ("https:"++url,title) ) ]
-rewritewikilinks ( Link attr txt (url,title) ) = [ ( Link attr txt ("#" ++ map toLower url,title) ) ]
+
+rewritewikilinks ( Link attr txt (url,title) ) =
+  case () of
+    _ | isPrefixOf "#" url      -> [ ( Link attr txt (url,title) ) ]
+      | isPrefixOf "http:" url  -> [ ( Link attr txt (url,title) ) ]
+      | isPrefixOf "https:" url -> [ ( Link attr txt (url,title) ) ]
+      | otherwise               -> [ Link attr txt (cons '#' (toLower url),title) ]
+
 rewritewikilinks x = [x]

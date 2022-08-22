@@ -1,11 +1,17 @@
 #!/usr/bin/env runhaskell
+{-# LANGUAGE OverloadedStrings #-}
+
 -- rewriteshieldstonull.hs
+
 import Text.Pandoc.JSON
-import Data.Char
+import Data.Text (Text,cons,isPrefixOf,toLower)
 
 main = toJSONFilter rewriteshieldstonull
 
-rewriteshieldstonull :: Inline -> [Inline]
-rewriteshieldstonull ( Link lattr [ Image attr txt ('h':'t':'t':'p':'s':':':'/':'/':'i':'m':'g':'.':'s':'h':'i':'e':'l':'d':'s':'.':'i':'o':'/':url,title) ] target ) = [ ]
+rewriteshieldstonull ( Link lattr [ Image attr txt (url,title) ] target ) =
+  case () of
+    _ | isPrefixOf "https://img.shields.io/" url -> []
+      | otherwise                                -> [ ( Link lattr [ Image attr txt (url,title) ] target ) ]
+
 rewriteshieldstonull x = [x]
 
