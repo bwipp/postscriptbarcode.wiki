@@ -17,18 +17,6 @@ The size of the add on text, in points
 
 * These options must be used in combination with the **includetext** option.
 
-#### Example
-
-Customise the human readable text of this USPS POSTNET symbol
-
-```
-Data:    64501
-Options: includetext textfont=Times-Roman textsize=9
-Encoder: postnet
-```
-
-![](images/opttextfont.png)
-
 ### addontextxoffset
 
 Overrides the default horizontal positioning of the add on text.
