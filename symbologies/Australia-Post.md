@@ -21,7 +21,7 @@ FCC 62 symbol with character customer data:
 
 ```
 Data:    6279438541AaaB 155
-Options: custinfoenc=character
+Options: custinfoenc=character includetext
 Encoder: auspost
 ```
 
@@ -31,7 +31,7 @@ FCC 59 symbol with numeric customer data:
 
 ```
 Data:    593221132401234567
-Options: custinfoenc=numeric
+Options: custinfoenc=numeric includetext
 Encoder: auspost
 ```
 
