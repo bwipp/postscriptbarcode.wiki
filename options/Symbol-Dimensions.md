@@ -9,7 +9,7 @@ Height of longest bar, in inches.
 A 1/2 inch tall EAN-13:
 
 ```
-Data:    977147396801
+Data:    9520123456788
 Options: includetext height=0.5
 Encoder: ean13
 ```

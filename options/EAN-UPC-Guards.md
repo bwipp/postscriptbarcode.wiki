@@ -45,7 +45,7 @@ Override the default vertical position of the right whitespace guard.
 EAN-8 with very mangled whitespace guards:
 
 ```
-Data:    01335583
+Data:    95200002
 Options: includetext guardwhitespace guardleftpos=14 guardrightpos=7 guardleftypos=15 guardrightypos=4
 Encoder: ean8
 ```
