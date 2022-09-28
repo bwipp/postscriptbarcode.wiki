@@ -6,7 +6,7 @@ To create a barcode of some required width and height (without stretching the te
 Starting with this example:
 
 ```
-0 0 moveto (977147396801) (includetext)
+0 0 moveto (9520123456788) (includetext)
 /ean13 /uk.co.terryburton.bwipp findresource exec
 ```
 
@@ -17,7 +17,7 @@ Find the uniform (same x and y) scale factor that makes your output of the requi
 ```
 gsave
 2 2 scale      %  <-- Add a line like this
-0 0 moveto (977147396801) (includetext)
+0 0 moveto (9520123456788) (includetext)
 /ean13 /uk.co.terryburton.bwipp findresource exec
 grestore
 ```
@@ -30,7 +30,7 @@ Add a height option that adjusts the bar height appropriately (taking the scalin
 gsave
 2 2 scale
 % Added height=0.8 option to adjust height
-0 0 moveto (977147396801) (includetext height=0.8)
+0 0 moveto (9520123456788) (includetext height=0.8)
 /ean13 /uk.co.terryburton.bwipp findresource exec
 grestore
 ```
