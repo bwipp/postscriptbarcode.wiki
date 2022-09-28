@@ -19,7 +19,7 @@ Standards: ISO/IEC 16022, ANSI/AIM BC11 ISS, GS1 General Specifications.
 #### Example
 
 ```
-Data:    (01)95012345678903(3103)000123
+Data:    (01)09521234543213(3103)000123
 Options: 
 Encoder: gs1datamatrix
 ```

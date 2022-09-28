@@ -16,7 +16,7 @@ Standards: AIM - ISS DotCode, GS1 General Specifications.
 #### Examples
 
 ```
-Data:    (235)5vBZIF%!<B;?oa%(01)01234567890128(8008)19052001
+Data:    (235)5vBZIF%!<B;?oa%(01)09521234543213(8008)19052001
 Options: rows=16
 Encoder: gs1dotcode
 ```

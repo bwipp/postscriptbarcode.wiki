@@ -17,13 +17,13 @@ Standards: ISO/IEC 15417, ANSI/AIM BC4-1999 ISS, BS EN 799, GS1 General Specific
 Identical symbols, input provided with and without a check digit:
 
 ```
-Data:    (01)04601234567893
+Data:    (01)09528765432108
 Options: includetext
 Encoder: ean14
 ```
 
 ```
-Data:    (01)0460123456789
+Data:    (01)0952876543210
 Options: includetext
 Encoder: ean14
 ```

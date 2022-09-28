@@ -26,13 +26,13 @@ Standards: ISO/IEC 15420, BS EN 797, GS1 General Specifications.
 Identical symbols, input provided with and without a check digit:
 
 ```
-Data:    788581014974
+Data:    012345000058
 Options: includetext
 Encoder: upca
 ```
 
 ```
-Data:    78858101497
+Data:    01234500005
 Options: includetext
 Encoder: upca
 ```
@@ -42,7 +42,7 @@ Encoder: upca
 A symbol that includes a [five-digit add-on](EAN-5):
 
 ```
-Data:    788581014974 54499
+Data:    012345000058 54499
 Options: includetext guardwhitespace
 Encoder: upca
 ```

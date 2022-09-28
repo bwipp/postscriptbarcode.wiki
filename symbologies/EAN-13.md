@@ -29,13 +29,13 @@ Standards: ISO/IEC 15420, BS EN 797, GS1 General Specifications.
 Identical symbols, input provided with and without a check digit:
 
 ```
-Data:    9771473968012
+Data:    9520123456788
 Options: includetext guardwhitespace
 Encoder: ean13
 ```
 
 ```
-Data:    977147396801
+Data:    952012345678
 Options: includetext guardwhitespace
 Encoder: ean13
 ```
@@ -45,7 +45,7 @@ Encoder: ean13
 A symbol that includes a [five-digit add-on](EAN-5):
 
 ```
-Data:    9771473968012 54499
+Data:    952012345678 54499
 Options: includetext guardwhitespace
 Encoder: ean13
 ```

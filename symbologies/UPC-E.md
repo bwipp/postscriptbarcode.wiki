@@ -25,13 +25,13 @@ Standards: ISO/IEC 15420, BS EN 797, GS1 General Specifications.
 Identical symbols, input provided with and without a check digit:
 
 ```
-Data:    01234565
+Data:    01234558
 Options: includetext
 Encoder: upce
 ```
 
 ```
-Data:    0123456
+Data:    0123455
 Options: includetext
 Encoder: upce
 ```
@@ -41,7 +41,7 @@ Encoder: upce
 A truncated symbol:
 
 ```
-Data:    01234565
+Data:    01234558
 Options: includetext height=0.5
 Encoder: upce
 ```

@@ -26,13 +26,13 @@ Standards: ISO/IEC 15420, BS EN 797, GS1 General Specifications.
 Identical symbols, input provided with and without a check digit:
 
 ```
-Data:    01335583
+Data:    95200002
 Options: includetext
 Encoder: ean8
 ```
 
 ```
-Data:    0133558
+Data:    9520000
 Options: includetext
 Encoder: ean8
 ```
@@ -42,7 +42,7 @@ Encoder: ean8
 Truncated with whitespace guards:
 
 ```
-Data:    01335583
+Data:    95200002
 Options: includetext height=0.5 guardwhitespace
 Encoder: ean8
 ```

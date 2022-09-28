@@ -39,7 +39,7 @@ Standards: ISO/IEC 24723, ITS EAN.UCC Composite Symbology, AIM ISS - EAN.UCC Com
 ### EAN-13 Composite
 
 ```
-Data:    331234567890|(99)1234-abcd
+Data:    9520123456788|(99)1234-abcd
 Options: includetext guardwhitespace
 Encoder: ean13composite
 ```
@@ -49,7 +49,7 @@ Encoder: ean13composite
 ### EAN-8 Composite
 
 ```
-Data:    12345670|(21)A12345678
+Data:    95200002|(21)A12345678
 Options: includetext guardwhitespace
 Encoder: ean8composite
 ```
@@ -59,7 +59,7 @@ Encoder: ean8composite
 ### UPC-A Composite
 
 ```
-Data:    01600033610|(99)1234-abcd
+Data:    012345000058|(99)1234-abcd
 Options: includetext
 Encoder: upcacomposite
 ```
@@ -69,7 +69,7 @@ Encoder: upcacomposite
 ### UPC-E Composite
 
 ```
-Data:    0121230|(15)021231
+Data:    01234558|(15)021231
 Options: includetext
 Encoder: upcecomposite
 ```
@@ -79,7 +79,7 @@ Encoder: upcecomposite
 ### GS1 DataBar Omnidirectional Composite
 
 ```
-Data:    (01)03612345678904|(11)990102
+Data:    (01)09521234543213|(11)990102
 Options: 
 Encoder: databaromnicomposite
 ```
@@ -89,7 +89,7 @@ Encoder: databaromnicomposite
 ### GS1 DataBar Stacked Omnidirectional Composite
 
 ```
-Data:    (01)03612345678904|(11)990102
+Data:    (01)09521234543213|(11)990102
 Options: 
 Encoder: databarstackedomnicomposite
 ```
@@ -99,7 +99,7 @@ Encoder: databarstackedomnicomposite
 ### GS1 DataBar Expanded Composite
 
 ```
-Data:    (01)93712345678904(3103)001234|(91)1A2B3C4D5E
+Data:    (01)09521234543213(3103)001234|(91)1A2B3C4D5E
 Options: 
 Encoder: databarexpandedcomposite
 ```
@@ -109,7 +109,7 @@ Encoder: databarexpandedcomposite
 ### GS1 DataBar Expanded Stacked Composite
 
 ```
-Data:    (01)00012345678905(10)ABCDEF|(21)12345678
+Data:    (01)09521234543213(10)ABCDEF|(21)12345678
 Options: segments=4
 Encoder: databarexpandedstackedcomposite
 ```
@@ -119,7 +119,7 @@ Encoder: databarexpandedstackedcomposite
 ### GS1 DataBar Truncated Composite
 
 ```
-Data:    (01)03612345678904|(11)990102
+Data:    (01)09521234543213|(11)990102
 Options: 
 Encoder: databartruncatedcomposite
 ```
@@ -129,7 +129,7 @@ Encoder: databartruncatedcomposite
 ### GS1 DataBar Stacked Composite
 
 ```
-Data:    (01)03412345678900|(17)010200
+Data:    (01)09521234543213|(17)010200
 Options: 
 Encoder: databarstackedcomposite
 ```
@@ -139,7 +139,7 @@ Encoder: databarstackedcomposite
 ### GS1 DataBar Limited Composite
 
 ```
-Data:    (01)03512345678907|(21)abcdefghijklmnopqrstuv
+Data:    (01)09521234543213|(21)abcdefghijklmnopqrst
 Options: 
 Encoder: databarlimitedcomposite
 ```
@@ -151,7 +151,7 @@ Encoder: databarlimitedcomposite
 GS1-128 Composite with a CC-A 2D component:
 
 ```
-Data:    (01)03212345678906|(21)A1B2C3D4E5F6G7H8
+Data:    (01)09521234543213|(21)A1B2C3D4E5F6G7H8
 Options: 
 Encoder: gs1-128composite
 ```
@@ -161,7 +161,7 @@ Encoder: gs1-128composite
 GS1-128 Composite with a CC-C 2D component:
 
 ```
-Data:    (00)030123456789012340|(02)13012345678909(37)24(10)1234567ABCDEFG
+Data:    (00)095287654321012346|(02)09521234543213(37)24(10)1234567ABCDEFG
 Options: ccversion=c
 Encoder: gs1-128composite
 ```
@@ -173,7 +173,7 @@ Encoder: gs1-128composite
 Isolated CC-A 2D component:
 
 ```
-Data:    (01)95012345678903
+Data:    (01)09521234543213
 Options: ccversion=a cccolumns=3
 Encoder: gs1-cc
 ```
@@ -185,7 +185,7 @@ Encoder: gs1-cc
 Isolated CC-B 2D component:
 
 ```
-Data:    (01)95012345678903(3103)000123
+Data:    (01)09521234543213(3103)000123
 Options: ccversion=b cccolumns=4
 Encoder: gs1-cc
 ```
@@ -197,7 +197,7 @@ Encoder: gs1-cc
 Isolated CC-C 2D component:
 
 ```
-Data:    (02)13012345678909(37)24(10)1234567ABCDEFG
+Data:    (02)09521234543213(37)24(10)1234567ABCDEFG
 Options: ccversion=c cccolumns=5
 Encoder: gs1-cc
 ```

@@ -32,7 +32,7 @@ Standards: ISO/IEC 24724, ITS Reduced Space Symbology (RSS), AIM ISS - Reduced S
 #### Examples
 
 ```
-Data:    (01)95012345678903(3103)000123
+Data:    (01)09521234543213(3103)000123
 Options: segments=4
 Encoder: databarexpandedstacked
 ```

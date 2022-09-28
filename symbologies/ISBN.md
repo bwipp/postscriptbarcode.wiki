@@ -56,7 +56,7 @@ Encoder: isbn
 The following ISBN-10 input will be automatically upgraded to a valid ISBN-13 symbol:
 
 ```
-Data:    1-86074-271-2
+Data:    1-86074-271-8
 Options: includetext
 Encoder: isbn
 ```
@@ -69,7 +69,7 @@ Encoder: isbn
 
 ![](images/isbn-3.png)
 
-#### Example ISBN-10 
+#### Example ISBN-10
 
 Note that ISBN-10 is legacy format not for use at P.O.S.
 

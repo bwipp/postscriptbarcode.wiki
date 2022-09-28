@@ -23,7 +23,7 @@ Standards: ANSI/HIBC Provider Applications Standard, ANSI/HIBC Supplier Labellin
 ### HIBC Code 39
 
 ```
-Data:    A123BJC5D6E71
+Data:    A999BJC5D6E71
 Options: includetext
 Encoder: hibccode39
 ```
@@ -33,7 +33,7 @@ Encoder: hibccode39
 ### HIBC Code 128
 
 ```
-Data:    A123BJC5D6E71
+Data:    A999BJC5D6E71
 Options: includetext
 Encoder: hibccode128
 ```
@@ -43,7 +43,7 @@ Encoder: hibccode128
 ### HIBC PDF417
 
 ```
-Data:    A123BJC5D6E71
+Data:    A999BJC5D6E71
 Options: 
 Encoder: hibcpdf417
 ```
@@ -53,7 +53,7 @@ Encoder: hibcpdf417
 ### HIBC MicroPDF417
 
 ```
-Data:    A123BJC5D6E71
+Data:    A999BJC5D6E71
 Options: 
 Encoder: hibcmicropdf417
 ```
@@ -63,7 +63,7 @@ Encoder: hibcmicropdf417
 ### HIBC QR Code
 
 ```
-Data:    A123BJC5D6E71
+Data:    A999BJC5D6E71
 Options: 
 Encoder: hibcqrcode
 ```
@@ -73,7 +73,7 @@ Encoder: hibcqrcode
 ### HIBC Data Matrix
 
 ```
-Data:    A123BJC5D6E71
+Data:    A999BJC5D6E71
 Options: 
 Encoder: hibcdatamatrix
 ```
@@ -83,7 +83,7 @@ Encoder: hibcdatamatrix
 ### HIBC Codablock F
 
 ```
-Data:    A123BJC5D6E71
+Data:    A999BJC5D6E71
 Options: 
 Encoder: hibccodablockf
 ```

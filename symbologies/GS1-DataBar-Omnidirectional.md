@@ -22,13 +22,13 @@ Standards: ISO/IEC 24724, ITS Reduced Space Symbology (RSS), AIM ISS - Reduced S
 Identical symbols, input provided with and without a check digit:
 
 ```
-Data:    (01)24012345678905
+Data:    (01)09521234543213
 Options: 
 Encoder: databaromni
 ```
 
 ```
-Data:    (01)2401234567890
+Data:    (01)0952123454321
 Options: 
 Encoder: databaromni
 ```

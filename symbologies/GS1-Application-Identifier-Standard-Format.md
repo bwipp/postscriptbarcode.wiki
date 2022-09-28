@@ -8,10 +8,10 @@ The AIs are a set of approximately one hundred two-, three- or four-digit prefix
 * _(01)_ is a fourteen-digit GTIN.
 * _(403)_ is a variable-length routing code.
 
-The following input represents GTIN _0061414199996_; Expiration Date _1 January 2010_; Batch _123ABC_; Serial _1234567890_:
+The following input represents GTIN-14 _09521234543213_; Expiration Date _1 January 2010_; Batch _123ABC_; Serial _1234567890_:
 
 ```
-(01)0061414199996(17)100101(10)123ABC(21)1234567890
+(01)09521234543213(17)100101(10)123ABC(21)1234567890
 ```
 
 Encoders for barcode symbologies that expect data in GS1 Application Identifier standard format will take care of parsing the input and inserting any necessary _FNC1_ characters to delimit variable length fields.
