@@ -18,7 +18,9 @@ Standards: ISO/IEC 16022, ANSI/AIM BC11 ISS, GS1 Digital Link Standard: URI Synt
 #### Example
 
 ```
-Data:    https://id.gs1.org/01/12312312312333/22/ABC%2d123?99=XYZ%2f987#test
+Data:    https://id.gs1.org/01/09521234543213/22/ABC%2d123?99=XYZ%2f987
 Options: 
 Encoder: gs1dldatamatrix
 ```
+
+![](images/gs1dldatamatrix-1.png)

@@ -19,7 +19,9 @@ Standards: ISO/IEC 18004, ITS - QR Code, GS1 Digital Link Standard: URI Syntax.
 #### Example
 
 ```
-Data:    https://id.gs1.org/01/12312312312333/22/ABC%2d123?99=XYZ%2f987#test
+Data:    https://id.gs1.org/01/09521234543213/22/ABC%2d123?99=XYZ%2f987
 Options: 
 Encoder: gs1dlqrcode
 ```
+
+![](images/gs1dlqrcode-1.png)
