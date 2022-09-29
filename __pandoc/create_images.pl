@@ -26,14 +26,6 @@ close $fh;
 
 print "Processing $if\n";
 
-#while ($md =~ /
-#  ^Data:\s+(\S.*?)
-#  ^Options:\s+(\S.*?)
-#  ^Encoder:\s+(\S.*?)
-#  ^.*?
-#  ^!\[.*?\]\(images\/(.*?).png\)$
-#/msgx) {
-
 while ($md =~ /
   ^Data:(.*?)
   ^Options:(.*?)
