@@ -4,6 +4,8 @@
 #  Uses a local instance of the Online Barcode Generator API (which is not
 #  publicly available) to generate EPS and PNG files.
 #
+#  find .. -name '*.md' | xargs -n 1 -P 12 ./create_images.pl
+#
 
 use strict;
 use URI::Escape;
