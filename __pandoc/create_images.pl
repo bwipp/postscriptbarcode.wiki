@@ -1,5 +1,10 @@
 #!/usr/bin/perl -Tw
 
+#
+#  Uses a local instance of the Online Barcode Generator API (which is not
+#  publicly available) to generate EPS and PNG files.
+#
+
 use strict;
 use URI::Escape;
 use LWP::Simple;
@@ -58,19 +63,19 @@ while ($md =~ /
           $enc eq 'pharmacode2';
 
   my $uri = endpoint . "?encoder=".uri_escape($enc)."&data=".uri_escape($dat)."&options=".uri_escape($opt)."&scale_x=1&scale_y=1";
+  my $eps = get($uri."&action=eps") || die "Failed to fetch EPS for $img";
+  my $png = get($uri."&action=png") || die "Failed to fetch PNG for $img";
 
   my $of = "$outdir/$img.eps";
   print "Writing $of\n";
-  my $contents = get($uri."&action=eps");
-  open $fh, '>', $of or die "Error opening EPS output file";
-  print $fh $contents;
+  open $fh, '>', $of or die "Error opening output file: $of.eps";
+  print $fh $eps;
   close $fh;
 
   $of = "$outdir/$img.png";
   print "Writing $of\n";
-  $contents = get($uri."&action=png");
-  open $fh, '>', $of or die "Error opening PNG output file";
-  print $fh $contents;
+  open $fh, '>', $of or die "Error opening output file: $of.png";
+  print $fh $png;
   close $fh;
 
 }
