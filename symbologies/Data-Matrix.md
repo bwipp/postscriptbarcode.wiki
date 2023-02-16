@@ -29,6 +29,7 @@ Standards: ISO/IEC 16022, ANSI/AIM BC11 - ISS Data Matrix.
 * The **columns** and **rows** options are used to specify the size of the symbol.
 * The **version** option can also be used to specify the symbol size, as `version=RxC`. Valid options are _10x10_, _12x12_, _14x14_, _16x16_, _18x18_, _20x20_, _22x22_, _24x24_, _26x26_, _32x32_, _36x36_, _40x40_, _44x44_, _48x48_, _52x52_, _64x64_, _72x72_, _80x80_, _88x88_, _96x96_, _104x104_, _120x120_, _132x132_, _144x144_
 * If **columns**, **rows** and **version** are unspecified the encoder will default to creating a symbol of the specified **format** that is the minimum size to represent the given data.
+* The **c40headerlength** option specifies the number of leading characters in the data field that must be stored using C40 encodation.
 * The **raw** option denotes that the data field is providing the input as pre-encoded codewords in `^NNN` format, suitable for direct low-level encoding.
 * _Deprecated_: The **format** option is used to specify the shape of the symbol, either:
   * `square` (default)
