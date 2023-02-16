@@ -36,7 +36,6 @@ Standards: ISO/IEC 16022, ANSI/AIM BC11 - ISS Data Matrix.
   * `rectangle`: Use [Data Matrix Rectangular](Data-Matrix-Rectangular) for rectangular symbols.
 * _Deprecated: Use [Data Matrix Rectangular Extension](Data-Matrix-Rectangular-Extension)._ The **dmre** option enables Data Matrix Rectangular Extension symbols based on the ISO/IEC standard, which increases the number of rectangular symbol sizes available.
 * _Deprecated: Use [Data Matrix Rectangular Extension](Data-Matrix-Rectangular-Extension) with dimdmre option._ The **dindmre** option enables Data Matrix Rectangular Extension symbols based on the obsolete DIN standard.
-* _Deprecated: For internal use._ The **mailmark** option signifies the requirement to use Mailmark-specific encoding.
 
 #### Examples
 
