@@ -44,6 +44,7 @@
 **Two-dimensional Symbols**
 
 * [Aztec Code](Aztec-Code)
+* [Compact Aztec Code](Compact-Aztec-Code)
 * [Aztec Runes](Aztec-Runes)
 * [Data Matrix](Data-Matrix)
 * [Data Matrix Rectangular](Data-Matrix-Rectangular)

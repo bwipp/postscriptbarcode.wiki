@@ -26,8 +26,24 @@ Standards: ISO/IEC 24778, ANSI/AIM BC13 - ISS Aztec Code
 #### Examples
 
 ```
+Data:    This is Compact Aztec Code
+Options: 
+Encoder: azteccodecompact
+```
+
+![](images/aztec-1.png)
+
+```
+Data:    This is ^065ztec Code
+Options: parse eclevel=50 ecaddchars=0
+Encoder: azteccodecompact
+```
+
+![](images/aztec-6.png)
+
+```
 Data:    ABC123
-Options: format=compact
+Options: 
 Encoder: azteccodecompact
 ```
 

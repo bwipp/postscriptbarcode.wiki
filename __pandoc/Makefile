@@ -36,6 +36,7 @@ define REF_FILES
   symbologies/ISSN.md \
   __pandoc/__symbology-2d.md \
   symbologies/Aztec-Code.md \
+  symbologies/Compact-Aztec-Code.md \
   symbologies/Aztec-Runes.md \
   symbologies/Data-Matrix.md \
   symbologies/Data-Matrix-Rectangular.md \

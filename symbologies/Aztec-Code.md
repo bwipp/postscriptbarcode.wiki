@@ -27,22 +27,6 @@ Standards: ISO/IEC 24778, ANSI/AIM BC13 - ISS Aztec Code.
 #### Examples
 
 ```
-Data:    This is Aztec Code
-Options: 
-Encoder: azteccode
-```
-
-![](images/aztec-1.png)
-
-```
-Data:    This is ^065ztec Code
-Options: parse eclevel=50 ecaddchars=0
-Encoder: azteccode
-```
-
-![](images/aztec-6.png)
-
-```
 Data:    ABC123
 Options: layers=3
 Encoder: azteccode
@@ -52,7 +36,7 @@ Encoder: azteccode
 
 ```
 Data:    00100111001000000101001101111000010100111100101000000110
-Options: raw
+Options: raw format=compact
 Encoder: azteccode
 ```
 

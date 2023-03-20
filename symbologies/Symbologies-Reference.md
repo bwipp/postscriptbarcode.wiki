@@ -193,16 +193,16 @@ Data Matrix (ECC 200), Data Matrix Rectangular, Data Matrix Rectangular Extensio
 
 Aztec Code, Compact Aztec Code, Aztec Runes
 
-[![Aztec Code](images/aztec-2.png)](Aztec-Code) | [![Aztec Code compact](images/aztec-1.png)](Aztec-Code) | [![Aztec Rune](images/aztec-3.png)](Aztec-Code)
+[![Aztec Code](images/aztec-2.png)](Aztec-Code) | [![Compact Aztec Code](images/aztec-5.png)](Compact-Aztec-Code) | [![Aztec Rune](images/aztec-3.png)](Aztec-Code)
 ---- | ------- | ----
 Full | Compact | Rune
 
 [PDF417](PDF417)
 ----------------
 
-PDF417, Truncated PDF417
+PDF417, Compact PDF417
 
-[![PDF147](images/pdf417-1.png)](PDF417) | [![PDF417 truncated](images/pdf417-3.png)](PDF417)
+[![PDF147](images/pdf417-1.png)](PDF417) | [![Compact PDF417](images/pdf417-3.png)](Compact-PDF417)
 --- | ---
 
 [MicroPDF417](MicroPDF417)
