@@ -21,7 +21,6 @@ Standards: ISO/IEC 16022, ANSI/AIM BC11 - ISS Data Matrix.
 * Whenever the data field contains suitable input, the encoder will compress ISO/IEC 15434 structured data (internally using the 05 Macro and 06 Macro codewords.)
 * When the **dotty** option is specified the modules are rendered as dots rather than squares. The dot radius can be adjusted using the **inkspread** option.
 * _Deprecated: Use [Data Matrix Rectangular Extension](Data-Matrix-Rectangular-Extension)._ The **dmre** option enables Data Matrix Rectangular Extension symbols based on the ISO/IEC standard, which increases the number of rectangular symbol sizes available.
-* _Deprecated: Standard is obsolete. Use [Data Matrix Rectangular Extension](Data-Matrix-Rectangular-Extension) with the dindmre option._ The **dindmre** option enables Data Matrix Rectangular Extension symbols based on the obsolete DIN standard.
 * The **columns** and **rows** options are used to specify the size of the symbol.
 * The **version** option can also be used to specify the symbol size, as `version=RxC`. Valid options are _8x18_, _8x32_, _12x26_, _12x36_, _16x36_, _16x48_.
 * If **columns**, **rows** and **version** are unspecified the encoder will default to creating a symbol that is the minimum size to represent the given data.
