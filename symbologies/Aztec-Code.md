@@ -4,6 +4,7 @@
 
 Variants:
 
+* [Compact Aztec Code](Compact-Aztec-Code) is a reduced form of [Aztec Code](Aztec-Code) used in applications where the space for the symbol is restricted.
 * [Aztec Runes](Aztec-Runes) are a set of small barcode symbols that are used for special applications.
 
 Standards: ISO/IEC 24778, ANSI/AIM BC13 - ISS Aztec Code.
@@ -18,9 +19,9 @@ Standards: ISO/IEC 24778, ANSI/AIM BC13 - ISS Aztec Code.
 * The **eclevel** option is used to specify the percentage of error correction to be applied when expanding the data, by default `23`.
 * The **ecaddchars** option is used to specify how many additional error correction characters to apply the data once expanded by the eclevel percentage, by default `3`.
 * The **layers** option is used to specify a particular number of layers in which to encode the data, between `1` and `32`. By default the encoder will create a symbol with be minimal number of layers to encode the given data.
-* The **format** option is used to select between `format=full` and `format=compact` symbol types. By default the encoder will choose the most appropriate format to create a symbol of minimal size.
-* The **readerinit** option denotes that the symbol is used for programming the barcode reader.
+* The **readerinit** option denotes that the symbol is used for programming the barcode reader. Reader programming is only compatible with 1- to 22-layer full-range Aztec Code symbols.
 * The **raw** option denotes that the data field is providing the input as a pre-encoded bitstream suitable for direct low-level encoding.
+* _Deprecated: Use [Compact Aztec Code](Compact-Aztec-Code) instead._ The **format** option can also be used to create Compact Aztec Code symbols, using `format=compact`.
 * _Deprecated: Use [Aztec Runes](Aztec-Runes) instead._ The **format** option can also be used to create Aztec Code "runes", using `format=rune`. In this case the rune symbol number should be given in the data field.
 
 #### Examples
@@ -43,19 +44,11 @@ Encoder: azteccode
 
 ```
 Data:    ABC123
-Options: layers=3 format=full
+Options: layers=3
 Encoder: azteccode
 ```
 
 ![](images/aztec-2.png)
-
-```
-Data:    ABC123
-Options: format=compact
-Encoder: azteccode
-```
-
-![](images/aztec-5.png)
 
 ```
 Data:    00100111001000000101001101111000010100111100101000000110
