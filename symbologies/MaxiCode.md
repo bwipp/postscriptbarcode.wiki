@@ -22,7 +22,7 @@ Standards: ISO/IEC 16023, ANSI/AIM BC10 - ISS MaxiCode.
 * If `mode=4`, `mode=5` or `mode=6` the data field may contain any extended ASCII data.
 * If `mode=2` or `mode=3` the data field must begin with a properly structured carrier message, followed by any extended ASCII data.
 * The structured carrier message contains a postal code, three-digit class of service and a three-digit ISO country code separated by _GS_ (ASCII 29) characters. It is formatted in the data field as follows: `[postal code]^029[country code]^029[service class]^029`. If `mode=2` the postcode must be numeric, whilst if `mode=3` the postcode may contain up to six digits, upper case letters and spaces.
-* Alternatively, messages may begin with the special application field identifier `[)>{RS}01{GS}yy` where `{RS}` represents ASCII value 30, `{GS}` represents ASCII value 29 and `yy` is a two-digit year. In **parse** mode this is represented as `[)>^03001^029yy`. If `mode=2` or `mode=3` this must be immediately followed by the structured carrier message.
+* Alternatively, messages may begin with the special application field identifier "[)>{RS}01{GS}yy" where `{RS}` represents ASCII value 30, `{GS}` represents ASCII value 29 and `yy` is a two-digit year. In **parse** mode this is represented as `[)>^03001^029yy`. If `mode=2` or `mode=3` this must be immediately followed by the structured carrier message.
 
 #### Examples
 
