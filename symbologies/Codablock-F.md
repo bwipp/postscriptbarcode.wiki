@@ -17,9 +17,7 @@ Standards: USS Codablock F.
 * When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent ASCII value, useful for specifying unprintable characters.
 * When the **parsefnc** option is specified, non-data function characters can be specified by escape sequences:
   * `^FNC1`: FNC1
-  * `^FNC2`: FNC2
   * `^FNC3`: FNC3
-  * `^ECI000000` to `^ECI999999`: ECI indicators
 * The **columns** option specifies the number of columns in the symbol, default 8.
 * The **rows** option specifies the number of rows in the symbol, between 2 and 44.
 * If **rows** is unspecified the encoder will default to the smallest number of rows that can hold the given data.
