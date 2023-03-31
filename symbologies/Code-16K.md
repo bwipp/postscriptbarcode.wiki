@@ -23,7 +23,7 @@ Standards: ANSI/AIM BC7 - USS Code 16K, BS EN 12323.
   * `mode=4` - Starting code set C with implied _FNC1_
   * `mode=5` - Starting code set C with implied _Shift B_
   * `mode=6` - Starting code set C with implied _Double Shift B_
-* The **pos** option specifies this symbol to be part of multi-part structured data. For example `pos=25` specifies this to be the second symbol in a group of five symbols.
+* The **sam** option specifies this symbol to be part of multi-part structured data. For example `sam=25` specifies this to be the second symbol in a group of five symbols.
 * The **rows** option specifies the number of rows in the symbol, between two and sixteen.
 * If **rows** is unspecified the encoder will default to the smallest number of rows that can hold the given data.
 * The **raw** option denotes that the data field is providing the input as a pre-encoded codewords in `^NNN` format, suitable for direct low-level encoding.
