@@ -14,7 +14,7 @@ Standards: ANSI/AIM BC6 - USS Code 49.
   * `^FNC1`: FNC1
   * `^FNC2`: FNC2
   * `^FNC3`: FNC3
-* The **sam** option specifies this symbol is part of multi-part structured data ("mode 3"). For example `sam=25` specifies this to be the second symbol in a group of five symbols.
+* The **sam** option specifies this symbol is part of multi-part structured data held in up to nine "mode 3" symbols. For example `sam=25` specifies this to be the second symbol in a group of five symbols.
 * The **concat** option specifies that this symbol is an alphanumeric continuation symbol ("mode 1").
 * The **rows** option specifies the number of rows in the symbol, between _2_ and _8_.
 * If **rows** is unspecified the encoder will default to the smallest number of rows that can hold the given data.
