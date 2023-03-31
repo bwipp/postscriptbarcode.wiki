@@ -15,14 +15,6 @@ Standards: ANSI/AIM BC7 - USS Code 16K, BS EN 12323.
   * `^FNC1`: FNC1
   * `^FNC2`: FNC2
   * `^FNC3`: FNC3
-* The **mode** option specifies the mode for the symbol. It is usual to leave this unspecified in which case the most appropriate mode that results in the shortest symbol is automatically selected based in the input data.
-  * `mode=0` - Starting code set A
-  * `mode=1` - Starting code set B
-  * `mode=2` - Starting code set C
-  * `mode=3` - Starting code set B with implied _FNC1_
-  * `mode=4` - Starting code set C with implied _FNC1_
-  * `mode=5` - Starting code set C with implied _Shift B_
-  * `mode=6` - Starting code set C with implied _Double Shift B_
 * The **sam** option specifies this symbol to be part of multi-part structured data. For example `sam=25` specifies this to be the second symbol in a group of five symbols.
 * The **rows** option specifies the number of rows in the symbol, between two and sixteen.
 * If **rows** is unspecified the encoder will default to the smallest number of rows that can hold the given data.
