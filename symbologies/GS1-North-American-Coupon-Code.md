@@ -10,6 +10,12 @@ Standards: North American Coupon Application Guideline Using GS1 DataBar Expande
 
 * The data field input is provided in [GS1 Application Identifier standard format](GS1-Application-Identifier-Standard-Format) and must be a solitary AI (8110).
 * The **segments** option is used to specify the maximum number of segments per row which must be an even number. The default is _4_.
+* The following options are also relevant to this barcode symbology:
+  * **coupontextfont**: PostScript font name for text above symbol
+  * **coupontextsize**: Font size for the text above symbol, in points
+  * **coupontextxoffset**: Horizontal position of ISBN text, in points
+  * **coupontextyoffset**: Vertical position of ISBN text, in points
+
 
 #### Examples
 
