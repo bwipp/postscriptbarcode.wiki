@@ -8,6 +8,8 @@ For linear barcodes, the amount by which to reduce the bar widths to compensate 
 
 For matrix barcodes, the amount by which the reduce the width and height of dark modules to compensate for inkspread, in points.
 
+For MaxiCode, the amount by which the reduce the width and height of hexagons to compensate for inkspread, in points.
+
 #### Notes
 
 * Negative values will increase the bar width.
