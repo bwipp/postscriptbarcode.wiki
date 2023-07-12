@@ -2,7 +2,7 @@
 
 ### showborder
 
-Display a border around the symbol.
+Display a border around the graphical (non-text) components of the symbol, e.g. bar/space array, matrix, composite separator. By default the border will designate the symbol's quiet zone.
 
 #### Example
 
@@ -35,4 +35,3 @@ Gap between the top edge of the border and the symbol, in points.
 ### borderbottom
 
 Gap between the bottom edge of the border and the symbol, in points.
-
