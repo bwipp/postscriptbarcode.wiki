@@ -22,16 +22,16 @@ Width of the border, in points.
 
 ### borderleft
 
-Gap between the left edge of the border and the symbol, in points.
+Custom gap between the left edge of the border and the symbol, in points.
 
 ### borderright
 
-Gap between the right edge of the border and the symbol, in points.
+Custom gap between the right edge of the border and the symbol, in points.
 
 ### bordertop
 
-Gap between the top edge of the border and the symbol, in points.
+Custom gap between the top edge of the border and the symbol, in points.
 
 ### borderbottom
 
-Gap between the bottom edge of the border and the symbol, in points.
+Custom gap between the bottom edge of the border and the symbol, in points.
