@@ -16,22 +16,26 @@ Encoder: rationalizedCodabar
 
 ![](images/optborder.png)
 
+### showbearer
+
+Display bearer bars above and below the graphical (non-text) components of the symbol, e.g. bar/space array, matrix, composite separator. By default the bearer bars will designate the symbol's quiet zone.
+
 ### borderwidth
 
-Width of the border, in points.
+Width of the border/bearers, in points.
 
 ### borderleft
 
-Custom gap between the left edge of the border and the symbol, in points.
+Custom gap between the left edge of the symbol and the border or bearer bars, in points.
 
 ### borderright
 
-Custom gap between the right edge of the border and the symbol, in points.
+Custom gap between the right edge of the symbol and the border or bearer bars, in points.
 
 ### bordertop
 
-Custom gap between the top edge of the border and the symbol, in points.
+Custom gap between the top edge of the symbol and the border or bearer bar, in points.
 
 ### borderbottom
 
-Custom gap between the bottom edge of the border and the symbol, in points.
+Custom gap between the bottom edge of the symbol and the border or bearer bar, in points.
