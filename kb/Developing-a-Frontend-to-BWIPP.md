@@ -219,7 +219,8 @@ showpage
 
 This EPS could now be rendered to a vector format such as PDF with something like:
 
-    gs -dSAFER -dQUIET -dNOPAUSE -dBATCH -sDEVICE=pdfwrite "-dDEVICEWIDTHPOINTS=$WID" "-dDEVICEHEIGHTPOINTS=$HEI" -sOutputFile=out.pdf in.eps
+    gs -dSAFER -dQUIET -dNOPAUSE -dBATCH -sDEVICE=pdfwrite "-dDEVICEWIDTHPOINTS=$WID" "-dDEVICEHEIGHTPOINTS=$HEI" \
+        -sOutputFile=out.pdf in.eps
 
 Or to a bitmap format such as PNG with something like:
 
