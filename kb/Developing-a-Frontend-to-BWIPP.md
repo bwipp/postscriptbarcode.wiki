@@ -183,7 +183,8 @@ showpage
 Process the populated template (`in.ps`) with the `bbox` device to extract the bounding box with something like:
 
     PAGE_OFFSET=3000
-    gs -dSAFER -dQUIET -dNOPAUSE -dBATCH -sDEVICE=bbox -c "<</PageOffset [$PAGE_OFFSET $PAGE_OFFSET]>> setpagedevice" -f in.ps 
+    gs -dSAFER -dQUIET -dNOPAUSE -dBATCH -sDEVICE=bbox \
+        -c "<</PageOffset [$PAGE_OFFSET $PAGE_OFFSET]>> setpagedevice" -f in.ps 
 
 Note: `PAGE_OFFSET` is an arbitrarily large value sufficient to force the entire symbol into the first quadrant due to deficiencies in GhostScript's `bbox` driver.
 
