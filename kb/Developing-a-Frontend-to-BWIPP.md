@@ -163,3 +163,65 @@ sub hexify {
   return '<'.(join "\n ", unpack '(A72)*', unpack 'H*', shift).'>';
 }
 ```
+
+#### Generating cropped images via EPS
+
+Frontends often have a requirement to render an cropped image file (vector or bitmap) based on the PostScript description of the symbol.
+
+Once approach is to create an EPS file that includes a BoundingBox description. It is usual to derive the BoundingBox using a dedicated pass over the PostScript with GhostScript's "bbox" driver.
+
+Start by populating a basic PostScript template from the user input:
+
+```
+%!PS
+[% BWIPP_resources %]
+0 0 moveto
+[% hexify($DAT) %] [% hexify($OPT) %] [% hexify($ENC) %] cvn /uk.co.terryburton.bwipp findresource exec
+showpage
+```
+
+Process the populated template (`in.ps`) with the `bbox` device to extract the bounding box with something like:
+
+    PAGE_OFFSET=3000
+    gs -dSAFER -dQUIET -dNOPAUSE -dBATCH -sDEVICE=bbox -c "<</PageOffset [$PAGE_OFFSET $PAGE_OFFSET]>> setpagedevice" -f in.ps 
+
+Note: `PAGE_OFFSET` is an arbitrarily large value sufficient to force the entire symbol into the first quadrant due to deficiencies in GhostScript's `bbox` driver.
+
+The output will be of the form:
+
+    %%BoundingBox: <BB_X1> <BB_Y1> <BB_X2> <BB_Y2>
+
+From this output, you can now derive the symbol dimensions and the translation that is required to draw from the coordinate system's origin:
+
+  * `WID = $BB_X2 - $BB_X1`
+  * `HEI = $BB_Y2 - $BB_Y1`
+  * `T_X = $PAGE_OFFSET - $BB_X1`
+  * `T_Y = $PAGE_OFFSET - $BB_Y1`
+
+Finally, create an EPS file by populating a template such as the one below from the user input and the values derived above:
+
+```
+%!PS-Adobe-3.0 EPSF-3.0
+%%BoundingBox: 0 0 [% $WID %] [% $HEI %]
+%%Pages: 1
+%%LanguageLevel: 2
+%%EndComments
+%%BeginProlog
+[% BWIPP_resources %]
+%%EndProlog
+%%Page: 1 1
+[% $T_X %] [% $T_Y %] moveto
+[% hexify($DAT) %] [% hexify($OPT)) %] [% hexify($ENC) %] cvn /uk.co.terryburton.bwipp findresource exec
+showpage
+%%Trailer
+%%EOF
+```
+
+This EPS could now be rendered to a vector format such as PDF with something like:
+
+    gs -dSAFER -dQUIET -dNOPAUSE -dBATCH -sDEVICE=pdfwrite "-dDEVICEWIDTHPOINTS=$WID" "-dDEVICEHEIGHTPOINTS=$HEI" -sOutputFile=out.pdf in.eps
+
+Or to a bitmap format such as PNG with something like:
+
+    gs -dSAFER -dQUIET -dNOPAUSE -dBATCH -sDEVICE=png16m "-dDEVICEWIDTHPOINTS=$WID" "-dDEVICEHEIGHTPOINTS=$HEI" -r288 \
+        -dTextAlphaBits=4 -dGraphicsAlphaBits=1 -sOutputFile=out.png in.eps
