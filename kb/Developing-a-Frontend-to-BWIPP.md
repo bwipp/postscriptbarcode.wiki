@@ -212,7 +212,7 @@ Finally, create an EPS file by populating a template such as the one below from 
 %%EndProlog
 %%Page: 1 1
 [% $T_X %] [% $T_Y %] moveto
-[% hexify($DAT) %] [% hexify($OPT)) %] [% hexify($ENC) %] cvn /uk.co.terryburton.bwipp findresource exec
+[% hexify($DAT) %] [% hexify($OPT) %] [% hexify($ENC) %] cvn /uk.co.terryburton.bwipp findresource exec
 showpage
 %%Trailer
 %%EOF
