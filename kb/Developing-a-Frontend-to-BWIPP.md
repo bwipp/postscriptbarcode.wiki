@@ -207,7 +207,7 @@ Finally, create an EPS file by populating a template such as the one below from 
 %%LanguageLevel: 2
 %%EndComments
 %%BeginProlog
-[% BWIPP_resources %]
+[% BWIPP_resources_with_DSC_comments %]
 %%EndProlog
 %%Page: 1 1
 [% $T_X %] [% $T_Y %] moveto
