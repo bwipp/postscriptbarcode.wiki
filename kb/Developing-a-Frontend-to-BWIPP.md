@@ -168,7 +168,7 @@ sub hexify {
 
 Frontends often have a requirement to render an cropped image file (vector or bitmap) based on the PostScript description of the symbol.
 
-Once approach is to create an EPS file that includes a BoundingBox description. It is usual to derive the BoundingBox using a dedicated pass over the PostScript with GhostScript's "bbox" driver.
+One approach is to create an EPS file that includes a BoundingBox description. It is usual to derive the BoundingBox using a dedicated pass over the PostScript with GhostScript's "bbox" driver.
 
 Start by populating a basic PostScript template from the user input:
 
