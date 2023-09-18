@@ -10,6 +10,7 @@ Standards: ISO 3297, ISO/IEC 15420, BS EN 797, GS1 General Specifications.
 
 * The data should contain the seven or eight digits ISSN separated by a dash characters _-_, followed by a two-digit sequence variant, optionally followed by two or five digits if a [two-digit add-on](EAN-2) or [five-digit add-on](EAN-5) is required.
   * A two-digit add on is typically used to represent the issue number.
+  * A five-digit add on is not typically used with ISSN.
 * If the last digit of the ISSN data is not given then the ISSN check digit is calculated automatically, otherwise it will be verified.
 * The **includetext** option should normally be supplied.
 * The **guardwhitespace** option enables the display of whitespace guard marks.
