@@ -33,12 +33,11 @@
 * [EAN-14](EAN-14)
 * [ITF-14](ITF-14)
 * [SSCC-18](SSCC-18)
+* [GS1-128](GS1-128)
 * [GS1 DataMatrix](GS1-DataMatrix)
 * [GS1 QR Code](GS1-QR-Code)
 * [GS1 Digital Link Data Matrix](GS1-Digital-Link-Data-Matrix)
-* [GS1 QR Code](GS1-QR-Code)
 * [GS1 Digital Link QR Code](GS1-Digital-Link-QR-Code)
-* [GS1-128](GS1-128)
 * [GS1 DotCode](GS1-DotCode)
 
 **Two-dimensional Symbols**
