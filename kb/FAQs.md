@@ -1,10 +1,6 @@
 FAQs
 ----
 
-**How do I resize symbols without stretching the text?**
-
-See this article on [resizing symbols](https://github.com/bwipp/postscriptbarcode/wiki/Resizing-Symbols).
-
 **How do I include BWIPP in a messy PostScript document?**
 
 Many automatically generated PostScript documents include boilerplate resources (procedure sets, etc.) that pollute the VM environment such then when the BWIPP resources are defined or invoked the meaning of standard operators has been redefined leading to erratic or broken behaviour.
