@@ -21,7 +21,7 @@ Standards: ISO/IEC 15417, ANSI/AIM BC4 - ISS Code 128, BS EN 799.
   * `^FNC1`: FNC1. _Recommendation: Use [GS1-128](GS1-128) for encoding GS1 AI syntax data._
   * `^FNC2`: FNC2
   * `^FNC3`: FNC3
-* The **raw** option denotes that the data field is providing the input as pre-encoded codewords in `^NNN` format, suitable for direct low-level encoding.
+* _Deprecated:_ The **raw** option denotes that the data field is providing the input as pre-encoded codewords in `^NNN` format, suitable for direct low-level encoding. You can use the **alttext** option to specify human-readable text.
 * _Deprecated: For internal use._ When the **parsefnc** option is specified, the special pseudo characters `^LNKA` and `^LNKC` at the end of the symbol indicate that a GS1-128 symbol includes a _CC-A/B_ or _CC-C_ GS1 composite 2D component.
 
 #### Example
