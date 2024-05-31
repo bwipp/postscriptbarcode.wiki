@@ -2,19 +2,19 @@
 
 ### barcolor
 
-Color of the bars or dark modules, either as a hex `RRGGBB` value or a hex `CCMMYYKK` value.
+Color of the bars or dark modules, either as a hex `RRGGBB` value or a hex `CCMMYYKK` value or a predefined color name beginning with "`_`".
 
 ### backgroundcolor
 
-Color of the light background or light modules, either as a hex `RRGGBB` value or a hex `CCMMYYKK` value.
+Color of the light background or light modules, either as a hex `RRGGBB` value or a hex `CCMMYYKK` value or a predefined color name beginning with "`_`".
 
 ### bordercolor
 
-Color of the border, either as a hex `RRGGBB` value or a hex `CCMMYYKK` value.
+Color of the border, either as a hex `RRGGBB` value or a hex `CCMMYYKK` value or a predefined color name beginning with "`_`".
 
 ### textcolor
 
-Color of the respective component, either as a hex `RRGGBB` value or a hex `CCMMYYKK` value.
+Color of the respective component, either as a hex `RRGGBB` value or a hex `CCMMYYKK` value or a predefined color name beginning with "`_`".
 
 #### Examples
 
