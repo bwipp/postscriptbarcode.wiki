@@ -16,6 +16,10 @@ Color of the border, either as a hex `RRGGBB` value or a hex `CCMMYYKK` value or
 
 Color of the respective component, either as a hex `RRGGBB` value or a hex `CCMMYYKK` value or a predefined color name beginning with "`_`".
 
+#### Named colors
+
+For information about advanced use of colors (separations, non-standard colour spaces, etc.) read the article on [named colors](Named-Colors).
+
 #### Examples
 
 Colorized Code 11 symbol using the RGB colour space:

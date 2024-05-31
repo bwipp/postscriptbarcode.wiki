@@ -148,6 +148,7 @@ define MD_FILES
   $(PANDOC_DIR)/__knowledge-base.md \
   kb/FAQs.md \
   kb/Resizing-Symbols.md \
+  kb/Named-Colors.md \
   kb/Developing-a-Frontend-to-BWIPP.md \
   \
   ../THANKS.md \
