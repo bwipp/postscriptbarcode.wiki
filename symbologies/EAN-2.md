@@ -4,6 +4,9 @@
 
 Also known as: Two-Digit Add-On, Two-Digit Supplement, UPC-2
 
+_Deprecated._ Standalone use of the EAN-2 encoder is discouraged. It is better to include an addon by specifying the supplicant's value as an extension to the data for the primary symbol. For example, `0317-8471 03 17` for a symbol representing the ISSN 0317-8471 (having sequence number 03) and with issue number 17 denoted using a two-digit addon.
+
+
 #### Data and Options
 
 * The data field must contain two digits.
