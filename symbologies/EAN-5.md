@@ -4,6 +4,9 @@
 
 Also known as: Five-Digit Add-On, Five-Digit Supplement, UPC-5
 
+_Deprecated._ Standalone use of the EAN-5 encoder is discouraged. It is better to include an addon by specifying the supplicant's value as an extension to the data for the primary symbol. For example, `978-1-873671-00-9 54499` for a symbol representing the ISBN 978-1-873671-00-9 with recommended retail price $44.99 USD denoted using a five-digit addon.
+
+
 #### Data and Options
 
 * The data field must contain five digits.
