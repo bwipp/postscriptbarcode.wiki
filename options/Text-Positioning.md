@@ -21,11 +21,11 @@ The **textyalign** option is used to specify where to vertically position the te
 
 ### textxoffset
 
-The horizontal position of the text in points relative to the default position.
+The horizontal position of the text in points relative to the leftmost bar or modules.
 
 ### textyoffset
 
-The vertical position of the text in points relative to the default position.
+The vertical position of the text in points relative to the base of the bars or modules.
 
 #### Notes
 
