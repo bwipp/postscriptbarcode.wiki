@@ -14,6 +14,7 @@ Standards: ISO/IEC 18004, ITS - QR Code, GS1 General Specifications.
   * `eclevel=M` - Medium (default)
   * `eclevel=Q` - Quality
   * `eclevel=H` - High
+* The **fixedeclevel** options will prevent the error correction level from being opportunistically raised when a better fix to the current matrix is possible.
 * The **version** option is used to specify the size of the symbol, 1 to 40.
 * If the **version** is unspecified the encoder will default to creating a symbol that is the minimum size to represent the given data at the selected error correction level.
 
