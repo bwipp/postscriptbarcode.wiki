@@ -26,7 +26,7 @@ Standards: ISO/IEC 18004, JIS X 0510, ITS - QR Code, AIM ISS - QR Code.
   * `eclevel=M` - Medium (default)
   * `eclevel=Q` - Quality
   * `eclevel=H` - High
-* The **fixedeclevel** options will prevent the error correction level from being opportunistically raised when a better fix to the current matrix is possible.
+* The **fixedeclevel** option will prevent the error correction level from being opportunistically raised when a better fix to the current matrix is possible.
 * The **version** option is used to specify the size of the symbol, 1 to 40.
 * If unspecified the encoder will select the version of the symbol that is the minimum size to represent the given data at the selected error correction level.
 * _Deprecated_: The **suppresskanjimode** option will prevent the use of Kanji Mode internal encodation. Some readers erroneously consider a Kanji Mode section as an indication that the affected part of the message should be interpreted using a Shift-JIS character set rather than as a data compaction strategy. There's nothing that can be done other than to disable the use of Kanji Mode data compaction for symbols intended to be read by such broken readers.
