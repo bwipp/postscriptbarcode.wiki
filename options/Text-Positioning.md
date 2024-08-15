@@ -31,3 +31,7 @@ The vertical position of the text in points relative to the base of the bars or 
 
 * By default (in the absence of **textxalign** or **textyalign**), each character of text is placed immediately below the corresponding modules where this is possible.
 * Where there isn't such a direct relationship then the default is to position the text centrally beneath the symbol.
+
+### extratextxalign, extratextyalign, extratextxoffset, extratextyoffset
+
+* Any extra text can be position using the `extratextxalign`, `extratextyalign`, `extratextxoffset` and `extratextyoffset` options that function the same as their `textxalign`, `textyalign`, `textxoffset` and `textyoffset` analogues.
