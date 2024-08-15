@@ -78,3 +78,9 @@ Specify text to display other than what is provided in the data field.
 #### Note
 
 * This option should be used in combination with the **includetext** option.
+
+
+### extratext, extratextfont, extratextsize extratextgaps
+
+* Extra text can be rendered above and to the left of the symbol (default) by setting `extratext` option to it.
+* The formatting of the text can be specified using the `extratextfont`, `extratextsize` and `extratextgaps` options, which function the same as their `textfont`, `textsize` and `textgaps` analogues.
