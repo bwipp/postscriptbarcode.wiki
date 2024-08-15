@@ -16,6 +16,10 @@ Color of the border, either as a hex `RRGGBB` value or a hex `CCMMYYKK` value or
 
 Color of the respective component, either as a hex `RRGGBB` value or a hex `CCMMYYKK` value or a predefined color name beginning with "`_`".
 
+### extratextcolor
+
+The colour of any extra text can be set using the `extratextcolor` option that functions the same as its `textcolor` analogue.
+
 #### Named colors
 
 For information about advanced use of colors (separations, non-standard colour spaces, etc.) read the article on [named colors](Named-Colors).
