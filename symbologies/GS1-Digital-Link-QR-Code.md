@@ -7,6 +7,7 @@ Standards: ISO/IEC 18004, ITS - QR Code, GS1 Digital Link Standard: URI Syntax.
 #### Data and Options
 
 * The data field input is provided as a GS1 Digital Link URI.
+* The **includetext** option will enabled the display of HRI.
 * _Deprecated._ The **dontlint** option disables GS1 Application Identifier syntax validation allowing images to be generated for input that does not comply with GS1 standards.
 * The **eclevel** option is used to specify the error correction level:
   * `eclevel=L` - Low
