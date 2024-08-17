@@ -7,6 +7,7 @@ Standards: ISO/IEC 16022, ANSI/AIM BC11 ISS, GS1 Digital Link Standard: URI Synt
 #### Data and Options
 
 * The data field input is provided as a GS1 Digital Link URI.
+* The **includetext** option will enabled the display of HRI.
 * _Deprecated._ The **dontlint** option disables GS1 Application Identifier syntax validation allowing images to be generated for input that does not comply with GS1 standards.
 * The **format** option is used to specify the shape of the symbol, either `square` (default) or `rectangle`.
 * The **columns** and **rows** options are used to specify the size of the symbol.
