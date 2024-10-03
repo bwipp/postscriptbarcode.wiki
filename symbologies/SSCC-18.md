@@ -4,7 +4,7 @@
 
 Note: SSCC-18 is a colloquial term used to describe a GS1-128 barcode symbol containing only a SSCC.
 
-Also known as: EAN-18, NVE.
+Misnomers: EAN-18, NVE.
 
 Standards: ISO/IEC 15417, ANSI/AIM BC4-1999 ISS, BS EN 799, GS1 General Specifications.
 
