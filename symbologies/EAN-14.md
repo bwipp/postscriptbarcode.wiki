@@ -2,7 +2,9 @@
 
 **EAN-14** is an implementation of the [GS1-128](GS1-128) barcode symbology with _AI (01)_ that is used to encode a lone GTIN-14.
 
-Also known as: UCC-14, GS1-128 without attribute data
+Also known as: GS1-128 without attribute data
+
+Misnomers: UCC-14
 
 Standards: ISO/IEC 15417, ANSI/AIM BC4-1999 ISS, BS EN 799, GS1 General Specifications.
 
