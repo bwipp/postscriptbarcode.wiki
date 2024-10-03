@@ -2,7 +2,9 @@
 
 **EAN-8** is derived from the [EAN-13](EAN-13) barcode symbology and is designed for small packaging. It usually carries a GTIN-8.
 
-Also known as: UCC-8, JAN-8.
+Also known as: JAN-8.
+
+Misnomers: UCC-8.
 
 Variants:
 
