@@ -2,7 +2,9 @@
 
 The **UPC-A** barcode symbology is used for identification of retail goods at point of sale inside of the US. It usually carries a GTIN-12.
 
-Also known as: UPC, UCC-12, Universal Product Code.
+Also known as: UPC, Universal Product Code.
+
+Misnomers: UCC-12.
 
 Variants:
 
