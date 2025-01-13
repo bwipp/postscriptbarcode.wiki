@@ -2,7 +2,7 @@
 
 ### showborder
 
-Display a border around the graphical (non-text) components of the symbol, e.g. bar/space array, matrix, composite separator. By default the border will designate the symbol's quiet zone.
+Display a border around the graphical (non-text) components of the symbol, e.g. bar/space array, matrix, composite separator. By default the border (and any background) will designate the symbol's quiet zone.
 
 #### Example
 
