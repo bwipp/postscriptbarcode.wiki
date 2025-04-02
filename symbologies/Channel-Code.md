@@ -49,7 +49,7 @@ Encoder: channelcode
 
 ![](images/channelcode-3.png)
 
-A channel 3 symbol holding the value 26 with a shorteded finder pattern:
+A channel 3 symbol holding the value 26 with a shortened finder pattern:
 
 ```
 Data:    26

@@ -40,7 +40,7 @@ Encoder: code49
 ![](images/code49-2.png)
 
 ```
-Data:    Short bars, fat seperators
+Data:    Short bars, fat separators
 Options: rows=8 rowheight=6 sepheight=2
 Encoder: code49
 ```

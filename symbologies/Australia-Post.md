@@ -4,14 +4,14 @@ The **Australia Post 4 State Customer Code** is a barcode used by the Australian
 
 #### Data and Options
 
-* The first two characters of the data field are digits used to specify the manditory FCC type of the symbols, either:
+* The first two characters of the data field are digits used to specify the mandatory FCC type of the symbols, either:
   * `11`: Customer Barcode 1 ("Standard Customer Barcode")
   * `45`: Reply Paid Barcode
   * `59`: Customer Barcode 2
   * `62`: Customer Barcode 3
   * `87`: Routing Barcode (not implemented)
   * `92`: Redirection Barcode (not implemented)
-* The next eight characters are digits that specify the manditory DPID.
+* The next eight characters are digits that specify the mandatory DPID.
 * The number of remaining characters varies according to the given FCC code and these specify the contents of the customer information field in one of two alphabets:
   * The **custinfoenc** option should be supplied as `custinfoenc=numeric` if the customer information field is to be encoded using the numeric alphabet which can contain the digits 0-9.
   * Otherwise the customer information field is encoded using the default character encoding, `custinfoenc=character`, which permits any of the following characters:

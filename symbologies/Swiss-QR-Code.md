@@ -11,7 +11,7 @@ Standards: Swiss Implementation Guidelines QR-bill, ISO/IEC 18004, ITS - QR Code
 * If the **version** is unspecified the encoder will default to creating a symbol that is the minimum size to represent the given data at the selected error correction level.
 
 Note: Swiss QR Code specifies that the image shall be 46mm x 46mm (excluding
-quiet zone), irrespective of QR Code version, and is overlayed with a fixed 7mm
+quiet zone), irrespective of QR Code version, and is overlaid with a fixed 7mm
 x 7mm Swiss Cross pattern. The Swiss Cross pitch bears no relation to the
 module width of the QR symbol, so we must assume that the application provides
 sufficient resolution throughout the print process that defects produced by

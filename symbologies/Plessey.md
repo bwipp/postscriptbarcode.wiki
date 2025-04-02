@@ -13,7 +13,7 @@ Variants:
 * The data can contain any of the following:
   * Numbers `0-9`
   * Capital letters `A-F`
-* Two manditory check characters implementing a CRC check are automatically included.
+* Two mandatory check characters implementing a CRC check are automatically included.
 * The **includecheckintext** option makes the calculated check characters appear in the human readable text.
 * The **unidirectional** option generates a unidirectional Plessey symbol.
 
