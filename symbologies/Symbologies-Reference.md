@@ -8,7 +8,7 @@ EAN-13, EAN, UCC-13, JAN, JAN-13, EAN-13+2, EAN-13+5, EAN-99, EAN-13 Composite
 [EAN-8](EAN-8)
 --------------
 
-EAN-8, UCC-8, JAN-8, EAN-8+2, EAN-8+5, EAN-Velocity, EAN-8 Composite
+EAN-8, UCC-8, JAN-8, EAN-Velocity, EAN-8 Composite
 
 [![EAN-8](images/ean8-1.png)](EAN-8) | [![EAN-8 short](images/ean8-2.png)](EAN-8) | [![EAN-8 Composite](images/ean8composite-1.png)](GS1-Composite-Symbols)
 --- | --- | ---
