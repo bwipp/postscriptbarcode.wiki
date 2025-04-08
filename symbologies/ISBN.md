@@ -2,7 +2,7 @@
 
 An **ISBN** barcode is a variant of [EAN-13](EAN-13) that is used to identify books.
 
-Also known as: ISBN-13, International Standard Book Number, Bookland EAN-13.
+Also known as: ISBN-13, International Standard Book Number, Bookland EAN, Bookland EAN-13.
 
 Variants:
 
