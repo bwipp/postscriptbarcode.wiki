@@ -8,11 +8,11 @@ Misnomers: UCC-8.
 
 Variants:
 
-* EAN-8+2 is a **non-standard** extension of EAN-8 that includes a [two-digit add-on](EAN-2).
-* EAN-8+5 is a **non-standard** extension of EAN-8 that includes a [five-digit add-on](EAN-5).
 * EAN-Velocity is a special form of EAN-8 starting with `0` that is used for in-store coupons.
 * [EAN-13](EAN-13) is a longer variant of EAN-8 which has a distinct number system based on GTIN-13.
 * [EAN-8 Composite](GS1-Composite-Symbols) is a variant of EAN-8 that should be used when a CC-A or CC-B GS1 composite 2D component is required.
+* EAN-8+2 is a **non-standard** extension of EAN-8 that includes a [two-digit add-on](EAN-2).
+* EAN-8+5 is a **non-standard** extension of EAN-8 that includes a [five-digit add-on](EAN-5).
 
 Standards: ISO/IEC 15420, BS EN 797, GS1 General Specifications.
 
