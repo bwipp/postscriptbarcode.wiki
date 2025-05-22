@@ -38,3 +38,15 @@ grestore
 ![Truncated barcode](images/resize3.png)
 
 The result should now be of the intended dimensions with properly scaled (not stretched) text.
+
+
+### Meeting a metric application standard
+
+BWIPP generates linear symbols with an X-dimension of 1pt and default height of 1in.
+
+Using the above scheme, to create a linear barcode having an X-dimension of *X* mm and height of *H* mm:
+
+```
+scale  = (72 * X) / 25.4
+height = H / (72 * X)
+```
