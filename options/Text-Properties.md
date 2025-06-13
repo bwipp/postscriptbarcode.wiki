@@ -80,6 +80,33 @@ Specify text to display other than what is provided in the data field.
 * This option should be used in combination with the **includetext** option.
 
 
+### alttextsubspace
+
+Specify a set of characters that will be replaced with spaces within the alttext value.
+
+#### Note
+
+* This option should be used in combination with the **alttext** option.
+
+
+### alttextsplit
+
+Specify a character by which to split alttext into separate lines.
+
+#### Note
+
+* This option should be used in combination with the **alttext** option.
+
+
+### alttextlinegaps
+
+Specify the gap between consecutive alttext lines.
+
+#### Note
+
+* This option should be used in combination with the **alttextsplit** option.
+
+
 ### extratext, extratextfont, extratextsize extratextgaps
 
 * Extra text can be rendered above and to the left of the symbol (default) by setting `extratext` option to it.
