@@ -86,7 +86,7 @@ Specify a set of characters that will be replaced with spaces within the **altte
 
 #### Note
 
-* This option should be used in combination with the **alttext** option.
+* This option should be used in combination with the **alttext** and **extratext** options.
 
 
 ### alttextsplit, extratextsplit
@@ -95,7 +95,7 @@ Specify a character by which to split **alttext** and **extratext** into separat
 
 #### Note
 
-* This option should be used in combination with the **alttext** option.
+* This option should be used in combination with the **alttext** and **extratext** options.
 
 
 ### alttextlinegaps
