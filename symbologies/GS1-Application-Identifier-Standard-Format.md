@@ -16,7 +16,9 @@ The following input represents GTIN-14 _09521234543213_; Expiration Date _1 Janu
 
 Encoders for barcode symbologies that expect data in GS1 Application Identifier standard format will take care of parsing the input and inserting any necessary _FNC1_ characters to delimit variable length fields.
 
-Note: Instances of parentheses, `(` and `)`, within Application Identifier values in the input must be escaped using the [`parse` option](Input-Processing#parse) as `^040` and `^041`, respectively.
+#### Encoding parentheses within Application Identifier data values
+
+Instances of parentheses, `(` and `)`, within Application Identifier data values must be escaped using the [`parse` option](Input-Processing#parse) as `^040` and `^041`, respectively.
 
 
 #### GS1 Application Identifier Linting
