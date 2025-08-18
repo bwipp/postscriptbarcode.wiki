@@ -56,7 +56,7 @@ BWIPP will always correctly encode the barcode message using FNC1 characters.
 
 If you wish to do the wrong thing then you can manually encode the data and use a general (non-GS1) instance of the encoder, for example:
 
-Canonical use of FNC1 separators:
+Instead of auto-encoding with canonical use of FNC1 separators:
 
 ```
 Encoder:   GS1 DataMatrix
@@ -64,10 +64,15 @@ Data:      (01)09521234543213(17)100101(10)123ABC(21)1234567890
 Options:
 ```
 
-Non-canonical use of GS separators:
+Manually encode with the non-canonical use of GS separators:
 
 ```
 Encoder:   Data Matrix
 Data:      ^FNC1095212345432131710010110123ABC^GS211234567890
 Options:   parse parsefnc
 ```
+
+Note however that:
+
+  * The rules for encoding Application Identifier based data are nuanced. FNC1/GS separators are not merely separators and their necessity is unrelated to whether the AIs are fixed or variable length, as many sources falsely claim.
+  * You will not benefit from BWIPP's comprehensive validation of AI-based data if you choose to encode data manually rather than let BWIPP take care of it.
