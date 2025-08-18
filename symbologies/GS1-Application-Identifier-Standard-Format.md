@@ -48,7 +48,7 @@ FNC1 is the the canonical separator that is used in GS1 symbols when encoding Ap
 
 The transfer protocol for FNC1 characters is defined by the fundamental ISO/IEC barcode symbology standards and is not something that an application standard can legitimately redefine whilst claiming conformance with the fundamental standards.
 
-Encoding a GS (ASCII value 29) directly within a barcode message is incorrect and may lead to larger symbol sizes since they made not be encoded as efficiently and FNC1. However, because the transfer protocol for barcode scanners converts FNC1 non-data characters in third and subsequent characters positions to GS data characters for transmission, the host is generally unable to determine whether FNC1 or GS was used in the barcode message.
+Encoding a GS (ASCII value 29) directly within a barcode message is incorrect and may lead to larger symbol sizes since they may not be encoded as efficiently and FNC1. However, because the transfer protocol for barcode scanners converts FNC1 non-data characters in third and subsequent characters positions to GS data characters for transmission, the host is generally unable to determine whether FNC1 or GS was used in the barcode message.
 
 Because of this ambiguity, the use of GS characters of AI separation is tolerated by the GS1 standards, but not encouraged.
 
