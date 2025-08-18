@@ -42,7 +42,7 @@ Instances of parentheses, `(` and `)`, within Application Identifier data values
 The input is checked against the structural rules for the GS1 Application Identifiers, as described in [this article](https://www.linkedin.com/pulse/gs1-application-identifier-syntax-dictionary-terry-burton/), unless the **dontlint** option is given. The Application Identifier definitions are provided in the [GS1 General Specifications](http://www.gs1.org/barcodes-epcrfid-id-keys/gs1-general-specifications).
 
 
-#### Use of GS (ASCII 29) as an AI separator
+#### Use of Group Separator character (GS; ASCII 29) as an AI separator
 
 FNC1 is the the canonical separator that is used in GS1 symbols when encoding Application Identifier based data.
 
