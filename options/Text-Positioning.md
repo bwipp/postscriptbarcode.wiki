@@ -16,7 +16,9 @@ The **textxalign** option is used to specify where to horizontally position the 
 The **textyalign** option is used to specify where to vertically position the text.
 
 * `textyalign=below`
+* `textyalign=bottom`
 * `textyalign=center`
+* `textyalign=top`
 * `textyalign=above`
 
 ### textxoffset
