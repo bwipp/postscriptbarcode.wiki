@@ -7,6 +7,7 @@ Also known as: Micro Quick Response Code.
 Variants:
 
 * [QR Code](QR-Code) is the more popular, larger variant.
+* [Rectangular Micro QR Code](Rectangular-Micro-QR-Code) is a rectangular variant that provides a compact symbol suitable for narrow, elongated spaces.
 
 Standards: ISO/IEC 18004, JIS X 0510, ITS - QR Code, AIM ISS - QR Code.
 

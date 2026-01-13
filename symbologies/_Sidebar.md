@@ -55,6 +55,7 @@
 * [MicroPDF417](MicroPDF417)
 * [QR Code](QR-Code)
 * [Micro QR Code](Micro-QR-Code)
+* [Rectangular Micro QR Code](Rectangular-Micro-QR-Code)
 * [Swiss QR Code](Swiss-QR-Code)
 
 **One-dimensional Symbols**

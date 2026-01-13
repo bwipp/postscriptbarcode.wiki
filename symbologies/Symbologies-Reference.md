@@ -152,10 +152,10 @@ ITF-14, SCC-14, UPC Case Code
 | [![ITF-14](images/itf-14-1.png)](ITF-14) |
 | --- |
 
-[QR Code](QR-Code) and [Micro QR Code](Micro-QR-Code)
------------------------------------------------------
+[QR Code](QR-Code), [Micro QR Code](Micro-QR-Code) and [Rectangular Micro QR Code](Rectangular-Micro-QR-Code)
+------------------------------------------------------------------------------------------------------------
 
-QR Code, Quick Response Code, Micro QR Code
+QR Code, Quick Response Code, Micro QR Code, Rectangular Micro QR Code, rMQR
 
 [![QR Code](images/qrcode-1.png)](QR-Code) | [![Micro QR Code](images/qrcode-5.png)](Micro-QR-Code) |
 --- | ---
