@@ -1,0 +1,26 @@
+### JAB Code (Beta)
+
+**JAB Code** (Just Another Barcode) is a colour 2D matrix symbology whose basic symbols are made of colourful square modules arranged in either square or rectangle grids. It was developed by Fraunhofer Institute for Secure Information Technology SIT.
+
+Also known as: Just Another Barcode.
+
+JAB Code uses multiple colours to encode data, achieving approximately three times higher data density compared to conventional black and white 2D matrix codes such as Data Matrix, QR Code, or Aztec Code.
+
+Standards: ISO/IEC 23634.
+
+#### Data and Options
+
+* The data field input is the message to be encoded.
+* The **parse** and **parsefnc** options enable escape sequence processing of the data field.
+* The **eclevel** option specifies the error correction level from `0` to `10`, with higher values providing more error correction at the expense of data capacity. The default is `6`.
+* The **colors** option specifies the number of colours to use. Valid values are `4`, `8`, `16`, `32`, `64`, `128`, or `256`. The default is `16`. More colours increase data density but require more precise printing and scanning.
+
+#### Example
+
+```
+Data:    This is JAB Code
+Options: eclevel=6
+Encoder: jabcode
+```
+
+![](images/jabcode-1.png)

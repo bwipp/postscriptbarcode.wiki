@@ -10,7 +10,9 @@ Variants:
 * [HIBC MicroPDF417](#hibc-micropdf417) is a variant of [MicroPDF417](MicroPDF417).
 * [HIBC QR Code](#hibc-qr-code) is a variant of [QR Code](QR-Code).
 * [HIBC Data Matrix](#hibc-data-matrix) is a variant of [Data Matrix](Data-Matrix).
+* [HIBC Data Matrix Rectangular](#hibc-data-matrix-rectangular) is a variant of [Data Matrix Rectangular](Data-Matrix-Rectangular).
 * [HIBC Codablock F](#hibc-codablock-f) is a variant of [Codablock F](Codablock-F).
+* [HIBC Aztec Code](#hibc-aztec-code) is a variant of [Aztec Code](Aztec-Code).
 
 Standards: ANSI/HIBC Provider Applications Standard, ANSI/HIBC Supplier Labelling Standard, ANSI/HIBC Positive Identification for Patient Safety, ANSI/HIBC Syntax Standard.
 
@@ -74,19 +76,39 @@ Encoder: hibcqrcode
 
 ```
 Data:    A999BJC5D6E71
-Options: 
+Options:
 Encoder: hibcdatamatrix
 ```
 
 ![](images/hibcdatamatrix-1.png)
 
+### HIBC Data Matrix Rectangular
+
+```
+Data:    A999BJC5D6E71
+Options:
+Encoder: hibcdatamatrixrectangular
+```
+
+![](images/hibcdatamatrixrectangular-1.png)
+
 ### HIBC Codablock F
 
 ```
 Data:    A999BJC5D6E71
-Options: 
+Options:
 Encoder: hibccodablockf
 ```
 
 ![](images/hibccodablockf-1.png)
+
+### HIBC Aztec Code
+
+```
+Data:    A999BJC5D6E71
+Options:
+Encoder: hibcazteccode
+```
+
+![](images/hibcazteccode-1.png)
 

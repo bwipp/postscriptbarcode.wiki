@@ -43,8 +43,8 @@ Encoder: codablockf
 ![](images/codablockf-2.png)
 
 ```
-Data:    Short bars, fat separators
-Options: columns=10 rows=8 rowheight=6 sepheight=2
+Data:    Tall bars, fat separators
+Options: columns=10 rows=8 rowheight=12 sepheight=2
 Encoder: codablockf
 ```
 

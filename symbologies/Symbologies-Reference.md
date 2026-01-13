@@ -274,6 +274,14 @@ Code One, Code 1, Code 1S
 | [![Ultracode](images/ultracode-1.png)](Ultracode) |
 | --- |
 
+[JAB Code](JAB-Code)
+--------------------
+
+JAB Code, Just Another Barcode
+
+| [![JAB Code](images/jabcode-1.png)](JAB-Code) |
+| --- |
+
 [USPS POSTNET](USPS-POSTNET)
 ----------------------------
 
@@ -314,7 +322,7 @@ Royal Mail, RM4SCC, CBC
 
 Royal Mail Mailmark
 
-| [![Royal Mail Mailmark](images/mailmark.png)](Mailmark) |
+| [![Royal Mail Mailmark](images/mailmark-1.png)](Mailmark) |
 | --- |
 
 [Royal TNT Post](Royal-TNT-Post)
@@ -475,6 +483,14 @@ MSI Plessey, MSI, MSI Modified Plessey
 | [![MSI Plessey](images/msi-1.png)](MSI-Plessey) |
 | --- |
 
+[Marks & Spencer](Marks-Spencer)
+--------------------------------
+
+Marks & Spencer, M&S Barcode
+
+| [![Marks & Spencer](images/mands-1.png)](Marks-Spencer) |
+| --- |
+
 [Telepen](Telepen)
 ------------------
 
@@ -520,7 +536,7 @@ EAN-13 Composite, EAN-8 Composite, UPC-A Composite, UPC-E Composite, GS1 DataBar
 [HIBC Symbols](HIBC-Symbols)
 ------------------------------
 
-HIBC Code 39, HIBC Code 128, HIBC Data Matrix, HIBC PDF417, HIBC MicroPDF417, HIBC QR Code, HIBC CodablockF
+HIBC Code 39, HIBC Code 128, HIBC Data Matrix, HIBC Data Matrix Rectangular, HIBC PDF417, HIBC MicroPDF417, HIBC QR Code, HIBC CodablockF, HIBC Aztec Code
 
 [![HIBC Code 39](images/hibccode39-1.png)](HIBC-Symbols) | [![HIBC Code 128](images/hibccode128-1.png)](HIBC-Symbols)
 ------------ | -------------
@@ -530,6 +546,10 @@ HIBC Code 39 | HIBC Code 128
 ----------- | ---------------- | ------------
 HIBC PDF417 | HIBC MicroPDF417 | HIBC QR Code
 
-[![HIBC Data Matrix](images/hibcdatamatrix-1.png)](HIBC-Symbols) | [![HIBC CodablockF](images/hibccodablockf-1.png)](HIBC-Symbols)
----------------- | ---------------
-HIBC Data Matrix | HIBC CodablockF
+[![HIBC Data Matrix](images/hibcdatamatrix-1.png)](HIBC-Symbols) | [![HIBC Data Matrix Rectangular](images/hibcdatamatrixrectangular-1.png)](HIBC-Symbols) | [![HIBC CodablockF](images/hibccodablockf-1.png)](HIBC-Symbols)
+---------------- | --------------------------- | ---------------
+HIBC Data Matrix | HIBC Data Matrix Rectangular | HIBC CodablockF
+
+[![HIBC Aztec Code](images/hibcazteccode-1.png)](HIBC-Symbols) |
+--------------- |
+HIBC Aztec Code |

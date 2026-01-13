@@ -57,6 +57,7 @@
 * [Micro QR Code](Micro-QR-Code)
 * [Rectangular Micro QR Code](Rectangular-Micro-QR-Code)
 * [Swiss QR Code](Swiss-QR-Code)
+* [JAB Code](JAB-Code)
 
 **One-dimensional Symbols**
 
@@ -94,7 +95,9 @@
 * [HIBC MicroPDF417](HIBC-Symbols)
 * [HIBC QR Code](HIBC-Symbols)
 * [HIBC Data Matrix](HIBC-Symbols)
+* [HIBC Data Matrix Rectangular](HIBC-Symbols)
 * [HIBC Codablock F](HIBC-Symbols)
+* [HIBC Aztec Code](HIBC-Symbols)
 
 **Less-used Symbols**
 
@@ -107,6 +110,7 @@
 * [Code 25](Code-25)
 * [Ultracode](Ultracode)
 * [IATA 2 of 5](IATA-2-of-5)
+* [Marks & Spencer](Marks-Spencer)
 * [Matrix 2 of 5](Matrix-2-of-5)
 * [Datalogic 2 of 5](Datalogic-2-of-5)
 * [COOP 2 of 5](COOP-2-of-5)

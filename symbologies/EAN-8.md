@@ -13,6 +13,7 @@ Variants:
 * [EAN-8 Composite](GS1-Composite-Symbols) is a variant of EAN-8 that should be used when a CC-A or CC-B GS1 composite 2D component is required.
 * EAN-8+2 is a **non-standard** extension of EAN-8 that includes a [two-digit add-on](EAN-2).
 * EAN-8+5 is a **non-standard** extension of EAN-8 that includes a [five-digit add-on](EAN-5).
+* [Marks & Spencer](Marks-Spencer) is a derivative of EAN-8 used by the UK retailer.
 
 Standards: ISO/IEC 15420, BS EN 797, GS1 General Specifications.
 

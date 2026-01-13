@@ -35,7 +35,7 @@ Encoder: azteccodecompact
 
 ```
 Data:    This is ^065ztec Code
-Options: parse eclevel=50 ecaddchars=0
+Options: parse eclevel=50 ecaddchars=5
 Encoder: azteccodecompact
 ```
 

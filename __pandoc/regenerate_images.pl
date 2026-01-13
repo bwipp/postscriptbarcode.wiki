@@ -1,0 +1,101 @@
+#!/usr/bin/perl -w
+#
+# (c) Copyright 2026 Terry Burton
+# (c) Copyright 2026 Jessica Burton
+#
+# Regenerate all example images from the wiki documentation
+#
+# Usage: ./regenerate_images.pl [--dry-run]
+#
+# This script parses the markdown files in symbologies/ to extract
+# example Data/Options/Encoder blocks and regenerates the corresponding
+# PNG and EPS images using make_image.sh
+#
+
+use strict;
+use File::Basename;
+use Cwd qw(abs_path);
+
+my $dry_run = (@ARGV && $ARGV[0] eq '--dry-run') ? 1 : 0;
+
+my $script_dir = dirname(abs_path($0));
+my $wiki_dir = dirname($script_dir);
+my $repo_root = dirname($wiki_dir);
+my $make_image = "$repo_root/contrib/development/make_image.sh";
+my $images_dir = "$wiki_dir/images";
+
+die "Error: $make_image not found or not executable\n" unless -x $make_image;
+
+chdir $repo_root or die "Cannot chdir to $repo_root: $!\n";
+
+die "Error: build/monolithic/barcode.ps not found. Run 'make' first.\n"
+    unless -f "build/monolithic/barcode.ps";
+
+my @mdfiles = (glob("$wiki_dir/symbologies/*.md"), glob("$wiki_dir/options/*.md"));
+
+for my $mdfile (@mdfiles) {
+    my $basename = basename($mdfile);
+
+    # Skip sidebar and reference files
+    next if $basename =~ /^_/ || $basename =~ /-Reference\.md$/;
+
+    open my $fh, '<', $mdfile or do {
+        warn "Cannot open $mdfile: $!\n";
+        next;
+    };
+    my $md = do { local $/; <$fh> };
+    close $fh;
+
+    # Match pattern:
+    # ```
+    # Data:    ...
+    # Options: ...
+    # Encoder: ...
+    # ```
+    # ... (possibly more code blocks)
+    # ![](images/name.png)
+
+    while ($md =~ /
+        ^Data:[ ]*(.+?)$
+        .*?
+        ^Options:[ ]*(.*?)$
+        .*?
+        ^Encoder:[ ]*(\S+)
+        .*?
+        ^\!\[.*?\]\(images\/([^)]+)\.png\)
+    /msgx) {
+
+        my $data = $1;
+        my $options = $2;
+        my $encoder = $3;
+        my $imgname = $4;
+
+        # Clean up whitespace
+        $data =~ s/^\s+|\s+$//g;
+        $options =~ s/^\s+|\s+$//g;
+        $encoder =~ s/^\s+|\s+$//g;
+
+        print "Generating: $imgname\n";
+        print "  Encoder: $encoder\n";
+        print "  Data:    $data\n";
+        print "  Options: $options\n";
+
+        if ($dry_run) {
+            print "  [dry-run] Would generate $imgname.png and $imgname.eps\n\n";
+            next;
+        }
+
+        my $png_file = "$images_dir/$imgname.png";
+        my $eps_file = "$images_dir/$imgname.eps";
+
+        system(qq{"$make_image" --scale=1 png "$encoder" "$data" "$options" > "$png_file"}) == 0
+            or warn "  ERROR: Failed to generate PNG\n";
+
+        system(qq{"$make_image" --scale=1 eps "$encoder" "$data" "$options" > "$eps_file"}) == 0
+            or warn "  ERROR: Failed to generate EPS\n";
+
+        print "\n";
+    }
+}
+
+print "Done.\n";

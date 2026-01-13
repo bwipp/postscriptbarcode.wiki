@@ -1,7 +1,7 @@
 # Barcode Writer in Pure PostScript
 # https://bwipp.terryburton.co.uk
 #
-# Copyright (c) 2004-2018 Terry Burton
+# Copyright (c) 2004-2026 Terry Burton
 #
 # $Id$
 
@@ -47,7 +47,9 @@ define REF_FILES
   symbologies/Compact-PDF417.md \
   symbologies/QR-Code.md \
   symbologies/Micro-QR-Code.md \
+  symbologies/Rectangular-Micro-QR-Code.md \
   symbologies/Swiss-QR-Code.md \
+  symbologies/JAB-Code.md \
   __pandoc/__symbology-1d.md \
   symbologies/Code-128.md \
   symbologies/Code-39.md \
@@ -110,6 +112,7 @@ define REF_FILES
   symbologies/Code-49.md \
   symbologies/Code-One.md \
   symbologies/MSI-Plessey.md \
+  symbologies/Marks-Spencer.md \
   symbologies/Plessey.md \
   symbologies/PosiCode.md \
   symbologies/Telepen.md \

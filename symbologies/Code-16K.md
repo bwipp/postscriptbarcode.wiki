@@ -41,8 +41,8 @@ Encoder: code16k
 ![](images/code16k-2.png)
 
 ```
-Data:    Short bars, fat separators
-Options: rows=8 rowheight=5 sepheight=2
+Data:    Tall bars, fat separators
+Options: rows=8 rowheight=12 sepheight=2
 Encoder: code16k
 ```
 
