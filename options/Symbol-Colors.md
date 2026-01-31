@@ -80,7 +80,7 @@ Multiple color options used together:
 
 ```
 Data:    Color
-Options: layers=6 includetext alttext=Color textyoffset=-5 extratext=LABEL extratextyoffset=5 showborder borderwidth=2 barcolor=2E5090 backgroundcolor=FFF4E6 bordercolor=5A8F7B textcolor=4A4A4A extratextcolor=C85A2E
+Options: layers=6 includetext alttext=Color textyoffset=-3 extratext=LABEL extratextyoffset=4 showborder borderwidth=2 barcolor=2E5090 backgroundcolor=FFF4E6 bordercolor=5A8F7B textcolor=4A4A4A extratextcolor=C85A2E
 Encoder: azteccode
 ```
 
