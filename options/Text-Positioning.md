@@ -122,12 +122,27 @@ Encoder: azteccode
 
 The **textdirection** option is used to specify in which direction to orient text.
 
-* `textdirection=forward`
-* `textdirection=backward`
-* `textdirection=upward`
-* `textdirection=downward`
+#### Example: textdirection=forward
 
-#### Example
+```
+Data:    Test
+Options: includetext alttext=Test layers=16 textxalign=offright textdirection=forward
+Encoder: azteccode
+```
+
+![](images/opttextdirection-forward.svg)
+
+#### Example: textdirection=backward
+
+```
+Data:    Test
+Options: includetext alttext=Test layers=16 textxalign=offright textdirection=backward
+Encoder: azteccode
+```
+
+![](images/opttextdirection-backward.svg)
+
+#### Example: textdirection=upward
 
 ```
 Data:    Test
@@ -135,7 +150,17 @@ Options: includetext alttext=Test layers=16 textxalign=offright textdirection=up
 Encoder: azteccode
 ```
 
-![](images/opttextdirection.svg)
+![](images/opttextdirection-upward.svg)
+
+#### Example: textdirection=downward
+
+```
+Data:    Test
+Options: includetext alttext=Test layers=16 textxalign=offright textdirection=downward
+Encoder: azteccode
+```
+
+![](images/opttextdirection-downward.svg)
 
 ### textxoffset
 
