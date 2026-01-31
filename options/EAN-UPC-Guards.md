@@ -9,9 +9,9 @@ Display whitespace guards.
 #### Example
 
 ```
-Data:    5012345678900
+Data:    95200002
 Options: includetext guardwhitespace
-Encoder: ean13
+Encoder: ean8
 ```
 
 ![](images/optguardwhitespace.svg)
@@ -23,9 +23,9 @@ Width of the whitespace guards, in points.
 #### Example
 
 ```
-Data:    5012345678900
-Options: includetext guardwhitespace guardwidth=6
-Encoder: ean13
+Data:    95200002
+Options: includetext guardwhitespace guardwidth=0
+Encoder: ean8
 ```
 
 ![](images/optguardwidth.svg)
@@ -37,9 +37,9 @@ Height of the whitespace guards, in points.
 #### Example
 
 ```
-Data:    5012345678900
+Data:    95200002
 Options: includetext guardwhitespace guardheight=15
-Encoder: ean13
+Encoder: ean8
 ```
 
 ![](images/optguardheight.svg)
@@ -51,9 +51,9 @@ Override the default horizontal position of the left whitespace guard.
 #### Example
 
 ```
-Data:    5012345678900
+Data:    95200002
 Options: includetext guardwhitespace guardleftpos=10
-Encoder: ean13
+Encoder: ean8
 ```
 
 ![](images/optguardleftpos.svg)
@@ -65,9 +65,9 @@ Override the default horizontal position of the right whitespace guard.
 #### Example
 
 ```
-Data:    5012345678900
+Data:    95200002
 Options: includetext guardwhitespace guardrightpos=10
-Encoder: ean13
+Encoder: ean8
 ```
 
 ![](images/optguardrightpos.svg)
@@ -79,9 +79,9 @@ Override the default vertical position of the left whitespace guard.
 #### Example
 
 ```
-Data:    5012345678900
+Data:    95200002
 Options: includetext guardwhitespace guardleftypos=20
-Encoder: ean13
+Encoder: ean8
 ```
 
 ![](images/optguardleftypos.svg)
@@ -93,9 +93,9 @@ Override the default vertical position of the right whitespace guard.
 #### Example
 
 ```
-Data:    5012345678900
+Data:    95200002
 Options: includetext guardwhitespace guardrightypos=20
-Encoder: ean13
+Encoder: ean8
 ```
 
 ![](images/optguardrightypos.svg)
