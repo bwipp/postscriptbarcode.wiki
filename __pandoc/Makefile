@@ -5,28 +5,27 @@
 #
 # $Id$
 
-# make -f __pandoc/Makefile
+# Run from wikidocs directory:
+#   make -f __pandoc/Makefile
+# Or from repo root:
+#   make -C wikidocs -f __pandoc/Makefile
 
 PANDOC_DIR = __pandoc
 
-PANDOC_TEMPLATE_LATEX            = $(PANDOC_DIR)/templates/template.latex
-PANDOC_TEMPLATE_PSTBARCODE_LATEX = $(PANDOC_DIR)/templates/template-pst-barcode.latex
-PANDOC_TEMPLATE_SCRIBUS_HTML     = $(PANDOC_DIR)/templates/template-scribus.html
-PANDOC_TEMPLATE_HTML             = $(PANDOC_DIR)/templates/template.html
+PANDOC_TEMPLATE_LATEX = $(PANDOC_DIR)/templates/template.latex
+PANDOC_TEMPLATE_HTML  = $(PANDOC_DIR)/templates/template.html
 
 INTRO_FILE_LATEX = $(PANDOC_DIR)/__introduction.latex
 INTRO_FILE_HTML  = $(PANDOC_DIR)/__introduction.html
 
-#PANDOC_VERSION := $(shell [ "`pandoc -v | head -1 | cut -f2 -d'.'`" -lt "16" ] && echo ".pre1.16" )
-PANDOC_VERSION :=
-
-PANDOC_FILTER_LINKS   := $(PANDOC_DIR)/__rewritewikilinks$(PANDOC_VERSION).hs
-PANDOC_FILTER_IMAGES  := $(PANDOC_DIR)/__rewritepngtoeps$(PANDOC_VERSION).hs
-PANDOC_FILTER_SHIELDS := $(PANDOC_DIR)/__rewriteshieldstonull$(PANDOC_VERSION).hs
+# Lua filters (no external dependencies)
+FILTER_LINKS   = $(PANDOC_DIR)/filters/rewrite-links.lua
+FILTER_IMAGES  = $(PANDOC_DIR)/filters/rewrite-images.lua
+FILTER_SHIELDS = $(PANDOC_DIR)/filters/remove-shields.lua
 
 define REF_FILES
   $(PANDOC_DIR)/__symbology-reference.md \
-  __pandoc/__symbology-pos.md \
+  $(PANDOC_DIR)/__symbology-pos.md \
   symbologies/EAN-13.md \
   symbologies/EAN-8.md \
   symbologies/UPC-A.md \
@@ -34,7 +33,7 @@ define REF_FILES
   symbologies/ISBN.md \
   symbologies/ISMN.md \
   symbologies/ISSN.md \
-  __pandoc/__symbology-2d.md \
+  $(PANDOC_DIR)/__symbology-2d.md \
   symbologies/Aztec-Code.md \
   symbologies/Compact-Aztec-Code.md \
   symbologies/Aztec-Runes.md \
@@ -50,14 +49,14 @@ define REF_FILES
   symbologies/Rectangular-Micro-QR-Code.md \
   symbologies/Swiss-QR-Code.md \
   symbologies/JAB-Code.md \
-  __pandoc/__symbology-1d.md \
+  $(PANDOC_DIR)/__symbology-1d.md \
   symbologies/Code-128.md \
   symbologies/Code-39.md \
   symbologies/Code-39-Extended.md \
   symbologies/Code-93.md \
   symbologies/Code-93-Extended.md \
   symbologies/Interleaved-2-of-5.md \
-  __pandoc/__symbology-supplychain.md \
+  $(PANDOC_DIR)/__symbology-supplychain.md \
   symbologies/EAN-14.md \
   symbologies/ITF-14.md \
   symbologies/SSCC-18.md \
@@ -67,7 +66,7 @@ define REF_FILES
   symbologies/GS1-Digital-Link-QR-Code.md \
   symbologies/GS1-128.md \
   symbologies/GS1-DotCode.md \
-  __pandoc/__symbology-gs1db.md \
+  $(PANDOC_DIR)/__symbology-gs1db.md \
   symbologies/GS1-DataBar-Omnidirectional.md \
   symbologies/GS1-DataBar-Stacked-Omnidirectional.md \
   symbologies/GS1-DataBar-Expanded.md \
@@ -76,7 +75,7 @@ define REF_FILES
   symbologies/GS1-DataBar-Stacked.md \
   symbologies/GS1-DataBar-Limited.md \
   symbologies/GS1-North-American-Coupon-Code.md \
-  __pandoc/__symbology-postal.md \
+  $(PANDOC_DIR)/__symbology-postal.md \
   symbologies/Australia-Post.md \
   symbologies/Deutsche-Post-Identcode.md \
   symbologies/Deutsche-Post-Leitcode.md \
@@ -89,13 +88,13 @@ define REF_FILES
   symbologies/USPS-POSTNET.md \
   symbologies/USPS-PLANET.md \
   symbologies/USPS-FIM-symbols.md \
-  __pandoc/__symbology-pharma.md \
+  $(PANDOC_DIR)/__symbology-pharma.md \
   symbologies/Italian-Pharmacode.md \
   symbologies/Pharmacode.md \
   symbologies/Two-track-Pharmacode.md \
   symbologies/PZN.md \
   symbologies/HIBC-Symbols.md \
-  __pandoc/__symbology-lessused.md \
+  $(PANDOC_DIR)/__symbology-lessused.md \
   symbologies/BC412.md \
   symbologies/Channel-Code.md \
   symbologies/Codabar.md \
@@ -118,11 +117,11 @@ define REF_FILES
   symbologies/Telepen.md \
   symbologies/Telepen-Numeric.md \
   symbologies/GS1-Composite-Symbols.md \
-  __pandoc/__symbology-rawtype.md \
+  $(PANDOC_DIR)/__symbology-rawtype.md \
   symbologies/DAFT.md \
   symbologies/Flattermarken.md \
   symbologies/Raw.md \
-  __pandoc/__symbology-partial.md \
+  $(PANDOC_DIR)/__symbology-partial.md \
   symbologies/EAN-2.md \
   symbologies/EAN-5.md \
   symbologies/GS1-Application-Identifier-Standard-Format.md \
@@ -158,74 +157,52 @@ define MD_FILES
   ../cited-by.md
 endef
 
-PNG_IMAGES = $(wildcard images/*.png)
-EPS_IMAGES = $(wildcard images/*.eps)
+PDF_IMAGES = $(wildcard images/*.pdf)
+SVG_IMAGES = $(wildcard images/*.svg)
 
 PDF_DOCS  = $(PANDOC_DIR)/barcodewriter.pdf
 HTML_DOCS = $(PANDOC_DIR)/barcodewriter.html
 
-PSTBARCODE_REF = $(PANDOC_DIR)/pst-barcode-doc.tex
-SCRIBUS_REF    = $(PANDOC_DIR)/scribus.html
-
-TMP_PDFS = $(wildcard images/*-eps-converted-to.pdf)
-
-cleanlist += $(PDF_DOCS) $(HTML_DOCS) $(TMP_PDFS)
+cleanlist += $(PDF_DOCS) $(HTML_DOCS)
 
 #------------------------------------------------------------
 
-.PHONY : all clean
+.PHONY : all clean pdf html
 
-all: $(PDF_DOCS) $(HTML_DOCS)
+all: pdf html
+
+pdf: $(PDF_DOCS)
+
+html: $(HTML_DOCS)
 
 clean:
 	$(RM) $(cleanlist)
 
-$(PDF_DOCS): $(MD_FILES) $(EPS_IMAGES) $(PANDOC_TEMPLATE_LATEX) $(INTRO_FILE_LATEX)
+$(PDF_DOCS): $(MD_FILES) $(PDF_IMAGES) $(PANDOC_TEMPLATE_LATEX) $(INTRO_FILE_LATEX) $(FILTER_LINKS) $(FILTER_IMAGES) $(FILTER_SHIELDS)
 	pandoc \
-  -f gfm -t latex \
-  --data-dir=$(PANDOC_DIR) --template $(notdir $(PANDOC_TEMPLATE_LATEX)) \
-  -F $(PANDOC_FILTER_LINKS) \
-  -F $(PANDOC_FILTER_IMAGES) \
-  -F $(PANDOC_FILTER_SHIELDS) \
-  -M title="Barcode Writer in Pure PostScript" \
-  -M author="https://bwipp.terryburton.co.uk" \
-  -V geometry:a4paper,margin=2cm \
-  -B $(INTRO_FILE_LATEX) \
-  --toc --toc-depth=3 \
-  --top-level-division=chapter \
-  -o $@ \
-  $(MD_FILES)
+	  -f gfm -t latex \
+	  --data-dir=$(PANDOC_DIR) --template $(notdir $(PANDOC_TEMPLATE_LATEX)) \
+	  --lua-filter=$(FILTER_LINKS) \
+	  --lua-filter=$(FILTER_IMAGES) \
+	  --lua-filter=$(FILTER_SHIELDS) \
+	  -M title="Barcode Writer in Pure PostScript" \
+	  -M author="https://bwipp.terryburton.co.uk" \
+	  -V geometry:a4paper,margin=2cm \
+	  -B $(INTRO_FILE_LATEX) \
+	  --toc --toc-depth=3 \
+	  --top-level-division=chapter \
+	  -o $@ \
+	  $(MD_FILES)
 
-$(HTML_DOCS): $(MD_FILES) $(PNG_IMAGES) $(PANDOC_TEMPLATE_HTML) $(INTRO_FILE_HTML)
+$(HTML_DOCS): $(MD_FILES) $(SVG_IMAGES) $(PANDOC_TEMPLATE_HTML) $(INTRO_FILE_HTML) $(FILTER_LINKS) $(FILTER_SHIELDS)
 	pandoc \
-  -f gfm -t html \
-  --data-dir=$(PANDOC_DIR) --template $(notdir $(PANDOC_TEMPLATE_HTML)) \
-  -F $(PANDOC_FILTER_LINKS) \
-  -F $(PANDOC_FILTER_SHIELDS) \
-  -M title="Barcode Writer in Pure PostScript" \
-  -B $(INTRO_FILE_HTML) \
-  --toc --toc-depth=3 \
-  --self-contained \
-  -o $@ \
-  $(MD_FILES)
-
-$(PSTBARCODE_REF): $(REF_FILES) $(EPS_IMAGES) $(PANDOC_TEMPLATE_PSTBARCODE_LATEX)
-	pandoc \
-  -f gfm -t latex \
-  --data-dir=$(PANDOC_DIR) --template $(notdir $(PANDOC_TEMPLATE_PSTBARCODE_LATEX)) \
-  -F $(PANDOC_FILTER_LINKS) \
-  -F $(PANDOC_FILTER_IMAGES) \
-  -F $(PANDOC_FILTER_SHIELDS) \
-  -o $@ \
-  $(REF_FILES)
-
-$(SCRIBUS_REF): $(REF_FILES) $(PNG_IMAGES) $(PANDOC_TEMPLATE_SCRIBUS_HTML)
-	pandoc \
-  -f gfm -t html \
-  --data-dir=$(PANDOC_DIR) --template $(notdir $(PANDOC_TEMPLATE_SCRIBUS_HTML)) \
-  -F $(PANDOC_FILTER_LINKS) \
-  -F $(PANDOC_FILTER_SHIELDS) \
-  --self-contained \
-  -o $@ \
-  $(REF_FILES)
-
+	  -f gfm -t html \
+	  --data-dir=$(PANDOC_DIR) --template $(notdir $(PANDOC_TEMPLATE_HTML)) \
+	  --lua-filter=$(FILTER_LINKS) \
+	  --lua-filter=$(FILTER_SHIELDS) \
+	  -M title="Barcode Writer in Pure PostScript" \
+	  -B $(INTRO_FILE_HTML) \
+	  --toc --toc-depth=3 \
+	  --self-contained \
+	  -o $@ \
+	  $(MD_FILES)
