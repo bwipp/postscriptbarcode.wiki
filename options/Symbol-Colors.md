@@ -12,8 +12,8 @@ Color of the bars or dark modules.
 
 ```
 Data:    Color
-Options: barcolor=AA0000
-Encoder: datamatrix
+Options: layers=6 barcolor=AA0000
+Encoder: azteccode
 ```
 
 ![](images/optbarcolor.svg)
@@ -26,8 +26,8 @@ Color of the light background or light modules.
 
 ```
 Data:    Color
-Options: backgroundcolor=FFFFCC
-Encoder: datamatrix
+Options: layers=6 backgroundcolor=FFFFCC
+Encoder: azteccode
 ```
 
 ![](images/optbackgroundcolor.svg)
@@ -40,8 +40,8 @@ Color of the border.
 
 ```
 Data:    Color
-Options: showborder borderwidth=3 bordercolor=0000AA
-Encoder: datamatrix
+Options: layers=6 showborder borderwidth=3 bordercolor=0000AA
+Encoder: azteccode
 ```
 
 ![](images/optbordercolor.svg)
@@ -54,8 +54,8 @@ Color of the text.
 
 ```
 Data:    Color
-Options: includetext alttext=Color textcolor=008800
-Encoder: datamatrix
+Options: layers=6 includetext alttext=Color textcolor=008800
+Encoder: azteccode
 ```
 
 ![](images/opttextcolor.svg)
@@ -68,8 +68,8 @@ Color of any extra text.
 
 ```
 Data:    Color
-Options: extratext=LABEL extratextcolor=AA00AA
-Encoder: datamatrix
+Options: layers=6 extratext=LABEL extratextcolor=AA00AA
+Encoder: azteccode
 ```
 
 ![](images/optextratextcolor.svg)
@@ -80,8 +80,8 @@ Multiple color options used together:
 
 ```
 Data:    Color
-Options: includetext alttext=Color showborder borderwidth=2 barcolor=AA0000 backgroundcolor=FFFFCC bordercolor=0000AA textcolor=008800
-Encoder: datamatrix
+Options: layers=6 includetext alttext=Color textyoffset=-5 extratext=LABEL extratextyoffset=5 showborder borderwidth=2 barcolor=2E5090 backgroundcolor=FFF4E6 bordercolor=5A8F7B textcolor=4A4A4A extratextcolor=C85A2E
+Encoder: azteccode
 ```
 
 ![](images/optcolorcombined.svg)
