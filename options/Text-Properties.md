@@ -155,7 +155,7 @@ Extra text can be rendered above and to the left of the symbol (default) by sett
 
 ```
 Data:    Hello
-Options: version=5 extratext=SCAN~ME extratextsubspace=~ extratextfont=Helvetica-Bold extratextsize=8 extratextyoffset=6
+Options: version=10 extratext=SCAN~ME extratextsubspace=~ extratextfont=Helvetica-Bold extratextsize=8 extratextyoffset=6
 Encoder: qrcode
 ```
 
