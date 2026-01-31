@@ -142,7 +142,7 @@ QR Code with extra text above the symbol:
 
 ```
 Data:    Hello
-Options: includetext alttext= extratext=SCAN~ME extratextsubspace=~ extratextfont=Helvetica-Bold extratextsize=10
+Options: extratext=SCAN~ME extratextsubspace=~ extratextfont=Helvetica-Bold extratextsize=10
 Encoder: qrcode
 ```
 
