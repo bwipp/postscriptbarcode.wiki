@@ -32,3 +32,13 @@ Encoder: dotcode
 ```
 
 ![](images/dotcode-1.png)
+
+DotCode with custom aspect ratio:
+
+```
+Data:    Code 2.5
+Options: ratio=2.5
+Encoder: dotcode
+```
+
+![](images/dotcode-2.png)

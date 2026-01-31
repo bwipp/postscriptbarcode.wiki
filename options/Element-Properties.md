@@ -42,3 +42,27 @@ For matrix barcodes, the amount by which the reduce the height of dark modules t
 ### dotty
 
 For matrix barcodes, render the modules as dots rather than squares. The dot radius can be adjusted using the **inkspread** option.
+
+#### Example
+
+QR Code rendered with circular modules:
+
+```
+Data:    DOTTY
+Options: dotty
+Encoder: qrcode
+```
+
+![](images/optdotty.png)
+
+#### Example
+
+PDF417 with differential inkspread compensation:
+
+```
+Data:    Test
+Options: columns=2 inkspreadh=0.5 inkspreadv=0.2
+Encoder: pdf417
+```
+
+![](images/optinkspreadhv.png)

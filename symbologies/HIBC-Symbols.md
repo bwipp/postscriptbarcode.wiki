@@ -66,7 +66,7 @@ Encoder: hibcmicropdf417
 
 ```
 Data:    A999BJC5D6E71
-Options: 
+Options:
 Encoder: hibcqrcode
 ```
 

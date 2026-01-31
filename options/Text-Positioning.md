@@ -46,3 +46,45 @@ The vertical position of the text in points relative to the base of the bars or 
 ### extratextxalign, extratextyalign, extratextdirection, extratextxoffset, extratextyoffset
 
 * Any extra text can be position using the `extratextxalign`, `extratextyalign`, `extratextdirection`, `extratextxoffset` and `extratextyoffset` options that function the same as their `textxalign`, `textyalign`, `textdirection`, `textxoffset` and `textyoffset` analogues.
+
+#### Examples
+
+Code 128 with horizontally centered text:
+
+```
+Data:    Test123
+Options: includetext textxalign=center
+Encoder: code128
+```
+
+![](images/opttextxalign.png)
+
+QR Code with text positioned above the symbol:
+
+```
+Data:    Test
+Options: includetext textyalign=above
+Encoder: qrcode
+```
+
+![](images/opttextyalign.png)
+
+Data Matrix with text oriented upward to the right of the symbol:
+
+```
+Data:    Test
+Options: includetext textxalign=offright textdirection=upward
+Encoder: datamatrix
+```
+
+![](images/opttextdirection.png)
+
+Code 39 with adjusted text position:
+
+```
+Data:    TEST
+Options: includetext textxoffset=10 textyoffset=5
+Encoder: code39
+```
+
+![](images/opttextoffset.png)

@@ -25,3 +25,25 @@ Overrides the default horizontal positioning of the add on text.
 
 Overrides the default vertical positioning of the add on text.
 
+#### Examples
+
+ISBN-13 with a 5-digit add-on using a custom font and text size:
+
+```
+Data:    978-1-56619-909-4 90000
+Options: includetext addontextfont=Courier addontextsize=7
+Encoder: isbn
+```
+
+![](images/optaddontext.png)
+
+EAN-13 with a 2-digit add-on with adjusted text positioning:
+
+```
+Data:    5012345678900 12
+Options: includetext addontextxoffset=3 addontextyoffset=5
+Encoder: ean13
+```
+
+![](images/optaddontextoffset.png)
+

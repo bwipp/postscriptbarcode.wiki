@@ -15,7 +15,7 @@ Standards: ISO/IEC 23634.
 * The **eclevel** option specifies the error correction level from `0` to `10`, with higher values providing more error correction at the expense of data capacity. The default is `6`.
 * The **colors** option specifies the number of colours to use. Valid values are `4`, `8`, `16`, `32`, `64`, `128`, or `256`. The default is `16`. More colours increase data density but require more precise printing and scanning.
 
-#### Example
+#### Examples
 
 ```
 Data:    This is JAB Code
@@ -24,3 +24,13 @@ Encoder: jabcode
 ```
 
 ![](images/jabcode-1.png)
+
+JAB Code using 8 colours:
+
+```
+Data:    JAB 8 colors
+Options: colors=8
+Encoder: jabcode
+```
+
+![](images/jabcode-2.png)

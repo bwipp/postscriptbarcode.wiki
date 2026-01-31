@@ -25,6 +25,7 @@ Standards: ISO/IEC 18004, JIS X 0510, ITS - QR Code, AIM ISS - QR Code.
   * `eclevel=Q` - Quality; Only compatible with M4 symbols
 * The **fixedeclevel** option will prevent the error correction level from being opportunistically raised when a better fix to the current matrix is possible.
 * If unspecified the encoder will select the version of the symbol that is the minimum size to represent the given data at the selected error correction level.
+* _Deprecated_: The **suppresskanjimode** option will prevent the use of Kanji Mode internal encodation. Some readers erroneously consider a Kanji Mode section as an indication that the affected part of the message should be interpreted using a Shift-JIS character set rather than as a data compaction strategy.
 
 #### Examples
 

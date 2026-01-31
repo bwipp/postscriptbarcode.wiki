@@ -41,3 +41,13 @@ Encoder: azteccode
 ```
 
 ![](images/aztec-4.png)
+
+Symbol with additional error correction characters:
+
+```
+Data:    TEST
+Options: ecaddchars=20 layers=4
+Encoder: azteccode
+```
+
+![](images/aztec-7.png)

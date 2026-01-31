@@ -71,6 +71,18 @@ The inter-character spacing of the text.
 
 * This option should be used in combination with the **textxalign** option.
 
+#### Example
+
+Code 128 with widely spaced text:
+
+```
+Data:    HELLO
+Options: includetext textxalign=center textgaps=3
+Encoder: code128
+```
+
+![](images/opttextgaps.png)
+
 ### alttext
 
 Specify text to display other than what is provided in the data field.
@@ -111,3 +123,27 @@ Specify the gap between consecutive alttext lines.
 
 * Extra text can be rendered above and to the left of the symbol (default) by setting `extratext` option to it.
 * The formatting of the text can be specified using the `extratextfont`, `extratextsize`, `extratextgaps` and `extratextlinegaps` options, which function the same as their `textfont`, `textsize` and `textgaps` analogues.
+
+#### Example
+
+Code 128 with custom human readable text:
+
+```
+Data:    ABC123
+Options: includetext alttext=CUSTOM-TEXT
+Encoder: code128
+```
+
+![](images/optalttext.png)
+
+#### Example
+
+QR Code with extra text above the symbol:
+
+```
+Data:    Hello
+Options: extratext=SCAN ME extratextfont=Helvetica-Bold extratextsize=10
+Encoder: qrcode
+```
+
+![](images/optextratext.png)

@@ -20,6 +20,18 @@ Encoder: rationalizedCodabar
 
 Display bearer bars above and below the graphical (non-text) components of the symbol, e.g. bar/space array, matrix, composite separator. By default the bearer bars will designate the symbol's quiet zone.
 
+#### Example
+
+Interleaved 2 of 5 with bearer bars:
+
+```
+Data:    24012345678905
+Options: includetext showbearer borderwidth=3
+Encoder: interleaved2of5
+```
+
+![](images/optshowbearer.png)
+
 ### borderwidth
 
 Width of the border/bearers, in points.

@@ -29,6 +29,7 @@ Standards: ISO/IEC 23941.
   * `eclevel=M` - Medium (default)
   * `eclevel=H` - High
 * The **fixedeclevel** option will prevent the error correction level from being opportunistically raised when a better fit to the selected symbol is possible.
+* _Deprecated_: The **suppresskanjimode** option will prevent the use of Kanji Mode internal encodation. Some readers erroneously consider a Kanji Mode section as an indication that the affected part of the message should be interpreted using a Shift-JIS character set rather than as a data compaction strategy.
 
 #### Examples
 
@@ -40,6 +41,8 @@ Options: version=R17x139
 Encoder: rectangularmicroqrcode
 ```
 
+![](images/rmqr-1.png)
+
 A Figure 1 example symbol from the specification:
 
 ```
@@ -47,6 +50,8 @@ Data:    12345678901234567890123456
 Options: version=R13x27 eclevel=M fixedeclevel
 Encoder: rectangularmicroqrcode
 ```
+
+![](images/rmqr-2.png)
 
 An alphanumeric symbol:
 
@@ -56,6 +61,8 @@ Options: version=R7x59 eclevel=H fixedeclevel
 Encoder: rectangularmicroqrcode
 ```
 
+![](images/rmqr-3.png)
+
 A symbol with ECI:
 
 ```
@@ -63,3 +70,5 @@ Data:    ^ECI000009^161^162^163^164^165
 Options: parse parsefnc version=R17x139 eclevel=M fixedeclevel
 Encoder: rectangularmicroqrcode
 ```
+
+![](images/rmqr-4.png)

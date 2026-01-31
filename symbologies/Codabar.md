@@ -18,7 +18,7 @@ Standards: ANSI/AIM BC3 - USS Codabar, BS EN 798.
 * The **includecheck** option calculates the check digit.
 * The **includecheckintext** option makes the calculated check characters appear in the human readable text.
 
-#### Example
+#### Examples
 
 ```
 Data:    A0123456789B
@@ -28,3 +28,12 @@ Encoder: rationalizedCodabar
 
 ![](images/codabar-1.png)
 
+Codabar with alternative start/stop delimiters:
+
+```
+Data:    T0123456789N
+Options: altstartstop includetext
+Encoder: rationalizedCodabar
+```
+
+![](images/codabar-2.png)
