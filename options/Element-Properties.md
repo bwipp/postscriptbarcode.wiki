@@ -45,24 +45,24 @@ For matrix barcodes, render the modules as dots rather than squares. The dot rad
 
 #### Example
 
-QR Code rendered with circular modules:
+Data Matrix rendered with circular modules:
 
 ```
 Data:    DOTTY
-Options: dotty
-Encoder: qrcode
+Options: dotty inkspread=-0.25
+Encoder: datamatrix
 ```
 
 ![](images/optdotty.png)
 
 #### Example
 
-PDF417 with differential inkspread compensation:
+Ultracode with vertical inkspread compensation:
 
 ```
 Data:    Test
-Options: columns=2 inkspreadh=0.5 inkspreadv=0.2
-Encoder: pdf417
+Options: inkspreadv=0.5
+Encoder: ultracode
 ```
 
-![](images/optinkspreadhv.png)
+![](images/optinkspreadv.png)
