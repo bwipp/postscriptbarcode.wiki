@@ -8,8 +8,8 @@ The **textxalign** option is used to specify where to horizontally position the 
 
 ```
 Data:    Test
-Options: includetext alttext=Test textxalign=offleft
-Encoder: datamatrix
+Options: includetext alttext=Test layers=16 textxalign=offleft
+Encoder: azteccode
 ```
 
 ![](images/opttextxalign-offleft.svg)
@@ -18,8 +18,8 @@ Encoder: datamatrix
 
 ```
 Data:    Test
-Options: includetext alttext=Test textxalign=left
-Encoder: datamatrix
+Options: includetext alttext=Test layers=16 textxalign=left
+Encoder: azteccode
 ```
 
 ![](images/opttextxalign-left.svg)
@@ -28,8 +28,8 @@ Encoder: datamatrix
 
 ```
 Data:    Test
-Options: includetext alttext=Test textxalign=center
-Encoder: datamatrix
+Options: includetext alttext=Test layers=16 textxalign=center
+Encoder: azteccode
 ```
 
 ![](images/opttextxalign-center.svg)
@@ -38,8 +38,8 @@ Encoder: datamatrix
 
 ```
 Data:    Test
-Options: includetext alttext=Test textxalign=right
-Encoder: datamatrix
+Options: includetext alttext=Test layers=16 textxalign=right
+Encoder: azteccode
 ```
 
 ![](images/opttextxalign-right.svg)
@@ -48,8 +48,8 @@ Encoder: datamatrix
 
 ```
 Data:    Test
-Options: includetext alttext=Test textxalign=offright
-Encoder: datamatrix
+Options: includetext alttext=Test layers=16 textxalign=offright
+Encoder: azteccode
 ```
 
 ![](images/opttextxalign-offright.svg)
@@ -58,8 +58,8 @@ Encoder: datamatrix
 
 ```
 Data:    Test
-Options: includetext alttext=Test textxalign=justify
-Encoder: datamatrix
+Options: includetext alttext=Test layers=16 textxalign=justify
+Encoder: azteccode
 ```
 
 ![](images/opttextxalign-justify.svg)
@@ -72,8 +72,8 @@ The **textyalign** option is used to specify where to vertically position the te
 
 ```
 Data:    Test
-Options: includetext alttext=Test textyalign=below
-Encoder: qrcode
+Options: includetext alttext=Test layers=16 textyalign=below
+Encoder: azteccode
 ```
 
 ![](images/opttextyalign-below.svg)
@@ -82,8 +82,8 @@ Encoder: qrcode
 
 ```
 Data:    Test
-Options: includetext alttext=Test textyalign=bottom
-Encoder: qrcode
+Options: includetext alttext=Test layers=16 textyalign=bottom
+Encoder: azteccode
 ```
 
 ![](images/opttextyalign-bottom.svg)
@@ -92,8 +92,8 @@ Encoder: qrcode
 
 ```
 Data:    Test
-Options: includetext alttext=Test textyalign=center
-Encoder: qrcode
+Options: includetext alttext=Test layers=16 textyalign=center
+Encoder: azteccode
 ```
 
 ![](images/opttextyalign-center.svg)
@@ -102,8 +102,8 @@ Encoder: qrcode
 
 ```
 Data:    Test
-Options: includetext alttext=Test textyalign=top
-Encoder: qrcode
+Options: includetext alttext=Test layers=16 textyalign=top
+Encoder: azteccode
 ```
 
 ![](images/opttextyalign-top.svg)
@@ -112,8 +112,8 @@ Encoder: qrcode
 
 ```
 Data:    Test
-Options: includetext alttext=Test textyalign=above
-Encoder: qrcode
+Options: includetext alttext=Test layers=16 textyalign=above
+Encoder: azteccode
 ```
 
 ![](images/opttextyalign-above.svg)
@@ -131,8 +131,8 @@ The **textdirection** option is used to specify in which direction to orient tex
 
 ```
 Data:    Test
-Options: includetext alttext=Test textxalign=offright textdirection=upward
-Encoder: datamatrix
+Options: includetext alttext=Test layers=16 textxalign=offright textdirection=upward
+Encoder: azteccode
 ```
 
 ![](images/opttextdirection.svg)
