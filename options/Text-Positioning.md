@@ -54,16 +54,6 @@ Encoder: azteccode
 
 ![](images/opttextxalign-offright.svg)
 
-#### Example: textxalign=justify
-
-```
-Data:    Test
-Options: includetext alttext=Test layers=8 textxalign=justify
-Encoder: azteccode
-```
-
-![](images/opttextxalign-justify.svg)
-
 ### textyalign
 
 The **textyalign** option is used to specify where to vertically position the text.
