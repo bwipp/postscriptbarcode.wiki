@@ -2,6 +2,20 @@
 
 These options control the appearance of the add-on (supplement) text for EAN/UPC barcodes with 2-digit or 5-digit add-ons.
 
+### addongap
+
+The gap between the main barcode and the add-on, in points. Default is 12.
+
+#### Example
+
+```
+Data:    5012345678900 12
+Options: includetext addongap=20
+Encoder: ean13
+```
+
+![](images/optaddongap.svg)
+
 ### addontextfont
 
 The font name of the add-on text.
@@ -28,7 +42,7 @@ The size of the add-on text, in points.
 
 ```
 Data:    5012345678900 12
-Options: includetext addontextsize=12
+Options: includetext addontextsize=15
 Encoder: ean13
 ```
 
