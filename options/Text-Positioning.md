@@ -8,7 +8,7 @@ The **textxalign** option is used to specify where to horizontally position the 
 
 ```
 Data:    Test
-Options: includetext alttext=Test layers=16 textxalign=offleft
+Options: includetext alttext=Test layers=8 textxalign=offleft
 Encoder: azteccode
 ```
 
@@ -18,7 +18,7 @@ Encoder: azteccode
 
 ```
 Data:    Test
-Options: includetext alttext=Test layers=16 textxalign=left
+Options: includetext alttext=Test layers=8 textxalign=left
 Encoder: azteccode
 ```
 
@@ -28,7 +28,7 @@ Encoder: azteccode
 
 ```
 Data:    Test
-Options: includetext alttext=Test layers=16 textxalign=center
+Options: includetext alttext=Test layers=8 textxalign=center
 Encoder: azteccode
 ```
 
@@ -38,7 +38,7 @@ Encoder: azteccode
 
 ```
 Data:    Test
-Options: includetext alttext=Test layers=16 textxalign=right
+Options: includetext alttext=Test layers=8 textxalign=right
 Encoder: azteccode
 ```
 
@@ -48,7 +48,7 @@ Encoder: azteccode
 
 ```
 Data:    Test
-Options: includetext alttext=Test layers=16 textxalign=offright
+Options: includetext alttext=Test layers=8 textxalign=offright
 Encoder: azteccode
 ```
 
@@ -58,7 +58,7 @@ Encoder: azteccode
 
 ```
 Data:    Test
-Options: includetext alttext=Test layers=16 textxalign=justify
+Options: includetext alttext=Test layers=8 textxalign=justify
 Encoder: azteccode
 ```
 
@@ -72,7 +72,7 @@ The **textyalign** option is used to specify where to vertically position the te
 
 ```
 Data:    Test
-Options: includetext alttext=Test layers=16 textyalign=below
+Options: includetext alttext=Test layers=8 textxalign=offright textyalign=below
 Encoder: azteccode
 ```
 
@@ -82,7 +82,7 @@ Encoder: azteccode
 
 ```
 Data:    Test
-Options: includetext alttext=Test layers=16 textyalign=bottom
+Options: includetext alttext=Test layers=8 textxalign=offright textyalign=bottom
 Encoder: azteccode
 ```
 
@@ -92,7 +92,7 @@ Encoder: azteccode
 
 ```
 Data:    Test
-Options: includetext alttext=Test layers=16 textyalign=center
+Options: includetext alttext=Test layers=8 textxalign=offright textyalign=center
 Encoder: azteccode
 ```
 
@@ -102,7 +102,7 @@ Encoder: azteccode
 
 ```
 Data:    Test
-Options: includetext alttext=Test layers=16 textyalign=top
+Options: includetext alttext=Test layers=8 textxalign=offright textyalign=top
 Encoder: azteccode
 ```
 
@@ -112,7 +112,7 @@ Encoder: azteccode
 
 ```
 Data:    Test
-Options: includetext alttext=Test layers=16 textyalign=above
+Options: includetext alttext=Test layers=8 textxalign=offright textyalign=above
 Encoder: azteccode
 ```
 
@@ -126,7 +126,7 @@ The **textdirection** option is used to specify in which direction to orient tex
 
 ```
 Data:    Test
-Options: includetext alttext=Test layers=16 textxalign=offright textdirection=forward
+Options: includetext alttext=Test layers=8 textxalign=offright textdirection=forward
 Encoder: azteccode
 ```
 
@@ -136,7 +136,7 @@ Encoder: azteccode
 
 ```
 Data:    Test
-Options: includetext alttext=Test layers=16 textxalign=offright textdirection=backward
+Options: includetext alttext=Test layers=8 textxalign=offright textdirection=backward
 Encoder: azteccode
 ```
 
@@ -146,7 +146,7 @@ Encoder: azteccode
 
 ```
 Data:    Test
-Options: includetext alttext=Test layers=16 textxalign=offright textdirection=upward
+Options: includetext alttext=Test layers=8 textxalign=offright textdirection=upward
 Encoder: azteccode
 ```
 
@@ -156,7 +156,7 @@ Encoder: azteccode
 
 ```
 Data:    Test
-Options: includetext alttext=Test layers=16 textxalign=offright textdirection=downward
+Options: includetext alttext=Test layers=8 textxalign=offright textdirection=downward
 Encoder: azteccode
 ```
 
