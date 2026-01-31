@@ -126,7 +126,7 @@ The **textdirection** option is used to specify in which direction to orient tex
 
 ```
 Data:    Test
-Options: includetext alttext=Test layers=8 textxalign=offright textdirection=forward
+Options: includetext alttext=Test layers=8 textdirection=forward
 Encoder: azteccode
 ```
 
@@ -136,7 +136,7 @@ Encoder: azteccode
 
 ```
 Data:    Test
-Options: includetext alttext=Test layers=8 textxalign=offright textdirection=backward
+Options: includetext alttext=Test layers=8 textdirection=backward
 Encoder: azteccode
 ```
 
