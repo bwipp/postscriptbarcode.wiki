@@ -1,48 +1,87 @@
 ## Symbol Colors
 
-### barcolor
-
-Color of the bars or dark modules, either as a hex `RRGGBB` value or a hex `CCMMYYKK` value or a predefined color name beginning with "`_`".
-
-### backgroundcolor
-
-Color of the light background or light modules, either as a hex `RRGGBB` value or a hex `CCMMYYKK` value or a predefined color name beginning with "`_`".
-
-### bordercolor
-
-Color of the border, either as a hex `RRGGBB` value or a hex `CCMMYYKK` value or a predefined color name beginning with "`_`".
-
-### textcolor
-
-Color of the respective component, either as a hex `RRGGBB` value or a hex `CCMMYYKK` value or a predefined color name beginning with "`_`".
-
-### extratextcolor
-
-The colour of any extra text can be set using the `extratextcolor` option that functions the same as its `textcolor` analogue.
-
-#### Named colors
+Colors can be specified as a hex `RRGGBB` value (RGB) or a hex `CCMMYYKK` value (CMYK) or a predefined color name beginning with "`_`".
 
 For information about advanced use of colors (separations, non-standard colour spaces, etc.) read the article on [named colors](Named-Colors).
 
-#### Examples
+### barcolor
 
-Colorized Code 11 symbol using the RGB colour space:
+Color of the bars or dark modules.
 
-```
-Data:    0123456789
-Options: includetext barcolor=AA0000 textcolor=008888 backgroundcolor=FFFF60 showborder bordercolor=0000FF textyoffset=-8
-Encoder: code11
-```
-
-![](images/optcolorrgb.svg)
-
-Colorized Code 11 symbol using the CMYK colour space:
+#### Example
 
 ```
-Data:    0123456789
-Options: includetext barcolor=AA000000 textcolor=00888844 backgroundcolor=CCCC6000 showborder bordercolor=00FF0088
-Encoder: code11
+Data:    Color
+Options: barcolor=AA0000
+Encoder: datamatrix
 ```
 
-![](images/optcolorcmyk.svg)
+![](images/optbarcolor.svg)
 
+### backgroundcolor
+
+Color of the light background or light modules.
+
+#### Example
+
+```
+Data:    Color
+Options: backgroundcolor=FFFFCC
+Encoder: datamatrix
+```
+
+![](images/optbackgroundcolor.svg)
+
+### bordercolor
+
+Color of the border.
+
+#### Example
+
+```
+Data:    Color
+Options: showborder borderwidth=3 bordercolor=0000AA
+Encoder: datamatrix
+```
+
+![](images/optbordercolor.svg)
+
+### textcolor
+
+Color of the text.
+
+#### Example
+
+```
+Data:    Color
+Options: includetext alttext=Color textcolor=008800
+Encoder: datamatrix
+```
+
+![](images/opttextcolor.svg)
+
+### extratextcolor
+
+Color of any extra text.
+
+#### Example
+
+```
+Data:    Color
+Options: extratext=LABEL extratextcolor=AA00AA
+Encoder: datamatrix
+```
+
+![](images/optextratextcolor.svg)
+
+### Combined Example
+
+Multiple color options used together:
+
+```
+Data:    Color
+Options: includetext alttext=Color showborder borderwidth=2 barcolor=AA0000 backgroundcolor=FFFFCC bordercolor=0000AA textcolor=008800
+Encoder: datamatrix
+```
+
+![](images/optcolorcombined.svg)
