@@ -13,7 +13,7 @@ Also known as: M&S Barcode.
 #### Example
 
 ```
-Data:    0642118
+Data:    06421182
 Options: includetext
 Encoder: mands
 ```
