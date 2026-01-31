@@ -56,7 +56,7 @@ Overrides the default horizontal positioning of the add-on text.
 
 ```
 Data:    5012345678900 12
-Options: includetext addontextxoffset=-5
+Options: includetext addontextxoffset=-10
 Encoder: ean13
 ```
 
@@ -70,7 +70,7 @@ Overrides the default vertical positioning of the add-on text.
 
 ```
 Data:    5012345678900 12
-Options: includetext addontextyoffset=-5
+Options: includetext addontextyoffset=-10
 Encoder: ean13
 ```
 
