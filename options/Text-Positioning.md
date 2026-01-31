@@ -4,7 +4,7 @@
 
 The **textxalign** option is used to specify where to horizontally position the text.
 
-#### textxalign=offleft
+#### Example: textxalign=offleft
 
 ```
 Data:    Test
@@ -14,7 +14,7 @@ Encoder: datamatrix
 
 ![](images/opttextxalign-offleft.svg)
 
-#### textxalign=left
+#### Example: textxalign=left
 
 ```
 Data:    Test
@@ -24,7 +24,7 @@ Encoder: datamatrix
 
 ![](images/opttextxalign-left.svg)
 
-#### textxalign=center
+#### Example: textxalign=center
 
 ```
 Data:    Test
@@ -34,7 +34,7 @@ Encoder: datamatrix
 
 ![](images/opttextxalign-center.svg)
 
-#### textxalign=right
+#### Example: textxalign=right
 
 ```
 Data:    Test
@@ -44,7 +44,7 @@ Encoder: datamatrix
 
 ![](images/opttextxalign-right.svg)
 
-#### textxalign=offright
+#### Example: textxalign=offright
 
 ```
 Data:    Test
@@ -54,7 +54,7 @@ Encoder: datamatrix
 
 ![](images/opttextxalign-offright.svg)
 
-#### textxalign=justify
+#### Example: textxalign=justify
 
 ```
 Data:    Test
@@ -68,7 +68,7 @@ Encoder: datamatrix
 
 The **textyalign** option is used to specify where to vertically position the text.
 
-#### textyalign=below
+#### Example: textyalign=below
 
 ```
 Data:    Test
@@ -78,7 +78,7 @@ Encoder: qrcode
 
 ![](images/opttextyalign-below.svg)
 
-#### textyalign=bottom
+#### Example: textyalign=bottom
 
 ```
 Data:    Test
@@ -88,7 +88,7 @@ Encoder: qrcode
 
 ![](images/opttextyalign-bottom.svg)
 
-#### textyalign=center
+#### Example: textyalign=center
 
 ```
 Data:    Test
@@ -98,7 +98,7 @@ Encoder: qrcode
 
 ![](images/opttextyalign-center.svg)
 
-#### textyalign=top
+#### Example: textyalign=top
 
 ```
 Data:    Test
@@ -108,7 +108,7 @@ Encoder: qrcode
 
 ![](images/opttextyalign-top.svg)
 
-#### textyalign=above
+#### Example: textyalign=above
 
 ```
 Data:    Test
