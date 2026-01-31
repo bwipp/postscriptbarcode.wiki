@@ -4,34 +4,111 @@
 
 The **textxalign** option is used to specify where to horizontally position the text.
 
-* `textxalign=offleft`
-* `textxalign=left`
-* `textxalign=center`
-* `textxalign=right`
-* `textxalign=offright`
-* `textxalign=justify`
-
-#### Example
+#### textxalign=offleft
 
 ```
-Data:    Test123
-Options: includetext textxalign=center
-Encoder: code128
+Data:    Test
+Options: includetext alttext=Test textxalign=offleft
+Encoder: datamatrix
 ```
 
-![](images/opttextxalign.svg)
+![](images/opttextxalign-offleft.svg)
+
+#### textxalign=left
+
+```
+Data:    Test
+Options: includetext alttext=Test textxalign=left
+Encoder: datamatrix
+```
+
+![](images/opttextxalign-left.svg)
+
+#### textxalign=center
+
+```
+Data:    Test
+Options: includetext alttext=Test textxalign=center
+Encoder: datamatrix
+```
+
+![](images/opttextxalign-center.svg)
+
+#### textxalign=right
+
+```
+Data:    Test
+Options: includetext alttext=Test textxalign=right
+Encoder: datamatrix
+```
+
+![](images/opttextxalign-right.svg)
+
+#### textxalign=offright
+
+```
+Data:    Test
+Options: includetext alttext=Test textxalign=offright
+Encoder: datamatrix
+```
+
+![](images/opttextxalign-offright.svg)
+
+#### textxalign=justify
+
+```
+Data:    Test
+Options: includetext alttext=Test textxalign=justify
+Encoder: datamatrix
+```
+
+![](images/opttextxalign-justify.svg)
 
 ### textyalign
 
 The **textyalign** option is used to specify where to vertically position the text.
 
-* `textyalign=below`
-* `textyalign=bottom`
-* `textyalign=center`
-* `textyalign=top`
-* `textyalign=above`
+#### textyalign=below
 
-#### Example
+```
+Data:    Test
+Options: includetext alttext=Test textyalign=below
+Encoder: qrcode
+```
+
+![](images/opttextyalign-below.svg)
+
+#### textyalign=bottom
+
+```
+Data:    Test
+Options: includetext alttext=Test textyalign=bottom
+Encoder: qrcode
+```
+
+![](images/opttextyalign-bottom.svg)
+
+#### textyalign=center
+
+```
+Data:    Test
+Options: includetext alttext=Test textyalign=center
+Encoder: qrcode
+```
+
+![](images/opttextyalign-center.svg)
+
+#### textyalign=top
+
+```
+Data:    Test
+Options: includetext alttext=Test textyalign=top
+Encoder: qrcode
+```
+
+![](images/opttextyalign-top.svg)
+
+#### textyalign=above
 
 ```
 Data:    Test
@@ -39,7 +116,7 @@ Options: includetext alttext=Test textyalign=above
 Encoder: qrcode
 ```
 
-![](images/opttextyalign.svg)
+![](images/opttextyalign-above.svg)
 
 ### textdirection
 
