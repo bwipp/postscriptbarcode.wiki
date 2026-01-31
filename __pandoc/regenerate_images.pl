@@ -53,15 +53,15 @@ for my $mdfile (@mdfiles) {
     # ```
     # Data:    ...
     # Options: ...
-    #          ... (continuation lines starting with whitespace)
     # Encoder: ...
     # ```
+    # Continuation: backslash at EOL = concat; leading whitespace = space join
     # ... (possibly more code blocks)
     # ![](images/name.svg)  (or .png for backwards compatibility)
 
     while ($md =~ /
-        ^Data:[ ]*(.+?)$
-        .*?
+        ^Data:[ ]*(.*?)
+        (?=^Options:)
         ^Options:[ ]*(.*?)
         (?=^Encoder:)
         ^Encoder:[ ]*(\S+)
@@ -75,9 +75,13 @@ for my $mdfile (@mdfiles) {
         my $imgname = $4;
 
         # Clean up whitespace and join continuation lines
-        $data =~ s/^\s+|\s+$//g;
-        $options =~ s/\n\s+/ /g;  # Join continuation lines with space
-        $options =~ s/^\s+|\s+$//g;
+        # Backslash at end of line: concatenate directly
+        # Otherwise continuation lines (starting with whitespace): join with space
+        for my $str (\$data, \$options) {
+            $$str =~ s/\\\n\s*//g;   # Backslash continuation: concat
+            $$str =~ s/\n\s+/ /g;    # Whitespace continuation: space join
+            $$str =~ s/^\s+|\s+$//g; # Trim
+        }
         $encoder =~ s/^\s+|\s+$//g;
 
         print "Generating: $imgname\n";
