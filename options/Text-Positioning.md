@@ -145,7 +145,7 @@ The horizontal position of the text in points relative to the leftmost bar or mo
 
 ```
 Data:    TEST
-Options: includetext textxoffset=-40
+Options: includetext textxalign=center textxoffset=-40
 Encoder: code39
 ```
 
