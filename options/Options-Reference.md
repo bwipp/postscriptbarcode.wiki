@@ -2,13 +2,13 @@ Note that besides these general options some encoders have additional options th
 
 Property                               | Options
 ---------------------------------------|-------------------------
-[Check digits](Check-Digits)           | includecheck, includecheckintext
-[Input processing](Input-Processing)   | parse, parsefnc
-[Symbol dimensions](Symbol-Dimensions) | height, width
-[Element properties](Element-Properties)   | inkspread, inkspreadh, inkspreadv, dotty
-[Text properties](Text-Properties)     | includetext, textfont, textsize, textgaps, alttext, alttextsubspace, alttextsplit, textlinegaps, extratext, extratextfont, extratextsize, extratextgaps, extratextsubspace, extratextsplit, extratextlinegaps
-[Text positioning](Text-Positioning)   | textxalign, textyalign, textxoffset, textyoffset, textdirection, extratextxalign, extratextyalign, extratextxoffset, extratextyoffset, extratextdirection
-[Border properties](Border-Properties) | showborder, showbearer, borderwidth, borderleft, borderright, bordertop, borderbottom
-[Symbol colors](Symbol-Colors)         | barcolor, backgroundcolor, bordercolor, textcolor, extratextcolor
-[EAN/UPC add-ons](EAN-UPC-Add-ons)     | addongap, addontextfont, addontextsize, addontextxoffset, addontextyoffset
-[EAN/UPC guards](EAN-UPC-Guards)       | guardwhitespace, guardwidth, guardheight, guardleftpos, guardrightpos, guardleftypos, guardrightypos
+[Check digits](Check-Digits)           | [includecheck](Check-Digits#includecheck), [includecheckintext](Check-Digits#includecheckintext)
+[Input processing](Input-Processing)   | [parse](Input-Processing#parse), [parsefnc](Input-Processing#parsefnc)
+[Symbol dimensions](Symbol-Dimensions) | [height](Symbol-Dimensions#height), [width](Symbol-Dimensions#width)
+[Element properties](Element-Properties)   | [inkspread](Element-Properties#inkspread), [inkspreadh](Element-Properties#inkspreadh), [inkspreadv](Element-Properties#inkspreadv), [dotty](Element-Properties#dotty)
+[Text properties](Text-Properties)     | [includetext](Text-Properties#includetext), [textfont](Text-Properties#textfont), [textsize](Text-Properties#textsize), [textgaps](Text-Properties#textgaps), [alttext](Text-Properties#alttext), [alttextsubspace](Text-Properties#alttextsubspace), [alttextsplit](Text-Properties#alttextsplit), [textlinegaps](Text-Properties#textlinegaps), [extratext](Text-Properties#extratext), [extratextfont-extratextsize-extratextgaps](Text-Properties#extratextfont-extratextsize-extratextgaps), [extratextsubspace-extratextsplit-extratextlinegaps](Text-Properties#extratextsubspace-extratextsplit-extratextlinegaps)
+[Text positioning](Text-Positioning)   | [textxalign](Text-Positioning#textxalign), [textyalign](Text-Positioning#textyalign), [textxoffset](Text-Positioning#textxoffset), [textyoffset](Text-Positioning#textyoffset), [textdirection](Text-Positioning#textdirection), [extratextxalign-extratextyalign-extratextdirection-extratextxoffset-extratextyoffset](Text-Positioning#extratextxalign-extratextyalign-extratextdirection-extratextxoffset-extratextyoffset)
+[Border properties](Border-Properties) | [showborder](Border-Properties#showborder), [showbearer](Border-Properties#showbearer), [borderwidth](Border-Properties#borderwidth), [borderleft](Border-Properties#borderleft), [borderright](Border-Properties#borderright), [bordertop](Border-Properties#bordertop), [borderbottom](Border-Properties#borderbottom)
+[Symbol colors](Symbol-Colors)         | [barcolor](Symbol-Colors#barcolor), [backgroundcolor](Symbol-Colors#backgroundcolor), [bordercolor](Symbol-Colors#bordercolor), [textcolor](Symbol-Colors#textcolor), [extratextcolor](Symbol-Colors#extratextcolor)
+[EAN/UPC add-ons](EAN-UPC-Add-ons)     | [addongap](EAN-UPC-Add-ons#addongap), [addontextfont](EAN-UPC-Add-ons#addontextfont), [addontextsize](EAN-UPC-Add-ons#addontextsize), [addontextxoffset](EAN-UPC-Add-ons#addontextxoffset), [addontextyoffset](EAN-UPC-Add-ons#addontextyoffset)
+[EAN/UPC guards](EAN-UPC-Guards)       | [guardwhitespace](EAN-UPC-Guards#guardwhitespace), [guardwidth](EAN-UPC-Guards#guardwidth), [guardheight](EAN-UPC-Guards#guardheight), [guardleftpos](EAN-UPC-Guards#guardleftpos), [guardrightpos](EAN-UPC-Guards#guardrightpos), [guardleftypos](EAN-UPC-Guards#guardleftypos), [guardrightypos](EAN-UPC-Guards#guardrightypos)
