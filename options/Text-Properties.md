@@ -69,7 +69,7 @@ The inter-character spacing of the text.
 
 ```
 Data:    HELLO
-Options: includetext textxalign=center textgaps=5
+Options: includetext textxalign=center textgaps=10
 Encoder: code128
 ```
 
@@ -155,7 +155,7 @@ Extra text can be rendered above and to the left of the symbol (default) by sett
 
 ```
 Data:    Hello
-Options: version=8 extratext=SCAN~ME extratextsubspace=~ extratextfont=Helvetica-Bold extratextsize=8 extratextyoffset=6
+Options: version=8 alttext=Hello extratext=SCAN~ME extratextsubspace=~ extratextfont=Helvetica-Bold extratextsize=8 extratextyoffset=6
 Encoder: qrcode
 ```
 
