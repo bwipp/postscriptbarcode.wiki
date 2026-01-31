@@ -77,7 +77,7 @@ Code 128 with widely spaced text:
 
 ```
 Data:    HELLO
-Options: includetext textxalign=center textgaps=3
+Options: includetext textxalign=center textgaps=5
 Encoder: code128
 ```
 
@@ -142,8 +142,20 @@ QR Code with extra text above the symbol:
 
 ```
 Data:    Hello
-Options: extratext=SCAN ME extratextfont=Helvetica-Bold extratextsize=10
+Options: includetext alttext= extratext=SCAN~ME extratextsubspace=~ extratextfont=Helvetica-Bold extratextsize=10
 Encoder: qrcode
 ```
 
 ![](images/optextratext.png)
+
+#### Example
+
+Code 128 with multi-line text:
+
+```
+Data:    ABC123
+Options: includetext alttext=LINE~ONE|LINE~TWO alttextsubspace=~ alttextsplit=| alttextlinegaps=10
+Encoder: code128
+```
+
+![](images/optalttextsplit.png)
