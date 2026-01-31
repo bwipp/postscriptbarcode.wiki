@@ -31,6 +31,16 @@ For matrix barcodes, the amount by which the reduce the width of dark modules to
 
 Note: inkspreadh is most useful for stacked-linear type barcodes such as PDF417 and Codablock F.
 
+#### Example
+
+```
+Data:    Aztec
+Options: inkspreadh=0.5
+Encoder: azteccode
+```
+
+![](images/optinkspreadh.svg)
+
 
 ### inkspreadv
 
