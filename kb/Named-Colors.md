@@ -30,7 +30,9 @@ For example:
         /_blue [ /DeviceRGB  0.0 0.0 1.0 ]
         /_registration [ /DeviceCMYK  1.0 1.0 1.0 1.0 ]
         /_poisonink [
-            [ /Separation (Poison Ink) /DeviceCMYK { dup 0.49 mul exch dup 0 mul exch dup 0.03 mul exch 0 mul } ]  1.0
+            [ /Separation (Poison Ink)
+              /DeviceCMYK { dup 0.49 mul exch dup 0 mul exch dup 0.03 mul exch 0 mul }
+            ]  1.0
         ]
     >>
 >> def
