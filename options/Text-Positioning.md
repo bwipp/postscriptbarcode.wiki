@@ -63,7 +63,7 @@ QR Code with text positioned above the symbol:
 
 ```
 Data:    Test
-Options: includetext textyalign=above
+Options: includetext alttext=Test textyalign=above
 Encoder: qrcode
 ```
 
@@ -73,7 +73,7 @@ Data Matrix with text oriented upward to the right of the symbol:
 
 ```
 Data:    Test
-Options: includetext textxalign=offright textdirection=upward
+Options: includetext alttext=Test textxalign=offright textdirection=upward
 Encoder: datamatrix
 ```
 
