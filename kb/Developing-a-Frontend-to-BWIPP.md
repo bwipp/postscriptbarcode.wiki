@@ -176,7 +176,8 @@ Start by populating a basic PostScript template from the user input:
 %!PS
 [% BWIPP_resources %]
 0 0 moveto
-[% hexify($DAT) %] [% hexify($OPT) %] [% hexify($ENC) %] cvn /uk.co.terryburton.bwipp findresource exec
+[% hexify($DAT) %] [% hexify($OPT) %] [% hexify($ENC) %] cvn
+/uk.co.terryburton.bwipp findresource exec
 showpage
 ```
 
@@ -212,7 +213,8 @@ Finally, create an EPS file by populating a template such as the one below from 
 %%EndProlog
 %%Page: 1 1
 [% $T_X %] [% $T_Y %] moveto
-[% hexify($DAT) %] [% hexify($OPT) %] [% hexify($ENC) %] cvn /uk.co.terryburton.bwipp findresource exec
+[% hexify($DAT) %] [% hexify($OPT) %] [% hexify($ENC) %] cvn
+/uk.co.terryburton.bwipp findresource exec
 showpage
 %%Trailer
 %%EOF
@@ -220,10 +222,12 @@ showpage
 
 This EPS could now be rendered to a vector format such as PDF with something like:
 
-    gs -dSAFER -dQUIET -dNOPAUSE -dBATCH -sDEVICE=pdfwrite "-dDEVICEWIDTHPOINTS=$WID" "-dDEVICEHEIGHTPOINTS=$HEI" \
+    gs -dSAFER -dQUIET -dNOPAUSE -dBATCH -sDEVICE=pdfwrite \
+        "-dDEVICEWIDTHPOINTS=$WID" "-dDEVICEHEIGHTPOINTS=$HEI" \
         -sOutputFile=out.pdf in.eps
 
 Or to a bitmap format such as PNG with something like:
 
-    gs -dSAFER -dQUIET -dNOPAUSE -dBATCH -sDEVICE=png16m "-dDEVICEWIDTHPOINTS=$WID" "-dDEVICEHEIGHTPOINTS=$HEI" -r288 \
+    gs -dSAFER -dQUIET -dNOPAUSE -dBATCH -sDEVICE=png16m \
+        "-dDEVICEWIDTHPOINTS=$WID" "-dDEVICEHEIGHTPOINTS=$HEI" -r288 \
         -dTextAlphaBits=4 -dGraphicsAlphaBits=1 -sOutputFile=out.png in.eps
