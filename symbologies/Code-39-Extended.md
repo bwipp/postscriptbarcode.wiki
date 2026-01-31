@@ -26,7 +26,7 @@ Options: includetext includecheck
 Encoder: code39ext
 ```
 
-![](images/code39ext-1.png)
+![](images/code39ext-1.svg)
 
 ```
 Data:    Code39^029Extended
@@ -34,4 +34,4 @@ Options: parse includecheck
 Encoder: code39ext
 ```
 
-![](images/code39ext-2.png)
+![](images/code39ext-2.svg)

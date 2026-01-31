@@ -25,4 +25,4 @@ Options: includetext segments=8
 Encoder: gs1northamericancoupon
 ```
 
-![](images/gs1northamericancoupon-1.png)
+![](images/gs1northamericancoupon-1.svg)

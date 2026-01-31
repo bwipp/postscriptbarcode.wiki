@@ -30,4 +30,4 @@ Options: includetext
 Encoder: sscc18
 ```
 
-![](images/sscc18-1.png)
+![](images/sscc18-1.svg)

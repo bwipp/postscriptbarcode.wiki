@@ -26,5 +26,5 @@ Options: version=10 eclevel=L4
 Encoder: hanxin
 ```
 
-![](images/hanxin-1.png)
+![](images/hanxin-1.svg)
 

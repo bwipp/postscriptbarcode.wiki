@@ -25,7 +25,7 @@ Options: includetext
 Encoder: telepen
 ```
 
-![](images/telepen-1.png)
+![](images/telepen-1.svg)
 
 ```
 Data:    Telepen^013
@@ -33,5 +33,5 @@ Options: parse
 Encoder: telepen
 ```
 
-![](images/telepen-2.png)
+![](images/telepen-2.svg)
 

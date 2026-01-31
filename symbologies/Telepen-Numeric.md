@@ -22,7 +22,7 @@ Options:
 Encoder: telepennumeric
 ```
 
-![](images/telepen-3.png)
+![](images/telepen-3.svg)
 
 ```
 Data:    1X345X
@@ -30,12 +30,4 @@ Options:
 Encoder: telepennumeric
 ```
 
-![](images/telepen-4.png)
-
-```
-Data:    1234^005
-Options: parse includetext
-Encoder: telepennumeric
-```
-
-![](images/telepen-5.png)
+![](images/telepen-4.svg)

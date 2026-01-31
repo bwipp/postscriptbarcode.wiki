@@ -51,7 +51,7 @@ Options: parse
 Encoder: qrcode
 ```
 
-![](images/qrcode-1.png)
+![](images/qrcode-1.svg)
 
 ```
 Data:    QR CODE 1234
@@ -59,5 +59,5 @@ Options: version=10 eclevel=Q
 Encoder: qrcode
 ```
 
-![](images/qrcode-2.png)
+![](images/qrcode-2.svg)
 

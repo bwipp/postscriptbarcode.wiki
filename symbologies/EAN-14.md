@@ -32,4 +32,4 @@ Options: includetext
 Encoder: ean14
 ```
 
-![](images/ean14-1.png)
+![](images/ean14-1.svg)

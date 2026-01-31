@@ -59,4 +59,4 @@ Options:
 Encoder: swissqrcode
 ```
 
-![](images/swissqrcode-1.png)
+![](images/swissqrcode-1.svg)

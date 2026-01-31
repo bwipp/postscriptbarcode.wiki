@@ -38,7 +38,7 @@ Options: includetext
 Encoder: upce
 ```
 
-![](images/upce-1.png)
+![](images/upce-1.svg)
 
 A truncated symbol:
 
@@ -48,5 +48,5 @@ Options: includetext height=0.5
 Encoder: upce
 ```
 
-![](images/upce-2.png)
+![](images/upce-2.svg)
 

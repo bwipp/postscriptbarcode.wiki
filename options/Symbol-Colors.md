@@ -34,7 +34,7 @@ Options: includetext barcolor=AA0000 textcolor=008888 backgroundcolor=FFFF60 sho
 Encoder: code11
 ```
 
-![](images/optcolorrgb.png)
+![](images/optcolorrgb.svg)
 
 Colorized Code 11 symbol using the CMYK colour space:
 
@@ -44,5 +44,5 @@ Options: includetext barcolor=AA000000 textcolor=00888844 backgroundcolor=CCCC60
 Encoder: code11
 ```
 
-![](images/optcolorcmyk.png)
+![](images/optcolorcmyk.svg)
 

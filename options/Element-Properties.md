@@ -22,7 +22,7 @@ Options: inkspread=0.6
 Encoder: code39
 ```
 
-![](images/optinkspread.png)
+![](images/optinkspread.svg)
 
 
 ### inkspreadh
@@ -44,7 +44,7 @@ Options: inkspreadv=0.5
 Encoder: ultracode
 ```
 
-![](images/optinkspreadv.png)
+![](images/optinkspreadv.svg)
 
 
 ### dotty
@@ -59,4 +59,4 @@ Options: dotty inkspread=-0.2 height=2 width=2
 Encoder: datamatrix
 ```
 
-![](images/optdotty.png)
+![](images/optdotty.svg)

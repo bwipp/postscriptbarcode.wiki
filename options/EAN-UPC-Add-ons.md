@@ -35,7 +35,7 @@ Options: includetext addontextfont=Courier addontextsize=7
 Encoder: isbn
 ```
 
-![](images/optaddontext.png)
+![](images/optaddontext.svg)
 
 EAN-13 with a 2-digit add-on with adjusted text positioning:
 
@@ -45,5 +45,5 @@ Options: includetext addontextxoffset=3 addontextyoffset=5
 Encoder: ean13
 ```
 
-![](images/optaddontextoffset.png)
+![](images/optaddontextoffset.svg)
 

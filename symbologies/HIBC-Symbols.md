@@ -30,7 +30,7 @@ Options: includetext
 Encoder: hibccode39
 ```
 
-![](images/hibccode39-1.png)
+![](images/hibccode39-1.svg)
 
 ### HIBC Code 128
 
@@ -40,7 +40,7 @@ Options: includetext
 Encoder: hibccode128
 ```
 
-![](images/hibccode128-1.png)
+![](images/hibccode128-1.svg)
 
 ### HIBC PDF417
 
@@ -50,7 +50,7 @@ Options:
 Encoder: hibcpdf417
 ```
 
-![](images/hibcpdf417-1.png)
+![](images/hibcpdf417-1.svg)
 
 ### HIBC MicroPDF417
 
@@ -60,7 +60,7 @@ Options:
 Encoder: hibcmicropdf417
 ```
 
-![](images/hibcmicropdf417-1.png)
+![](images/hibcmicropdf417-1.svg)
 
 ### HIBC QR Code
 
@@ -70,7 +70,7 @@ Options:
 Encoder: hibcqrcode
 ```
 
-![](images/hibcqrcode-1.png)
+![](images/hibcqrcode-1.svg)
 
 ### HIBC Data Matrix
 
@@ -80,7 +80,7 @@ Options:
 Encoder: hibcdatamatrix
 ```
 
-![](images/hibcdatamatrix-1.png)
+![](images/hibcdatamatrix-1.svg)
 
 ### HIBC Data Matrix Rectangular
 
@@ -90,7 +90,7 @@ Options:
 Encoder: hibcdatamatrixrectangular
 ```
 
-![](images/hibcdatamatrixrectangular-1.png)
+![](images/hibcdatamatrixrectangular-1.svg)
 
 ### HIBC Codablock F
 
@@ -100,7 +100,7 @@ Options:
 Encoder: hibccodablockf
 ```
 
-![](images/hibccodablockf-1.png)
+![](images/hibccodablockf-1.svg)
 
 ### HIBC Aztec Code
 
@@ -110,5 +110,5 @@ Options:
 Encoder: hibcazteccode
 ```
 
-![](images/hibcazteccode-1.png)
+![](images/hibcazteccode-1.svg)
 

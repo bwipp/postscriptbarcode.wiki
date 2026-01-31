@@ -27,7 +27,7 @@ Options: includetext
 Encoder: channelcode
 ```
 
-![](images/channelcode-1.png)
+![](images/channelcode-1.svg)
 
 A channel 4 symbol holding the value 123:
 
@@ -37,7 +37,7 @@ Options: includetext
 Encoder: channelcode
 ```
 
-![](images/channelcode-2.png)
+![](images/channelcode-2.svg)
 
 A channel 4 symbol holding the value five including optional check bars:
 
@@ -47,7 +47,7 @@ Options: includetext includecheck
 Encoder: channelcode
 ```
 
-![](images/channelcode-3.png)
+![](images/channelcode-3.svg)
 
 A channel 3 symbol holding the value 26 with a shortened finder pattern:
 
@@ -57,4 +57,4 @@ Options: shortfinder includetext
 Encoder: channelcode
 ```
 
-![](images/channelcode-4.png)
+![](images/channelcode-4.svg)

@@ -31,7 +31,7 @@ Options: inkspread=0.16
 Encoder: dotcode
 ```
 
-![](images/dotcode-1.png)
+![](images/dotcode-1.svg)
 
 DotCode with custom aspect ratio:
 
@@ -41,4 +41,4 @@ Options: ratio=2.5
 Encoder: dotcode
 ```
 
-![](images/dotcode-2.png)
+![](images/dotcode-2.svg)

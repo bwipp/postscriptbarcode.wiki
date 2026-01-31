@@ -31,7 +31,7 @@ Options:
 Encoder: azteccodecompact
 ```
 
-![](images/aztec-1.png)
+![](images/aztec-1.svg)
 
 ```
 Data:    This is ^065ztec Code
@@ -39,7 +39,7 @@ Options: parse eclevel=50 ecaddchars=5
 Encoder: azteccodecompact
 ```
 
-![](images/aztec-6.png)
+![](images/aztec-6.svg)
 
 ```
 Data:    ABC123
@@ -47,5 +47,5 @@ Options:
 Encoder: azteccodecompact
 ```
 
-![](images/aztec-5.png)
+![](images/aztec-5.svg)
 

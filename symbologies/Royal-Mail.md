@@ -19,4 +19,4 @@ Options: includetext
 Encoder: royalmail
 ```
 
-![](images/rm4scc-1.png)
+![](images/rm4scc-1.svg)

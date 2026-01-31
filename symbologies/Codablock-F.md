@@ -32,7 +32,7 @@ Options:
 Encoder: codablockf
 ```
 
-![](images/codablockf-1.png)
+![](images/codablockf-1.svg)
 
 ```
 Data:    CODABLOCK F 34567890123456789010040digit
@@ -40,7 +40,7 @@ Options: columns=8 rows=5
 Encoder: codablockf
 ```
 
-![](images/codablockf-2.png)
+![](images/codablockf-2.svg)
 
 ```
 Data:    Tall bars, fat separators
@@ -48,4 +48,4 @@ Options: columns=10 rows=8 rowheight=12 sepheight=2
 Encoder: codablockf
 ```
 
-![](images/codablockf-3.png)
+![](images/codablockf-3.svg)

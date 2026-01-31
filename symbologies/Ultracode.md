@@ -27,5 +27,5 @@ Options: eclevel=EC3
 Encoder: ultracode
 ```
 
-![](images/ultracode-1.png)
+![](images/ultracode-1.svg)
 

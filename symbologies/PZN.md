@@ -32,7 +32,7 @@ Options: includetext
 Encoder: pzn
 ```
 
-![](images/pzn-1.png)
+![](images/pzn-1.svg)
 
 Identical PZN8 symbols, input provided with and without a check digit:
 
@@ -48,5 +48,5 @@ Options: pzn8 includetext
 Encoder: pzn
 ```
 
-![](images/pzn-2.png)
+![](images/pzn-2.svg)
 

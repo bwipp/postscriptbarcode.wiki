@@ -42,7 +42,7 @@ Options: includetext guardwhitespace
 Encoder: ean13
 ```
 
-![](images/ean13-1.png)
+![](images/ean13-1.svg)
 
 A symbol that includes a [five-digit add-on](EAN-5):
 
@@ -52,5 +52,5 @@ Options: includetext guardwhitespace
 Encoder: ean13
 ```
 
-![](images/ean13-2.png)
+![](images/ean13-2.svg)
 

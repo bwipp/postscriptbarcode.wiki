@@ -33,4 +33,4 @@ Options:
 Encoder: databarstacked
 ```
 
-![](images/databarstacked-1.png)
+![](images/databarstacked-1.svg)

@@ -43,7 +43,7 @@ Options: includetext
 Encoder: isbn
 ```
 
-![](images/isbn-1.png)
+![](images/isbn-1.svg)
 
 An ISBN with a [five-digit add-on](EAN-5):
 
@@ -53,7 +53,7 @@ Options: includetext guardwhitespace
 Encoder: isbn
 ```
 
-![](images/isbn-2.png)
+![](images/isbn-2.svg)
 
 The following ISBN-10 input will be automatically upgraded to a valid ISBN-13 symbol:
 
@@ -69,7 +69,7 @@ Options: includetext
 Encoder: isbn
 ```
 
-![](images/isbn-3.png)
+![](images/isbn-3.svg)
 
 #### Example ISBN-10
 
@@ -89,5 +89,5 @@ Options: legacy includetext guardwhitespace
 Encoder: isbn
 ```
 
-![](images/isbn-4.png)
+![](images/isbn-4.svg)
 

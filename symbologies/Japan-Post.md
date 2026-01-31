@@ -17,5 +17,5 @@ Options:
 Encoder: japanpost
 ```
 
-![](images/japanpost-1.png)
+![](images/japanpost-1.svg)
 

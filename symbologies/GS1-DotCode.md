@@ -21,4 +21,4 @@ Options: rows=16
 Encoder: gs1dotcode
 ```
 
-![](images/gs1dotcode-1.png)
+![](images/gs1dotcode-1.svg)

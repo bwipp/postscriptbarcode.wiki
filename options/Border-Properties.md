@@ -14,7 +14,7 @@ Options: includetext showborder borderwidth=2 borderbottom=8
 Encoder: rationalizedCodabar
 ```
 
-![](images/optborder.png)
+![](images/optborder.svg)
 
 ### showbearer
 
@@ -30,7 +30,7 @@ Options: includetext showbearer borderwidth=3
 Encoder: interleaved2of5
 ```
 
-![](images/optshowbearer.png)
+![](images/optshowbearer.svg)
 
 ### borderwidth
 

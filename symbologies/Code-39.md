@@ -30,7 +30,7 @@ Options: includetext
 Encoder: code39
 ```
 
-![](images/code39-1.png)
+![](images/code39-1.svg)
 
 ```
 Data:    CODE39
@@ -38,7 +38,7 @@ Options: includecheck includetext includecheckintext
 Encoder: code39
 ```
 
-![](images/code39-2.png)
+![](images/code39-2.svg)
 
 ```
 Data:    CODE39
@@ -46,4 +46,4 @@ Options: hidestars includecheck includetext
 Encoder: code39
 ```
 
-![](images/code39-3.png)
+![](images/code39-3.svg)

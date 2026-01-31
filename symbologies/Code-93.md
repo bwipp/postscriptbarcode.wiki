@@ -31,7 +31,7 @@ Options: includecheck
 Encoder: code93
 ```
 
-![](images/code93-1.png)
+![](images/code93-1.svg)
 
 Code 93 including a special shift combination `(/)A` representing _!_:
 
@@ -41,4 +41,4 @@ Options: parsefnc includecheck
 Encoder: code93
 ```
 
-![](images/code93-2.png)
+![](images/code93-2.svg)

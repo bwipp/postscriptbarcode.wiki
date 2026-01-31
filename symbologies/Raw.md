@@ -14,4 +14,4 @@ Options: height=0.5
 Encoder: raw
 ```
 
-![](images/raw-1.png)
+![](images/raw-1.svg)

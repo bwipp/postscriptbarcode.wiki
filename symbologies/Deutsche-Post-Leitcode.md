@@ -30,4 +30,4 @@ Options: includetext
 Encoder: leitcode
 ```
 
-![](images/leitcode-1.png)
+![](images/leitcode-1.svg)

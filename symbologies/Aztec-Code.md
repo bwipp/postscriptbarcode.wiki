@@ -32,7 +32,7 @@ Options: layers=3
 Encoder: azteccode
 ```
 
-![](images/aztec-2.png)
+![](images/aztec-2.svg)
 
 ```
 Data:    00100111001000000101001101111000010100111100101000000110
@@ -40,7 +40,7 @@ Options: raw format=compact
 Encoder: azteccode
 ```
 
-![](images/aztec-4.png)
+![](images/aztec-4.svg)
 
 Symbol with additional error correction characters:
 
@@ -50,4 +50,4 @@ Options: ecaddchars=20 layers=4
 Encoder: azteccode
 ```
 
-![](images/aztec-7.png)
+![](images/aztec-7.svg)

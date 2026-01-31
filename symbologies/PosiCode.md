@@ -38,7 +38,7 @@ Options: version=a
 Encoder: posicode
 ```
 
-![](images/posicode-1.png)
+![](images/posicode-1.svg)
 
 PosiCode A including a _GS_ (ASCII 29) character:
 
@@ -48,7 +48,7 @@ Options: parse
 Encoder: posicode
 ```
 
-![](images/posicode-2.png)
+![](images/posicode-2.svg)
 
 PosiCode A including an _FNC2_ special character:
 
@@ -58,7 +58,7 @@ Options: parsefnc
 Encoder: posicode
 ```
 
-![](images/posicode-3.png)
+![](images/posicode-3.svg)
 
 PosiCode B symbol with widened bars:
 
@@ -68,7 +68,7 @@ Options: version=b inkspread=-1
 Encoder: posicode
 ```
 
-![](images/posicode-4.png)
+![](images/posicode-4.svg)
 
 #### Example Limited PosiCode
 
@@ -80,7 +80,7 @@ Options: version=limiteda
 Encoder: posicode
 ```
 
-![](images/posicode-5.png)
+![](images/posicode-5.svg)
 
 Limited PosiCode B:
 
@@ -90,4 +90,4 @@ Options: version=limitedb
 Encoder: posicode
 ```
 
-![](images/posicode-6.png)
+![](images/posicode-6.svg)

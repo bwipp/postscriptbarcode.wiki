@@ -52,7 +52,7 @@ Options: parse
 Encoder: datamatrix
 ```
 
-![](images/datamatrix-1.png)
+![](images/datamatrix-1.svg)
 
 Identical symbols with a fixed size:
 
@@ -68,7 +68,7 @@ Options: rows=48 columns=48
 Encoder: datamatrix
 ```
 
-![](images/datamatrix-2.png)
+![](images/datamatrix-2.svg)
 
 A rectangular symbol with a fixed size:
 
@@ -78,7 +78,7 @@ Options: format=rectangle version=16x48
 Encoder: datamatrix
 ```
 
-![](images/datamatrix-3.png)
+![](images/datamatrix-3.svg)
 
 An advanced use containing "hidden data" in the padding codewords as used by some non-standard, "high-security" applications. The technique works by filling the symbol using raw codewords formed from the standard data immediately followed by the non-standard padding data beginning with `^129`:
 

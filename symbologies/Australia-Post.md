@@ -31,7 +31,7 @@ Options: custinfoenc=character includetext
 Encoder: auspost
 ```
 
-![](images/auspost-1.png)
+![](images/auspost-1.svg)
 
 FCC 59 symbol with numeric customer data:
 
@@ -41,4 +41,4 @@ Options: custinfoenc=numeric includetext
 Encoder: auspost
 ```
 
-![](images/auspost-2.png)
+![](images/auspost-2.svg)

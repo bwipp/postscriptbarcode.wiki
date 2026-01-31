@@ -29,4 +29,4 @@ Options: includetext
 Encoder: identcode
 ```
 
-![](images/identcode-1.png)
+![](images/identcode-1.svg)

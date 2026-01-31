@@ -26,7 +26,7 @@ Options:
 Encoder: gs1qrcode
 ```
 
-![](images/gs1qrcode-1.png)
+![](images/gs1qrcode-1.svg)
 
 ```
 Data:    (01)09521234543213(8200)http://abc.net(10)XYZ(410)9501101020917
@@ -34,4 +34,4 @@ Options:
 Encoder: gs1qrcode
 ```
 
-![](images/gs1qrcode-2.png)
+![](images/gs1qrcode-2.svg)

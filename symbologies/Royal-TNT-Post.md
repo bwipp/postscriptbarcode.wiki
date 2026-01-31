@@ -18,4 +18,4 @@ Options: includetext
 Encoder: kix
 ```
 
-![](images/kix-1.png)
+![](images/kix-1.svg)

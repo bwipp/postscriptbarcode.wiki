@@ -14,4 +14,4 @@ Options:
 Encoder: daft
 ```
 
-![](images/daft-1.png)
+![](images/daft-1.svg)

@@ -32,4 +32,4 @@ Options: includetext
 Encoder: code128
 ```
 
-![](images/code128-1.png)
+![](images/code128-1.svg)

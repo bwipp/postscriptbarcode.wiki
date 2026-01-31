@@ -14,7 +14,7 @@ Options: includetext guardwhitespace guardwidth=3 guardheight=3
 Encoder: isbn
 ```
 
-![](images/optguardsize.png)
+![](images/optguardsize.svg)
 
 ### guardwidth
 
@@ -50,4 +50,4 @@ Options: includetext guardwhitespace guardleftpos=14 guardrightpos=7 guardleftyp
 Encoder: ean8
 ```
 
-![](images/optguardpos.png)
+![](images/optguardpos.svg)

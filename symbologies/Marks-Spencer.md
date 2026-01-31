@@ -18,4 +18,4 @@ Options: includetext
 Encoder: mands
 ```
 
-![](images/mands-1.png)
+![](images/mands-1.svg)

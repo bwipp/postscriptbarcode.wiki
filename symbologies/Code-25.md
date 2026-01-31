@@ -31,5 +31,5 @@ Options:
 Encoder: code2of5
 ```
 
-![](images/code25-1.png)
+![](images/code25-1.svg)
 

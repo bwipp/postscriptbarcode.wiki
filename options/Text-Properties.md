@@ -16,7 +16,7 @@ Options: includetext
 Encoder: code39
 ```
 
-![](images/optincludetext.png)
+![](images/optincludetext.svg)
 
 ### textfont
 
@@ -37,7 +37,7 @@ Options: includetext textfont=Times-Roman
 Encoder: code39
 ```
 
-![](images/opttextfont.png)
+![](images/opttextfont.svg)
 
 ### textsize
 
@@ -55,7 +55,7 @@ Options: includetext textsize=14
 Encoder: code39
 ```
 
-![](images/opttextsize.png)
+![](images/opttextsize.svg)
 
 ### textgaps
 
@@ -73,7 +73,7 @@ Options: includetext textxalign=center textgaps=5
 Encoder: code128
 ```
 
-![](images/opttextgaps.png)
+![](images/opttextgaps.svg)
 
 ### alttext
 
@@ -91,7 +91,7 @@ Options: includetext alttext=CUSTOM-TEXT
 Encoder: code128
 ```
 
-![](images/optalttext.png)
+![](images/optalttext.svg)
 
 ### alttextsubspace
 
@@ -109,7 +109,7 @@ Options: includetext alttext=WITH~SPACES alttextsubspace=~
 Encoder: code128
 ```
 
-![](images/optalttextsubspace.png)
+![](images/optalttextsubspace.svg)
 
 ### alttextsplit
 
@@ -127,7 +127,7 @@ Options: includetext alttext=LINE~ONE|LINE~TWO alttextsubspace=~ alttextsplit=|
 Encoder: code128
 ```
 
-![](images/optalttextsplit.png)
+![](images/optalttextsplit.svg)
 
 ### alttextlinegaps
 
@@ -145,7 +145,7 @@ Options: includetext alttext=LINE~ONE|LINE~TWO alttextsubspace=~ alttextsplit=| 
 Encoder: code128
 ```
 
-![](images/optalttextlinegaps.png)
+![](images/optalttextlinegaps.svg)
 
 ### extratext
 
@@ -159,7 +159,7 @@ Options: extratext=SCAN~ME extratextsubspace=~ extratextfont=Helvetica-Bold extr
 Encoder: qrcode
 ```
 
-![](images/optextratext.png)
+![](images/optextratext.svg)
 
 ### extratextfont, extratextsize, extratextgaps
 

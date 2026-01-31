@@ -27,7 +27,7 @@ Options: includetext
 Encoder: plessey
 ```
 
-![](images/plessey-1.png)
+![](images/plessey-1.svg)
 
 ```
 Data:    01234ABCD
@@ -35,7 +35,7 @@ Options: includetext includecheckintext
 Encoder: plessey
 ```
 
-![](images/plessey-2.png)
+![](images/plessey-2.svg)
 
 A unidirectional symbol:
 
@@ -45,5 +45,5 @@ Options: unidirectional
 Encoder: plessey
 ```
 
-![](images/plessey-3.png)
+![](images/plessey-3.svg)
 

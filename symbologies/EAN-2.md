@@ -22,4 +22,4 @@ Options: includetext guardwhitespace
 Encoder: ean2
 ```
 
-![](images/ean2-1.png)
+![](images/ean2-1.svg)

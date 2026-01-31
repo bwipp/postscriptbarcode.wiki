@@ -30,7 +30,7 @@ Options:
 Encoder: code16k
 ```
 
-![](images/code16k-1.png)
+![](images/code16k-1.svg)
 
 ```
 Data:    Code 16K
@@ -38,7 +38,7 @@ Options: rows=10
 Encoder: code16k
 ```
 
-![](images/code16k-2.png)
+![](images/code16k-2.svg)
 
 ```
 Data:    Tall bars, fat separators
@@ -46,4 +46,4 @@ Options: rows=8 rowheight=12 sepheight=2
 Encoder: code16k
 ```
 
-![](images/code16k-3.png)
+![](images/code16k-3.svg)

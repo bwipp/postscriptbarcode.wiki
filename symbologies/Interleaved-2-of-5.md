@@ -25,7 +25,7 @@ Options:
 Encoder: interleaved2of5
 ```
 
-![](images/itf-1.png)
+![](images/itf-1.svg)
 
 ```
 Data:    2401234567
@@ -33,4 +33,4 @@ Options: includecheck includetext includecheckintext
 Encoder: interleaved2of5
 ```
 
-![](images/itf-2.png)
+![](images/itf-2.svg)

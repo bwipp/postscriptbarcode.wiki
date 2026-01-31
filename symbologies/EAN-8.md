@@ -41,7 +41,7 @@ Options: includetext
 Encoder: ean8
 ```
 
-![](images/ean8-1.png)
+![](images/ean8-1.svg)
 
 Truncated with whitespace guards:
 
@@ -51,4 +51,4 @@ Options: includetext height=0.5 guardwhitespace
 Encoder: ean8
 ```
 
-![](images/ean8-2.png)
+![](images/ean8-2.svg)

@@ -28,7 +28,7 @@ Options:
 Encoder: gs1datamatrix
 ```
 
-![](images/gs1datamatrix-1.png)
+![](images/gs1datamatrix-1.svg)
 
 ### GS1 Data Matrix Rectangular
 
@@ -38,4 +38,4 @@ Options:
 Encoder: gs1datamatrixrectangular
 ```
 
-![](images/gs1datamatrixrectangular-1.png)
+![](images/gs1datamatrixrectangular-1.svg)

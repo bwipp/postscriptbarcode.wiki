@@ -29,7 +29,7 @@ Options:
 Encoder: code49
 ```
 
-![](images/code49-1.png)
+![](images/code49-1.svg)
 
 ```
 Data:    CODE 49
@@ -37,7 +37,7 @@ Options: rows=8
 Encoder: code49
 ```
 
-![](images/code49-2.png)
+![](images/code49-2.svg)
 
 ```
 Data:    Tall bars, fat separators
@@ -45,4 +45,4 @@ Options: rows=8 rowheight=12 sepheight=2
 Encoder: code49
 ```
 
-![](images/code49-3.png)
+![](images/code49-3.svg)

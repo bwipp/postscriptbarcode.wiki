@@ -26,4 +26,4 @@ Options:
 Encoder: gs1dlqrcode
 ```
 
-![](images/gs1dlqrcode-1.png)
+![](images/gs1dlqrcode-1.svg)

@@ -35,7 +35,7 @@ Options:
 Encoder: micropdf417
 ```
 
-![](images/micropdf417-1.png)
+![](images/micropdf417-1.svg)
 
 ```
 Data:    MicroP^068F417
@@ -43,4 +43,4 @@ Options: parse rows=15 columns=4
 Encoder: micropdf417
 ```
 
-![](images/micropdf417-2.png)
+![](images/micropdf417-2.svg)

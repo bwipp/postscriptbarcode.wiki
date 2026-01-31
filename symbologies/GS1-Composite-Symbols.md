@@ -44,7 +44,7 @@ Options: includetext guardwhitespace
 Encoder: ean13composite
 ```
 
-![](images/ean13composite-1.png)
+![](images/ean13composite-1.svg)
 
 ### EAN-8 Composite
 
@@ -54,7 +54,7 @@ Options: includetext guardwhitespace
 Encoder: ean8composite
 ```
 
-![](images/ean8composite-1.png)
+![](images/ean8composite-1.svg)
 
 ### UPC-A Composite
 
@@ -64,7 +64,7 @@ Options: includetext
 Encoder: upcacomposite
 ```
 
-![](images/upcacomposite-1.png)
+![](images/upcacomposite-1.svg)
 
 ### UPC-E Composite
 
@@ -74,7 +74,7 @@ Options: includetext
 Encoder: upcecomposite
 ```
 
-![](images/upcecomposite-1.png)
+![](images/upcecomposite-1.svg)
 
 ### GS1 DataBar Omnidirectional Composite
 
@@ -84,7 +84,7 @@ Options:
 Encoder: databaromnicomposite
 ```
 
-![](images/databaromnicomposite-1.png)
+![](images/databaromnicomposite-1.svg)
 
 ### GS1 DataBar Stacked Omnidirectional Composite
 
@@ -94,7 +94,7 @@ Options:
 Encoder: databarstackedomnicomposite
 ```
 
-![](images/databarstackedomnicomposite-1.png)
+![](images/databarstackedomnicomposite-1.svg)
 
 ### GS1 DataBar Expanded Composite
 
@@ -104,7 +104,7 @@ Options:
 Encoder: databarexpandedcomposite
 ```
 
-![](images/databarexpandedcomposite-1.png)
+![](images/databarexpandedcomposite-1.svg)
 
 ### GS1 DataBar Expanded Stacked Composite
 
@@ -114,7 +114,7 @@ Options: segments=4
 Encoder: databarexpandedstackedcomposite
 ```
 
-![](images/databarexpandedstackedcomposite-1.png)
+![](images/databarexpandedstackedcomposite-1.svg)
 
 ### GS1 DataBar Truncated Composite
 
@@ -124,7 +124,7 @@ Options:
 Encoder: databartruncatedcomposite
 ```
 
-![](images/databartruncatedcomposite-1.png)
+![](images/databartruncatedcomposite-1.svg)
 
 ### GS1 DataBar Stacked Composite
 
@@ -134,7 +134,7 @@ Options:
 Encoder: databarstackedcomposite
 ```
 
-![](images/databarstackedcomposite-1.png)
+![](images/databarstackedcomposite-1.svg)
 
 ### GS1 DataBar Limited Composite
 
@@ -144,7 +144,7 @@ Options:
 Encoder: databarlimitedcomposite
 ```
 
-![](images/databarlimitedcomposite-1.png)
+![](images/databarlimitedcomposite-1.svg)
 
 ### GS1-128 Composite
 
@@ -156,7 +156,7 @@ Options:
 Encoder: gs1-128composite
 ```
 
-![](images/ean128composite-1.png)
+![](images/ean128composite-1.svg)
 
 GS1-128 Composite with a CC-C 2D component:
 
@@ -166,7 +166,7 @@ Options: ccversion=c
 Encoder: gs1-128composite
 ```
 
-![](images/ean128composite-2.png)
+![](images/ean128composite-2.svg)
 
 ### CC-A
 
@@ -178,7 +178,7 @@ Options: ccversion=a cccolumns=3
 Encoder: gs1-cc
 ```
 
-![](images/gs1composite-1.png)
+![](images/gs1composite-1.svg)
 
 ### CC-B
 
@@ -190,7 +190,7 @@ Options: ccversion=b cccolumns=4
 Encoder: gs1-cc
 ```
 
-![](images/gs1composite-2.png)
+![](images/gs1composite-2.svg)
 
 ### CC-C
 
@@ -202,4 +202,4 @@ Options: ccversion=c cccolumns=5
 Encoder: gs1-cc
 ```
 
-![](images/gs1composite-3.png)
+![](images/gs1composite-3.svg)

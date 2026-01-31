@@ -41,7 +41,7 @@ Options: includetext
 Encoder: ismn
 ```
 
-![](images/ismn-1.png)
+![](images/ismn-1.svg)
 
 The following ISMN-10 input will be automatically upgraded to a valid ISMN-13 symbol:
 
@@ -57,7 +57,7 @@ Options: includetext
 Encoder: ismn
 ```
 
-![](images/ismn-2.png)
+![](images/ismn-2.svg)
 
 #### Example ISMN-10
 
@@ -77,5 +77,5 @@ Options: legacy includetext guardwhitespace
 Encoder: ismn
 ```
 
-![](images/ismn-3.png)
+![](images/ismn-3.svg)
 

@@ -57,7 +57,7 @@ Options: includetext textxalign=center
 Encoder: code128
 ```
 
-![](images/opttextxalign.png)
+![](images/opttextxalign.svg)
 
 QR Code with text positioned above the symbol:
 
@@ -67,7 +67,7 @@ Options: includetext alttext=Test textyalign=above
 Encoder: qrcode
 ```
 
-![](images/opttextyalign.png)
+![](images/opttextyalign.svg)
 
 Data Matrix with text oriented upward to the right of the symbol:
 
@@ -77,7 +77,7 @@ Options: includetext alttext=Test textxalign=offright textdirection=upward
 Encoder: datamatrix
 ```
 
-![](images/opttextdirection.png)
+![](images/opttextdirection.svg)
 
 Code 39 with adjusted text position:
 
@@ -87,4 +87,4 @@ Options: includetext textxoffset=10 textyoffset=5
 Encoder: code39
 ```
 
-![](images/opttextoffset.png)
+![](images/opttextoffset.svg)

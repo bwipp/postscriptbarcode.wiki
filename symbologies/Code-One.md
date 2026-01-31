@@ -28,7 +28,7 @@ Options:
 Encoder: codeone
 ```
 
-![](images/codeone-1.png)
+![](images/codeone-1.svg)
 
 ```
 Data:    Code One
@@ -36,7 +36,7 @@ Options: version=C
 Encoder: codeone
 ```
 
-![](images/codeone-2.png)
+![](images/codeone-2.svg)
 
 ```
 Data:    Code One
@@ -44,7 +44,7 @@ Options: version=T-32
 Encoder: codeone
 ```
 
-![](images/codeone-3.png)
+![](images/codeone-3.svg)
 
 ```
 Data:    406990
@@ -52,4 +52,4 @@ Options: version=S-10
 Encoder: codeone
 ```
 
-![](images/codeone-4.png)
+![](images/codeone-4.svg)

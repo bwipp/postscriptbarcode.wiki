@@ -20,7 +20,7 @@ Options:
 Encoder: symbol
 ```
 
-![](images/fima-1.png)
+![](images/fima-1.svg)
 
 A USPS FIM B symbol:
 
@@ -30,7 +30,7 @@ Options:
 Encoder: symbol
 ```
 
-![](images/fimb-1.png)
+![](images/fimb-1.svg)
 
 A USPS FIM C symbol:
 
@@ -40,7 +40,7 @@ Options:
 Encoder: symbol
 ```
 
-![](images/fimc-1.png)
+![](images/fimc-1.svg)
 
 A USPS FIM D symbol:
 
@@ -50,4 +50,4 @@ Options:
 Encoder: symbol
 ```
 
-![](images/fimd-1.png)
+![](images/fimd-1.svg)

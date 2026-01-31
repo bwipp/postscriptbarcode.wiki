@@ -21,7 +21,7 @@ Options:
 Encoder: pharmacode
 ```
 
-![](images/pharmacode-1.png)
+![](images/pharmacode-1.svg)
 
 Pharmacode with custom bar widths:
 
@@ -31,4 +31,4 @@ Options: nwidth=1.5 wwidth=4.5 swidth=3
 Encoder: pharmacode
 ```
 
-![](images/pharmacode-2.png)
+![](images/pharmacode-2.svg)

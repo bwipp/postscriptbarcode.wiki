@@ -24,7 +24,7 @@ Options: includecheck
 Encoder: code93ext
 ```
 
-![](images/code93ext-1.png)
+![](images/code93ext-1.svg)
 
 ```
 Data:    Code93^029Extended
@@ -32,4 +32,4 @@ Options: parse includecheck
 Encoder: code93ext
 ```
 
-![](images/code93ext-2.png)
+![](images/code93ext-2.svg)

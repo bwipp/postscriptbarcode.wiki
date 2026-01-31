@@ -36,4 +36,4 @@ Options: version=16x48
 Encoder: datamatrixrectangular
 ```
 
-![](images/datamatrix-3.png)
+![](images/datamatrix-3.svg)

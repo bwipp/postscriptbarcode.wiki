@@ -20,4 +20,4 @@ Options:
 Encoder: pharmacode2
 ```
 
-![](images/pharmacode2-1.png)
+![](images/pharmacode2-1.svg)

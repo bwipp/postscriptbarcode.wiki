@@ -15,4 +15,4 @@ Options:
 Encoder: postnet
 ```
 
-![](images/postnet-1.png)
+![](images/postnet-1.svg)

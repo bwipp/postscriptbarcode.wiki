@@ -32,4 +32,4 @@ Options:
 Encoder: databarlimited
 ```
 
-![](images/databarlimited-1.png)
+![](images/databarlimited-1.svg)

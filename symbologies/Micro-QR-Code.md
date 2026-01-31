@@ -35,5 +35,5 @@ Options:
 Encoder: microqrcode
 ```
 
-![](images/qrcode-5.png)
+![](images/qrcode-5.svg)
 

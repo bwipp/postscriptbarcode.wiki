@@ -18,4 +18,4 @@ Options: inkspread=-1
 Encoder: flattermarken
 ```
 
-![](images/flattermarken-1.png)
+![](images/flattermarken-1.svg)

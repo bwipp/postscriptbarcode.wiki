@@ -24,4 +24,4 @@ Options:
 Encoder: gs1dldatamatrix
 ```
 
-![](images/gs1dldatamatrix-1.png)
+![](images/gs1dldatamatrix-1.svg)

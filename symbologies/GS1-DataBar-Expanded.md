@@ -36,4 +36,4 @@ Options:
 Encoder: databarexpanded
 ```
 
-![](images/databarexpanded-1.png)
+![](images/databarexpanded-1.svg)

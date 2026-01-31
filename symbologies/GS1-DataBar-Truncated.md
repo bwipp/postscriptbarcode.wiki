@@ -33,4 +33,4 @@ Options:
 Encoder: databartruncated
 ```
 
-![](images/databartruncated-1.png)
+![](images/databartruncated-1.svg)

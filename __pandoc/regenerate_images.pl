@@ -7,9 +7,12 @@
 #
 # Usage: ./regenerate_images.pl [--dry-run]
 #
-# This script parses the markdown files in symbologies/ to extract
+# This script parses the markdown files in symbologies/ and options/ to extract
 # example Data/Options/Encoder blocks and regenerates the corresponding
-# PNG and EPS images using make_image.sh
+# PDF and SVG images using make_image.sh
+#
+# PDF is used directly by LaTeX for PDF documentation.
+# SVG is used by GitHub wiki and HTML documentation.
 #
 
 use strict;
@@ -53,7 +56,7 @@ for my $mdfile (@mdfiles) {
     # Encoder: ...
     # ```
     # ... (possibly more code blocks)
-    # ![](images/name.png)
+    # ![](images/name.svg)  (or .png for backwards compatibility)
 
     while ($md =~ /
         ^Data:[ ]*(.+?)$
@@ -62,7 +65,7 @@ for my $mdfile (@mdfiles) {
         .*?
         ^Encoder:[ ]*(\S+)
         .*?
-        ^\!\[.*?\]\(images\/([^)]+)\.png\)
+        ^\!\[.*?\]\(images\/([^)]+)\.(?:svg|png)\)
     /msgx) {
 
         my $data = $1;
@@ -81,18 +84,18 @@ for my $mdfile (@mdfiles) {
         print "  Options: $options\n";
 
         if ($dry_run) {
-            print "  [dry-run] Would generate $imgname.png and $imgname.eps\n\n";
+            print "  [dry-run] Would generate $imgname.pdf and $imgname.svg\n\n";
             next;
         }
 
-        my $png_file = "$images_dir/$imgname.png";
-        my $eps_file = "$images_dir/$imgname.eps";
+        my $pdf_file = "$images_dir/$imgname.pdf";
+        my $svg_file = "$images_dir/$imgname.svg";
 
-        system(qq{"$make_image" --scale=1 png "$encoder" "$data" "$options" > "$png_file"}) == 0
-            or warn "  ERROR: Failed to generate PNG\n";
+        system(qq{"$make_image" --scale=1 pdf "$encoder" "$data" "$options" > "$pdf_file"}) == 0
+            or warn "  ERROR: Failed to generate PDF\n";
 
-        system(qq{"$make_image" --scale=1 eps "$encoder" "$data" "$options" > "$eps_file"}) == 0
-            or warn "  ERROR: Failed to generate EPS\n";
+        system(qq{"$make_image" --scale=1 svg "$encoder" "$data" "$options" > "$svg_file"}) == 0
+            or warn "  ERROR: Failed to generate SVG\n";
 
         print "\n";
     }

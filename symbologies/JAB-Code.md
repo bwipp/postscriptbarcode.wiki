@@ -23,7 +23,7 @@ Options: eclevel=6
 Encoder: jabcode
 ```
 
-![](images/jabcode-1.png)
+![](images/jabcode-1.svg)
 
 JAB Code using 8 colours:
 
@@ -33,4 +33,4 @@ Options: colors=8
 Encoder: jabcode
 ```
 
-![](images/jabcode-2.png)
+![](images/jabcode-2.svg)

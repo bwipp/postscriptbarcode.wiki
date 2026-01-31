@@ -39,7 +39,7 @@ Options: includetext
 Encoder: upca
 ```
 
-![](images/upca-1.png)
+![](images/upca-1.svg)
 
 A symbol that includes a [five-digit add-on](EAN-5):
 
@@ -49,5 +49,5 @@ Options: includetext guardwhitespace
 Encoder: upca
 ```
 
-![](images/upca-2.png)
+![](images/upca-2.svg)
 

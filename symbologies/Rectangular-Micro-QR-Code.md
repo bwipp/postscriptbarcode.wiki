@@ -41,7 +41,7 @@ Options: version=R17x139
 Encoder: rectangularmicroqrcode
 ```
 
-![](images/rmqr-1.png)
+![](images/rmqr-1.svg)
 
 A Figure 1 example symbol from the specification:
 
@@ -51,7 +51,7 @@ Options: version=R13x27 eclevel=M fixedeclevel
 Encoder: rectangularmicroqrcode
 ```
 
-![](images/rmqr-2.png)
+![](images/rmqr-2.svg)
 
 An alphanumeric symbol:
 
@@ -61,7 +61,7 @@ Options: version=R7x59 eclevel=H fixedeclevel
 Encoder: rectangularmicroqrcode
 ```
 
-![](images/rmqr-3.png)
+![](images/rmqr-3.svg)
 
 A symbol with ECI:
 
@@ -71,4 +71,4 @@ Options: parse parsefnc version=R17x139 eclevel=M fixedeclevel
 Encoder: rectangularmicroqrcode
 ```
 
-![](images/rmqr-4.png)
+![](images/rmqr-4.svg)

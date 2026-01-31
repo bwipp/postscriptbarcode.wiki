@@ -19,4 +19,4 @@ Options: includecheck includetext includecheckintext
 Encoder: code11
 ```
 
-![](images/code11-1.png)
+![](images/code11-1.svg)

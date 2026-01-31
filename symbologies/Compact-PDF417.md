@@ -34,6 +34,6 @@ Options: columns=4
 Encoder: pdf417compact
 ```
 
-![](images/pdf417-3.png)
+![](images/pdf417-3.svg)
 
 

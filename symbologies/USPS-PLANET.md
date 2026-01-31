@@ -15,4 +15,4 @@ Options:
 Encoder: planet
 ```
 
-![](images/planet-1.png)
+![](images/planet-1.svg)

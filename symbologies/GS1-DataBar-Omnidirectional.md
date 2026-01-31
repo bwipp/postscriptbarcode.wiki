@@ -33,4 +33,4 @@ Options:
 Encoder: databaromni
 ```
 
-![](images/databaromni-1.png)
+![](images/databaromni-1.svg)

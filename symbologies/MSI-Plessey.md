@@ -30,7 +30,7 @@ Options: includecheck includetext
 Encoder: msi
 ```
 
-![](images/msi-1.png)
+![](images/msi-1.svg)
 
 ```
 Data:    0123456789
@@ -38,7 +38,7 @@ Options: includecheck checktype=mod1110 includetext includecheckintext
 Encoder: msi
 ```
 
-![](images/msi-2.png)
+![](images/msi-2.svg)
 
 ```
 Data:    0123456785
@@ -46,4 +46,4 @@ Options: includecheck checktype=mod11 badmod11 includetext includecheckintext
 Encoder: msi
 ```
 
-![](images/msi-3.png)
+![](images/msi-3.svg)

@@ -38,7 +38,7 @@ Options: includetext guardwhitespace
 Encoder: issn
 ```
 
-![](images/issn-1.png)
+![](images/issn-1.svg)
 
 An ISSN with sequence number _03_ and a [two-digit add-on](EAN-2) representing issue number _17_:
 
@@ -54,4 +54,4 @@ Options: includetext guardwhitespace
 Encoder: issn
 ```
 
-![](images/issn-2.png)
+![](images/issn-2.svg)

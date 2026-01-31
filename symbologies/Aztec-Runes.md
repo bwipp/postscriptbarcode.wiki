@@ -20,4 +20,4 @@ Options:
 Encoder: aztecrune
 ```
 
-![](images/aztec-3.png)
+![](images/aztec-3.svg)

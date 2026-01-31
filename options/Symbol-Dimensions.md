@@ -14,7 +14,7 @@ Options: includetext height=0.5
 Encoder: ean13
 ```
 
-![](images/optheight.png)
+![](images/optheight.svg)
 
 ### width
 
@@ -35,5 +35,5 @@ Options: width=2
 Encoder: code93
 ```
 
-![](images/optwidth.png)
+![](images/optwidth.svg)
 

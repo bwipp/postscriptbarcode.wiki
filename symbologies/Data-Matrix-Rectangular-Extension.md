@@ -37,4 +37,4 @@ Options: version=8x80
 Encoder: datamatrixrectangularextension
 ```
 
-![](images/datamatrix-4.png)
+![](images/datamatrix-4.svg)

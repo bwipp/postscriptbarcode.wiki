@@ -23,4 +23,4 @@ Options: includetext
 Encoder: onecode
 ```
 
-![](images/onecode-1.png)
+![](images/onecode-1.svg)

@@ -26,7 +26,7 @@ Options: includecheck includetext includecheckintext
 Encoder: rationalizedCodabar
 ```
 
-![](images/codabar-1.png)
+![](images/codabar-1.svg)
 
 Codabar with alternative start/stop delimiters:
 
@@ -36,4 +36,4 @@ Options: altstartstop includetext
 Encoder: rationalizedCodabar
 ```
 
-![](images/codabar-2.png)
+![](images/codabar-2.svg)

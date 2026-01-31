@@ -37,4 +37,4 @@ Options: segments=4
 Encoder: databarexpandedstacked
 ```
 
-![](images/databarexpandedstacked-1.png)
+![](images/databarexpandedstacked-1.svg)

@@ -25,5 +25,5 @@ Options: includetext
 Encoder: code32
 ```
 
-![](images/code32-1.png)
+![](images/code32-1.svg)
 

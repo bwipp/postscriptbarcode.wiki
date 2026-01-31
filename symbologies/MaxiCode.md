@@ -38,7 +38,7 @@ Options: parse
 Encoder: maxicode
 ```
 
-![](images/maxicode-1.png)
+![](images/maxicode-1.svg)
 
 ```
 Data:    152382802^029840^029001^0291Z00004951^029UPSN^02906X610^029159^0291234567^0291/1^029^029Y^029634 ALPHA DR^029PITTSBURGH^029PA^029^004
@@ -46,7 +46,7 @@ Options: mode=2 parse
 Encoder: maxicode
 ```
 
-![](images/maxicode-2.png)
+![](images/maxicode-2.svg)
 
 ```
 Data:    ABC123^029840^029001^0291Z00004951^029UPSN^02906X610^029159^0291234567^0291/1^029^029Y^029634 ALPHA DR^029PITTSBURGH^029PA^029^004
@@ -54,7 +54,7 @@ Options: mode=3 parse
 Encoder: maxicode
 ```
 
-![](images/maxicode-3.png)
+![](images/maxicode-3.svg)
 
 ```
 Data:    [)>^03001^02996152382802^029840^029001^0291Z00004951^029UPSN^02906X610^029159^0291234567^0291/1^029^029Y^029634 ALPHA DR^029PITTSBURGH^029PA^029^004
@@ -62,4 +62,4 @@ Options: mode=2 parse
 Encoder: maxicode
 ```
 
-![](images/maxicode-4.png)
+![](images/maxicode-4.svg)

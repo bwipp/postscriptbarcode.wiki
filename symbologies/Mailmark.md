@@ -18,4 +18,4 @@ Options: type=29
 Encoder: mailmark
 ```
 
-![](images/mailmark-1.png)
+![](images/mailmark-1.svg)

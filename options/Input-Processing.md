@@ -60,7 +60,7 @@ Options: parse
 Encoder: datamatrix
 ```
 
-![](images/optparse.png)
+![](images/optparse.svg)
 
 ### parsefnc
 
@@ -78,5 +78,5 @@ Options: parsefnc includecheck
 Encoder: code93
 ```
 
-![](images/optparsefnc.png)
+![](images/optparsefnc.svg)
 

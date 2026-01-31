@@ -28,4 +28,4 @@ Options: includetext
 Encoder: itf14
 ```
 
-![](images/itf-14-1.png)
+![](images/itf-14-1.svg)

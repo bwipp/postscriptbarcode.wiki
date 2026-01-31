@@ -24,4 +24,4 @@ Options: includetext includecheck includecheckintext
 Encoder: iata2of5
 ```
 
-![](images/code25-2.png)
+![](images/code25-2.svg)

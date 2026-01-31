@@ -14,7 +14,7 @@ Options: includecheck
 Encoder: code93
 ```
 
-![](images/optincludecheck.png)
+![](images/optincludecheck.svg)
 
 ### includecheckintext
 
@@ -35,5 +35,5 @@ Options: includetext includecheckintext
 Encoder: royalmail
 ```
 
-![](images/optincludecheckintext.png)
+![](images/optincludecheckintext.svg)
 
