@@ -136,7 +136,8 @@ Encoder: azteccode
 
 ```
 Data:    Test
-Options: includetext alttext=Test layers=8 textxalign=offright textyalign=center textdirection=upward
+Options: includetext alttext=Test layers=8 textxalign=offright
+         textyalign=center textdirection=upward
 Encoder: azteccode
 ```
 
@@ -146,7 +147,8 @@ Encoder: azteccode
 
 ```
 Data:    Test
-Options: includetext alttext=Test layers=8 textxalign=offright textyalign=center textdirection=downward
+Options: includetext alttext=Test layers=8 textxalign=offright
+         textyalign=center textdirection=downward
 Encoder: azteccode
 ```
 

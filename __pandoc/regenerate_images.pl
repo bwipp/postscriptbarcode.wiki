@@ -53,6 +53,7 @@ for my $mdfile (@mdfiles) {
     # ```
     # Data:    ...
     # Options: ...
+    #          ... (continuation lines starting with whitespace)
     # Encoder: ...
     # ```
     # ... (possibly more code blocks)
@@ -61,8 +62,8 @@ for my $mdfile (@mdfiles) {
     while ($md =~ /
         ^Data:[ ]*(.+?)$
         .*?
-        ^Options:[ ]*(.*?)$
-        .*?
+        ^Options:[ ]*(.*?)
+        (?=^Encoder:)
         ^Encoder:[ ]*(\S+)
         .*?
         ^\!\[.*?\]\(images\/([^)]+)\.(?:svg|png)\)
@@ -73,8 +74,9 @@ for my $mdfile (@mdfiles) {
         my $encoder = $3;
         my $imgname = $4;
 
-        # Clean up whitespace
+        # Clean up whitespace and join continuation lines
         $data =~ s/^\s+|\s+$//g;
+        $options =~ s/\n\s+/ /g;  # Join continuation lines with space
         $options =~ s/^\s+|\s+$//g;
         $encoder =~ s/^\s+|\s+$//g;
 

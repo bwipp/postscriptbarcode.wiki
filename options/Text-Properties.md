@@ -141,7 +141,8 @@ Specify the gap between consecutive text lines.
 
 ```
 Data:    ABC123
-Options: includetext alttext=LINE~ONE|LINE~TWO alttextsubspace=~ alttextsplit=| textlinegaps=10
+Options: includetext alttext=LINE~ONE|LINE~TWO alttextsubspace=~
+         alttextsplit=| textlinegaps=10
 Encoder: code128
 ```
 
@@ -155,7 +156,9 @@ Extra text can be rendered above and to the left of the symbol (default) by sett
 
 ```
 Data:    Hello
-Options: version=8 includetext alttext=Hello extratext=SCAN~ME extratextsubspace=~ extratextfont=Helvetica-Bold extratextsize=8 extratextyoffset=6
+Options: version=8 includetext alttext=Hello extratext=SCAN~ME
+         extratextsubspace=~ extratextfont=Helvetica-Bold
+         extratextsize=8 extratextyoffset=6
 Encoder: qrcode
 ```
 
