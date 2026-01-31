@@ -6,9 +6,9 @@ Property                               | Options
 [Input processing](Input-Processing)   | parse, parsefnc
 [Symbol dimensions](Symbol-Dimensions) | height, width
 [Element properties](Element-Properties)   | inkspread, inkspreadh, inkspreadv, dotty
-[Text properties](Text-Properties)     | includetext, textfont, textsize, textgaps, alttext
-[Text positioning](Text-Positioning)   | textxalign, textyalign, textxoffset, textyoffset
+[Text properties](Text-Properties)     | includetext, textfont, textsize, textgaps, alttext, alttextsubspace, alttextsplit, alttextlinegaps, extratext, extratextfont, extratextsize, extratextgaps, extratextsubspace, extratextsplit, extratextlinegaps
+[Text positioning](Text-Positioning)   | textxalign, textyalign, textxoffset, textyoffset, textdirection, extratextxalign, extratextyalign, extratextxoffset, extratextyoffset, extratextdirection
 [Border properties](Border-Properties) | showborder, showbearer, borderwidth, borderleft, borderright, bordertop, borderbottom
-[Symbol colors](Symbol-Colors)         | barcolor, backgroundcolor, bordercolor, textcolor
-[EAN/UPC add-ons](EAN-UPC-Add-ons)     | addontextxoffset, addontextyoffset, addontextfont, addontextsize
+[Symbol colors](Symbol-Colors)         | barcolor, backgroundcolor, bordercolor, textcolor, extratextcolor
+[EAN/UPC add-ons](EAN-UPC-Add-ons)     | addontextfont, addontextsize, addontextxoffset, addontextyoffset
 [EAN/UPC guards](EAN-UPC-Guards)       | guardwhitespace, guardwidth, guardheight, guardleftpos, guardrightpos, guardleftypos, guardrightypos
