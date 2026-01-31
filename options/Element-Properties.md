@@ -55,7 +55,7 @@ For matrix barcodes, render the modules as dots rather than squares. The dot rad
 
 ```
 Data:    DOTTY
-Options: dotty inkspread=-0.25
+Options: dotty inkspread=-0.2 height=2 width=2
 Encoder: datamatrix
 ```
 
