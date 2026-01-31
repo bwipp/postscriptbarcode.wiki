@@ -40,14 +40,54 @@ Width of the border/bearers, in points.
 
 Custom gap between the left edge of the symbol and the border or bearer bars, in points.
 
+#### Example
+
+```
+Data:    Border
+Options: showborder borderleft=10
+Encoder: datamatrix
+```
+
+![](images/optborderleft.svg)
+
 ### borderright
 
 Custom gap between the right edge of the symbol and the border or bearer bars, in points.
+
+#### Example
+
+```
+Data:    Border
+Options: showborder borderright=10
+Encoder: datamatrix
+```
+
+![](images/optborderright.svg)
 
 ### bordertop
 
 Custom gap between the top edge of the symbol and the border or bearer bar, in points.
 
+#### Example
+
+```
+Data:    Border
+Options: showborder bordertop=10
+Encoder: datamatrix
+```
+
+![](images/optbordertop.svg)
+
 ### borderbottom
 
 Custom gap between the bottom edge of the symbol and the border or bearer bar, in points.
+
+#### Example
+
+```
+Data:    Border
+Options: showborder borderbottom=10
+Encoder: datamatrix
+```
+
+![](images/optborderbottom.svg)
