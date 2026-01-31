@@ -51,7 +51,7 @@ The font size of the text in points.
 
 ```
 Data:    SIZE
-Options: includetext textsize=20 textyoffset=-8
+Options: includetext textsize=20 textyoffset=-12
 Encoder: code39
 ```
 
@@ -141,7 +141,7 @@ Specify the gap between consecutive text lines.
 
 ```
 Data:    ABC123
-Options: includetext alttext=LINE~ONE|LINE~TWO alttextsubspace=~ alttextsplit=| textlinegaps=12
+Options: includetext alttext=LINE~ONE|LINE~TWO alttextsubspace=~ alttextsplit=| textlinegaps=10
 Encoder: code128
 ```
 
@@ -155,7 +155,7 @@ Extra text can be rendered above and to the left of the symbol (default) by sett
 
 ```
 Data:    Hello
-Options: version=10 extratext=SCAN~ME extratextsubspace=~ extratextfont=Helvetica-Bold extratextsize=8 extratextyoffset=6
+Options: version=8 extratext=SCAN~ME extratextsubspace=~ extratextfont=Helvetica-Bold extratextsize=8 extratextyoffset=6
 Encoder: qrcode
 ```
 
