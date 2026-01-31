@@ -10,8 +10,6 @@ Show human readable text for data in symbol.
 
 #### Example
 
-Display the text encoded in this Code 39 symbol:
-
 ```
 Data:    SEE ME
 Options: includetext
@@ -33,12 +31,10 @@ The PostScript font name for text.
 
 #### Example
 
-Customise the human readable text of this USPS POSTNET symbol
-
 ```
-Data:    64501
-Options: includetext textfont=Times-Roman textsize=9
-Encoder: postnet
+Data:    FONT
+Options: includetext textfont=Times-Roman
+Encoder: code39
 ```
 
 ![](images/opttextfont.png)
@@ -53,15 +49,13 @@ The font size of the text in points.
 
 #### Example
 
-Customise the human readable text of this USPS POSTNET symbol
-
 ```
-Data:    64501
-Options: includetext textfont=Times-Roman textsize=9
-Encoder: postnet
+Data:    SIZE
+Options: includetext textsize=14
+Encoder: code39
 ```
 
-![](images/opttextfont.png)
+![](images/opttextsize.png)
 
 ### textgaps
 
@@ -72,8 +66,6 @@ The inter-character spacing of the text.
 * This option should be used in combination with the **textxalign** option.
 
 #### Example
-
-Code 128 with widely spaced text:
 
 ```
 Data:    HELLO
@@ -91,42 +83,7 @@ Specify text to display other than what is provided in the data field.
 
 * This option should be used in combination with the **includetext** option.
 
-
-### alttextsubspace, extratextsubspace
-
-Specify a set of characters that will be replaced with spaces within the **alttext** and **extratext** values.
-
-#### Note
-
-* This option should be used in combination with the **alttext** and **extratext** options.
-
-
-### alttextsplit, extratextsplit
-
-Specify a character by which to split **alttext** and **extratext** into separate lines.
-
-#### Note
-
-* This option should be used in combination with the **alttext** and **extratext** options.
-
-
-### alttextlinegaps
-
-Specify the gap between consecutive alttext lines.
-
-#### Note
-
-* This option should be used in combination with the **alttextsplit** option.
-
-
-### extratext, extratextfont, extratextsize, extratextgaps, extratextlinegaps
-
-* Extra text can be rendered above and to the left of the symbol (default) by setting `extratext` option to it.
-* The formatting of the text can be specified using the `extratextfont`, `extratextsize`, `extratextgaps` and `extratextlinegaps` options, which function the same as their `textfont`, `textsize` and `textgaps` analogues.
-
 #### Example
-
-Code 128 with custom human readable text:
 
 ```
 Data:    ABC123
@@ -136,9 +93,65 @@ Encoder: code128
 
 ![](images/optalttext.png)
 
+### alttextsubspace
+
+Specify a set of characters that will be replaced with spaces within the **alttext** value.
+
+#### Note
+
+* This option should be used in combination with the **alttext** option.
+
 #### Example
 
-QR Code with extra text above the symbol:
+```
+Data:    ABC123
+Options: includetext alttext=WITH~SPACES alttextsubspace=~
+Encoder: code128
+```
+
+![](images/optalttextsubspace.png)
+
+### alttextsplit
+
+Specify a character by which to split **alttext** into separate lines.
+
+#### Note
+
+* This option should be used in combination with the **alttext** option.
+
+#### Example
+
+```
+Data:    ABC123
+Options: includetext alttext=LINE~ONE|LINE~TWO alttextsubspace=~ alttextsplit=|
+Encoder: code128
+```
+
+![](images/optalttextsplit.png)
+
+### alttextlinegaps
+
+Specify the gap between consecutive alttext lines.
+
+#### Note
+
+* This option should be used in combination with the **alttextsplit** option.
+
+#### Example
+
+```
+Data:    ABC123
+Options: includetext alttext=LINE~ONE|LINE~TWO alttextsubspace=~ alttextsplit=| alttextlinegaps=12
+Encoder: code128
+```
+
+![](images/optalttextlinegaps.png)
+
+### extratext
+
+Extra text can be rendered above and to the left of the symbol (default) by setting `extratext` option to it.
+
+#### Example
 
 ```
 Data:    Hello
@@ -148,14 +161,10 @@ Encoder: qrcode
 
 ![](images/optextratext.png)
 
-#### Example
+### extratextfont, extratextsize, extratextgaps
 
-Code 128 with multi-line text:
+The formatting of extra text can be specified using the `extratextfont`, `extratextsize` and `extratextgaps` options, which function the same as their `textfont`, `textsize` and `textgaps` analogues.
 
-```
-Data:    ABC123
-Options: includetext alttext=LINE~ONE|LINE~TWO alttextsubspace=~ alttextsplit=| alttextlinegaps=10
-Encoder: code128
-```
+### extratextsubspace, extratextsplit, extratextlinegaps
 
-![](images/optalttextsplit.png)
+Extra text supports the same substitution and line splitting options as alttext via `extratextsubspace`, `extratextsplit` and `extratextlinegaps`.
