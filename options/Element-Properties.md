@@ -1,6 +1,6 @@
 ## Element Properties
 
-These are options that allow you to compensate for print gain or print loss resulting from the properties of the printing process or substrate. 
+These are options that allow you to compensate for print gain or print loss resulting from the properties of the printing process or substrate.
 
 ### inkspread
 
@@ -15,8 +15,6 @@ For MaxiCode, the amount by which the reduce the width and height of hexagons to
 * Negative values will increase the bar width.
 
 #### Example
-
-Code 39 for a printer with very runny ink:
 
 ```
 Data:    TEZ
@@ -38,26 +36,7 @@ Note: inkspreadh is most useful for stacked-linear type barcodes such as PDF417 
 
 For matrix barcodes, the amount by which the reduce the height of dark modules to compensate for inkspread, in points.
 
-
-### dotty
-
-For matrix barcodes, render the modules as dots rather than squares. The dot radius can be adjusted using the **inkspread** option.
-
 #### Example
-
-Data Matrix rendered with circular modules:
-
-```
-Data:    DOTTY
-Options: dotty inkspread=-0.25
-Encoder: datamatrix
-```
-
-![](images/optdotty.png)
-
-#### Example
-
-Ultracode with vertical inkspread compensation:
 
 ```
 Data:    Test
@@ -66,3 +45,18 @@ Encoder: ultracode
 ```
 
 ![](images/optinkspreadv.png)
+
+
+### dotty
+
+For matrix barcodes, render the modules as dots rather than squares. The dot radius can be adjusted using the **inkspread** option.
+
+#### Example
+
+```
+Data:    DOTTY
+Options: dotty inkspread=-0.25
+Encoder: datamatrix
+```
+
+![](images/optdotty.png)
