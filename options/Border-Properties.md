@@ -44,7 +44,7 @@ Custom gap between the left edge of the symbol and the border or bearer bars, in
 
 ```
 Data:    Border
-Options: showborder borderleft=10
+Options: showborder borderwidth=1 borderleft=10
 Encoder: datamatrix
 ```
 
@@ -58,7 +58,7 @@ Custom gap between the right edge of the symbol and the border or bearer bars, i
 
 ```
 Data:    Border
-Options: showborder borderright=10
+Options: showborder borderwidth=1 borderright=10
 Encoder: datamatrix
 ```
 
@@ -72,7 +72,7 @@ Custom gap between the top edge of the symbol and the border or bearer bar, in p
 
 ```
 Data:    Border
-Options: showborder bordertop=10
+Options: showborder borderwidth=1 bordertop=10
 Encoder: datamatrix
 ```
 
@@ -86,7 +86,7 @@ Custom gap between the bottom edge of the symbol and the border or bearer bar, i
 
 ```
 Data:    Border
-Options: showborder borderbottom=10
+Options: showborder borderwidth=1 borderbottom=10
 Encoder: datamatrix
 ```
 
