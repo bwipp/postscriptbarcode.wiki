@@ -68,7 +68,7 @@ The horizontal position of the text in points relative to the leftmost bar or mo
 
 ```
 Data:    TEST
-Options: includetext textxoffset=-20
+Options: includetext textxoffset=-40
 Encoder: code39
 ```
 
@@ -82,7 +82,7 @@ The vertical position of the text in points relative to the base of the bars or 
 
 ```
 Data:    TEST
-Options: includetext textyoffset=-10
+Options: includetext textyoffset=-20
 Encoder: code39
 ```
 
