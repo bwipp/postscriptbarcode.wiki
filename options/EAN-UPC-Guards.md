@@ -1,40 +1,90 @@
 ## EAN-UPC Guards
 
+These options control the whitespace guards (quiet zone indicators) for EAN/UPC barcodes.
+
 ### guardwhitespace
 
 Display whitespace guards.
 
 #### Example
 
-ISBN-13 with tiny whitespace guard:
-
 ```
-Data:    978-1-873671-00
-Options: includetext guardwhitespace guardwidth=3 guardheight=3
-Encoder: isbn
+Data:    5012345678900
+Options: includetext guardwhitespace
+Encoder: ean13
 ```
 
-![](images/optguardsize.svg)
+![](images/optguardwhitespace.svg)
 
 ### guardwidth
 
 Width of the whitespace guards, in points.
 
+#### Example
+
+```
+Data:    5012345678900
+Options: includetext guardwhitespace guardwidth=6
+Encoder: ean13
+```
+
+![](images/optguardwidth.svg)
+
 ### guardheight
 
 Height of the whitespace guards, in points.
+
+#### Example
+
+```
+Data:    5012345678900
+Options: includetext guardwhitespace guardheight=15
+Encoder: ean13
+```
+
+![](images/optguardheight.svg)
 
 ### guardleftpos
 
 Override the default horizontal position of the left whitespace guard.
 
+#### Example
+
+```
+Data:    5012345678900
+Options: includetext guardwhitespace guardleftpos=10
+Encoder: ean13
+```
+
+![](images/optguardleftpos.svg)
+
 ### guardrightpos
 
 Override the default horizontal position of the right whitespace guard.
 
+#### Example
+
+```
+Data:    5012345678900
+Options: includetext guardwhitespace guardrightpos=10
+Encoder: ean13
+```
+
+![](images/optguardrightpos.svg)
+
 ### guardleftypos
 
 Override the default vertical position of the left whitespace guard.
+
+#### Example
+
+```
+Data:    5012345678900
+Options: includetext guardwhitespace guardleftypos=20
+Encoder: ean13
+```
+
+![](images/optguardleftypos.svg)
 
 ### guardrightypos
 
@@ -42,12 +92,10 @@ Override the default vertical position of the right whitespace guard.
 
 #### Example
 
-EAN-8 with very mangled whitespace guards:
-
 ```
-Data:    95200002
-Options: includetext guardwhitespace guardleftpos=14 guardrightpos=7 guardleftypos=15 guardrightypos=4
-Encoder: ean8
+Data:    5012345678900
+Options: includetext guardwhitespace guardrightypos=20
+Encoder: ean13
 ```
 
-![](images/optguardpos.svg)
+![](images/optguardrightypos.svg)
