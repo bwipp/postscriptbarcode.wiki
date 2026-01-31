@@ -69,7 +69,7 @@ The inter-character spacing of the text.
 
 ```
 Data:    HELLO
-Options: includetext textxalign=center textgaps=10
+Options: includetext textxalign=center textgaps=15
 Encoder: code128
 ```
 
