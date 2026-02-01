@@ -163,7 +163,7 @@ SVG_IMAGES = $(wildcard images/*.svg)
 
 PDF_DOCS         = $(PANDOC_DIR)/barcodewriter.pdf
 HTML_DOCS        = $(PANDOC_DIR)/barcodewriter.html
-PST_BARCODE_DOCS = $(PANDOC_DIR)/pst-barcode-symbologies.tex
+PST_BARCODE_DOCS = $(PANDOC_DIR)/pst-barcode-doc.tex
 
 cleanlist += $(PDF_DOCS) $(HTML_DOCS) $(PST_BARCODE_DOCS)
 
