@@ -215,12 +215,13 @@ $(HTML_DOCS): $(MD_FILES) $(SVG_IMAGES) $(PANDOC_TEMPLATE_HTML) $(INTRO_FILE_HTM
 	  $(MD_FILES)
 
 $(PST_BARCODE_DOCS): $(REF_FILES) $(PDF_IMAGES) $(PANDOC_TEMPLATE_PST_BARCODE) $(FILTER_LINKS) $(FILTER_IMAGES) $(FILTER_SHIELDS)
-	pandoc \
-	  -f gfm -t latex \
-	  --data-dir=$(PANDOC_DIR) --template $(notdir $(PANDOC_TEMPLATE_PST_BARCODE)) \
-	  --lua-filter=$(FILTER_LINKS) \
-	  --lua-filter=$(FILTER_IMAGES) \
-	  --lua-filter=$(FILTER_SHIELDS) \
-	  --top-level-division=section \
-	  -o $@ \
-	  $(REF_FILES)
+	docker run --rm -v "$(CURDIR):/data" -w /data pandoc/latex:2.9 \
+	  pandoc \
+	    -f gfm -t latex \
+	    --data-dir=$(PANDOC_DIR) --template $(notdir $(PANDOC_TEMPLATE_PST_BARCODE)) \
+	    --lua-filter=$(FILTER_LINKS) \
+	    --lua-filter=$(FILTER_IMAGES) \
+	    --lua-filter=$(FILTER_SHIELDS) \
+	    --top-level-division=section \
+	    -o $@ \
+	    $(REF_FILES)
