@@ -42,7 +42,8 @@ For example:
 %
 %  Reference the colours by their name
 %
-10 10 moveto (Lick me) (backgroundcolor=_poisonink) /qrcode /uk.co.terryburton.bwipp findresource exec
+10 10 moveto (Lick me) (backgroundcolor=_poisonink) /qrcode
+/uk.co.terryburton.bwipp findresource exec
 
 ...
 
