@@ -12,8 +12,9 @@
 
 PANDOC_DIR = __pandoc
 
-PANDOC_TEMPLATE_LATEX = $(PANDOC_DIR)/templates/template.latex
-PANDOC_TEMPLATE_HTML  = $(PANDOC_DIR)/templates/template.html
+PANDOC_TEMPLATE_LATEX       = $(PANDOC_DIR)/templates/template.latex
+PANDOC_TEMPLATE_HTML        = $(PANDOC_DIR)/templates/template.html
+PANDOC_TEMPLATE_PST_BARCODE = $(PANDOC_DIR)/templates/template-pst-barcode.latex
 
 INTRO_FILE_LATEX = $(PANDOC_DIR)/__introduction.latex
 INTRO_FILE_HTML  = $(PANDOC_DIR)/__introduction.html
@@ -160,21 +161,27 @@ endef
 PDF_IMAGES = $(wildcard images/*.pdf)
 SVG_IMAGES = $(wildcard images/*.svg)
 
-PDF_DOCS  = $(PANDOC_DIR)/barcodewriter.pdf
-HTML_DOCS = $(PANDOC_DIR)/barcodewriter.html
+PDF_DOCS         = $(PANDOC_DIR)/barcodewriter.pdf
+HTML_DOCS        = $(PANDOC_DIR)/barcodewriter.html
+PST_BARCODE_DOCS = $(PANDOC_DIR)/pst-barcode-symbologies.tex
 
-cleanlist += $(PDF_DOCS) $(HTML_DOCS)
+cleanlist += $(PDF_DOCS) $(HTML_DOCS) $(PST_BARCODE_DOCS)
 
 #------------------------------------------------------------
 
-.PHONY : all clean pdf html
-
+.PHONY: all
 all: pdf html
 
+.PHONY: pdf
 pdf: $(PDF_DOCS)
 
+.PHONY: html
 html: $(HTML_DOCS)
 
+.PHONY: pst-barcode-docs
+pst-barcode-docs: $(PST_BARCODE_DOCS)
+
+.PHONY: clean
 clean:
 	$(RM) $(cleanlist)
 
@@ -206,3 +213,14 @@ $(HTML_DOCS): $(MD_FILES) $(SVG_IMAGES) $(PANDOC_TEMPLATE_HTML) $(INTRO_FILE_HTM
 	  --self-contained \
 	  -o $@ \
 	  $(MD_FILES)
+
+$(PST_BARCODE_DOCS): $(REF_FILES) $(PDF_IMAGES) $(PANDOC_TEMPLATE_PST_BARCODE) $(FILTER_LINKS) $(FILTER_IMAGES) $(FILTER_SHIELDS)
+	pandoc \
+	  -f gfm -t latex \
+	  --data-dir=$(PANDOC_DIR) --template $(notdir $(PANDOC_TEMPLATE_PST_BARCODE)) \
+	  --lua-filter=$(FILTER_LINKS) \
+	  --lua-filter=$(FILTER_IMAGES) \
+	  --lua-filter=$(FILTER_SHIELDS) \
+	  --top-level-division=section \
+	  -o $@ \
+	  $(REF_FILES)
