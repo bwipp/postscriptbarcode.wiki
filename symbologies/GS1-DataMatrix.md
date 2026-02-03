@@ -5,7 +5,7 @@
 Variants:
 
 * [GS1 DataMatrix Rectangular](#gs1-datamatrix-rectangular) is equivalent to using `format=rectangle`.
-* [GS1 Digital Link DataMatrix](GS1-Digital-Link-Data-Matrix) encodes GS1 data as a Digital Link URI.
+* [GS1 Digital Link Data Matrix](GS1-Digital-Link-Data-Matrix) encodes GS1 data as a Digital Link URI.
 
 Standards: ISO/IEC 16022, ANSI/AIM BC11 ISS, GS1 General Specifications.
 
