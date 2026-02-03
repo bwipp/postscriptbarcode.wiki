@@ -48,9 +48,9 @@ With full AI extraction into multiline HRI:
 
 ```
 Data:    https://id.gs1.org/01/09521234543213/10/ABC123/21/12345
-Options: includetext alttext=(01)~09521234543213|(10)~ABC123|(21)~12345
+Options: includetext alttext=GTIN~~~~~~(01)~09521234543213|BATCH/LOT~(10)~ABC123|SERIAL~~~~(21)~12345
          alttextsubspace=~ alttextsplit=| textxalign=offright textxoffset=5
-         textyalign=center
+         textyalign=center textfont=Courier
 Encoder: gs1dldatamatrix
 ```
 
