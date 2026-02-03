@@ -45,3 +45,13 @@ Encoder: gs1dlqrcode
 ![](images/gs1dlqrcode-2.svg)
 
 Note: By default, the HRI displays only the primary key extracted from the Digital Link URI.
+
+With a "P.o.S. ready" brand:
+
+```
+Data:    https://id.gs1.org/01/09521234543213/22/ABC%2d123?99=XYZ%2f987
+Options: includetext extratext=P.o.S.~ready extratextsubspace=~ extratextsize=7
+Encoder: gs1dlqrcode
+```
+
+![](images/gs1dlqrcode-3.svg)
