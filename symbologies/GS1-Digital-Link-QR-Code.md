@@ -46,6 +46,18 @@ Encoder: gs1dlqrcode
 
 Note: By default, the HRI displays only the primary key extracted from the Digital Link URI.
 
+With full AI extraction into multiline HRI:
+
+```
+Data:    https://id.gs1.org/01/09521234543213/22/ABC%2d123?99=XYZ%2f987
+Options: includetext alttext=(01)~09521234543213|(22)~ABC-123|(99)~XYZ/987
+         alttextsubspace=~ alttextsplit=| textxalign=offright textxoffset=5
+         textyalign=center
+Encoder: gs1dlqrcode
+```
+
+![](images/gs1dlqrcode-4.svg)
+
 With a "P.o.S. ready" brand:
 
 ```
