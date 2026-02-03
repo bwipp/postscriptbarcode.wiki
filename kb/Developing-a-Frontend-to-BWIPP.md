@@ -164,16 +164,20 @@ sub hexify {
 }
 ```
 
-#### Generating cropped images via EPS
+#### Generating images with quiet zones
 
-Frontends often have a requirement to render an cropped image file (vector or bitmap) based on the PostScript description of the symbol.
+Frontends often have a requirement to render an image file (vector or bitmap) based on the PostScript description of the symbol. The image should include the barcode's quiet zone (the required white space surrounding the symbol).
 
-One approach is to create an EPS file that includes a BoundingBox description. It is usual to derive the BoundingBox using a dedicated pass over the PostScript with GhostScript's "bbox" driver.
+One approach is to create an EPS file that includes a BoundingBox description. It is usual to derive the BoundingBox using a dedicated pass over the PostScript with GhostScript's "bbox" driver. To include quiet zones, configure BWIPP to render a white background via its global context, and instruct GhostScript's bbox device to treat white as opaque.
 
 Start by populating a basic PostScript template from the user input:
 
 ```
 %!PS
+currentglobal true setglobal
+/uk.co.terryburton.bwipp.global_ctx 100 dict def
+uk.co.terryburton.bwipp.global_ctx /default_backgroundcolor (FFFFFF) put
+setglobal
 [% BWIPP_resources %]
 0 0 moveto
 [% hexify($DAT) %] [% hexify($OPT) %] [% hexify($ENC) %] cvn
@@ -185,9 +189,10 @@ Process the populated template (`in.ps`) with the `bbox` device to extract the b
 
     PAGE_OFFSET=3000
     gs -dSAFER -dQUIET -dNOPAUSE -dBATCH -sDEVICE=bbox \
-        -c "<</PageOffset [$PAGE_OFFSET $PAGE_OFFSET]>> setpagedevice" -f in.ps 
+        -c "<</PageOffset [$PAGE_OFFSET $PAGE_OFFSET] /WhiteIsOpaque true>> setpagedevice" \
+        -f in.ps
 
-Note: `PAGE_OFFSET` is an arbitrarily large value sufficient to force the entire symbol into the first quadrant due to deficiencies in GhostScript's `bbox` driver.
+Note: `PAGE_OFFSET` is an arbitrarily large value sufficient to force the entire symbol into the first quadrant due to deficiencies in GhostScript's `bbox` driver. `WhiteIsOpaque` ensures that the white background rendered by BWIPP is included in the bounding box.
 
 The output will be of the form:
 
@@ -212,13 +217,17 @@ Finally, create an EPS file by populating a template such as the one below from 
 [% BWIPP_resources_with_DSC_comments %]
 %%EndProlog
 %%Page: 1 1
-[% $T_X %] [% $T_Y %] moveto
+[% $T_X %] [% $T_Y %] translate
+gsave 1 setgray clippath fill grestore
+0 0 moveto
 [% hexify($DAT) %] [% hexify($OPT) %] [% hexify($ENC) %] cvn
 /uk.co.terryburton.bwipp findresource exec
 showpage
 %%Trailer
 %%EOF
 ```
+
+Note: The `gsave 1 setgray clippath fill grestore` line fills the page with white before drawing the barcode, ensuring an opaque background in vector output formats.
 
 This EPS could now be rendered to a vector format such as PDF with something like:
 
@@ -231,3 +240,5 @@ Or to a bitmap format such as PNG with something like:
     gs -dSAFER -dQUIET -dNOPAUSE -dBATCH -sDEVICE=png16m \
         "-dDEVICEWIDTHPOINTS=$WID" "-dDEVICEHEIGHTPOINTS=$HEI" -r288 \
         -dTextAlphaBits=4 -dGraphicsAlphaBits=1 -sOutputFile=out.png in.eps
+
+Note: To generate images cropped tightly to the barcode content (without quiet zones), omit the global context setup for `default_backgroundcolor`, remove `/WhiteIsOpaque true` from the bbox device configuration, and remove the white fill line from the EPS template.
