@@ -167,6 +167,12 @@ Full | Micro
 | [![GS1 QR Code](images/gs1qrcode-1.svg)](GS1-QR-Code) |
 | --- |
 
+[GS1 Digital Link QR Code](GS1-Digital-Link-QR-Code)
+----------------------------------------------------
+
+| [![GS1 Digital Link QR Code](images/gs1dlqrcode-1.svg)](GS1-Digital-Link-QR-Code) |
+| --- |
+
 [Swiss QR Code](Swiss-QR-Code)
 ------------------------------
 
@@ -186,6 +192,12 @@ Data Matrix (ECC 200), Data Matrix Rectangular, Data Matrix Rectangular Extensio
 ----------------------------------
 
 | [![GS1 DataMatrix](images/gs1datamatrix-1.svg)](GS1-DataMatrix) |
+| --- |
+
+[GS1 Digital Link Data Matrix](GS1-Digital-Link-Data-Matrix)
+------------------------------------------------------------
+
+| [![GS1 Digital Link Data Matrix](images/gs1dldatamatrix-1.svg)](GS1-Digital-Link-Data-Matrix) |
 | --- |
 
 [Aztec Code](Aztec-Code)
