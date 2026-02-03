@@ -43,3 +43,5 @@ Encoder: gs1dlqrcode
 ```
 
 ![](images/gs1dlqrcode-2.svg)
+
+Note: By default, the HRI displays only the primary key extracted from the Digital Link URI.

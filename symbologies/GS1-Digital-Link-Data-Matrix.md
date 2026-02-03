@@ -41,3 +41,5 @@ Encoder: gs1dldatamatrix
 ```
 
 ![](images/gs1dldatamatrix-2.svg)
+
+Note: By default, the HRI displays only the primary key extracted from the Digital Link URI.
