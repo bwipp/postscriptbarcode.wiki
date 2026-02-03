@@ -33,7 +33,7 @@ Encoder: gs1datamatrix
 
 ![](images/gs1datamatrix-1.svg)
 
-### GS1 Data Matrix Rectangular
+### GS1 DataMatrix Rectangular
 
 GTIN _9521234543213_; Expiration date; Batch; Ship to location:
 
