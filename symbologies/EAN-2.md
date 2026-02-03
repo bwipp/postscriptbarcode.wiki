@@ -2,7 +2,9 @@
 
 **EAN-2** is the two-digit add-on code that accompanies a EAN-13 or UPC type barcode symbol such as an [ISBN](ISBN) or [ISSN](ISSN).
 
-Also known as: Two-Digit Add-On, Two-Digit Supplement, UPC-2
+Also known as: Two-Digit Add-On, Two-Digit Supplement, UPC-2.
+
+Standards: ISO/IEC 15420, GS1 General Specifications.
 
 Note: The use of a two-digit add-on with EAN-8 is not defined by any symbology standard.
 
@@ -14,7 +16,9 @@ _Deprecated._ Standalone use of the EAN-2 encoder is discouraged. It is better t
 * The data field must contain two digits.
 * The **includetext** option should normally be supplied.
 
-#### Example
+#### Examples
+
+A standalone two-digit add-on:
 
 ```
 Data:    05

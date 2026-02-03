@@ -4,6 +4,8 @@
 
 Also known as: Pharmazentralnummer.
 
+Standards: IFA Coding System PZN.
+
 Variants:
 
 * PZN7 is the seven-digit format.

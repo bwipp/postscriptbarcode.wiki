@@ -13,3 +13,15 @@ Variants:
 
 * The data consists of any number of digits.
 * The **includecheck** option calculates the check digit.
+
+#### Examples
+
+A symbol with a check digit:
+
+```
+Data:    01234567
+Options: includetext includecheck includecheckintext
+Encoder: datalogic2of5
+```
+
+![](images/datalogic2of5.svg)

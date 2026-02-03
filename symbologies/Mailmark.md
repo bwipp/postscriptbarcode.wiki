@@ -2,7 +2,7 @@
 
 **Royal Mail Mailmark** is an implementation of the [Data Matrix](Data-Matrix) (ECC 200) barcode symbology for application within the Royal Mail postal system.
 
-Standards: Royal Mail Mailmark Barcode Definition Document
+Standards: Royal Mail Mailmark Barcode Definition Document.
 
 #### Data and Options
 
@@ -10,7 +10,9 @@ Standards: Royal Mail Mailmark Barcode Definition Document
 * Note: Due to the fixed-length field format of the message data it is important to carefully preserve spaces in the data field.
 * The mandatory **type** option is used to specify the size of the symbol, either `7`, `9` or `29`.
 
-#### Example
+#### Examples
+
+A type 29 (144x144) symbol:
 
 ```
 Data:    JGB 012100123412345678AB19XY1A 0             www.xyz.com

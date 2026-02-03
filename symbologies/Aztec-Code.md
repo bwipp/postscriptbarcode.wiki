@@ -4,7 +4,7 @@
 
 Variants:
 
-* [Compact Aztec Code](Compact-Aztec-Code) is a reduced form of of Aztec Code used in applications where the space for the symbol is restricted.
+* [Compact Aztec Code](Compact-Aztec-Code) is a reduced form of Aztec Code used in applications where the space for the symbol is restricted.
 * [Aztec Runes](Aztec-Runes) are a set of small barcode symbols that are used for special applications.
 
 Standards: ISO/IEC 24778, ANSI/AIM BC13 - ISS Aztec Code.
@@ -26,6 +26,8 @@ Standards: ISO/IEC 24778, ANSI/AIM BC13 - ISS Aztec Code.
 
 #### Examples
 
+A symbol with a fixed number of layers:
+
 ```
 Data:    ABC123
 Options: layers=3
@@ -33,6 +35,8 @@ Encoder: azteccode
 ```
 
 ![](images/aztec-2.svg)
+
+A compact symbol using raw bitstream input:
 
 ```
 Data:    00100111001000000101001101111000010100111100101000000110
@@ -42,7 +46,7 @@ Encoder: azteccode
 
 ![](images/aztec-4.svg)
 
-Symbol with additional error correction characters:
+A symbol with additional error correction characters:
 
 ```
 Data:    TEST

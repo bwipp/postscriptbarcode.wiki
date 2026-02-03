@@ -2,7 +2,7 @@
 
 **Code 2 of 5** is a simple low density numeric barcode symbology.
 
-Also known as: Code 25, Industrial 2 of 5, Standard 2 of 5
+Also known as: Code 25, Industrial 2 of 5, Standard 2 of 5.
 
 Variants:
 
@@ -25,9 +25,11 @@ Variants:
 
 #### Examples
 
+A basic symbol:
+
 ```
 Data:    01234567
-Options: 
+Options:
 Encoder: code2of5
 ```
 

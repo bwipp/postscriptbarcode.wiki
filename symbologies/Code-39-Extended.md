@@ -20,6 +20,8 @@ Standards: ISO/IEC 16388, ANSI/AIM BC1 - USS Code 39, BS EN 800.
 
 #### Examples
 
+A symbol encoding lowercase and special characters:
+
 ```
 Data:    Code39 Ext!
 Options: includetext includecheck
@@ -27,6 +29,8 @@ Encoder: code39ext
 ```
 
 ![](images/code39ext-1.svg)
+
+A symbol using the parse option to encode a _GS_ control character:
 
 ```
 Data:    Code39^029Extended

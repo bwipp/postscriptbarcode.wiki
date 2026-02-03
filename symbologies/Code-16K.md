@@ -2,7 +2,7 @@
 
 The **Code 16K** barcode symbology is 2D stacked-linear barcode that can encode full 256 character extended-ASCII with the use of the _FNC4_ shift character.
 
-Also known as: USS-16K
+Also known as: USS-16K.
 
 Standards: ANSI/AIM BC7 - USS Code 16K, BS EN 12323.
 
@@ -24,13 +24,17 @@ Standards: ANSI/AIM BC7 - USS Code 16K, BS EN 12323.
 
 #### Examples
 
+A basic symbol:
+
 ```
 Data:    Abcd-1234567890-wxyZ
-Options: 
+Options:
 Encoder: code16k
 ```
 
 ![](images/code16k-1.svg)
+
+A symbol with a fixed number of rows:
 
 ```
 Data:    Code 16K
@@ -39,6 +43,8 @@ Encoder: code16k
 ```
 
 ![](images/code16k-2.svg)
+
+A symbol with custom row and separator heights:
 
 ```
 Data:    Tall bars, fat separators

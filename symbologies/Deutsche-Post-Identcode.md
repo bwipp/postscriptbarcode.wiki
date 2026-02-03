@@ -4,6 +4,8 @@
 
 Also known as: DHL Identcode.
 
+Standards: Deutsche Post AG Identcode.
+
 #### Data and Options
 
 * The data consists of a consecutive string of eleven or twelve digits consisting of:
@@ -13,9 +15,9 @@ Also known as: DHL Identcode.
   * One-digit check digit (may be omitted)
 * If eleven digits are supplied then the check digit is calculated automatically. Otherwise the provided check digit will be verified.
 
-#### Example
+#### Examples
 
-Identical symbols, input provided with an without a check digit:
+Identical symbols, input provided with and without a check digit:
 
 ```
 Data:    563102430313

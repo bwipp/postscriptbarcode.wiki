@@ -18,6 +18,8 @@ Standards: ANSI/AIM BC5 - USS Code 93, ITS 93i.
 
 #### Examples
 
+A symbol encoding lowercase and special characters:
+
 ```
 Data:    Code93Ext!
 Options: includecheck
@@ -25,6 +27,8 @@ Encoder: code93ext
 ```
 
 ![](images/code93ext-1.svg)
+
+A symbol using the parse option to encode a _GS_ control character:
 
 ```
 Data:    Code93^029Extended

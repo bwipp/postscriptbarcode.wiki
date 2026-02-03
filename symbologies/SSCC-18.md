@@ -14,7 +14,7 @@ Standards: ISO/IEC 15417, ANSI/AIM BC4-1999 ISS, BS EN 799, GS1 General Specific
 * Arbitrary spacing may be placed between the digits to format the human readable text without interfering with the encoded data.
 * If seventeen digits of primary data are supplied then the check digit is calculated automatically. Otherwise the provided check digit will be verified.
 
-#### Example
+#### Examples
 
 Identical symbols, input provided with and without a check digit:
 

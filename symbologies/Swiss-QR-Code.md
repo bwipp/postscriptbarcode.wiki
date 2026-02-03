@@ -2,7 +2,7 @@
 
 **Swiss QR Code** is a variant of the [QR Code](QR-Code) barcode symbology for use with the QR-bill application supporting Swiss payments.
 
-Standards: Swiss Implementation Guidelines QR-bill, ISO/IEC 18004, ITS - QR Code
+Standards: Swiss Implementation Guidelines QR-bill, ISO/IEC 18004, ITS - QR Code.
 
 #### Data and Options
 
@@ -20,7 +20,9 @@ issues such as pixel grazing are insignificant. Therefore, unlike most other
 encoders, we do not pick a fixed module width to assist with grid fitting but
 rather ensure that the image is scaled to a fixed size, per the specification.
 
-#### Example
+#### Examples
+
+A QR-bill payment with structured creditor reference:
 
 ```
 Data:

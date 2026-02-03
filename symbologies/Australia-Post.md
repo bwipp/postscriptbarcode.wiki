@@ -2,6 +2,10 @@
 
 The **Australia Post 4 State Customer Code** is a barcode used by the Australian Postal Service to encode the data on letter mail.
 
+Also known as: 4SCC, 4 State Customer Code.
+
+Standards: Australia Post Customer Barcode Technical Specifications.
+
 #### Data and Options
 
 * The first two characters of the data field are digits used to specify the mandatory FCC type of the symbols, either:

@@ -5,6 +5,7 @@
 Variants:
 
 * [GS1 Data Matrix Rectangular](#gs1-data-matrix-rectangular) is equivalent to using `format=rectangle`.
+* [GS1 Digital Link DataMatrix](GS1-Digital-Link-Data-Matrix) encodes GS1 data as a Digital Link URI.
 
 Standards: ISO/IEC 16022, ANSI/AIM BC11 ISS, GS1 General Specifications.
 
@@ -20,7 +21,9 @@ Standards: ISO/IEC 16022, ANSI/AIM BC11 ISS, GS1 General Specifications.
   * With `format=rectangle`: _8x18_, _8x32_, _12x26_, _12x36_, _16x36_, _16x48_
 * If **columns**, **rows** and **version** are unspecified the encoder will default to creating a symbol of the specified **format** that is the minimum size to represent the given data.
 
-#### Example
+#### Examples
+
+GTIN _9521234543213_; Weight _0.123kg_:
 
 ```
 Data:    (01)09521234543213(3103)000123
@@ -31,6 +34,8 @@ Encoder: gs1datamatrix
 ![](images/gs1datamatrix-1.svg)
 
 ### GS1 Data Matrix Rectangular
+
+GTIN _9521234543213_; Expiration date; Batch; Ship to location:
 
 ```
 Data:    (01)09521234543213(17)120508(10)ABCD1234(410)9501101020917

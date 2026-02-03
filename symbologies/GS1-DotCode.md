@@ -2,6 +2,10 @@
 
 **GS1 DotCode** is an implementation of the [DotCode](DotCode) barcode symbology with [GS1 formatted](GS1-Application-Identifier-Standard-Format) data.
 
+Variants:
+
+* [DotCode](DotCode) is the base symbology without GS1-specific formatting.
+
 Standards: AIM - ISS DotCode, GS1 General Specifications.
 
 #### Data and Options
@@ -14,6 +18,8 @@ Standards: AIM - ISS DotCode, GS1 General Specifications.
 * _Deprecated: Use only if performance is a concern._ The **fast** option is used to enable the optional high-speed symbol masking algorithm.
 
 #### Examples
+
+TPX _5vBZIF%!<B;?oa%_; GTIN _9521234543213_; Production date/time:
 
 ```
 Data:    (235)5vBZIF%!<B;?oa%(01)09521234543213(8008)19052001

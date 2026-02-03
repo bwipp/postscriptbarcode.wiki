@@ -21,6 +21,8 @@ Standards: AIM ISS - Ultracode.
 
 #### Examples
 
+A symbol with increased error correction:
+
 ```
 Data:    Nice colours!
 Options: eclevel=EC3

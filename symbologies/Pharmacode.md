@@ -2,7 +2,7 @@
 
 **Pharmacode** is a binary barcode symbology that is used by the Pharmaceutical industry.
 
-Also known as: Pharmaceutical Binary Code. Laetus Code.
+Also known as: Pharmaceutical Binary Code, Laetus Code.
 
 Variants:
 
@@ -15,6 +15,8 @@ Variants:
 
 #### Examples
 
+A basic symbol:
+
 ```
 Data:    117480
 Options:
@@ -23,7 +25,7 @@ Encoder: pharmacode
 
 ![](images/pharmacode-1.svg)
 
-Pharmacode with custom bar widths:
+A symbol with custom bar widths:
 
 ```
 Data:    117480

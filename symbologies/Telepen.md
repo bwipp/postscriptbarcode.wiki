@@ -19,6 +19,8 @@ Standards: USS Telepen.
 
 #### Examples
 
+A basic symbol:
+
 ```
 Data:    Telepen
 Options: includetext
@@ -26,6 +28,8 @@ Encoder: telepen
 ```
 
 ![](images/telepen-1.svg)
+
+A symbol using the parse option to encode a carriage return:
 
 ```
 Data:    Telepen^013

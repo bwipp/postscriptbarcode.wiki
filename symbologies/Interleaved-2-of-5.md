@@ -19,13 +19,17 @@ Standards: ISO/IEC 16390, ANSI/AIM BC2 - USS Interleaved 2 of 5, BS EN 801.
 
 #### Examples
 
+A basic symbol:
+
 ```
 Data:    0123456789
-Options: 
+Options:
 Encoder: interleaved2of5
 ```
 
 ![](images/itf-1.svg)
+
+A symbol with a check digit:
 
 ```
 Data:    2401234567

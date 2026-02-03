@@ -2,7 +2,9 @@
 
 **Italian Pharmacode** is a discrete, fixed length, self-checking barcode symbology used for pharmaceutical products in Italy.
 
-Also known as: Code 32, IMH, Radix 32. 
+Also known as: Code 32, IMH, Radix 32.
+
+Standards: Italian Ministerial Decree 2003.
 
 #### Data and Options
 

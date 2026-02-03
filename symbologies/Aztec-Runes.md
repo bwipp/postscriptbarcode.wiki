@@ -14,9 +14,11 @@ Standards: ISO/IEC 24778, ANSI/AIM BC13 - ISS Aztec Code.
 
 #### Examples
 
+A rune encoding the value _25_:
+
 ```
 Data:    25
-Options: 
+Options:
 Encoder: aztecrune
 ```
 

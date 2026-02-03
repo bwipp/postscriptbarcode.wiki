@@ -4,13 +4,17 @@ The **Royal TNT Post 4 state barcode** symbology is used by the Dutch Postal Ser
 
 Also known as: KIX, Klant IndeX.
 
+Standards: TPG Post Kix Code Specification.
+
 #### Data and Options
 
 * The data may contain any of the following characters from the DPID:
   * Capital letters `A-Z`
   * Digits `0-9`
 
-#### Example
+#### Examples
+
+A delivery point identifier:
 
 ```
 Data:    1231FZ13XHS

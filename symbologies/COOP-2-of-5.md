@@ -2,6 +2,8 @@
 
 **COOP 2 of 5** is a variant of the [Code 2 of 5](Code-25) barcode symbology.
 
+Standards: ANSI/AIM BC1 - USS Code 2 of 5.
+
 Variants:
 
 * [Industrial 2 of 5](Code-25), Standard 2 of 5.
@@ -14,3 +16,14 @@ Variants:
 * The data consists of any number of digits.
 * The **includecheck** option calculates the check digit.
 
+#### Examples
+
+A symbol with a check digit:
+
+```
+Data:    01234567
+Options: includetext includecheck includecheckintext
+Encoder: coop2of5
+```
+
+![](images/coop2of5.svg)

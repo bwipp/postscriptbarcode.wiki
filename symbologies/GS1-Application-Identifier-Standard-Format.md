@@ -44,7 +44,7 @@ The input is checked against the structural rules for the GS1 Application Identi
 
 #### Use of Group Separator character (GS; ASCII 29) as an AI separator
 
-FNC1 is the the canonical separator that is used in GS1 symbols when encoding Application Identifier based data.
+FNC1 is the canonical separator that is used in GS1 symbols when encoding Application Identifier based data.
 
 The transfer protocol for FNC1 characters is defined by the fundamental ISO/IEC barcode symbology standards and is not something that an application standard can legitimately redefine whilst claiming conformance with the fundamental standards.
 

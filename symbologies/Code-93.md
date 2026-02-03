@@ -25,6 +25,8 @@ Standards: ANSI/AIM BC5 - USS Code 93, ITS 93i.
 
 #### Examples
 
+A basic symbol:
+
 ```
 Data:    CODE93
 Options: includecheck
@@ -33,7 +35,7 @@ Encoder: code93
 
 ![](images/code93-1.svg)
 
-Code 93 including a special shift combination `(/)A` representing _!_:
+A symbol including a special shift combination `(/)A` representing _!_:
 
 ```
 Data:    CODE93^SFT/A

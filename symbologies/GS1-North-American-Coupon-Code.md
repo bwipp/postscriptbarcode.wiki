@@ -19,6 +19,8 @@ Standards: North American Coupon Application Guideline Using GS1 DataBar Expande
 
 #### Examples
 
+A coupon code with eight segments per row:
+
 ```
 Data:    (8110)106141416543213500110000310123196000
 Options: includetext segments=8

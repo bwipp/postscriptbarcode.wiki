@@ -31,6 +31,8 @@ Standards: ISO/IEC 24724, ITS Reduced Space Symbology (RSS), AIM ISS - Reduced S
 
 #### Examples
 
+GTIN _9521234543213_; Weight _0.123kg_:
+
 ```
 Data:    (01)09521234543213(3103)000123
 Options: segments=4

@@ -2,12 +2,16 @@
 
 **GS1 Digital Link DataMatrix** is an implementation of the [Data Matrix](Data-Matrix) (ECC 200) barcode symbology containing a GS1 Digital Link URI.
 
+Variants:
+
+* [GS1 DataMatrix](GS1-DataMatrix) encodes GS1 data in Application Identifier format.
+
 Standards: ISO/IEC 16022, ANSI/AIM BC11 ISS, GS1 Digital Link Standard: URI Syntax.
 
 #### Data and Options
 
 * The data field input is provided as a GS1 Digital Link URI.
-* The **includetext** option will enabled the display of HRI.
+* The **includetext** option enables the display of HRI.
 * _Deprecated._ The **dontlint** option disables GS1 Application Identifier syntax validation allowing images to be generated for input that does not comply with GS1 standards.
 * The **format** option is used to specify the shape of the symbol, either `square` (default) or `rectangle`.
 * The **columns** and **rows** options are used to specify the size of the symbol.
@@ -16,11 +20,13 @@ Standards: ISO/IEC 16022, ANSI/AIM BC11 ISS, GS1 Digital Link Standard: URI Synt
   * With `format=rectangle`: _8x18_, _8x32_, _12x26_, _12x36_, _16x36_, _16x48_
 * If **columns**, **rows** and **version** are unspecified the encoder will default to creating a symbol of the specified **format** that is the minimum size to represent the given data.
 
-#### Example
+#### Examples
+
+A GS1 Digital Link URI containing GTIN and additional data:
 
 ```
 Data:    https://id.gs1.org/01/09521234543213/22/ABC%2d123?99=XYZ%2f987
-Options: 
+Options:
 Encoder: gs1dldatamatrix
 ```
 

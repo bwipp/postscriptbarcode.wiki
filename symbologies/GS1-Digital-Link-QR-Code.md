@@ -2,12 +2,16 @@
 
 **GS1 Digital Link QR Code** is an implementation of the [QR Code](QR-Code) barcode symbology containing a GS1 Digital Link URI.
 
+Variants:
+
+* [GS1 QR Code](GS1-QR-Code) encodes GS1 data in Application Identifier format.
+
 Standards: ISO/IEC 18004, ITS - QR Code, GS1 Digital Link Standard: URI Syntax.
 
 #### Data and Options
 
 * The data field input is provided as a GS1 Digital Link URI.
-* The **includetext** option will enabled the display of HRI.
+* The **includetext** option enables the display of HRI.
 * _Deprecated._ The **dontlint** option disables GS1 Application Identifier syntax validation allowing images to be generated for input that does not comply with GS1 standards.
 * The **eclevel** option is used to specify the error correction level:
   * `eclevel=L` - Low
@@ -18,11 +22,13 @@ Standards: ISO/IEC 18004, ITS - QR Code, GS1 Digital Link Standard: URI Syntax.
 * The **version** option is used to specify the size of the symbol, 1 to 40.
 * If the **version** is unspecified the encoder will default to creating a symbol that is the minimum size to represent the given data at the selected error correction level.
 
-#### Example
+#### Examples
+
+A GS1 Digital Link URI containing GTIN and additional data:
 
 ```
 Data:    https://id.gs1.org/01/09521234543213/22/ABC%2d123?99=XYZ%2f987
-Options: 
+Options:
 Encoder: gs1dlqrcode
 ```
 

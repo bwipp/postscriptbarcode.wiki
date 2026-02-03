@@ -2,6 +2,10 @@
 
 The **Japan Post 4 state barcode** symbology is used by the Japan Post service to encode the delivery point identifier on letter mail.
 
+Also known as: Kasutama Barcode, Customer Barcode.
+
+Standards: Japan Post Customer Barcode Technical Specification.
+
 #### Data and Options
 
 * The data may contain any of the following characters:
@@ -9,11 +13,13 @@ The **Japan Post 4 state barcode** symbology is used by the Japan Post service t
   * Digits `0-9`
   * Hyphen `-`
 
-#### Example
+#### Examples
+
+A delivery point identifier:
 
 ```
 Data:    6540123789-A-K-Z
-Options: 
+Options:
 Encoder: japanpost
 ```
 

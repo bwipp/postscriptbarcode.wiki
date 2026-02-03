@@ -4,6 +4,8 @@ The **Deutsche Post Leitcode** barcode symbology is an implementation of the [In
 
 Also known as: DHL Leitcode.
 
+Standards: Deutsche Post AG Leitcode.
+
 #### Data and Options
 
 * The data consists of a consecutive string of thirteen or fourteen digits consisting of:

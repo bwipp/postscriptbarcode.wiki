@@ -7,7 +7,7 @@ Variants:
 * [Aztec Code](Aztec-Code) is the larger, more popular variant.
 * [Aztec Runes](Aztec-Runes) are a set of small barcode symbols that are used for special applications.
 
-Standards: ISO/IEC 24778, ANSI/AIM BC13 - ISS Aztec Code
+Standards: ISO/IEC 24778, ANSI/AIM BC13 - ISS Aztec Code.
 
 #### Data and Options
 
@@ -25,13 +25,17 @@ Standards: ISO/IEC 24778, ANSI/AIM BC13 - ISS Aztec Code
 
 #### Examples
 
+A basic symbol:
+
 ```
 Data:    This is Compact Aztec Code
-Options: 
+Options:
 Encoder: azteccodecompact
 ```
 
 ![](images/aztec-1.svg)
+
+A symbol using the parse option with increased error correction:
 
 ```
 Data:    This is ^065ztec Code
@@ -41,9 +45,11 @@ Encoder: azteccodecompact
 
 ![](images/aztec-6.svg)
 
+A minimal symbol:
+
 ```
 Data:    ABC123
-Options: 
+Options:
 Encoder: azteccodecompact
 ```
 

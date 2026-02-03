@@ -22,7 +22,9 @@ Standards: ITS PosiCode.
   * `^FNC3`: FNC3
 * The **inkspread** option can be used to adjust the width of the bars.
 
-#### Example PosiCode
+#### Examples
+
+##### PosiCode
 
 Equivalent ways to generate a PosiCode A symbol:
 
@@ -70,9 +72,9 @@ Encoder: posicode
 
 ![](images/posicode-4.svg)
 
-#### Example Limited PosiCode
+##### Limited PosiCode
 
-Limited PosiCode A with narrowed bars:
+Limited PosiCode A:
 
 ```
 Data:    ABC-12.3

@@ -24,6 +24,8 @@ Standards: ISO/IEC 16388, ANSI/AIM BC1 - USS Code 39, BS EN 800, MIL STD 1189.
 
 #### Examples
 
+A basic symbol:
+
 ```
 Data:    CODE39
 Options: includetext
@@ -32,6 +34,8 @@ Encoder: code39
 
 ![](images/code39-1.svg)
 
+A symbol with a check digit:
+
 ```
 Data:    CODE39
 Options: includecheck includetext includecheckintext
@@ -39,6 +43,8 @@ Encoder: code39
 ```
 
 ![](images/code39-2.svg)
+
+A symbol with hidden start/stop characters:
 
 ```
 Data:    CODE39

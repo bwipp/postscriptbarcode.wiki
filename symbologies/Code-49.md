@@ -23,13 +23,17 @@ Standards: ANSI/AIM BC6 - USS Code 49.
 
 #### Examples
 
+A basic symbol:
+
 ```
 Data:    MULTIPLE ROWS IN CODE 49
-Options: 
+Options:
 Encoder: code49
 ```
 
 ![](images/code49-1.svg)
+
+A symbol with a fixed number of rows:
 
 ```
 Data:    CODE 49
@@ -38,6 +42,8 @@ Encoder: code49
 ```
 
 ![](images/code49-2.svg)
+
+A symbol with custom row and separator heights:
 
 ```
 Data:    Tall bars, fat separators

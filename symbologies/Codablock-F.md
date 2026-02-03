@@ -26,13 +26,17 @@ Standards: USS Codablock F.
 
 #### Examples
 
+A basic symbol:
+
 ```
 Data:    Codablock F
-Options: 
+Options:
 Encoder: codablockf
 ```
 
 ![](images/codablockf-1.svg)
+
+A symbol with fixed dimensions:
 
 ```
 Data:    CODABLOCK F 34567890123456789010040digit
@@ -41,6 +45,8 @@ Encoder: codablockf
 ```
 
 ![](images/codablockf-2.svg)
+
+A symbol with custom row and separator heights:
 
 ```
 Data:    Tall bars, fat separators

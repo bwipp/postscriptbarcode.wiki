@@ -20,6 +20,8 @@ Standards: GB/T 21049-2007.
 
 #### Examples
 
+A fixed-size symbol with maximum error correction:
+
 ```
 Data:    Han Xin Code
 Options: version=10 eclevel=L4

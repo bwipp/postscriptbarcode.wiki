@@ -29,9 +29,11 @@ Standards: ISO/IEC 18004, JIS X 0510, ITS - QR Code, AIM ISS - QR Code.
 
 #### Examples
 
+A basic symbol encoding numeric data:
+
 ```
 Data:    01234567
-Options: 
+Options:
 Encoder: microqrcode
 ```
 

@@ -20,6 +20,8 @@ Standards: ANSI/AIM BC3 - USS Codabar, BS EN 798.
 
 #### Examples
 
+A symbol with a check digit:
+
 ```
 Data:    A0123456789B
 Options: includecheck includetext includecheckintext
@@ -28,7 +30,7 @@ Encoder: rationalizedCodabar
 
 ![](images/codabar-1.svg)
 
-Codabar with alternative start/stop delimiters:
+A symbol with alternative start/stop delimiters:
 
 ```
 Data:    T0123456789N

@@ -26,9 +26,11 @@ Standards: ISO/IEC 16023, ANSI/AIM BC10 - ISS MaxiCode.
 
 #### Examples
 
+Identical symbols encoding unstructured data, the latter using the parse option:
+
 ```
 Data:    This is MaxiCode
-Options: 
+Options:
 Encoder: maxicode
 ```
 
@@ -40,6 +42,8 @@ Encoder: maxicode
 
 ![](images/maxicode-1.svg)
 
+A mode 2 symbol with a numeric postal code:
+
 ```
 Data:    152382802^029840^029001^0291Z00004951^029UPSN^02906X610\
          ^029159^0291234567^0291/1^029^029Y\
@@ -50,6 +54,8 @@ Encoder: maxicode
 
 ![](images/maxicode-2.svg)
 
+A mode 3 symbol with an alphanumeric postal code:
+
 ```
 Data:    ABC123^029840^029001^0291Z00004951^029UPSN^02906X610\
          ^029159^0291234567^0291/1^029^029Y\
@@ -59,6 +65,8 @@ Encoder: maxicode
 ```
 
 ![](images/maxicode-3.svg)
+
+A mode 2 symbol with an application field identifier:
 
 ```
 Data:    [)>^03001^02996152382802^029840^029001^0291Z00004951\

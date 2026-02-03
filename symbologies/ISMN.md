@@ -6,7 +6,7 @@ Also known as: International Standard Music Number, ISMN-13, Musicland EAN-13.
 
 Variants:
 
-* ISMN-10 is a legacy format that was depreciated for public use.
+* ISMN-10 is a legacy format that was deprecated for public use.
 
 Standards: ISO 10957, ISO/IEC 15420, BS EN 797, GS1 General Specifications.
 
@@ -25,7 +25,9 @@ Standards: ISO 10957, ISO/IEC 15420, BS EN 797, GS1 General Specifications.
   * **ismntextyoffset**: Vertical position of ISMN text, in points
 * _Deprecated._ The **legacy** option prevents ISMN-10 input from being upgraded to ISMN-13 and will result in a symbol that is obsolete and should not be used at point of sale.
 
-#### Example ISMN
+#### Examples
+
+##### ISMN-13
 
 Identical symbols, input provided with and without an ISMN check digit:
 
@@ -59,7 +61,7 @@ Encoder: ismn
 
 ![](images/ismn-2.svg)
 
-#### Example ISMN-10
+##### ISMN-10 (Legacy)
 
 Note that ISMN-10 is a legacy format not for use at P.O.S.
 

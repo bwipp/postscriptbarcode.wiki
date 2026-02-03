@@ -22,13 +22,17 @@ Standards: AIM USS - Code One.
 
 #### Examples
 
+A standard symbol, automatically sized:
+
 ```
 Data:    Code One
-Options: 
+Options:
 Encoder: codeone
 ```
 
 ![](images/codeone-1.svg)
+
+A version C standard symbol:
 
 ```
 Data:    Code One
@@ -38,6 +42,8 @@ Encoder: codeone
 
 ![](images/codeone-2.svg)
 
+A T-type symbol:
+
 ```
 Data:    Code One
 Options: version=T-32
@@ -45,6 +51,8 @@ Encoder: codeone
 ```
 
 ![](images/codeone-3.svg)
+
+An S-type symbol encoding numeric data:
 
 ```
 Data:    406990

@@ -17,6 +17,8 @@ Standards: ISO/IEC 23634.
 
 #### Examples
 
+A basic 16-colour symbol:
+
 ```
 Data:    This is JAB Code
 Options: eclevel=6
@@ -25,7 +27,7 @@ Encoder: jabcode
 
 ![](images/jabcode-1.svg)
 
-JAB Code using 8 colours:
+A symbol using 8 colours:
 
 ```
 Data:    JAB 8 colors

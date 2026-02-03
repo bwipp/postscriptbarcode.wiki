@@ -39,9 +39,11 @@ Standards: ISO/IEC 18004, JIS X 0510, ITS - QR Code, AIM ISS - QR Code.
 
 #### Examples
 
+Identical symbols, the latter using the parse option:
+
 ```
 Data:    QR Code
-Options: 
+Options:
 Encoder: qrcode
 ```
 
@@ -52,6 +54,8 @@ Encoder: qrcode
 ```
 
 ![](images/qrcode-1.svg)
+
+A fixed-size symbol with increased error correction:
 
 ```
 Data:    QR CODE 1234

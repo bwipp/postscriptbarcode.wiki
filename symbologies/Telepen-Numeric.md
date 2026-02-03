@@ -16,17 +16,21 @@ Standards: USS Telepen.
 
 #### Examples
 
+A symbol encoding pairs of digits:
+
 ```
 Data:    123456
-Options: 
+Options:
 Encoder: telepennumeric
 ```
 
 ![](images/telepen-3.svg)
 
+A symbol encoding data that includes X digits:
+
 ```
 Data:    1X345X
-Options: 
+Options:
 Encoder: telepennumeric
 ```
 

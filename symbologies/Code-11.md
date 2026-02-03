@@ -11,7 +11,9 @@ Also known as: USD-8.
 * For less than 10 data digits a single check digit is used.
 * For 10 or more data digits two check digits are used.
 
-#### Example
+#### Examples
+
+A symbol with check digits:
 
 ```
 Data:    0123456789

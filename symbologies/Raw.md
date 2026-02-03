@@ -6,7 +6,9 @@ The **raw** encoder is used for directly specifying the space/bar succession of 
 
 * The data field contains an alternating sequence of widths (1 to 9) for the bars and spaces of a custom symbol.
 
-#### Example
+#### Examples
+
+A custom barcode specifying bar/space widths directly:
 
 ```
 Data:    331132131313411122131311333213114131131221323

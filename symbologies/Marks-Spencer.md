@@ -10,7 +10,9 @@ Also known as: M&S Barcode.
 * If seven digits are supplied then the check digit is calculated automatically. Otherwise the provided check digit will be verified.
 * The **includetext** option should normally be supplied.
 
-#### Example
+#### Examples
+
+A symbol with human-readable text:
 
 ```
 Data:    06421182

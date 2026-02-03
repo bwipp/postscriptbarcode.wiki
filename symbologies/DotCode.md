@@ -2,7 +2,7 @@
 
 The **DotCode** symbology is 2D matrix-style barcode that can encode full 256 character extended-ASCII.
 
-Also known as: Ribbon Code
+Also known as: Ribbon Code.
 
 Variants:
 
@@ -25,6 +25,8 @@ Standards: AIM - ISS DotCode.
 
 #### Examples
 
+A basic symbol:
+
 ```
 Data:    This is DotCode
 Options: inkspread=0.16
@@ -33,7 +35,7 @@ Encoder: dotcode
 
 ![](images/dotcode-1.svg)
 
-DotCode with custom aspect ratio:
+A symbol with custom aspect ratio:
 
 ```
 Data:    Code 2.5

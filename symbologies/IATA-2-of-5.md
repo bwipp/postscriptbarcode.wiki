@@ -18,6 +18,8 @@ Variants:
 
 #### Examples
 
+A symbol with a check digit:
+
 ```
 Data:    01234567
 Options: includetext includecheck includecheckintext

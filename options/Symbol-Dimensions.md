@@ -22,7 +22,7 @@ Stretch the symbol to precisely this width, in inches.
 
 #### Notes
 
-* This parameter literally stretches the symbol and text to the desired width which will may distort the human readable text.
+* This parameter literally stretches the symbol and text to the desired width which may distort the human readable text.
 * For information about resizing symbols read the article on [resizing symbols](Resizing-Symbols).
 
 #### Example

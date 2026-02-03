@@ -2,6 +2,8 @@
 
 The **USPS FIM** encoder is used to generate static predefined barcode symbols.
 
+Standards: USPS Publication 25.
+
 #### Data and Options
 
 * The data field accepts one of the following values:

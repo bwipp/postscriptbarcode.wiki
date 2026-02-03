@@ -6,7 +6,7 @@ Also known as: ISBN-13, International Standard Book Number, Bookland EAN, Bookla
 
 Variants:
 
-* ISBN-10 is a legacy format that was depreciated for public use after 1st January 2007.
+* ISBN-10 is a legacy format that was deprecated for public use after 1st January 2007.
 
 Standards: ISO 2108, ISO/IEC 15420, BS EN 797, GS1 General Specifications.
 
@@ -27,7 +27,9 @@ Standards: ISO 2108, ISO/IEC 15420, BS EN 797, GS1 General Specifications.
   * **isbntextyoffset**: Vertical position of ISBN text, in points
 * _Deprecated._ The **legacy** option prevents ISBN-10 input from being upgraded to ISBN-13 and will result in a symbol that is obsolete and should not be used at point of sale.
 
-#### Example ISBN
+#### Examples
+
+##### ISBN-13
 
 Identical symbols, input provided with and without an ISBN check digit:
 
@@ -71,9 +73,9 @@ Encoder: isbn
 
 ![](images/isbn-3.svg)
 
-#### Example ISBN-10
+##### ISBN-10 (Legacy)
 
-Note that ISBN-10 is legacy format not for use at P.O.S.
+Note that ISBN-10 is a legacy format not for use at P.O.S.
 
 The following will generate an obsolete ISBN-10 symbol:
 

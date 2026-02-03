@@ -12,11 +12,13 @@ Variants:
 
 * The data field must contain a number between `4` and `64570080` inclusive.
 
-#### Example
+#### Examples
+
+A basic symbol:
 
 ```
 Data:    117480
-Options: 
+Options:
 Encoder: pharmacode2
 ```
 

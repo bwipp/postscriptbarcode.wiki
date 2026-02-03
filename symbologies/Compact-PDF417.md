@@ -2,7 +2,7 @@
 
 **Compact PDF417** is a shortened form of the [PDF417](PDF417) barcode that is used in applications where the space for the symbol is restricted.
 
-Also known as: Truncated PDF417
+Also known as: Truncated PDF417.
 
 Variants:
 
@@ -27,6 +27,8 @@ Standards: ISO/IEC 15438, DD ENV 12925, AIM USS - PDF417.
 * The **raw** option denotes that the data field is providing the input as a pre-encoded codewords in `^NNN` format, suitable for direct low-level encoding.
 
 #### Examples
+
+A compact symbol with four columns:
 
 ```
 Data:    A truncated PDF417

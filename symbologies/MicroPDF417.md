@@ -29,13 +29,17 @@ Standards: ISO/IEC 24728, AIM ISS - MicroPDF417.
 
 #### Examples
 
+A basic symbol:
+
 ```
 Data:    MicroPDF417
-Options: 
+Options:
 Encoder: micropdf417
 ```
 
 ![](images/micropdf417-1.svg)
+
+A symbol using the parse option with fixed dimensions:
 
 ```
 Data:    MicroP^068F417

@@ -22,7 +22,7 @@ Standards: ISO 3297, ISO/IEC 15420, BS EN 797, GS1 General Specifications.
 
 A sequence variant is a two-digit number that usually starts at zero and is incremented whenever the recommended retail price is amended, where applicable.
 
-#### Example
+#### Examples
 
 Identical symbols, input provided with and without an ISSN check digit and having sequence number _00_:
 

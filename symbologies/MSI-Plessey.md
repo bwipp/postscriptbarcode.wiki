@@ -24,6 +24,8 @@ Variants:
 
 #### Examples
 
+A symbol with a mod-10 check digit:
+
 ```
 Data:    0123456789
 Options: includecheck includetext
@@ -32,6 +34,8 @@ Encoder: msi
 
 ![](images/msi-1.svg)
 
+A symbol with mod-11 then mod-10 check digits:
+
 ```
 Data:    0123456789
 Options: includecheck checktype=mod1110 includetext includecheckintext
@@ -39,6 +43,8 @@ Encoder: msi
 ```
 
 ![](images/msi-2.svg)
+
+A symbol using the badmod11 option:
 
 ```
 Data:    0123456785
