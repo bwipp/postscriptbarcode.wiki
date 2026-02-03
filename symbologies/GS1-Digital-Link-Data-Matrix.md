@@ -1,6 +1,6 @@
-### GS1 Digital Link DataMatrix
+### GS1 Digital Link Data Matrix
 
-**GS1 Digital Link DataMatrix** is an implementation of the [Data Matrix](Data-Matrix) (ECC 200) barcode symbology containing a GS1 Digital Link URI.
+**GS1 Digital Link Data Matrix** is an implementation of the [Data Matrix](Data-Matrix) (ECC 200) barcode symbology containing a GS1 Digital Link URI.
 
 Variants:
 
