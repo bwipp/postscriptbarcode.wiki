@@ -31,3 +31,13 @@ Encoder: gs1dldatamatrix
 ```
 
 ![](images/gs1dldatamatrix-1.svg)
+
+With human readable interpretation:
+
+```
+Data:    https://id.gs1.org/01/09521234543213/22/ABC%2d123?99=XYZ%2f987
+Options: includetext
+Encoder: gs1dldatamatrix
+```
+
+![](images/gs1dldatamatrix-2.svg)
