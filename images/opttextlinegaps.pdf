@@ -1,6 +1,6 @@
 %PDF-1.7
 %«Ïè¢
-%%Invocation: gs -q -dNOSAFER -dNOPAUSE -dBATCH -sDEVICE=pdfwrite -dDEVICEWIDTHPOINTS=121 -dDEVICEHEIGHTPOINTS=97 -sOutputFile=? ? ? ? ? ? ?
+%%Invocation: gs -q -dNOSAFER -dNOPAUSE -dBATCH -sDEVICE=pdfwrite -dAutoRotatePages=/None -dDEVICEWIDTHPOINTS=121 -dDEVICEHEIGHTPOINTS=97 -sOutputFile=? ? ? ? ? ? ?
 5 0 obj
 <</Length 6 0 R/Filter /FlateDecode>>
 stream
@@ -13,7 +13,7 @@ endobj
 endobj
 4 0 obj
 <</Type/Page/MediaBox [0 0 121 97]
-/Rotate 0/Parent 3 0 R
+/Parent 3 0 R
 /Resources<</ProcSet[/PDF /Text]
 /Font 8 0 R
 >>
@@ -47,10 +47,10 @@ endobj
 <x:xmpmeta xmlns:x='adobe:ns:meta/' x:xmptk='XMP toolkit 2.9.1-13, framework 1.6'>
 <rdf:RDF xmlns:rdf='http://www.w3.org/1999/02/22-rdf-syntax-ns#' xmlns:iX='http://ns.adobe.com/iX/1.0/'>
 <rdf:Description rdf:about="" xmlns:pdf='http://ns.adobe.com/pdf/1.3/' pdf:Producer='GPL Ghostscript 10.02.1'/>
-<rdf:Description rdf:about="" xmlns:xmp='http://ns.adobe.com/xap/1.0/'><xmp:ModifyDate>2026-01-31T16:45:05Z</xmp:ModifyDate>
-<xmp:CreateDate>2026-01-31T16:45:05Z</xmp:CreateDate>
+<rdf:Description rdf:about="" xmlns:xmp='http://ns.adobe.com/xap/1.0/'><xmp:ModifyDate>2026-02-03T18:59:05Z</xmp:ModifyDate>
+<xmp:CreateDate>2026-02-03T18:59:05Z</xmp:CreateDate>
 <xmp:CreatorTool>UnknownApplication</xmp:CreatorTool></rdf:Description>
-<rdf:Description rdf:about="" xmlns:xapMM='http://ns.adobe.com/xap/1.0/mm/' xapMM:DocumentID='uuid:be9f4e5b-36e0-11fc-0000-75ec47db4cd6'/>
+<rdf:Description rdf:about="" xmlns:xapMM='http://ns.adobe.com/xap/1.0/mm/' xapMM:DocumentID='uuid:f6133ccb-394e-11fc-0000-276b903db962'/>
 <rdf:Description rdf:about="" xmlns:dc='http://purl.org/dc/elements/1.1/' dc:format='application/pdf'><dc:title><rdf:Alt><rdf:li xml:lang='x-default'>Untitled</rdf:li></rdf:Alt></dc:title></rdf:Description>
 </rdf:RDF>
 </x:xmpmeta>
@@ -61,24 +61,24 @@ endstream
 endobj
 2 0 obj
 <</Producer(GPL Ghostscript 10.02.1)
-/CreationDate(D:20260131164505Z00'00')
-/ModDate(D:20260131164505Z00'00')>>endobj
+/CreationDate(D:20260203185905Z00'00')
+/ModDate(D:20260203185905Z00'00')>>endobj
 xref
 0 10
 0000000000 65535 f 
-0000000671 00000 n 
-0000002075 00000 n 
-0000000612 00000 n 
-0000000472 00000 n 
-0000000156 00000 n 
-0000000453 00000 n 
-0000000764 00000 n 
-0000000735 00000 n 
-0000000826 00000 n 
+0000000686 00000 n 
+0000002090 00000 n 
+0000000627 00000 n 
+0000000496 00000 n 
+0000000180 00000 n 
+0000000477 00000 n 
+0000000779 00000 n 
+0000000750 00000 n 
+0000000841 00000 n 
 trailer
 << /Size 10 /Root 1 0 R /Info 2 0 R
-/ID [<250FF3A4E2C3B2F575B149B6E01FDAEE><250FF3A4E2C3B2F575B149B6E01FDAEE>]
+/ID [<9BF0924B70E9EED5F772AA7C31E664BE><9BF0924B70E9EED5F772AA7C31E664BE>]
 >>
 startxref
-2201
+2216
 %%EOF

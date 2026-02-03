@@ -1,6 +1,6 @@
 %PDF-1.7
 %«Ïè¢
-%%Invocation: gs -q -dNOSAFER -dNOPAUSE -dBATCH -sDEVICE=pdfwrite -dDEVICEWIDTHPOINTS=80 -dDEVICEHEIGHTPOINTS=24 -sOutputFile=? ? ? ? ? ? ?
+%%Invocation: gs -q -dNOSAFER -dNOPAUSE -dBATCH -sDEVICE=pdfwrite -dAutoRotatePages=/None -dDEVICEWIDTHPOINTS=80 -dDEVICEHEIGHTPOINTS=24 -sOutputFile=? ? ? ? ? ? ?
 5 0 obj
 <</Length 6 0 R/Filter /FlateDecode>>
 stream
@@ -36,10 +36,10 @@ endobj
 <x:xmpmeta xmlns:x='adobe:ns:meta/' x:xmptk='XMP toolkit 2.9.1-13, framework 1.6'>
 <rdf:RDF xmlns:rdf='http://www.w3.org/1999/02/22-rdf-syntax-ns#' xmlns:iX='http://ns.adobe.com/iX/1.0/'>
 <rdf:Description rdf:about="" xmlns:pdf='http://ns.adobe.com/pdf/1.3/' pdf:Producer='GPL Ghostscript 10.02.1'/>
-<rdf:Description rdf:about="" xmlns:xmp='http://ns.adobe.com/xap/1.0/'><xmp:ModifyDate>2026-01-31T15:58:20Z</xmp:ModifyDate>
-<xmp:CreateDate>2026-01-31T15:58:20Z</xmp:CreateDate>
+<rdf:Description rdf:about="" xmlns:xmp='http://ns.adobe.com/xap/1.0/'><xmp:ModifyDate>2026-02-03T18:58:33Z</xmp:ModifyDate>
+<xmp:CreateDate>2026-02-03T18:58:33Z</xmp:CreateDate>
 <xmp:CreatorTool>UnknownApplication</xmp:CreatorTool></rdf:Description>
-<rdf:Description rdf:about="" xmlns:xapMM='http://ns.adobe.com/xap/1.0/mm/' xapMM:DocumentID='uuid:36b645bf-36da-11fc-0000-cfd06348bc58'/>
+<rdf:Description rdf:about="" xmlns:xapMM='http://ns.adobe.com/xap/1.0/mm/' xapMM:DocumentID='uuid:e3006ccb-394e-11fc-0000-421f830c3db0'/>
 <rdf:Description rdf:about="" xmlns:dc='http://purl.org/dc/elements/1.1/' dc:format='application/pdf'><dc:title><rdf:Alt><rdf:li xml:lang='x-default'>Untitled</rdf:li></rdf:Alt></dc:title></rdf:Description>
 </rdf:RDF>
 </x:xmpmeta>
@@ -50,22 +50,22 @@ endstream
 endobj
 2 0 obj
 <</Producer(GPL Ghostscript 10.02.1)
-/CreationDate(D:20260131155820Z00'00')
-/ModDate(D:20260131155820Z00'00')>>endobj
+/CreationDate(D:20260203185833Z00'00')
+/ModDate(D:20260203185833Z00'00')>>endobj
 xref
 0 8
 0000000000 65535 f 
-0000000576 00000 n 
-0000001889 00000 n 
-0000000517 00000 n 
-0000000405 00000 n 
-0000000155 00000 n 
-0000000386 00000 n 
-0000000640 00000 n 
+0000000600 00000 n 
+0000001913 00000 n 
+0000000541 00000 n 
+0000000429 00000 n 
+0000000179 00000 n 
+0000000410 00000 n 
+0000000664 00000 n 
 trailer
 << /Size 8 /Root 1 0 R /Info 2 0 R
-/ID [<A1BB8E7533F9DBC305F0957BD39865B3><A1BB8E7533F9DBC305F0957BD39865B3>]
+/ID [<51478B9DC49462E334F0FD560EAF1B08><51478B9DC49462E334F0FD560EAF1B08>]
 >>
 startxref
-2015
+2039
 %%EOF
