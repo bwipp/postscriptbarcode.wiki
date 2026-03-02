@@ -8,15 +8,15 @@ three arguments on the operand stack, then locates and executes the resource:
 
 ```
 <x> <y> moveto
-<data> <options> /<encoder name>
+<data> <options> /<encoder>
 /uk.co.terryburton.bwipp findresource exec
 ```
 
-| Argument     | Type               | Description |
-|--------------|--------------------|-------------|
-| data         | `string`           | Content to be encoded by the symbology. Valid contents vary per encoder -- see the [Symbologies Reference](Symbologies-Reference). |
-| options      | `string` or `dict` | Properties of the symbol as space-separated `key=value` pairs, or a PostScript dictionary. Common options are listed in the [Options Reference](Options-Reference); some encoders accept additional options documented on their own pages. |
-| encoder name | `name`             | The symbology type, e.g. `/qrcode`, `/ean13`, `/code128`. |
+| Argument | Type               | Description |
+|----------|--------------------|-------------|
+| data     | `string`           | Content to be encoded by the symbology. Valid contents vary per encoder -- see the [Symbologies Reference](Symbologies-Reference). |
+| options  | `string` or `dict` | Properties of the symbol as space-separated `key=value` pairs, or a PostScript dictionary. Common options are listed in the [Options Reference](Options-Reference); some encoders accept additional options documented on their own pages. |
+| encoder  | `name`             | The symbology type, e.g. `/qrcode`, `/ean13`, `/code128`. |
 
 The resource renders the barcode at the current point on the page.
 
