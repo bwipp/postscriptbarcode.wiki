@@ -45,24 +45,10 @@ external service, the host application that is processing the data and driving
 the PostScript VM is responsible for ensuring that the supplied values cannot
 break out of the string arguments to inject and execute arbitrary PostScript.
 
-The recommended technique is to **hexify** all arguments so that the PostScript
-interpreter receives hex-encoded string literals since these cannot contain
-injection sequences:
-
-```
-0 0 moveto
-<3032333435363733>        % hex-encoded data
-<696e636c75646574657874>  % hex-encoded options
-<65616e38> cvn            % hex-encoded encoder name
-/uk.co.terryburton.bwipp findresource exec
-```
-
-Errors should be caught using a PostScript `stopped` context so that invalid
-input results in a handled exception rather than an interpreter error.
-
 See [Developing a Frontend to BWIPP](Developing-a-Frontend-to-BWIPP) for
-complete guidance on safe argument passing, error handling, and image
-generation.
+guidance on [safe argument passing](Developing-a-Frontend-to-BWIPP#safe-argument-passing),
+[error handling](Developing-a-Frontend-to-BWIPP#use-bwipps-error-reporting),
+and [image generation](Developing-a-Frontend-to-BWIPP#generating-images-with-quiet-zones).
 
 
 ## Security

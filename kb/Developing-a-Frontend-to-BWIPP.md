@@ -7,6 +7,8 @@ It would be nice to unify some of these projects but in the meantime this docume
 
 The author would ideally like any language binding, library or graphical frontend to be representative of the complete functionality of the BWIPP resource and to be maintainable with minimal effort and these guideline help to achieve this goal.
 
+The [Calling Convention](PostScript-Calling-Convention) describes the PostScript interface that frontends must target.
+
 
 #### Make Early Contact with the BWIPP Author
 
