@@ -40,12 +40,13 @@ See the [Quick Guide](Quick-Guide) for getting started.
 
 ### Untrusted input from an external service
 
-When data or options originate from user input, a database, or an external
-service, the host application is responsible for ensuring that values cannot
-break out of the string arguments and execute arbitrary PostScript.
+When data or options originate from untrusted user input, a database, or an
+external service, the host application that is processing the data and driving
+the PostScript VM is responsible for ensuring that the supplied values cannot
+break out of the string arguments to inject and execute arbitrary PostScript.
 
 The recommended technique is to **hexify** all arguments so that the PostScript
-interpreter receives hex-encoded string literals that cannot contain
+interpreter receives hex-encoded string literals since these cannot contain
 injection sequences:
 
 ```
@@ -67,7 +68,7 @@ generation.
 ## Security
 
 BWIPP's [security policy](https://github.com/bwipp/postscriptbarcode/blob/master/SECURITY.md)
-defines vulnerabilities in terms of this calling convention: a security issue
+defines vulnerabilities in terms of this calling convention: A security issue
 is one where data and options passed through the interface described above cause
 unintended behaviour such as code execution, information disclosure, or denial
 of service.
