@@ -7,7 +7,7 @@ BWIPP encoders are invoked as named PostScript resources. The caller provides
 three arguments on the operand stack, then locates and executes the resource:
 
 ```
-<x> <y> moveto
+0 0 moveto
 <data> <options> /<encoder>
 /uk.co.terryburton.bwipp findresource exec
 ```
