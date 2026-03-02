@@ -21,19 +21,7 @@ This is one example from the samples:
 /interleaved2of5 /uk.co.terryburton.bwipp findresource exec
 ```
 
-The meaning of each component of the invocation is as follows:
-
-```
-150 750 moveto             % The position of the symbol on the canvas
-(0123456789)               % The data field: Data content represented by the symbol
-(includetext height=0.75)  % The options field: Properties of the symbol
-/interleaved2of5           % The type of barcode, often called the "symbology"
-/uk.co.terryburton.bwipp findresource exec  % A call to plot the symbol on the canvas
-```
-
-The acceptable contents of the data field varies between symbologies as defined in the [symbology reference](Symbologies-Reference).
-
-The acceptable contents of the options field is for the most part common across all of the symbologies as defined in the [options reference](Options-Reference), however encoder-specific options do exist in many cases and the default values of options vary across symbologies.
+Each invocation provides the barcode data, display options, and encoder name as arguments to a BWIPP resource. The [Calling Convention](PostScript-Calling-Convention) describes the interface in full, with links to the [Symbologies Reference](Symbologies-Reference) for valid data contents and the [Options Reference](Options-Reference) for available options.
 
 Using the references mentioned above you should now be able to experiment by carefully amending the sample section of the file and observing the effect on the graphical output.
 

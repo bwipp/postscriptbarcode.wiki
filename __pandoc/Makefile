@@ -143,6 +143,7 @@ endef
 define MD_FILES
   ../README.md \
   kb/Quick-Guide.md \
+  PostScript-Calling-Convention.md \
   ../src/README.monolithic \
   ../src/README.resource \
   \
