@@ -14,6 +14,7 @@ PANDOC_DIR = __pandoc
 
 PANDOC_TEMPLATE_LATEX       = $(PANDOC_DIR)/templates/template.latex
 PANDOC_TEMPLATE_HTML        = $(PANDOC_DIR)/templates/template.html
+PANDOC_TEMPLATE_SCRIBUS     = $(PANDOC_DIR)/templates/template-scribus.html
 PANDOC_TEMPLATE_PST_BARCODE = $(PANDOC_DIR)/templates/template-pst-barcode.latex
 
 INTRO_FILE_LATEX = $(PANDOC_DIR)/__introduction.latex
@@ -23,8 +24,9 @@ INTRO_FILE_HTML  = $(PANDOC_DIR)/__introduction.html
 FILTER_LINKS   = $(PANDOC_DIR)/filters/rewrite-links.lua
 FILTER_IMAGES  = $(PANDOC_DIR)/filters/rewrite-images.lua
 FILTER_SHIELDS = $(PANDOC_DIR)/filters/remove-shields.lua
+FILTER_SCALE   = $(PANDOC_DIR)/filters/scale-images.lua
 
-define REF_FILES
+define SYMBOLOGY_FILES
   $(PANDOC_DIR)/__symbology-reference.md \
   $(PANDOC_DIR)/__symbology-pos.md \
   symbologies/EAN-13.md \
@@ -125,8 +127,10 @@ define REF_FILES
   $(PANDOC_DIR)/__symbology-partial.md \
   symbologies/EAN-2.md \
   symbologies/EAN-5.md \
-  symbologies/GS1-Application-Identifier-Standard-Format.md \
-  \
+  symbologies/GS1-Application-Identifier-Standard-Format.md
+endef
+
+define OPTIONS_FILES
   $(PANDOC_DIR)/__options-reference.md \
   options/Check-Digits.md \
   options/Input-Processing.md \
@@ -138,6 +142,11 @@ define REF_FILES
   options/Symbol-Colors.md \
   options/EAN-UPC-Add-ons.md \
   options/EAN-UPC-Guards.md
+endef
+
+define REF_FILES
+  $(SYMBOLOGY_FILES) \
+  $(OPTIONS_FILES)
 endef
 
 define MD_FILES
@@ -165,8 +174,12 @@ SVG_IMAGES = $(wildcard images/*.svg)
 PDF_DOCS         = $(PANDOC_DIR)/barcodewriter.pdf
 HTML_DOCS        = $(PANDOC_DIR)/barcodewriter.html
 PST_BARCODE_DOCS = $(PANDOC_DIR)/pst-barcode-doc.tex
+SCRIBUS_DIR      = $(PANDOC_DIR)/scribus
+SCRIBUS_SYMS     = $(SCRIBUS_DIR)/bwipp-symbologies.html
+SCRIBUS_OPTS     = $(SCRIBUS_DIR)/bwipp-options.html
+SCRIBUS_DOCS     = $(SCRIBUS_SYMS) $(SCRIBUS_OPTS)
 
-cleanlist += $(PDF_DOCS) $(HTML_DOCS) $(PST_BARCODE_DOCS)
+cleanlist += $(PDF_DOCS) $(HTML_DOCS) $(PST_BARCODE_DOCS) $(SCRIBUS_DOCS)
 
 #------------------------------------------------------------
 
@@ -178,6 +191,9 @@ pdf: $(PDF_DOCS)
 
 .PHONY: html
 html: $(HTML_DOCS)
+
+.PHONY: scribus-docs
+scribus-docs: $(SCRIBUS_DOCS)
 
 .PHONY: pst-barcode-docs
 pst-barcode-docs: $(PST_BARCODE_DOCS)
@@ -214,6 +230,34 @@ $(HTML_DOCS): $(MD_FILES) $(SVG_IMAGES) $(PANDOC_TEMPLATE_HTML) $(INTRO_FILE_HTM
 	  --self-contained \
 	  -o $@ \
 	  $(MD_FILES)
+
+$(SCRIBUS_SYMS): $(SYMBOLOGY_FILES) $(SVG_IMAGES) $(PANDOC_TEMPLATE_SCRIBUS) $(FILTER_LINKS) $(FILTER_SHIELDS) $(FILTER_SCALE)
+	mkdir -p $(SCRIBUS_DIR)
+	pandoc \
+	  -f gfm -t html \
+	  --data-dir=$(PANDOC_DIR) --template $(notdir $(PANDOC_TEMPLATE_SCRIBUS)) \
+	  --lua-filter=$(FILTER_LINKS) \
+	  --lua-filter=$(FILTER_SHIELDS) \
+	  --lua-filter=$(FILTER_SCALE) \
+	  -M title="Symbology Reference" \
+	  --toc --toc-depth=3 \
+	  --self-contained \
+	  -o $@ \
+	  $(SYMBOLOGY_FILES)
+
+$(SCRIBUS_OPTS): $(OPTIONS_FILES) $(SVG_IMAGES) $(PANDOC_TEMPLATE_SCRIBUS) $(FILTER_LINKS) $(FILTER_SHIELDS) $(FILTER_SCALE)
+	mkdir -p $(SCRIBUS_DIR)
+	pandoc \
+	  -f gfm -t html \
+	  --data-dir=$(PANDOC_DIR) --template $(notdir $(PANDOC_TEMPLATE_SCRIBUS)) \
+	  --lua-filter=$(FILTER_LINKS) \
+	  --lua-filter=$(FILTER_SHIELDS) \
+	  --lua-filter=$(FILTER_SCALE) \
+	  -M title="Options Reference" \
+	  --toc --toc-depth=3 \
+	  --self-contained \
+	  -o $@ \
+	  $(OPTIONS_FILES)
 
 $(PST_BARCODE_DOCS): $(REF_FILES) $(PDF_IMAGES) $(PANDOC_TEMPLATE_PST_BARCODE) $(FILTER_LINKS) $(FILTER_IMAGES) $(FILTER_SHIELDS)
 	docker run --rm -v "$(CURDIR):/data" -w /data pandoc/latex:2.9 \
