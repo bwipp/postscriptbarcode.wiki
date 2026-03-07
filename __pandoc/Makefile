@@ -127,7 +127,10 @@ define SYMBOLOGY_FILES
   symbologies/Raw.md \
   $(PANDOC_DIR)/__symbology-partial.md \
   symbologies/EAN-2.md \
-  symbologies/EAN-5.md \
+  symbologies/EAN-5.md
+endef
+
+define GS1AI_FILES
   symbologies/GS1-Application-Identifier-Standard-Format.md
 endef
 
@@ -147,6 +150,7 @@ endef
 
 define REF_FILES
   $(SYMBOLOGY_FILES) \
+  $(GS1AI_FILES) \
   $(OPTIONS_FILES)
 endef
 
@@ -177,8 +181,9 @@ HTML_DOCS        = $(PANDOC_DIR)/barcodewriter.html
 PST_BARCODE_DOCS = $(PANDOC_DIR)/pst-barcode-doc.tex
 SCRIBUS_DIR      = $(PANDOC_DIR)/scribus
 SCRIBUS_SYMS     = $(SCRIBUS_DIR)/bwipp-symbologies.html
+SCRIBUS_GS1AI    = $(SCRIBUS_DIR)/bwipp-gs1ai.html
 SCRIBUS_OPTS     = $(SCRIBUS_DIR)/bwipp-options.html
-SCRIBUS_DOCS     = $(SCRIBUS_SYMS) $(SCRIBUS_OPTS)
+SCRIBUS_DOCS     = $(SCRIBUS_SYMS) $(SCRIBUS_GS1AI) $(SCRIBUS_OPTS)
 
 cleanlist += $(PDF_DOCS) $(HTML_DOCS) $(PST_BARCODE_DOCS) $(SCRIBUS_DOCS)
 
@@ -246,6 +251,19 @@ $(SCRIBUS_SYMS): $(SYMBOLOGY_FILES) $(SVG_IMAGES) $(PANDOC_TEMPLATE_SCRIBUS) $(F
 	  --self-contained \
 	  -o $@ \
 	  $(SYMBOLOGY_FILES)
+
+$(SCRIBUS_GS1AI): $(GS1AI_FILES) $(PANDOC_TEMPLATE_SCRIBUS) $(FILTER_SCRIBUS) $(FILTER_SHIELDS)
+	mkdir -p $(SCRIBUS_DIR)
+	pandoc \
+	  -f gfm -t html \
+	  --data-dir=$(PANDOC_DIR) --template $(notdir $(PANDOC_TEMPLATE_SCRIBUS)) \
+	  --lua-filter=$(FILTER_SCRIBUS) \
+	  --lua-filter=$(FILTER_SHIELDS) \
+	  -M title="GS1 AI Standard Format" \
+	  -M scribus-target=gs1ai \
+	  --self-contained \
+	  -o $@ \
+	  $(GS1AI_FILES)
 
 $(SCRIBUS_OPTS): $(OPTIONS_FILES) $(SVG_IMAGES) $(PANDOC_TEMPLATE_SCRIBUS) $(FILTER_SCRIBUS) $(FILTER_SHIELDS) $(FILTER_SCALE)
 	mkdir -p $(SCRIBUS_DIR)

@@ -11,15 +11,22 @@
 -- Page classification is determined by probing the filesystem for
 -- options/<page>.md and symbologies/<page>.md.
 --
--- Pass -M scribus-target=symbologies or -M scribus-target=options to
--- indicate which output file is being built.
+-- Pass -M scribus-target=symbologies, -M scribus-target=options, or
+-- -M scribus-target=gs1ai to indicate which output file is being built.
 
 local FILE_FOR = {
   symbologies = "bwipp-symbologies.html",
   options     = "bwipp-options.html",
+  gs1ai       = "bwipp-gs1ai.html",
 }
 
-local target_type  -- "symbologies" or "options"
+-- Pages that live in the symbologies/ directory but belong to a different
+-- target type.
+local OVERRIDE = {
+  ["GS1-Application-Identifier-Standard-Format"] = "gs1ai",
+}
+
+local target_type  -- "symbologies", "options", or "gs1ai"
 
 function Meta(meta)
   target_type = pandoc.utils.stringify(meta["scribus-target"] or "")
@@ -40,8 +47,9 @@ local function lookup(page)
       f:close()
       local text = line:gsub("^#+ ", "")
       local anchor = text:lower():gsub(" ", "-"):gsub("[^%w%-_.]", "")
-      page_cache[page] = {dir, anchor}
-      return dir, anchor
+      local ptype = OVERRIDE[page] or dir
+      page_cache[page] = {ptype, anchor}
+      return ptype, anchor
     end
   end
   page_cache[page] = {nil, nil}
@@ -81,7 +89,7 @@ function Link(el)
     if fragment then
       el.target = file .. "#" .. fragment:lower()
     else
-      el.target = file
+      el.target = file .. "#" .. anchor
     end
   end
   return el
