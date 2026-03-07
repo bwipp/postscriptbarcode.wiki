@@ -25,6 +25,7 @@ FILTER_LINKS   = $(PANDOC_DIR)/filters/rewrite-links.lua
 FILTER_IMAGES  = $(PANDOC_DIR)/filters/rewrite-images.lua
 FILTER_SHIELDS = $(PANDOC_DIR)/filters/remove-shields.lua
 FILTER_SCALE   = $(PANDOC_DIR)/filters/scale-images.lua
+FILTER_SCRIBUS = $(PANDOC_DIR)/filters/scribus-links.lua
 
 define SYMBOLOGY_FILES
   $(PANDOC_DIR)/__symbology-reference.md \
@@ -231,29 +232,31 @@ $(HTML_DOCS): $(MD_FILES) $(SVG_IMAGES) $(PANDOC_TEMPLATE_HTML) $(INTRO_FILE_HTM
 	  -o $@ \
 	  $(MD_FILES)
 
-$(SCRIBUS_SYMS): $(SYMBOLOGY_FILES) $(SVG_IMAGES) $(PANDOC_TEMPLATE_SCRIBUS) $(FILTER_LINKS) $(FILTER_SHIELDS) $(FILTER_SCALE)
+$(SCRIBUS_SYMS): $(SYMBOLOGY_FILES) $(SVG_IMAGES) $(PANDOC_TEMPLATE_SCRIBUS) $(FILTER_SCRIBUS) $(FILTER_SHIELDS) $(FILTER_SCALE)
 	mkdir -p $(SCRIBUS_DIR)
 	pandoc \
 	  -f gfm -t html \
 	  --data-dir=$(PANDOC_DIR) --template $(notdir $(PANDOC_TEMPLATE_SCRIBUS)) \
-	  --lua-filter=$(FILTER_LINKS) \
+	  --lua-filter=$(FILTER_SCRIBUS) \
 	  --lua-filter=$(FILTER_SHIELDS) \
 	  --lua-filter=$(FILTER_SCALE) \
 	  -M title="Symbology Reference" \
+	  -M scribus-target=symbologies \
 	  --toc --toc-depth=3 \
 	  --self-contained \
 	  -o $@ \
 	  $(SYMBOLOGY_FILES)
 
-$(SCRIBUS_OPTS): $(OPTIONS_FILES) $(SVG_IMAGES) $(PANDOC_TEMPLATE_SCRIBUS) $(FILTER_LINKS) $(FILTER_SHIELDS) $(FILTER_SCALE)
+$(SCRIBUS_OPTS): $(OPTIONS_FILES) $(SVG_IMAGES) $(PANDOC_TEMPLATE_SCRIBUS) $(FILTER_SCRIBUS) $(FILTER_SHIELDS) $(FILTER_SCALE)
 	mkdir -p $(SCRIBUS_DIR)
 	pandoc \
 	  -f gfm -t html \
 	  --data-dir=$(PANDOC_DIR) --template $(notdir $(PANDOC_TEMPLATE_SCRIBUS)) \
-	  --lua-filter=$(FILTER_LINKS) \
+	  --lua-filter=$(FILTER_SCRIBUS) \
 	  --lua-filter=$(FILTER_SHIELDS) \
 	  --lua-filter=$(FILTER_SCALE) \
 	  -M title="Options Reference" \
+	  -M scribus-target=options \
 	  --toc --toc-depth=3 \
 	  --self-contained \
 	  -o $@ \
