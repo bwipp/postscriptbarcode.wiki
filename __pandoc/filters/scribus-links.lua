@@ -25,24 +25,27 @@ function Meta(meta)
   target_type = pandoc.utils.stringify(meta["scribus-target"] or "")
 end
 
-local classify_cache = {}
+local page_cache = {}  -- page -> {type, anchor}
 
--- Classify a wiki page name as "symbologies", "options", or nil (omitted)
-local function classify(page)
-  if classify_cache[page] ~= nil then
-    return classify_cache[page]
+-- Classify a wiki page and read its heading anchor.
+-- Returns (type, anchor) where type is "symbologies", "options", or nil.
+local function lookup(page)
+  if page_cache[page] then
+    return page_cache[page][1], page_cache[page][2]
   end
-  local result = false  -- false means omitted (nil can't be cached)
   for _, dir in ipairs({"options", "symbologies"}) do
     local f = io.open(dir .. "/" .. page .. ".md", "r")
     if f then
+      local line = f:read("*l") or ""
       f:close()
-      result = dir
-      break
+      local text = line:gsub("^#+ ", "")
+      local anchor = text:lower():gsub(" ", "-"):gsub("[^%w%-_.]", "")
+      page_cache[page] = {dir, anchor}
+      return dir, anchor
     end
   end
-  classify_cache[page] = result
-  return result
+  page_cache[page] = {nil, nil}
+  return nil, nil
 end
 
 function Link(el)
@@ -58,7 +61,7 @@ function Link(el)
     fragment = nil
   end
 
-  local page_type = classify(page)
+  local page_type, anchor = lookup(page)
 
   -- Link to omitted content: remove link, keep text
   if not page_type then
@@ -70,7 +73,7 @@ function Link(el)
     if fragment then
       el.target = "#" .. fragment:lower()
     else
-      el.target = "#" .. page:lower()
+      el.target = "#" .. anchor
     end
   else
     -- Cross-document: prefix with target filename

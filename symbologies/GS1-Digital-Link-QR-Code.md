@@ -1,4 +1,4 @@
-### GS1 QR Digital Link Code
+### GS1 Digital Link QR Code
 
 **GS1 Digital Link QR Code** is an implementation of the [QR Code](QR-Code) barcode symbology containing a GS1 Digital Link URI.
 
