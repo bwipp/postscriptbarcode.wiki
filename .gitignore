@@ -1,3 +1,5 @@
 __pandoc/barcodewriter.pdf
 __pandoc/barcodewriter.html
+__pandoc/scribus/
 images/*-eps-converted-to.pdf
+images/*.scaled.svg
