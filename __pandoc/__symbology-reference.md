@@ -1,3 +1,3 @@
-Symbology Reference
-===================
+Symbologies Reference
+=====================
 
