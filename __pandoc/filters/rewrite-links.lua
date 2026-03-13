@@ -9,19 +9,30 @@
 
 local heading_cache = {}
 
+-- Wiki index pages that are not included in the concatenated document;
+-- their headings do not generate anchors in the output so must not be
+-- used for anchor resolution.  The fallback (lowercased page name) is
+-- correct for these since the pandoc section files use matching titles.
+local skip_files = {
+  ["Symbologies-Reference"] = true,
+  ["Options-Reference"] = true,
+}
+
 -- Read the heading from a wiki page's .md file and convert to a
 -- pandoc-style anchor: lowercase, spaces to hyphens, strip non-alnum.
 local function heading_anchor(page)
   if heading_cache[page] then return heading_cache[page] end
-  for _, dir in ipairs({"symbologies", "options", "kb"}) do
-    local f = io.open(dir .. "/" .. page .. ".md", "r")
-    if f then
-      local line = f:read("*l") or ""
-      f:close()
-      local text = line:gsub("^#+ ", "")
-      local anchor = text:lower():gsub(" ", "-"):gsub("[^%w%-_.]", "")
-      heading_cache[page] = anchor
-      return anchor
+  if not skip_files[page] then
+    for _, dir in ipairs({"symbologies", "options", "kb"}) do
+      local f = io.open(dir .. "/" .. page .. ".md", "r")
+      if f then
+        local line = f:read("*l") or ""
+        f:close()
+        local text = line:gsub("^#+ ", "")
+        local anchor = text:lower():gsub(" ", "-"):gsub("[^%w%-_.]", "")
+        heading_cache[page] = anchor
+        return anchor
+      end
     end
   end
   -- Fallback to lowercased page name
