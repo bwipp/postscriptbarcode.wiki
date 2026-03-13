@@ -18,6 +18,7 @@
 use strict;
 use File::Basename;
 use Cwd qw(abs_path);
+use POSIX qw(_exit);
 
 my $dry_run = (@ARGV && $ARGV[0] eq '--dry-run') ? 1 : 0;
 
@@ -33,6 +34,22 @@ chdir $repo_root or die "Cannot chdir to $repo_root: $!\n";
 
 die "Error: build/monolithic/barcode.ps not found. Run 'make' first.\n"
     unless -f "build/monolithic/barcode.ps";
+
+# Run a command with stdout redirected to a file, bypassing the shell
+sub run_to_file {
+    my ($outfile, @cmd) = @_;
+    my $pid = fork();
+    if (!defined $pid) {
+        warn "  ERROR: fork failed: $!\n";
+        return 0;
+    }
+    if ($pid == 0) {
+        open(STDOUT, '>', $outfile) or POSIX::_exit(1);
+        exec(@cmd) or POSIX::_exit(1);
+    }
+    waitpid($pid, 0);
+    return $? == 0;
+}
 
 my @mdfiles = (glob("$wiki_dir/symbologies/*.md"), glob("$wiki_dir/options/*.md"));
 
@@ -97,10 +114,10 @@ for my $mdfile (@mdfiles) {
         my $pdf_file = "$images_dir/$imgname.pdf";
         my $svg_file = "$images_dir/$imgname.svg";
 
-        system(qq{"$make_image" --scale=1 pdf "$encoder" "$data" "$options" > "$pdf_file"}) == 0
+        run_to_file($pdf_file, $make_image, '--scale=1', 'pdf', $encoder, $data, $options)
             or warn "  ERROR: Failed to generate PDF\n";
 
-        system(qq{"$make_image" --scale=1 svg "$encoder" "$data" "$options" > "$svg_file"}) == 0
+        run_to_file($svg_file, $make_image, '--scale=1', 'svg', $encoder, $data, $options)
             or warn "  ERROR: Failed to generate SVG\n";
 
         print "\n";
