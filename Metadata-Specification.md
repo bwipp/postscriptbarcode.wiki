@@ -27,21 +27,30 @@ The monolithic file has the following top-level structure:
 %!PS
 
 % Barcode Writer in Pure PostScript - Version YYYY-MM-DD
+%
 % ...license header...
 
 % --BEGIN TEMPLATE--
+
+...
 
 % --BEGIN RESOURCE preamble--
 ...
 % --END RESOURCE preamble--
 
+...
+
 % --BEGIN ENCODER qrcode--
 ...
 % --END ENCODER qrcode--
 
+...
+
 % --BEGIN RENDERER renmatrix--
 ...
 % --END RENDERER renmatrix--
+
+...
 
 % --END TEMPLATE--
 ```
