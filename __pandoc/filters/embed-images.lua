@@ -31,9 +31,7 @@ end
 function Image(el)
   local src = el.src
   if src:match("%.svg") then
-    -- Prefer scaled version if it exists
-    local scaled = src:gsub("%.svg$", ".svg.scaled.svg")
-    local data = read_file(scaled) or read_file(src)
+    local data = read_file(src)
     if data then
       el.src = "data:image/svg+xml;base64," .. base64_encode(data)
     end
