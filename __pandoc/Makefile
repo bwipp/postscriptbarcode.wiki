@@ -26,6 +26,7 @@ FILTER_IMAGES  = $(PANDOC_DIR)/filters/rewrite-images.lua
 FILTER_SHIELDS = $(PANDOC_DIR)/filters/remove-shields.lua
 FILTER_SCALE   = $(PANDOC_DIR)/filters/scale-images.lua
 FILTER_SCRIBUS = $(PANDOC_DIR)/filters/scribus-links.lua
+FILTER_ADOCXRF = $(PANDOC_DIR)/filters/asciidoc-xrefs.lua
 
 define SYMBOLOGY_FILES
   $(PANDOC_DIR)/__symbology-reference.md \
@@ -300,22 +301,24 @@ $(PST_BARCODE_DOCS): $(REF_FILES) $(PDF_IMAGES) $(PANDOC_TEMPLATE_PST_BARCODE) $
 	    -o $@ \
 	    $(REF_FILES)
 
-$(ADOC_SYMS): $(SYMBOLOGY_FILES) $(SVG_IMAGES) $(FILTER_LINKS) $(FILTER_SHIELDS) $(FILTER_EMBED)
+$(ADOC_SYMS): $(SYMBOLOGY_FILES) $(GS1AI_FILES) $(SVG_IMAGES) $(FILTER_LINKS) $(FILTER_SHIELDS) $(FILTER_EMBED) $(FILTER_ADOCXRF)
 	mkdir -p $(ADOC_DIR)
 	pandoc \
 	  -f gfm -t asciidoctor \
 	  --lua-filter=$(FILTER_LINKS) \
 	  --lua-filter=$(FILTER_SHIELDS) \
 	  --lua-filter=$(FILTER_EMBED) \
+	  --lua-filter=$(FILTER_ADOCXRF) \
 	  -o $@ \
-	  $(SYMBOLOGY_FILES)
+	  $(SYMBOLOGY_FILES) $(GS1AI_FILES)
 
-$(ADOC_OPTS): $(OPTIONS_FILES) $(SVG_IMAGES) $(FILTER_LINKS) $(FILTER_SHIELDS) $(FILTER_EMBED)
+$(ADOC_OPTS): $(OPTIONS_FILES) $(SVG_IMAGES) $(FILTER_LINKS) $(FILTER_SHIELDS) $(FILTER_EMBED) $(FILTER_ADOCXRF)
 	mkdir -p $(ADOC_DIR)
 	pandoc \
 	  -f gfm -t asciidoctor \
 	  --lua-filter=$(FILTER_LINKS) \
 	  --lua-filter=$(FILTER_SHIELDS) \
 	  --lua-filter=$(FILTER_EMBED) \
+	  --lua-filter=$(FILTER_ADOCXRF) \
 	  -o $@ \
 	  $(OPTIONS_FILES)
