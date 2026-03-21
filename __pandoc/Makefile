@@ -184,8 +184,13 @@ SCRIBUS_SYMS     = $(SCRIBUS_DIR)/bwipp-symbologies.html
 SCRIBUS_GS1AI    = $(SCRIBUS_DIR)/bwipp-gs1ai.html
 SCRIBUS_OPTS     = $(SCRIBUS_DIR)/bwipp-options.html
 SCRIBUS_DOCS     = $(SCRIBUS_SYMS) $(SCRIBUS_GS1AI) $(SCRIBUS_OPTS)
+ADOC_DIR         = $(PANDOC_DIR)/adoc
+ADOC_SYMS        = $(ADOC_DIR)/bwipp-symbologies.adoc
+ADOC_OPTS        = $(ADOC_DIR)/bwipp-options.adoc
+ADOC_DOCS        = $(ADOC_SYMS) $(ADOC_OPTS)
+FILTER_EMBED     = $(PANDOC_DIR)/filters/embed-images.lua
 
-cleanlist += $(PDF_DOCS) $(HTML_DOCS) $(PST_BARCODE_DOCS) $(SCRIBUS_DOCS)
+cleanlist += $(PDF_DOCS) $(HTML_DOCS) $(PST_BARCODE_DOCS) $(SCRIBUS_DOCS) $(ADOC_DOCS)
 
 #------------------------------------------------------------
 
@@ -200,6 +205,9 @@ html: $(HTML_DOCS)
 
 .PHONY: scribus-docs
 scribus-docs: $(SCRIBUS_DOCS)
+
+.PHONY: adoc-docs
+adoc-docs: $(ADOC_DOCS)
 
 .PHONY: pst-barcode-docs
 pst-barcode-docs: $(PST_BARCODE_DOCS)
@@ -291,3 +299,23 @@ $(PST_BARCODE_DOCS): $(REF_FILES) $(PDF_IMAGES) $(PANDOC_TEMPLATE_PST_BARCODE) $
 	    --top-level-division=section \
 	    -o $@ \
 	    $(REF_FILES)
+
+$(ADOC_SYMS): $(SYMBOLOGY_FILES) $(SVG_IMAGES) $(FILTER_LINKS) $(FILTER_SHIELDS) $(FILTER_EMBED)
+	mkdir -p $(ADOC_DIR)
+	pandoc \
+	  -f gfm -t asciidoctor \
+	  --lua-filter=$(FILTER_LINKS) \
+	  --lua-filter=$(FILTER_SHIELDS) \
+	  --lua-filter=$(FILTER_EMBED) \
+	  -o $@ \
+	  $(SYMBOLOGY_FILES)
+
+$(ADOC_OPTS): $(OPTIONS_FILES) $(SVG_IMAGES) $(FILTER_LINKS) $(FILTER_SHIELDS) $(FILTER_EMBED)
+	mkdir -p $(ADOC_DIR)
+	pandoc \
+	  -f gfm -t asciidoctor \
+	  --lua-filter=$(FILTER_LINKS) \
+	  --lua-filter=$(FILTER_SHIELDS) \
+	  --lua-filter=$(FILTER_EMBED) \
+	  -o $@ \
+	  $(OPTIONS_FILES)
