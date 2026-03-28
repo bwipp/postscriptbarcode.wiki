@@ -1,12 +1,18 @@
 ## Text Properties
 
+Up to nine independent text groups can be configured using options prefixed with `text1` through `text9`. The old option names are retained as aliases: `alttext` = `text1`, `extratext` = `text2`, `textfont` = `text1font`, `extratextfont` = `text2font`, and so on for the remaining properties.
+
+**Note:** Some encoders (e.g. EAN/UPC, ISBN, ISSN, ISMN) provide directly-positioned text where each character is placed by the encoder at a specific location. The font, size and color options apply to encoder-positioned text. The subspace, split, linegaps and gaps options do not apply unless the text content is overridden using `text1` (or `alttext`), which switches to the general text layout engine.
+
 ### includetext
 
-Show human readable text for data in symbol.
+Enable display of the encoder's default text for the symbol. This activates the encoder-positioned text for text1. There is no equivalent for other text groups.
+
+Setting content directly (e.g. `text1=HELLO` or `alttext=HELLO`) activates text1 without requiring `includetext`. When both `includetext` and `text1` content are set, the explicit content takes precedence. For text2 through text9, setting content (e.g. `text3=LABEL`) is sufficient to activate the group.
 
 #### Notes
 
-* If a character in the data does not have a printable representation then it is not displayed
+* If a character in the data does not have a printable representation then it is not displayed.
 
 #### Example
 
@@ -18,14 +24,15 @@ Encoder: code39
 
 ![](images/optincludetext.svg)
 
-### textfont
+### text{1-9}font
 
-The PostScript font name for text.
+The PostScript font name for a text group.
+
+Aliases: `textfont` = `text1font`, `extratextfont` = `text2font`
 
 #### Notes
 
 * The font name must be the literal name of a PostScript font that is available to the system.
-* This option should be used in combination with the **includetext** option.
 * The PostScript font name for a font file can be determined with the following command from the fontconfig library:
   * `fc-scan --format "%{postscriptname}\n" /usr/share/fonts/truetype/somefont.ttf`
 
@@ -39,13 +46,11 @@ Encoder: code39
 
 ![](images/opttextfont.svg)
 
-### textsize
+### text{1-9}size
 
-The font size of the text in points.
+The font size of a text group in points.
 
-#### Note
-
-* This option should be used in combination with the **includetext** option.
+Aliases: `textsize` = `text1size`, `extratextsize` = `text2size`
 
 #### Example
 
@@ -57,13 +62,15 @@ Encoder: code39
 
 ![](images/opttextsize.svg)
 
-### textgaps
+### text{1-9}gaps
 
-The inter-character spacing of the text.
+The inter-character spacing of a text group.
+
+Aliases: `textgaps` = `text1gaps`, `extratextgaps` = `text2gaps`
 
 #### Note
 
-* This option should be used in combination with the **textxalign** option.
+* This option requires a text alignment to be set (e.g. **textxalign**).
 
 #### Example
 
@@ -75,15 +82,18 @@ Encoder: code128
 
 ![](images/opttextgaps.svg)
 
-### alttext
+### text{1-9} (content)
 
-Specify text to display other than what is provided in the data field.
+Specify the text content to display for a text group. For text1, this overrides the encoder's default text. For text2 through text9, setting the content activates the text group.
 
-#### Note
+Aliases: `alttext` = `text1`, `extratext` = `text2`
 
-* This option should be used in combination with the **includetext** option.
+#### Notes
 
-#### Example
+* Text1 defaults to centered below the symbol (or encoder-positioned when using `includetext`).
+* Text2 through text9 default to left-aligned above the symbol.
+
+#### Example: text1 content
 
 ```
 Data:    ABC123
@@ -93,66 +103,7 @@ Encoder: code128
 
 ![](images/optalttext.svg)
 
-### alttextsubspace
-
-Specify a set of characters that will be replaced with spaces within the **alttext** value.
-
-#### Note
-
-* This option should be used in combination with the **alttext** option.
-
-#### Example
-
-```
-Data:    ABC123
-Options: includetext alttext=WITH~SPACES alttextsubspace=~
-Encoder: code128
-```
-
-![](images/optalttextsubspace.svg)
-
-### alttextsplit
-
-Specify a character by which to split **alttext** into separate lines.
-
-#### Note
-
-* This option should be used in combination with the **alttext** option.
-
-#### Example
-
-```
-Data:    ABC123
-Options: includetext alttext=LINE~ONE|LINE~TWO alttextsubspace=~ alttextsplit=|
-Encoder: code128
-```
-
-![](images/optalttextsplit.svg)
-
-### textlinegaps
-
-Specify the gap between consecutive text lines.
-
-#### Note
-
-* This option should be used in combination with the **alttextsplit** option.
-
-#### Example
-
-```
-Data:    ABC123
-Options: includetext alttext=LINE~ONE|LINE~TWO alttextsubspace=~
-         alttextsplit=| textlinegaps=10
-Encoder: code128
-```
-
-![](images/opttextlinegaps.svg)
-
-### extratext
-
-Extra text can be rendered above and to the left of the symbol (default) by setting `extratext` option to it.
-
-#### Example
+#### Example: text2 content
 
 ```
 Data:    Hello
@@ -164,10 +115,73 @@ Encoder: qrcode
 
 ![](images/optextratext.svg)
 
-### extratextfont, extratextsize, extratextgaps
+#### Example: multiple text groups
 
-The formatting of extra text can be specified using the `extratextfont`, `extratextsize` and `extratextgaps` options, which function the same as their `textfont`, `textsize` and `textgaps` analogues.
+```
+Data:    Hello
+Options: version=8 text2=SCAN~ME text2subspace=~ text2font=Helvetica-Bold
+         text2size=8 text2yalign=above
+         text3=ID:~12345 text3subspace=~ text3size=6 text3yalign=below
+Encoder: qrcode
+```
 
-### extratextsubspace, extratextsplit, extratextlinegaps
+### text{1-9}subspace
 
-Extra text supports the same substitution and line splitting options as alttext via `extratextsubspace`, `extratextsplit` and `extratextlinegaps`.
+Specify a set of characters that will be replaced with spaces within the text content.
+
+Aliases: `alttextsubspace` = `text1subspace`, `extratextsubspace` = `text2subspace`
+
+#### Note
+
+* Applies to text content set via **text*N*** (or **alttext**/**extratext**), not to encoder-positioned text.
+
+#### Example
+
+```
+Data:    ABC123
+Options: includetext alttext=WITH~SPACES alttextsubspace=~
+Encoder: code128
+```
+
+![](images/optalttextsubspace.svg)
+
+### text{1-9}split
+
+Specify a character by which to split the text content into separate lines.
+
+Aliases: `alttextsplit` = `text1split`, `extratextsplit` = `text2split`
+
+#### Note
+
+* Applies to text content set via **text*N*** (or **alttext**/**extratext**), not to encoder-positioned text.
+
+#### Example
+
+```
+Data:    ABC123
+Options: includetext alttext=LINE~ONE|LINE~TWO alttextsubspace=~ alttextsplit=|
+Encoder: code128
+```
+
+![](images/optalttextsplit.svg)
+
+### text{1-9}linegaps
+
+Specify the gap between consecutive text lines for a text group.
+
+Aliases: `textlinegaps` = `text1linegaps`, `extratextlinegaps` = `text2linegaps`
+
+#### Note
+
+* This option should be used in combination with **text*N*split** (or **alttextsplit**/**extratextsplit**).
+
+#### Example
+
+```
+Data:    ABC123
+Options: includetext alttext=LINE~ONE|LINE~TWO alttextsubspace=~
+         alttextsplit=| textlinegaps=10
+Encoder: code128
+```
+
+![](images/opttextlinegaps.svg)

@@ -46,9 +46,11 @@ Encoder: azteccode
 
 ![](images/optbordercolor.svg)
 
-### textcolor
+### text{1-9}color
 
-Color of the text.
+Color of the text for a given text group.
+
+Aliases: `textcolor` = `text1color`, `extratextcolor` = `text2color`
 
 #### Example
 
@@ -59,10 +61,6 @@ Encoder: azteccode
 ```
 
 ![](images/opttextcolor.svg)
-
-### extratextcolor
-
-Color of any extra text.
 
 #### Example
 
