@@ -13,6 +13,9 @@ For MaxiCode, the amount by which to reduce the width and height of hexagons to 
 #### Notes
 
 * Negative values will increase the bar width.
+* When [**physspec**](Symbol-Dimensions#physspec) is enabled, inkspread is
+  automatically adjusted so that the physical reduction (in mm) remains
+  constant regardless of magnification.
 
 #### Example
 
