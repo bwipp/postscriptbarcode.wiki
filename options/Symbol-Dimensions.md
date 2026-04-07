@@ -75,8 +75,6 @@ rendered without error using the best available dimensions.
 
 #### Notes
 
-* Implies [**strictspec**](#strictspec) — the renderer scales to physical
-  dimensions when possible.
 * When the AST does not provide **xnom** and the user has not set **xdim**,
   strictspec is silently disabled and the symbol renders at default
   (1-point-per-module) dimensions.
