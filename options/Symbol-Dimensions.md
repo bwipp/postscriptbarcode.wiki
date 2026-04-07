@@ -8,12 +8,12 @@ rendered at 72 DPI, ensuring crisp bitmaps without anti-aliasing artefacts.
 Three specification-aware modes adjust symbol dimensions to match symbology
 or application standards:
 
-* [**bestfit**](#bestfit) scales the symbol to its correct physical dimensions
+* [**loosespec**](#loosespec) scales the symbol to its correct physical dimensions
   when specification data is available, silently falling back to default
   dimensions when it is not. Combine with [**gridfit**](#gridfit) for bitmap
   output. The recommended mode for most use cases.
 
-* [**physspec**](#physspec) is the strict variant of bestfit — it requires
+* [**strictspec**](#strictspec) is the strict variant of loosespec — it requires
   specification data to be available and validates that the effective
   X-dimension is within specification bounds, raising an error otherwise.
   For production validation.
@@ -65,7 +65,7 @@ Encoder: code93
 ![](images/optwidth.svg)
 
 
-### bestfit
+### loosespec
 
 Enable best-fit specification mode. The symbol is rendered at its correct
 physical dimensions when specification data is available. When the
@@ -75,21 +75,21 @@ rendered without error using the best available dimensions.
 
 #### Notes
 
-* Implies [**physspec**](#physspec) — the renderer scales to physical
+* Implies [**strictspec**](#strictspec) — the renderer scales to physical
   dimensions when possible.
 * When the AST does not provide **xnom** and the user has not set **xdim**,
-  physspec is silently disabled and the symbol renders at default
+  strictspec is silently disabled and the symbol renders at default
   (1-point-per-module) dimensions.
 * When the effective X-dimension falls outside **xmin**/**xmax** bounds, the
   bounds check is skipped and the symbol renders at the resolved
   dimensions.
-* Not compatible with **height** or **width** — if either is provided, bestfit
-  and physspec are silently disabled.
+* Not compatible with **height** or **width** — if either is provided, loosespec
+  and strictspec are silently disabled.
 * Combine with [**gridfit**](#gridfit) for bitmap output to align module
   boundaries to the device pixel grid.
 * Can be set globally via global context to apply to all symbols:
   ```postscript
-  /uk.co.terryburton.bwipp.global_ctx << /bestfit true >> def
+  /uk.co.terryburton.bwipp.global_ctx << /loosespec true >> def
   ```
 
 #### Example
@@ -98,22 +98,22 @@ An EAN-13 at best-fit specification dimensions:
 
 ```
 Data:    9520123456788
-Options: includetext bestfit
+Options: includetext loosespec
 Encoder: ean13
 ```
 
-![](images/optbestfit.svg)
+![](images/optloosespec.svg)
 
 All symbols at specification dimensions, bitmap at 300 DPI:
 
 ```postscript
-/uk.co.terryburton.bwipp.global_ctx << /bestfit true >> def
+/uk.co.terryburton.bwipp.global_ctx << /loosespec true >> def
 10 10 moveto (9520123456788) (includetext gridfit griddpi=300)
 /ean13 /uk.co.terryburton.bwipp findresource exec
 ```
 
 
-### physspec
+### strictspec
 
 Enable strict physical specification mode. The renderer scales the symbol to
 its correct physical dimensions in millimetres, based on the nominal
@@ -122,10 +122,10 @@ Application Specification Table ([**ast**](#ast)).
 
 #### Notes
 
-* Unlike [**bestfit**](#bestfit), physspec is strict: it raises an error
+* Unlike [**loosespec**](#loosespec), strictspec is strict: it raises an error
   if **xnom** or **xdim** is not available, or if the effective X-dimension
-  falls outside specification bounds. Use physspec for production
-  validation; use bestfit for general-purpose output.
+  falls outside specification bounds. Use strictspec for production
+  validation; use loosespec for general-purpose output.
 * Use **mag** to scale the symbol by a magnification factor relative to nominal.
 * Use **xdim** or **hdim** to directly specify physical dimensions in mm,
   overriding the nominal values.
@@ -142,21 +142,21 @@ An EAN-13 at 100% specification dimensions:
 
 ```
 Data:    9520123456788
-Options: includetext physspec
+Options: includetext strictspec
 Encoder: ean13
 ```
 
-![](images/optphysspec.svg)
+![](images/optstrictspec.svg)
 
 An EAN-13 at 150% magnification:
 
 ```
 Data:    9520123456788
-Options: includetext physspec mag=1.5
+Options: includetext strictspec mag=1.5
 Encoder: ean13
 ```
 
-![](images/optphysspecmag.svg)
+![](images/optstrictspecmag.svg)
 
 ### propspec
 
@@ -173,7 +173,7 @@ caller (or RIP, or print driver) simply renders the PostScript at the
 target resolution and the proportions are correct.
 
 For workflows where the caller controls the PostScript interpreter
-directly, [**bestfit**](#bestfit) (optionally with [**gridfit**](#gridfit))
+directly, [**loosespec**](#loosespec) (optionally with [**gridfit**](#gridfit))
 provides a more complete solution including physical X-dimension scaling.
 
 #### Notes
@@ -209,7 +209,7 @@ relative to its nominal specification dimensions. Default: `1.0` (100%).
 
 #### Notes
 
-* Only meaningful with **physspec**.
+* Only meaningful with **strictspec**.
 * Mutually exclusive with **xdim** and **hdim**.
 
 #### Example
@@ -218,7 +218,7 @@ A QR Code at twice the nominal X-dimension:
 
 ```
 Data:    Hello
-Options: physspec mag=2.0 xnom=0.330
+Options: strictspec mag=2.0 xnom=0.330
 Encoder: qrcode
 ```
 
@@ -231,7 +231,7 @@ millimetres. Overrides the nominal value from the AST.
 
 #### Notes
 
-* Only meaningful with **physspec**.
+* Only meaningful with **strictspec**.
 * Mutually exclusive with **mag**.
 * If neither **xdim** nor **xnom** is available, an error is raised.
 
@@ -239,7 +239,7 @@ millimetres. Overrides the nominal value from the AST.
 
 ```
 Data:    9520123456788
-Options: includetext physspec xdim=0.400
+Options: includetext strictspec xdim=0.400
 Encoder: ean13
 ```
 
@@ -252,7 +252,7 @@ from the AST. Linear barcodes only.
 
 #### Notes
 
-* Only meaningful with **physspec**.
+* Only meaningful with **strictspec**.
 * Mutually exclusive with **mag**.
 
 ### xnom
@@ -296,7 +296,7 @@ An EAN-13 at GS1 SST 2 (general distribution) specification:
 
 ```
 Data:    9520123456788
-Options: includetext physspec ast=gs1.sst2
+Options: includetext strictspec ast=gs1.sst2
 Encoder: ean13
 ```
 
@@ -319,14 +319,14 @@ bar or module stability may adversely affect validity or scanning performance.
   **griddpi** then this value is used directly without hardware probing,
   which also enables gridfit to operate on devices that would otherwise be
   skipped (e.g. nullpage).
-* When combined with [**physspec**](#physspec):
+* When combined with [**strictspec**](#strictspec):
   * The effective X-dimension after snapping is validated against
     [**xmin**](#xmin) and [**xmax**](#xmax) bounds.
   * If rounding to the nearest whole pixel produces an X-dimension outside
     the specification bounds, the alternate rounding direction (ceiling or
     floor) is tried automatically.
   * If neither direction produces an in-spec result, an error is raised.
-* When combined with [**bestfit**](#bestfit): if neither rounding direction
+* When combined with [**loosespec**](#loosespec): if neither rounding direction
   produces an in-spec result, the snap closest to the nominal X-dimension
   is chosen instead of raising an error.
 
