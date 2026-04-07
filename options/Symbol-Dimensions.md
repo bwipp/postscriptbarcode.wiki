@@ -180,9 +180,10 @@ provides a more complete solution including physical X-dimension scaling.
 
 * The coordinate system remains at 1 point per module — only bar height
   changes.
-* When the user also supplies an explicit **height**, the user value takes
-  precedence and the specification-derived height is not applied. This
-  allows `propspec` to be set globally while individual symbols opt out.
+* When the user also supplies an explicit **height**, it acts as a
+  multiplier on the specification-derived height (e.g. `height=1.5` for
+  150% of spec height; `height=1.0` is identity). This allows fine-tuning
+  of the proportional height without needing to know the absolute value.
 * If the AST does not provide **hnom** (or the encoder has no AST),
   `propspec` is a harmless no-op — bar height falls back to the encoder's
   default.

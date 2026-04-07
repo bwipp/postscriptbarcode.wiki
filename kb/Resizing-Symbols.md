@@ -119,8 +119,8 @@ resolution.
 * Linear barcodes only. For 2D symbologies, use
   [**loosespec**](#using-loosespec-or-strictspec-for-physical-output) or
   [**strictspec**](#using-loosespec-or-strictspec-for-physical-output).
-* If the user also supplies an explicit **height**, it takes precedence. This
-  allows **propspec** to be set globally while individual symbols opt out.
+* If the user also supplies an explicit **height**, it acts as a multiplier on
+  the derived height (e.g. `height=1.5` for 150% of spec height).
 * If the symbology has no specification height data, **propspec** is a harmless
   no-op — bar height falls back to the encoder's default.
 
