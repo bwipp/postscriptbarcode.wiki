@@ -1,7 +1,36 @@
 Resizing Symbols
 ----------------
 
-To create a barcode of some required width and height (without stretching the text) perform the following steps, in order.
+There are several ways to control the size of a barcode symbol:
+
+* [**Manual scaling**](#manual-scaling) — apply a uniform PostScript scale and
+  adjust bar height to compensate. Works with any symbology but requires
+  arithmetic.
+* For linear barcodes, [**propspec**](#using-propspec-for-specification-proportional-output) —
+  automatically adjusts bar height to the specification's proportions while
+  keeping an X-dimension that is normalised to 1pt. Ensures that bitmap-based
+  outputs are pixel-locked.
+* [**bestfit**](#using-bestfit-or-physspec-for-physical-output) — for
+  vector-based outputs with real-world dimensions, will render at correct
+  physical dimensions for known applications (`ast`s) automatically.
+  Alternatively both X-dimension (`xdim`) and bar height (`hdim`) may be
+  specified directly. If neither the application is known nor user-provided
+  dimensions given then will fall back to default nominal dimensions.
+* [**physspec**](#using-bestfit-or-physspec-for-physical-output) — as with
+  bestfit, except that it will raise an error if (1) the effective X-dimension
+  does not meet any `xmin` and `xmax` bounds defined by the application
+  (`ast`), and (2) if the application does not provide nominal `xnom` and
+  `hnom` metrics.
+
+
+See [Symbol Dimensions](Symbol-Dimensions) for full reference documentation.
+
+
+### Manual scaling
+
+The [**width**](Symbol-Dimensions#width) option stretches the symbol
+(including text) non-uniformly, which distorts human-readable text. To resize
+without distortion, apply a uniform scale and adjust bar height to compensate.
 
 Starting with this example:
 
@@ -24,7 +53,8 @@ grestore
 
 ![Uniformly scaled barcode](images/resize2.svg)
 
-Add a height option that adjusts the bar height appropriately (taking the scaling into account):
+Add a [**height**](Symbol-Dimensions#height) option (in inches) that adjusts
+the bar height appropriately, taking the scaling into account:
 
 ```
 gsave
@@ -39,14 +69,118 @@ grestore
 
 The result should now be of the intended dimensions with properly scaled (not stretched) text.
 
-
-### Meeting a metric application standard
-
-BWIPP generates linear symbols with an X-dimension of 1pt and default height of 1in.
-
-Using the above scheme, to create a linear barcode having an X-dimension of *X* mm and height of *H* mm:
+To create a linear barcode having an X-dimension of *X* mm and height of *H* mm:
 
 ```
 scale  = (72 * X) / 25.4
 height = H / (72 * X)
+```
+
+The [**propspec**](#using-propspec-for-specification-proportional-output) and
+[**physspec**](#using-bestfit-or-physspec-for-physical-output) options described
+below automate this calculation using the symbology's specification data.
+
+
+### Using propspec for specification-proportional output
+
+Instead of computing bar heights manually, the
+[**propspec**](Symbol-Dimensions#propspec) option adjusts bar height to match
+the specification's height-to-width ratio, pixel-locked to whole points. The
+coordinate system stays at 1 point per module so external scaling still
+controls the X-dimension:
+
+```
+gsave
+2 2 scale
+0 0 moveto (9520123456788) (includetext propspec)
+/ean13 /uk.co.terryburton.bwipp findresource exec
+grestore
+```
+
+The bar height is derived from the symbology's
+[Application Specification Table](Symbol-Dimensions#ast). Named profiles can
+be selected for specific application contexts:
+
+```
+gsave
+2 2 scale
+0 0 moveto (9520123456788) (includetext propspec ast=gs1.sst2)
+/ean13 /uk.co.terryburton.bwipp findresource exec
+grestore
+```
+
+This is useful for workflows where the caller does not control the PostScript
+interpreter directly (e.g. EPS files processed by a third-party RIP) — the
+correct proportions are baked into the symbol regardless of the rendering
+resolution.
+
+#### Notes
+
+* Linear barcodes only. For 2D symbologies, use
+  [**bestfit**](#using-bestfit-or-physspec-for-physical-output) or
+  [**physspec**](#using-bestfit-or-physspec-for-physical-output).
+* If the user also supplies an explicit **height**, it takes precedence. This
+  allows **propspec** to be set globally while individual symbols opt out.
+* If the symbology has no specification height data, **propspec** is a harmless
+  no-op — bar height falls back to the encoder's default.
+
+
+### Using bestfit or physspec for physical output
+
+For workflows where the caller controls the PostScript interpreter,
+[**bestfit**](Symbol-Dimensions#bestfit) and
+[**physspec**](Symbol-Dimensions#physspec) render the symbol at its correct
+physical dimensions automatically, including both X-dimension and bar height.
+No external scaling is needed.
+
+**bestfit** silently falls back to default dimensions when specification data
+is incomplete. **physspec** is the strict variant — it raises an error when
+specification data is missing or the effective X-dimension is outside bounds.
+
+An EAN-13 at specification dimensions using **bestfit**:
+
+```
+0 0 moveto (9520123456788) (includetext bestfit)
+/ean13 /uk.co.terryburton.bwipp findresource exec
+```
+
+A QR Code at specification dimensions using **bestfit**:
+
+```
+0 0 moveto (Hello World) (bestfit)
+/qrcode /uk.co.terryburton.bwipp findresource exec
+```
+
+Use [**mag**](Symbol-Dimensions#mag) to scale relative to the nominal
+specification dimensions with **physspec**:
+
+```
+0 0 moveto (9520123456788) (includetext physspec mag=1.5)
+/ean13 /uk.co.terryburton.bwipp findresource exec
+```
+
+Select an [Application Specification Table](Symbol-Dimensions#ast) profile
+for a specific application context with **physspec**:
+
+```
+0 0 moveto (9520123456788) (includetext physspec ast=gs1.sst2)
+/ean13 /uk.co.terryburton.bwipp findresource exec
+```
+
+To specify exact physical dimensions directly, use
+[**xdim**](Symbol-Dimensions#xdim) and
+[**hdim**](Symbol-Dimensions#hdim) (in millimetres) with **physspec**:
+
+```
+0 0 moveto (9520123456788) (includetext physspec xdim=0.400 hdim=25.0)
+/ean13 /uk.co.terryburton.bwipp findresource exec
+```
+
+For bitmap output, combine **bestfit** with
+[**gridfit**](Symbol-Dimensions#gridfit) to align module boundaries to the
+device pixel grid:
+
+```
+0 0 moveto (9520123456788) (includetext bestfit gridfit griddpi=300)
+/ean13 /uk.co.terryburton.bwipp findresource exec
 ```

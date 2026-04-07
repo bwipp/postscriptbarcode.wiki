@@ -2,11 +2,30 @@
 
 By default, symbols are rendered in normalised units: 1 point per narrow bar
 for linear barcodes and 2 points per module for most 2D symbologies. Bar
-heights default to 1 inch. These values produce pixel-locked output when
+heights default to 1 inch for linear symbologies. These values produce pixel-locked output when
 rendered at 72 DPI, ensuring crisp bitmaps without anti-aliasing artefacts.
-For other resolutions, [**gridfit**](#gridfit) can snap modules to device pixel
-boundaries. For output that conforms to application specifications such as the
-GS1 Symbol Specification Tables, use [**physspec**](#physspec) mode.
+
+Three specification-aware modes adjust symbol dimensions to match symbology
+or application standards:
+
+* [**bestfit**](#bestfit) scales the symbol to its correct physical dimensions
+  when specification data is available, silently falling back to default
+  dimensions when it is not. Combine with [**gridfit**](#gridfit) for bitmap
+  output. The recommended mode for most use cases.
+
+* [**physspec**](#physspec) is the strict variant of bestfit — it requires
+  specification data to be available and validates that the effective
+  X-dimension is within specification bounds, raising an error otherwise.
+  For production validation.
+
+* [**propspec**](#propspec) keeps the 1-point-per-module coordinate system but
+  adjusts bar heights to the specification's height-to-width ratio,
+  pixel-locked to whole points. For EPS output where device-dependent
+  operators are not available.
+
+All three modes derive their values from Application Specification Tables
+([**ast**](#ast)) which encode the symbology's specification parameters (nominal
+X-dimension, height, and bounds). User-supplied values override the AST.
 
 ### height
 
@@ -46,25 +65,76 @@ Encoder: code93
 ![](images/optwidth.svg)
 
 
-### physspec
+### bestfit
 
-Enable physical specification mode. The symbol is rendered at the correct
-physical dimensions for the symbology, based on the nominal X-dimension and
-height from the symbology's specification or selected Application Specification
-Table (AST).
+Enable best-fit specification mode. The symbol is rendered at its correct
+physical dimensions when specification data is available. When the
+specification data is incomplete (e.g. no nominal X-dimension) or the
+effective X-dimension falls outside specification bounds, the symbol is
+rendered without error using the best available dimensions.
 
 #### Notes
 
-* When enabled, the output is dimensioned in millimetres according to the
-  symbology's specification.
+* Implies [**physspec**](#physspec) — the renderer scales to physical
+  dimensions when possible.
+* When the AST does not provide **xnom** and the user has not set **xdim**,
+  physspec is silently disabled and the symbol renders at default
+  (1-point-per-module) dimensions.
+* When the effective X-dimension falls outside **xmin**/**xmax** bounds, the
+  bounds check is skipped and the symbol renders at the resolved
+  dimensions.
+* Not compatible with **height** or **width** — if either is provided, bestfit
+  and physspec are silently disabled.
+* Combine with [**gridfit**](#gridfit) for bitmap output to align module
+  boundaries to the device pixel grid.
+* Can be set globally via global context to apply to all symbols:
+  ```postscript
+  /uk.co.terryburton.bwipp.global_ctx << /bestfit true >> def
+  ```
+
+#### Example
+
+An EAN-13 at best-fit specification dimensions:
+
+```
+Data:    9520123456788
+Options: includetext bestfit
+Encoder: ean13
+```
+
+![](images/optbestfit.svg)
+
+All symbols at specification dimensions, bitmap at 300 DPI:
+
+```postscript
+/uk.co.terryburton.bwipp.global_ctx << /bestfit true >> def
+10 10 moveto (9520123456788) (includetext gridfit griddpi=300)
+/ean13 /uk.co.terryburton.bwipp findresource exec
+```
+
+
+### physspec
+
+Enable strict physical specification mode. The renderer scales the symbol to
+its correct physical dimensions in millimetres, based on the nominal
+X-dimension and height from the symbology's specification or selected
+Application Specification Table ([**ast**](#ast)).
+
+#### Notes
+
+* Unlike [**bestfit**](#bestfit), physspec is strict: it raises an error
+  if **xnom** or **xdim** is not available, or if the effective X-dimension
+  falls outside specification bounds. Use physspec for production
+  validation; use bestfit for general-purpose output.
 * Use **mag** to scale the symbol by a magnification factor relative to nominal.
 * Use **xdim** or **hdim** to directly specify physical dimensions in mm,
   overriding the nominal values.
 * Inkspread is adjusted to maintain a fixed physical reduction regardless of
   magnification.
-* Not compatible with **width**.
-* The output is resolution-independent (EPS/PDF compatible) unless
-  [**gridfit**](#gridfit) is also enabled.
+* Not compatible with **height** or **width**.
+* EPS-safe without [**gridfit**](#gridfit). When gridfit is also enabled
+  without an explicit **griddpi**, device-dependent operators are used to
+  probe the resolution (not EPS-safe).
 
 #### Example
 
@@ -76,6 +146,8 @@ Options: includetext physspec
 Encoder: ean13
 ```
 
+![](images/optphysspec.svg)
+
 An EAN-13 at 150% magnification:
 
 ```
@@ -84,26 +156,51 @@ Options: includetext physspec mag=1.5
 Encoder: ean13
 ```
 
+![](images/optphysspecmag.svg)
+
 ### propspec
 
-Enable proportional specification mode. Adjusts bar heights to match the
-specification's height-to-width ratio without changing the physical scale.
+Enable proportional specification mode. The symbol stays at 1 point per
+module but bar heights are adjusted to match the specification's
+height-to-width ratio. The derived height is rounded to a whole number
+of points so that bars remain pixel-locked at 72 DPI.
+
+This bakes the specification's height-to-width ratio into the symbol so
+that any rasteriser at any DPI produces output with the correct
+proportions — without requiring the rasteriser to understand physical
+barcode dimensions. The symbol stays at 1 point per module, so the
+caller (or RIP, or print driver) simply renders the PostScript at the
+target resolution and the proportions are correct.
+
+For workflows where the caller controls the PostScript interpreter
+directly, [**bestfit**](#bestfit) (optionally with [**gridfit**](#gridfit))
+provides a more complete solution including physical X-dimension scaling.
 
 #### Notes
 
-* Useful for bitmap output at the normalised scale where correct
-  height-to-width proportions are desired without physical scaling.
-* Requires the symbology to have both **xnom** and **hnom** defined (via AST or
-  user override).
+* The coordinate system remains at 1 point per module — only bar height
+  changes.
+* When the user also supplies an explicit **height**, the user value takes
+  precedence and the specification-derived height is not applied. This
+  allows `propspec` to be set globally while individual symbols opt out.
+* If the AST does not provide **hnom** (or the encoder has no AST),
+  `propspec` is a harmless no-op — bar height falls back to the encoder's
+  default.
+* EPS-safe: no device-dependent operators are used.
 * Linear barcodes only.
 
 #### Example
+
+An EAN-13 with specification-proportional bar height:
 
 ```
 Data:    9520123456788
 Options: includetext propspec
 Encoder: ean13
 ```
+
+![](images/optpropspec.svg)
+
 
 ### mag
 
@@ -125,6 +222,8 @@ Options: physspec mag=2.0 xnom=0.330
 Encoder: qrcode
 ```
 
+![](images/optmag.svg)
+
 ### xdim
 
 Directly specify the X-dimension (narrow bar width or module size) in
@@ -143,6 +242,8 @@ Data:    9520123456788
 Options: includetext physspec xdim=0.400
 Encoder: ean13
 ```
+
+![](images/optxdim.svg)
 
 ### hdim
 
@@ -199,10 +300,12 @@ Options: includetext physspec ast=gs1.sst2
 Encoder: ean13
 ```
 
+![](images/optast.svg)
+
 ### gridfit
 
-When enabled, the renderer snaps symbol elements to device pixel boundaries,
-producing crisp output at the target resolution.
+When enabled, the renderer adjusts the symbol scale so that module boundaries align
+to the device pixel grid, eliminating anti-aliasing artefacts.
 
 This is most useful for non-vector formats rendered at low resolutions where
 bar or module stability may adversely affect validity or scanning performance.
@@ -223,6 +326,9 @@ bar or module stability may adversely affect validity or scanning performance.
     the specification bounds, the alternate rounding direction (ceiling or
     floor) is tried automatically.
   * If neither direction produces an in-spec result, an error is raised.
+* When combined with [**bestfit**](#bestfit): if neither rounding direction
+  produces an in-spec result, the snap closest to the nominal X-dimension
+  is chosen instead of raising an error.
 
 #### Example
 
@@ -232,9 +338,11 @@ Options: includetext gridfit
 Encoder: ean13
 ```
 
+![](images/optgridfit.svg)
+
 ### griddpi
 
-Specify the target resolution for pixel-aligned rendering, in dots per inch.
+Specify the target resolution for grid-aligned module boundaries, in dots per inch.
 This can be useful if the target device's resolution cannot be probed.
 
 Setting **griddpi** automatically enables [gridfit](#gridfit).
@@ -246,4 +354,6 @@ Data:    TESTING
 Options: griddpi=300
 Encoder: qrcode
 ```
+
+![](images/optgriddpi.svg)
 
