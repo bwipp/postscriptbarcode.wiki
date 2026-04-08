@@ -21,6 +21,7 @@ Standards: ISO/IEC 15420, BS EN 797, GS1 General Specifications.
 * If seven digits of primary data are supplied then the check digit is calculated automatically. Otherwise the provided check digit will be verified.
 * For a regular UPC-E the primary data should start with "0". For a UPC-E1 the data should start with "1".
 * The **includetext** option should normally be supplied.
+* The **guarddescent** option controls how far the guard bars extend below the data bars, in multiples of the X-dimension (default: 5).
 
 #### Examples
 
