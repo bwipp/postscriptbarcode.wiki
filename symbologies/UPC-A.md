@@ -23,6 +23,7 @@ Standards: ISO/IEC 15420, BS EN 797, GS1 General Specifications.
 * If eleven digits of primary data are supplied then the check digit is calculated automatically. Otherwise the provided check digit will be verified.
 * The **includetext** option should normally be supplied.
 * The **guarddescent** option controls how far the guard bars extend below the data bars, in multiples of the X-dimension (default: 5).
+* The **addondescent** option controls how far the add-on bars extend below the baseline, in multiples of the X-dimension (defaults to the value of **guarddescent**).
 
 #### Examples
 

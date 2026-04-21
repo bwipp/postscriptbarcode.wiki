@@ -75,3 +75,19 @@ Encoder: ean13
 ```
 
 ![](images/optaddontextyoffset.svg)
+
+### addondescent
+
+The distance that the add-on bars extend below the baseline, in multiples of the X-dimension. Defaults to the value of [guarddescent](EAN-UPC-Guards#guarddescent), so the add-on bars match the primary guard bars unless overridden.
+
+Set this to `0` to produce the traditional appearance where the add-on bars terminate at the baseline. Set it to a different value from `guarddescent` to have the primary guard bars and the add-on bars descend by different amounts.
+
+#### Example
+
+```
+Data:    5012345678900 12345
+Options: includetext addondescent=0
+Encoder: ean13
+```
+
+![](images/optaddondescent.svg)

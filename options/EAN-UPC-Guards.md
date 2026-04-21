@@ -99,3 +99,17 @@ Encoder: ean8
 ```
 
 ![](images/optguardrightypos.svg)
+
+### guarddescent
+
+The distance that the guard bars extend below the data bars, in multiples of the X-dimension. Default is 5.
+
+#### Example
+
+```
+Data:    9780123456786
+Options: includetext guarddescent=10
+Encoder: ean13
+```
+
+![](images/optguarddescent.svg)
