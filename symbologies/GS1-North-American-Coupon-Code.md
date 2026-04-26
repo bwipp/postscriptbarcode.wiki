@@ -10,7 +10,7 @@ Standards: North American Coupon Application Guideline Using GS1 DataBar Expande
 
 * The data field input is provided in [GS1 Application Identifier standard format](GS1-Application-Identifier-Standard-Format) and must be a solitary AI (8110).
 * The **segments** option is used to specify the maximum number of segments per row which must be an even number. The default is _4_.
-* The following options control the placement and styling of the coupon text above the symbol. Each is equivalent to the corresponding `alttext*` option:
+* The following options control the placement and styling of the coupon text above the symbol. Each is equivalent to the corresponding `text1*` option (see [Text Properties](Text-Properties)):
   * **coupontext**: Override the coupon label content
   * **coupontextfont**: PostScript font name for text above symbol
   * **coupontextsize**: Font size for the text above symbol, in points
@@ -19,7 +19,7 @@ Standards: North American Coupon Application Guideline Using GS1 DataBar Expande
   * **coupontextxoffset**, **coupontextyoffset**: Position of the text above symbol, in points
   * **coupontextdirection**: Direction of the text above symbol
   * **coupontextgaps**: Gap between characters in the text above symbol, in points
-  * **coupontextsubspace**, **coupontextsplit**, **coupontextlinegaps**: See [Text Properties](Text-Properties)
+  * **coupontextsubspace**, **coupontextsplit**, **coupontextlinegaps**: Multi-line text formatting
 
 
 #### Examples
@@ -34,7 +34,7 @@ Encoder: gs1northamericancoupon
 
 ![](images/gs1northamericancoupon-1.svg)
 
-The coupon label can be styled using the `coupontext*` options (or the equivalent `alttext*`):
+The coupon label can be styled using the `coupontext*` options (or the equivalent `text1*`):
 
 ```
 Data:    (8110)106141416543213500110000310123196000
