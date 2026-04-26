@@ -129,7 +129,7 @@ Encoder: qrcode
 
 Specify a set of characters that will be replaced with spaces within the text content.
 
-Aliases: `alttextsubspace` = `text1subspace`, `extratextsubspace` = `text2subspace`
+Aliases: `textsubspace` = `text1subspace`, `extratextsubspace` = `text2subspace`
 
 #### Note
 
@@ -139,17 +139,17 @@ Aliases: `alttextsubspace` = `text1subspace`, `extratextsubspace` = `text2subspa
 
 ```
 Data:    ABC123
-Options: includetext alttext=WITH~SPACES alttextsubspace=~
+Options: includetext alttext=WITH~SPACES textsubspace=~
 Encoder: code128
 ```
 
-![](images/optalttextsubspace.svg)
+![](images/opttextsubspace.svg)
 
 ### text{1-9}split
 
 Specify a character by which to split the text content into separate lines.
 
-Aliases: `alttextsplit` = `text1split`, `extratextsplit` = `text2split`
+Aliases: `textsplit` = `text1split`, `extratextsplit` = `text2split`
 
 #### Note
 
@@ -159,11 +159,11 @@ Aliases: `alttextsplit` = `text1split`, `extratextsplit` = `text2split`
 
 ```
 Data:    ABC123
-Options: includetext alttext=LINE~ONE|LINE~TWO alttextsubspace=~ alttextsplit=|
+Options: includetext alttext=LINE~ONE|LINE~TWO textsubspace=~ textsplit=|
 Encoder: code128
 ```
 
-![](images/optalttextsplit.svg)
+![](images/opttextsplit.svg)
 
 ### text{1-9}linegaps
 
@@ -173,14 +173,14 @@ Aliases: `textlinegaps` = `text1linegaps`, `extratextlinegaps` = `text2linegaps`
 
 #### Note
 
-* This option should be used in combination with **text*N*split** (or **alttextsplit**/**extratextsplit**).
+* This option should be used in combination with **text*N*split** (or **textsplit**/**extratextsplit**).
 
 #### Example
 
 ```
 Data:    ABC123
-Options: includetext alttext=LINE~ONE|LINE~TWO alttextsubspace=~
-         alttextsplit=| textlinegaps=10
+Options: includetext alttext=LINE~ONE|LINE~TWO textsubspace=~
+         textsplit=| textlinegaps=10
 Encoder: code128
 ```
 
