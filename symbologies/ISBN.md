@@ -20,11 +20,16 @@ Standards: ISO 2108, ISO/IEC 15420, BS EN 797, GS1 General Specifications.
   * A two-digit add-on is not typically used with ISBN.
 * The **includetext** option should normally be supplied.
 * The **guardwhitespace** option enables the display of whitespace guard marks.
-* The following options are also relevant to this barcode symbology:
+* The following options control the placement and styling of the ISBN text above the symbol. Each is equivalent to the corresponding `extratext*` option:
+  * **isbntext**: Override the ISBN label content
   * **isbntextfont**: PostScript font name for text above symbol
   * **isbntextsize**: Font size for the text above symbol, in points
-  * **isbntextxoffset**: Horizontal position of ISBN text, in points
-  * **isbntextyoffset**: Vertical position of ISBN text, in points
+  * **isbntextcolor**: Colour for the text above symbol
+  * **isbntextxalign**, **isbntextyalign**: Alignment of the text above symbol
+  * **isbntextxoffset**, **isbntextyoffset**: Position of the text above symbol, in points
+  * **isbntextdirection**: Direction of the text above symbol
+  * **isbntextgaps**: Gap between characters in the text above symbol, in points
+  * **isbntextsubspace**, **isbntextsplit**, **isbntextlinegaps**: See [Text Properties](Text-Properties)
 * _Deprecated._ The **legacy** option prevents ISBN-10 input from being upgraded to ISBN-13 and will result in a symbol that is obsolete and should not be used at point of sale.
 
 #### Examples
@@ -92,4 +97,16 @@ Encoder: isbn
 ```
 
 ![](images/isbn-4.svg)
+
+##### Styling the ISBN label
+
+The ISBN label can be styled using the `isbntext*` options (or the equivalent `extratext*`):
+
+```
+Data:    978-1-873671-00-9
+Options: includetext isbntextcolor=FF0000 isbntextxalign=center
+Encoder: isbn
+```
+
+![](images/isbn-5.svg)
 

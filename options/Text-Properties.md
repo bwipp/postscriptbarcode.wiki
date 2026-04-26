@@ -2,7 +2,7 @@
 
 Up to nine independent text groups can be configured using options prefixed with `text1` through `text9`. The old option names are retained as aliases: `alttext` = `text1`, `extratext` = `text2`, `textfont` = `text1font`, `extratextfont` = `text2font`, and so on for the remaining properties.
 
-**Note:** Some encoders (e.g. EAN/UPC, ISBN, ISSN, ISMN) provide directly-positioned text where each character is placed by the encoder at a specific location. The font, size and color options apply to encoder-positioned text. The subspace, split, linegaps and gaps options do not apply unless the text content is overridden using `text1` (or `alttext`), which switches to the general text layout engine.
+**Note:** Some encoders (e.g. EAN/UPC) provide directly-positioned text where each character is placed by the encoder at a specific location. The font, size and color options apply to encoder-positioned text. The subspace, split, linegaps and gaps options do not apply unless the text content is overridden using `text1` (or `alttext`), which switches to the general text layout engine.
 
 ### includetext
 

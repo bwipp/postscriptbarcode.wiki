@@ -18,11 +18,16 @@ Standards: ISO 10957, ISO/IEC 15420, BS EN 797, GS1 General Specifications.
 * The primary data can optionally be followed by a space then two or five digits if an [EAN-2](EAN-2) or [EAN-5](EAN-5) add-on is required.
 * The **includetext** option should normally be supplied.
 * The **guardwhitespace** option enables the display of whitespace guard marks.
-* The following options are also relevant to this barcode symbology:
+* The following options control the placement and styling of the ISMN text above the symbol. Each is equivalent to the corresponding `extratext*` option:
+  * **ismntext**: Override the ISMN label content
   * **ismntextfont**: PostScript font name for text above symbol
   * **ismntextsize**: Font size for the text above symbol, in points
-  * **ismntextxoffset**: Horizontal position of ISMN text, in points
-  * **ismntextyoffset**: Vertical position of ISMN text, in points
+  * **ismntextcolor**: Colour for the text above symbol
+  * **ismntextxalign**, **ismntextyalign**: Alignment of the text above symbol
+  * **ismntextxoffset**, **ismntextyoffset**: Position of the text above symbol, in points
+  * **ismntextdirection**: Direction of the text above symbol
+  * **ismntextgaps**: Gap between characters in the text above symbol, in points
+  * **ismntextsubspace**, **ismntextsplit**, **ismntextlinegaps**: See [Text Properties](Text-Properties)
 * _Deprecated._ The **legacy** option prevents ISMN-10 input from being upgraded to ISMN-13 and will result in a symbol that is obsolete and should not be used at point of sale.
 
 #### Examples
@@ -80,4 +85,16 @@ Encoder: ismn
 ```
 
 ![](images/ismn-3.svg)
+
+##### Styling the ISMN label
+
+The ISMN label can be styled using the `ismntext*` options (or the equivalent `extratext*`):
+
+```
+Data:    979-0-2600-0043-8
+Options: includetext ismntextcolor=FF0000 ismntextxalign=center
+Encoder: ismn
+```
+
+![](images/ismn-4.svg)
 

@@ -10,11 +10,16 @@ Standards: North American Coupon Application Guideline Using GS1 DataBar Expande
 
 * The data field input is provided in [GS1 Application Identifier standard format](GS1-Application-Identifier-Standard-Format) and must be a solitary AI (8110).
 * The **segments** option is used to specify the maximum number of segments per row which must be an even number. The default is _4_.
-* The following options are also relevant to this barcode symbology:
+* The following options control the placement and styling of the coupon text above the symbol. Each is equivalent to the corresponding `alttext*` option:
+  * **coupontext**: Override the coupon label content
   * **coupontextfont**: PostScript font name for text above symbol
   * **coupontextsize**: Font size for the text above symbol, in points
-  * **coupontextxoffset**: Horizontal position of ISBN text, in points
-  * **coupontextyoffset**: Vertical position of ISBN text, in points
+  * **coupontextcolor**: Colour for the text above symbol
+  * **coupontextxalign**, **coupontextyalign**: Alignment of the text above symbol
+  * **coupontextxoffset**, **coupontextyoffset**: Position of the text above symbol, in points
+  * **coupontextdirection**: Direction of the text above symbol
+  * **coupontextgaps**: Gap between characters in the text above symbol, in points
+  * **coupontextsubspace**, **coupontextsplit**, **coupontextlinegaps**: See [Text Properties](Text-Properties)
 
 
 #### Examples
@@ -28,3 +33,13 @@ Encoder: gs1northamericancoupon
 ```
 
 ![](images/gs1northamericancoupon-1.svg)
+
+The coupon label can be styled using the `coupontext*` options (or the equivalent `alttext*`):
+
+```
+Data:    (8110)106141416543213500110000310123196000
+Options: includetext segments=8 coupontextcolor=FF0000 coupontextxalign=center
+Encoder: gs1northamericancoupon
+```
+
+![](images/gs1northamericancoupon-2.svg)

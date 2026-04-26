@@ -14,11 +14,16 @@ Standards: ISO 3297, ISO/IEC 15420, BS EN 797, GS1 General Specifications.
 * If the last digit of the ISSN data is not given then the ISSN check digit is calculated automatically, otherwise it will be verified.
 * The **includetext** option should normally be supplied.
 * The **guardwhitespace** option enables the display of whitespace guard marks.
-* The following options are also relevant to this barcode symbology:
+* The following options control the placement and styling of the ISSN text above the symbol. Each is equivalent to the corresponding `extratext*` option:
+  * **issntext**: Override the ISSN label content
   * **issntextfont**: PostScript font name for text above symbol
   * **issntextsize**: Font size for the text above symbol, in points
-  * **issntextxoffset**: Horizontal position of ISSN text, in points
-  * **issntextyoffset**: Vertical position of ISSN text, in points
+  * **issntextcolor**: Colour for the text above symbol
+  * **issntextxalign**, **issntextyalign**: Alignment of the text above symbol
+  * **issntextxoffset**, **issntextyoffset**: Position of the text above symbol, in points
+  * **issntextdirection**: Direction of the text above symbol
+  * **issntextgaps**: Gap between characters in the text above symbol, in points
+  * **issntextsubspace**, **issntextsplit**, **issntextlinegaps**: See [Text Properties](Text-Properties)
 
 A sequence variant is a two-digit number that usually starts at zero and is incremented whenever the recommended retail price is amended, where applicable.
 
@@ -55,3 +60,13 @@ Encoder: issn
 ```
 
 ![](images/issn-2.svg)
+
+The ISSN label can be styled using the `issntext*` options (or the equivalent `extratext*`):
+
+```
+Data:    0317-8471 00
+Options: includetext guardwhitespace issntextcolor=FF0000 issntextxalign=center
+Encoder: issn
+```
+
+![](images/issn-3.svg)
