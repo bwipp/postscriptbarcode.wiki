@@ -58,7 +58,6 @@
 * [Micro QR Code](Micro-QR-Code)
 * [Rectangular Micro QR Code](Rectangular-Micro-QR-Code)
 * [Swiss QR Code](Swiss-QR-Code)
-* [JAB Code](JAB-Code)
 
 **One-dimensional Symbols**
 

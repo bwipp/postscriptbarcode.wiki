@@ -286,14 +286,6 @@ Code One, Code 1, Code 1S
 | [![Ultracode](images/ultracode-1.svg)](Ultracode) |
 | --- |
 
-[JAB Code](JAB-Code)
---------------------
-
-JAB Code, Just Another Barcode
-
-| [![JAB Code](images/jabcode-1.svg)](JAB-Code) |
-| --- |
-
 [USPS POSTNET](USPS-POSTNET)
 ----------------------------
 
