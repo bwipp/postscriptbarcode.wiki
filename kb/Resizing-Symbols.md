@@ -176,11 +176,22 @@ To specify exact physical dimensions directly, use
 /ean13 /uk.co.terryburton.bwipp findresource exec
 ```
 
-For bitmap output, combine **loosespec** with
-[**gridfit**](Symbol-Dimensions#gridfit) to align module boundaries to the
-device pixel grid:
+For bitmap output, combine **loosespec** (or **strictspec**) with
+[**gridfit**](Symbol-Dimensions#gridfit) so that the symbol is rendered at
+its correct physical dimensions and module boundaries align to the device
+pixel grid, eliminating anti-aliasing artefacts. Setting an explicit
+[**griddpi**](Symbol-Dimensions#griddpi) keeps the output EPS-safe — the
+runtime device is not probed.
 
 ```
 0 0 moveto (9520123456788) (includetext loosespec gridfit griddpi=300)
 /ean13 /uk.co.terryburton.bwipp findresource exec
 ```
+
+This produces an EAN-13 at its specification dimensions (X-dimension
+0.330 mm, height 22.85 mm) with module boundaries snapped to whole pixels
+at 300 DPI.
+
+Without **griddpi**, **gridfit** probes the runtime device — appropriate
+when the PostScript is being rendered directly to a known printer, but not
+safe for EPS embedded in another document.
