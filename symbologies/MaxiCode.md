@@ -24,6 +24,12 @@ Standards: ISO/IEC 16023, ANSI/AIM BC10 - ISS MaxiCode.
 * The structured carrier message contains a postal code, three-digit class of service and a three-digit ISO country code separated by _GS_ (ASCII 29) characters. It is formatted in the data field as follows: `[postal code]^029[country code]^029[service class]^029`. If `mode=2` the postcode must be numeric, whilst if `mode=3` the postcode may contain up to six digits, upper case letters and spaces.
 * Alternatively, messages may begin with the special application field identifier "[)>{RS}01{GS}yy" where "{RS}" represents ASCII value 30, "{GS}" represents ASCII value 29 and "yy" is a two-digit year. In **parse** mode this is represented as `[)>^03001^029yy`. If `mode=2` or `mode=3` this must be immediately followed by the structured carrier message.
 
+#### Rendering
+
+* Dark hexagons are drawn 0.12mm narrower than the module pitch, as the specification requires, and [**inkspread**](Element-Properties#inkspread) reduces them further, so `inkspread=0` gives the nominal dimensions.
+* MaxiCode is a fixed-size symbology so [**strictspec**](Symbol-Dimensions#strictspec) bounds the X-dimension to the permitted symbol width of 24mm to 27mm.
+* Bitmap output should use [**gridfit**](Symbol-Dimensions#gridfit), which follows the practical printing guidance of ISO/IEC 16023 Annex J: whole device pixels per module and, at resolutions below about 850 DPI, pixel fonts for the hexagons and finder pattern.
+
 #### Examples
 
 Identical symbols encoding unstructured data, the latter using the parse option:
