@@ -125,11 +125,15 @@ comments.
 
 ```
 % --KEY: VALUE
+% --KEY QUALIFIER: VALUE
 ```
 
-Properties are key-value pairs where the key is an uppercase alphabetic string
-followed by a colon, and the value is the remainder of the line (with leading
-space trimmed). The value may be empty.
+Properties are key-value pairs where the key is an uppercase alphabetic name,
+optionally followed by a space and a qualifier, then a colon. The qualifier
+distinguishes properties that share a name, so that each key is unique within
+a resource; it contains no spaces or colons. The value is the remainder of the
+line (with leading space trimmed) and may contain colons. The value may be
+empty.
 
 The following properties are defined:
 
@@ -140,8 +144,14 @@ The following properties are defined:
 | `EXOP` | `ENCODER` | Example encoder options as space-separated `key=value` pairs. May be empty |
 | `RNDR` | `ENCODER` | Renderer used by this encoder: `renlinear`, `renmatrix` or `renmaximatrix` |
 | `FMLY` | `ENCODER` | Family grouping for the encoder (e.g. `One-dimensional symbols`, `Two-dimensional symbols`) |
+| `AST {profile}` | `RESOURCE` (`render`), `ENCODER` | Human-readable description of the Application Specification Table profile selected by `ast={profile}` (e.g. `AST gs1.sst2`) |
 
 `RENDERER` and `RESOURCE` type blocks do not carry `DESC`, `EXAM`, `EXOP`, `RNDR` or `FMLY` properties.
+
+AST profiles shared by several encoders are described on the `render`
+resource. A profile that only one encoder defines is described on that encoder.
+The descriptions say what each profile is for; which profiles an encoder accepts,
+and their dimensions, are defined by the PostScript code.
 
 Some `ENCODER` resources intentionally omit `FMLY`. These are internal or
 utility encoders (e.g. `gs1-cc`, `raw`, `daft`) that are not intended to appear
@@ -181,6 +191,22 @@ A utility resource block:
 % --END RESOURCE raiseerror--
 ```
 
+A utility resource block describing AST profiles:
+
+```
+% --BEGIN RESOURCE render--
+% --REQUIRES preamble raiseerror setuphooks processoptions setanycolor--
+% --AST gs1.sst1: GS1 SST 1: Trade items scanned in general retail POS and not general distribution
+% --AST gs1.sst2: GS1 SST 2: Trade items scanned in general distribution only
+...
+%%BeginResource: uk.co.terryburton.bwipp render 0.0 ...
+%%BeginData:        ... ASCII Lines
+...PostScript code...
+%%EndData
+%%EndResource
+% --END RESOURCE render--
+```
+
 A renderer resource block:
 
 ```
@@ -218,5 +244,6 @@ the resource body.
 
 * Metadata comment lines always begin with `% --`.
 * Property keys are distinguished from structural markers (`BEGIN`, `END`, `REQUIRES`) by the presence of a `:` character and by the key not ending with `--`.
+* The key is everything between `% --` and the first `:`, including any qualifier (e.g. `AST gs1.sst2`).
 * Any `% --KEY: VALUE` comment matching the above criteria is a valid property, even if the key is not one of the defined properties listed above. Unknown properties should be accepted and ignored.
 * Resource ordering within the template region follows dependency order: a resource appears after all of its dependencies.

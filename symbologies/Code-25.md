@@ -35,3 +35,13 @@ Encoder: code2of5
 
 ![](images/code25-1.svg)
 
+Industrial 2 of 5 with a check digit, using the dedicated encoder:
+
+```
+Data:    01234567
+Options: includetext includecheck includecheckintext
+Encoder: industrial2of5
+```
+
+![](images/industrial2of5.svg)
+
