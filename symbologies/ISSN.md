@@ -4,6 +4,10 @@ An **ISSN** barcode is an [EAN-13](EAN-13) with prefix _977_ used to identify pe
 
 Also known as: International Standard Serial Number.
 
+Uses:
+
+* Magazines, newspapers and other periodicals, with the issue number in an add-on.
+
 Standards: ISO 3297, ISO/IEC 15420, BS EN 797, GS1 General Specifications.
 
 #### Data and Options

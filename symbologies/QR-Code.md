@@ -4,6 +4,13 @@ The **QR Code** symbology is a 2D matrix-style barcode symbology that can encode
 
 Also known as: Quick Response Code.
 
+Uses:
+
+* Content for phones: web links, Wi-Fi network details, contact cards, email, phone numbers, text messages, locations and calendar events.
+* SEPA credit transfers (EPC QR Code, also known as GiroCode).
+* Mobile airline boarding passes (IATA Bar Coded Boarding Pass).
+* Unit packets and aggregated packaging of tobacco products under EU traceability Regulation (EU) 2018/574, with error correction level H.
+
 Variants:
 
 * [Micro QR Code](Micro-QR-Code) is a small QR Code that is used in applications that require a small symbol space.
@@ -36,6 +43,23 @@ Standards: ISO/IEC 18004, JIS X 0510, ITS - QR Code, AIM ISS - QR Code.
   * `micro`: Use [Micro QR Code](Micro-QR-Code) for Micro QR Code symbols.
   * `rmqr`: The standard is still in draft.
 
+
+#### Common Content
+
+Phones recognise the following formats, which are conventions documented by [ZXing](https://github.com/zxing/zxing/wiki/Barcode-Contents) rather than part of the QR Code standard:
+
+Content | Data
+------- | ----
+Web link | `https://example.com/`
+Wi-Fi network | `WIFI:T:WPA;S:network;P:password;;` with `T` one of `WEP`, `WPA`, `WPA2-EAP` or `nopass`, and `H:true` added for a hidden network. In the network name and password, `\`, `;`, `,`, `"` and `:` are each preceded by `\`.
+Email | `mailto:someone@example.com`
+Phone number | `tel:+12125551212`
+Text message | `sms:+18005551212:Message` (`SMSTO:` is also seen)
+Location | `geo:40.71872,-73.98905,100` (latitude, longitude and optionally altitude)
+Contact | `MECARD:N:Owen,Sean;TEL:12125551212;EMAIL:srowen@example.com;;`, or a vCard from `BEGIN:VCARD` to `END:VCARD`
+Calendar event | An iCalendar event from `BEGIN:VEVENT` to `END:VEVENT`
+
+The European Payments Council's [EPC QR Code](https://www.europeanpaymentscouncil.eu/sites/default/files/kb/file/2024-03/EPC069-12%20v3.1%20Quick%20Response%20Code%20-%20Guidelines%20to%20Enable%20the%20Data%20Capture%20for%20the%20Initiation%20of%20an%20SCT.pdf), also known as GiroCode, initiates a SEPA credit transfer. Its data is a series of lines separated by line feeds: `BCD`, the version `002`, the character set (`1` for UTF-8), `SCT`, the beneficiary's BIC (optional within the EEA), name and IBAN, then optionally the amount (such as `EUR12.30`), a purpose code, and a structured reference or unstructured remittance text. It uses error correction level M (`eclevel=M`), within QR Code version 13 (331 bytes).
 
 #### Examples
 

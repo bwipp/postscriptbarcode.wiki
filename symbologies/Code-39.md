@@ -4,6 +4,11 @@ The **Code 39** barcode symbology is discrete, variable length and self-checking
 
 Also known as: Code 3 of 9, LOGMARS, Alpha39, USD-3, USS-39.
 
+Uses:
+
+* Asset and inventory labels.
+* US defence logistics labels (LOGMARS, MIL-STD-1189).
+
 Variants:
 
 * [Code 39 Extended](Code-39-Extended) is a variant of Code 39 that can be used to encode full 128 character ASCII with the use of shift character combinations.

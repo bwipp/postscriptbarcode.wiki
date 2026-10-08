@@ -4,6 +4,11 @@ The **DotCode** symbology is 2D matrix-style barcode that can encode full 256 ch
 
 Also known as: Ribbon Code.
 
+Uses:
+
+* High-speed marking on production lines, such as by inkjet.
+* Unit packets of tobacco products under EU traceability Regulation (EU) 2018/574.
+
 Variants:
 
 * [GS1 DotCode](GS1-DotCode) is a variant of DotCode that should be used when encoding data that is in [GS1 Application Identifier standard format](GS1-Application-Identifier-Standard-Format).

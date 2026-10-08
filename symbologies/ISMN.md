@@ -4,6 +4,10 @@ An **ISMN** barcode is a variant of [EAN-13](EAN-13) with a prefix _979_ that is
 
 Also known as: International Standard Music Number, ISMN-13, Musicland EAN-13.
 
+Uses:
+
+* Printed music.
+
 Variants:
 
 * ISMN-10 is a legacy format that was deprecated for public use.

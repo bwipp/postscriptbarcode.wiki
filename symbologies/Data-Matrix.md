@@ -4,6 +4,13 @@ The **Data Matrix** symbology is 2D matrix-style barcode that can encode full 25
 
 Also known as: Data Matrix ECC 200, DataMatrix.
 
+Uses:
+
+* Marking small parts and electronic components, and direct part marking.
+* Documents and forms.
+* Mobile airline boarding passes (IATA Bar Coded Boarding Pass).
+* Unit packets and aggregated packaging of tobacco products under EU traceability Regulation (EU) 2018/574.
+
 Variants:
 
 * [Data Matrix Rectangular](Data-Matrix-Rectangular) is a variant of Data Matrix that uses rectangular symbols.

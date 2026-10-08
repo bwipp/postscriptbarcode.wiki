@@ -4,6 +4,12 @@
 
 Also known as: USD-6, USS-128, Code 128A, Code 128B, Code 128C.
 
+Uses:
+
+* Identifiers outside the GS1 system, such as carrier tracking numbers and warehouse, bin, inventory and asset labels.
+* Amazon FNSKU product labels.
+* Aggregated packaging of tobacco products under EU traceability Regulation (EU) 2018/574.
+
 Variants:
 
 * [GS1-128](GS1-128) is a variant of Code 128 that should be used when encoding data that is in [GS1 Application Identifier standard format](GS1-Application-Identifier-Standard-Format).

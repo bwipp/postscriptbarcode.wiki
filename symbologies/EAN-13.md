@@ -2,9 +2,15 @@
 
 **EAN-13** is an extension of the [UPC-A](UPC-A) barcode symbology that usually carries a GTIN-13. It was designed by the International Article Numbering Association in 1976 for identification of retail goods at point of sale outside of the US.
 
+An EAN-13 whose first digit is 0 has the same bars as the [UPC-A](UPC-A) carrying the remaining twelve digits: EAN-13 encodes its leading digit by mirroring some of the symbol characters in the left half, and for a leading 0 none are mirrored. Scanners transmit either as thirteen digits after the symbology identifier `]E0`, so a reader that reports such a symbol as a UPC-A has decoded the same data. Where a GTIN must fill a fixed fourteen-digit field, GS1 zero-fills it on the left; a GTIN-12's own leading zeros are part of its company prefix, so they must be kept.
+
 Also known as: EAN, European Article Number, International Article Number, JAN, JAN-13, IAN, WPC, SAAN, UCCET, ABAC, BCCI, ICA, MANA, KANC, ANA, ANC.
 
 Misnomers: UCC-13, GTIN-13
+
+Uses:
+
+* Retail products scanned at point of sale.
 
 Variants:
 

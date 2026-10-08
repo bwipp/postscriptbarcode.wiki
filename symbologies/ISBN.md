@@ -4,6 +4,10 @@ An **ISBN** barcode is a variant of [EAN-13](EAN-13) that is used to identify bo
 
 Also known as: ISBN-13, International Standard Book Number, Bookland EAN, Bookland EAN-13.
 
+Uses:
+
+* Books.
+
 Variants:
 
 * ISBN-10 is a legacy format that was deprecated for public use after 1st January 2007.

@@ -2,6 +2,10 @@
 
 **Swiss QR Code** is a variant of the [QR Code](QR-Code) barcode symbology for use with the QR-bill application supporting Swiss payments.
 
+Uses:
+
+* Swiss and Liechtenstein payment slips (QR-bill).
+
 Standards: Swiss Implementation Guidelines QR-bill, ISO/IEC 18004, ITS - QR Code.
 
 #### Data and Options

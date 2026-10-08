@@ -2,6 +2,10 @@
 
 **Aztec Code** is a 2D matrix-style barcode symbology. It can encode full 256-character extended-ASCII.
 
+Uses:
+
+* Mobile airline boarding passes (IATA Bar Coded Boarding Pass).
+
 Variants:
 
 * [Compact Aztec Code](Compact-Aztec-Code) is a reduced form of Aztec Code used in applications where the space for the symbol is restricted.

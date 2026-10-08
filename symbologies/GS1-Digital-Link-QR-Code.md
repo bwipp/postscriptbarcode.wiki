@@ -2,6 +2,10 @@
 
 **GS1 Digital Link QR Code** is an implementation of the [QR Code](QR-Code) barcode symbology containing a GS1 Digital Link URI.
 
+Uses:
+
+* Retail product packaging that a phone opens as a web page and a 2D point-of-sale scanner reads for the GTIN, one of the symbols that GS1 US's [Sunrise 2027](https://www.gs1us.org/industries-and-insights/by-topic/sunrise-2027) initiative aims for scanners to read. Until they do, products usually also carry their EAN/UPC barcode.
+
 Variants:
 
 * [GS1 QR Code](GS1-QR-Code) encodes GS1 data in Application Identifier format.

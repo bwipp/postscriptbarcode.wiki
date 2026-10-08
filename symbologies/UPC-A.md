@@ -2,9 +2,15 @@
 
 The **UPC-A** barcode symbology is used for identification of retail goods at point of sale inside of the US. It usually carries a GTIN-12.
 
+A UPC-A has the same bars as an [EAN-13](EAN-13) whose first digit is 0. EAN-13 encodes its additional leading digit by mirroring some of the symbol characters in the left half, and for a leading 0 none are mirrored. Scanners therefore transmit a UPC-A as an EAN-13: thirteen digits after the symbology identifier `]E0`, being the GTIN-12 preceded by 0. Where a GTIN must fill a fixed fourteen-digit field, GS1 zero-fills it on the left; a GTIN-12's own leading zeros are part of its company prefix, so they must be kept.
+
 Also known as: UPC, Universal Product Code.
 
 Misnomers: UCC-12.
+
+Uses:
+
+* Retail products scanned at point of sale, chiefly in the US and Canada.
 
 Variants:
 

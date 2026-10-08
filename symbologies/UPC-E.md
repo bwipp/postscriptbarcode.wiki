@@ -4,6 +4,10 @@
 
 Also known as: UPC-E0.
 
+Uses:
+
+* Retail products whose packaging is too small for a UPC-A.
+
 Variants:
 
 * UPC-E+2 is an extension of UPC-E that includes a [two-digit add-on](EAN-2).

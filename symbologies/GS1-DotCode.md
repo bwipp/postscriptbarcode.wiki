@@ -2,6 +2,10 @@
 
 **GS1 DotCode** is an implementation of the [DotCode](DotCode) barcode symbology with [GS1 formatted](GS1-Application-Identifier-Standard-Format) data.
 
+Uses:
+
+* Unit packets of tobacco products under EU traceability Regulation (EU) 2018/574 (GS1 SST 12).
+
 Variants:
 
 * [DotCode](DotCode) is the base symbology without GS1-specific formatting.

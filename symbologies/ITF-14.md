@@ -4,6 +4,10 @@
 
 Also known as: UPC Shipping Container Symbol, SCS, UPC Case Code.
 
+Uses:
+
+* The GTIN of outer cases and cartons of trade items in distribution, often printed directly onto corrugated board.
+
 Standards: ISO/IEC 16390, ANSI/AIM BC2-1995 USS, BS EN 801, GS1 General Specifications.
 
 #### Data and Options
@@ -11,6 +15,7 @@ Standards: ISO/IEC 16390, ANSI/AIM BC2-1995 USS, BS EN 801, GS1 General Specific
 * The data consists of either thirteen or fourteen digits.
 * Arbitrary spacing may be placed between the digits to format the human readable text without interfering with the encoded data.
 * If thirteen digits are supplied then the check digit is calculated automatically. Otherwise the provided check digit will be verified.
+* A bearer frame surrounding the symbol and its quiet zones is drawn by default (**showborder**). The GS1 General Specifications require one, with a nominal thickness of 4.83 mm, when the symbol is printed using printing plates, typically directly onto corrugated board. The **borderwidth** option sets its thickness.
 
 #### Examples
 

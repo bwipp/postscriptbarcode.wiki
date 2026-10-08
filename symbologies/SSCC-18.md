@@ -6,6 +6,10 @@ Note: SSCC-18 is a colloquial term used to describe a GS1-128 barcode symbol con
 
 Misnomers: EAN-18, NVE.
 
+Uses:
+
+* The SSCC alone on the logistic label of a pallet or other logistic unit.
+
 Standards: ISO/IEC 15417, ANSI/AIM BC4-1999 ISS, BS EN 799, GS1 General Specifications.
 
 #### Data and Options

@@ -2,6 +2,13 @@
 
 **GS1 DataMatrix** is an implementation of the [Data Matrix](Data-Matrix) (ECC 200) barcode symbology with [GS1 formatted](GS1-Application-Identifier-Standard-Format) data.
 
+Uses:
+
+* Healthcare: pharmaceutical packs (including the EU Falsified Medicines Directive) and medical devices.
+* Direct part marking: type A with a connected finder pattern, such as by laser or chemical etching (`ast=gs1.sst7.dpm.a`), and type B with separate modules, such as by dot peen (`ast=gs1.sst7.dpm.b`).
+* Retail point of sale in 2D, one of the symbols that GS1 US's [Sunrise 2027](https://www.gs1us.org/industries-and-insights/by-topic/sunrise-2027) initiative aims for scanners to read.
+* Unit packets and aggregated packaging of tobacco products under EU traceability Regulation (EU) 2018/574 (GS1 SST 12).
+
 Variants:
 
 * [GS1 DataMatrix Rectangular](#gs1-datamatrix-rectangular) is equivalent to using `format=rectangle`.
