@@ -15,7 +15,6 @@ Standards: ISO 10957, ISO/IEC 15420, BS EN 797, GS1 General Specifications.
 * The data should contain twelve or thirteen digits separated appropriately by dash characters _-_.
 * The data can also be provided in legacy ISMN-10 format start _M-_ then eight or nine digits separated appropriately by dash characters _-_. This will be automatically upgraded to the ISMN-13 format.
 * If the last digit of the primary data is not given then the ISMN check digit is calculated automatically, otherwise it will be verified.
-* The primary data can optionally be followed by a space then two or five digits if an [EAN-2](EAN-2) or [EAN-5](EAN-5) add-on is required.
 * The **includetext** option should normally be supplied.
 * The **guardwhitespace** option enables the display of whitespace guard marks.
 * The following options control the placement and styling of the ISMN text above the symbol. Each is equivalent to the corresponding `extratext*` option:
