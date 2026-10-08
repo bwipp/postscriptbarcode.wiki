@@ -4,11 +4,11 @@ These are options that allow you to compensate for print gain or print loss resu
 
 ### inkspread
 
-For linear barcodes, the amount by which to reduce the bar widths to compensate for inkspread, in points.
+For linear barcodes, the amount by which to reduce the bar widths to compensate for inkspread, as a fraction of the X-dimension.
 
-For matrix barcodes, the amount by which to reduce the width and height of dark modules to compensate for inkspread, in points.
+For matrix barcodes, the amount by which to reduce the width and height of dark modules to compensate for inkspread, as a fraction of the module size.
 
-For MaxiCode, the amount by which to reduce the width and height of hexagons to compensate for inkspread, in points.
+For MaxiCode, the amount by which to reduce the width and height of hexagons and the thickness of the finder pattern rings to compensate for inkspread, as a fraction of the module pitch. The hexagons are drawn 0.12mm narrower than the module pitch, as the specification requires, before any inkspread is applied.
 
 #### Notes
 
@@ -63,6 +63,8 @@ Encoder: ultracode
 ### dotty
 
 For matrix barcodes, render the modules as dots rather than squares. The dot radius can be adjusted using the **inkspread** option.
+
+When [**gridfit**](Symbol-Dimensions#gridfit) is enabled, each dot is a disc of whole device pixels: the largest that keeps diagonally adjacent dots apart, reduced by the inkspread.
 
 #### Example
 
