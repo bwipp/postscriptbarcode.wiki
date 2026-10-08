@@ -166,6 +166,35 @@ sub hexify {
 }
 ```
 
+#### Reading back the drawn dimensions
+
+A frontend that renders symbols at physical dimensions (with [**strictspec** or **loosespec**](Symbol-Dimensions)) can ask the renderer to report the dimensions that it draws the symbol at, for example to state the X-dimension that a bitmap actually achieves after [**gridfit**](Symbol-Dimensions#gridfit) has snapped modules to whole pixels.
+
+Define an empty dictionary named `uk.co.terryburton.bwipp.report` where it can be found on the dictionary stack, draw the symbol, and read the dictionary:
+
+```
+/uk.co.terryburton.bwipp.report 8 dict def
+0 0 moveto
+(9520123456788) (strictspec gridfit griddpi=300) /ean13
+/uk.co.terryburton.bwipp findresource exec
+uk.co.terryburton.bwipp.report { exch =only ( ) print = } forall
+```
+
+The dictionary receives the following keys, with dimensions in millimetres:
+
+| Key        | Value                                                                                 | Present                                                                 |
+|------------|---------------------------------------------------------------------------------------|-------------------------------------------------------------------------|
+| `xdim`     | The X-dimension drawn, after any grid-fitting                                         | In a physical specification mode                                        |
+| `ydim`     | The height of a module drawn, or for MaxiCode the distance between rows               | For 2D, stacked and composite symbols, in a physical specification mode |
+| `hdim`     | The bar height drawn, from the baseline to the top of the tallest bar                 | For linear symbols, in a physical specification mode                    |
+| `xmin`     | The minimum X-dimension permitted by the specification or AST                         | When a minimum applies                                                  |
+| `xmax`     | The maximum X-dimension permitted by the specification or AST                         | When a maximum applies                                                  |
+| `fallback` | The name of the error that strictspec would have raised, e.g. `/bwipp.renderNeedXnom` | When loosespec drew without the specification                           |
+
+Nothing is recorded when no physical specification mode is requested, so an empty dictionary means that the symbol was drawn at the default dimensions by request, whereas `fallback` means that loosespec was requested but the specification could not be applied. Under loosespec an `xdim` outside `xmin` and `xmax` shows that the symbol is drawn outside the permitted range.
+
+The dimensions assume that the coordinate system has not been scaled before drawing. Use a fresh dictionary for each symbol: when several symbols are drawn with one dictionary, each key holds the value of the last symbol to record it.
+
 #### Generating images with quiet zones
 
 Frontends often have a requirement to render an image file (vector or bitmap) based on the PostScript description of the symbol. The image should include the barcode's quiet zone (the required white space surrounding the symbol).
