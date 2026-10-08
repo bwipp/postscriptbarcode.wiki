@@ -8,7 +8,7 @@ Standards: ISO 3297, ISO/IEC 15420, BS EN 797, GS1 General Specifications.
 
 #### Data and Options
 
-* The data should contain the seven or eight digits ISSN separated by a dash characters _-_, followed by a two-digit sequence variant, optionally followed by two or five digits if a [two-digit add-on](EAN-2) or [five-digit add-on](EAN-5) is required.
+* The data should contain the seven or eight digits ISSN separated by a dash character _-_, followed by a two-digit sequence variant, optionally followed by two or five digits if a [two-digit add-on](EAN-2) or [five-digit add-on](EAN-5) is required.
   * The add-on usually indicates the issue number, according to the [ISSN International Centre](https://www.issn.org/understanding-the-issn/issn-uses/identification-with-the-ean-13-barcode/).
   * In the UK, the [PPA's barcoding guidelines](https://ppa.co.uk/wp-content/uploads/2022/08/PPA_Best_Practice_for_Bar_Code_Guidelines.pdf) specify a two-digit add-on identifying each issue.
 * If the last digit of the ISSN data is not given then the ISSN check digit is calculated automatically, otherwise it will be verified.

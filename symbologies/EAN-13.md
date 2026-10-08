@@ -21,7 +21,7 @@ Standards: ISO/IEC 15420, BS EN 797, GS1 General Specifications.
 
 #### Data and Options
 
-* The data field for a EAN-13 may contain twelve or thirteen digits, optionally followed by a space then two or five digits if an [EAN-2](EAN-2) or [EAN-5](EAN-5) add-on is required.
+* The data field for an EAN-13 may contain twelve or thirteen digits, optionally followed by a space then two or five digits if an [EAN-2](EAN-2) or [EAN-5](EAN-5) add-on is required.
 * If twelve digits of primary data are supplied then the check digit is calculated automatically. Otherwise the provided check digit will be verified.
 * The **includetext** option should normally be supplied.
 * The **guardwhitespace** option enables the display of whitespace guard marks.
