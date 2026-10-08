@@ -8,7 +8,7 @@ Standards: ISO/IEC 15420, GS1 General Specifications.
 
 Note: The use of a five-digit add-on with EAN-8 is not defined by any symbology standard.
 
-_Deprecated._ Standalone use of the EAN-5 encoder is discouraged. It is better to include an addon by specifying the supplicant's value as an extension to the data for the primary symbol. For example, `978-1-873671-00-9 54499` for a symbol representing the ISBN 978-1-873671-00-9 with recommended retail price $44.99 USD denoted using a five-digit addon.
+_Deprecated._ Standalone use of the EAN-5 encoder is discouraged. It is better to include an addon by specifying the supplement's value as an extension to the data for the primary symbol. For example, `978-1-873671-00-9 54499` for a symbol representing the ISBN 978-1-873671-00-9 with recommended retail price $44.99 USD denoted using a five-digit addon.
 
 
 #### Data and Options

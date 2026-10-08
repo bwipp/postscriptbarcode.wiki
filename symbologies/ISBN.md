@@ -16,7 +16,10 @@ Standards: ISO 2108, ISO/IEC 15420, BS EN 797, GS1 General Specifications.
 * The data can also be provided in legacy ISBN-10 format as nine or ten digits separated appropriately by dash characters _-_. This will be automatically upgraded to the ISBN-13 format.
 * If the last digit of the primary data is not given then the ISBN check digit is calculated automatically, otherwise it will be verified.
 * The primary data can optionally be followed by a space then two or five digits if an [EAN-2](EAN-2) or [EAN-5](EAN-5) add-on is required.
-  * A five-digit add-on is typically used to represent the price supplicant.
+  * A five-digit add-on is typically used to represent the book's price, as a currency digit followed by four digits of price. The currency digits are set by each market's book industry, so check the local convention with the ISBN agency or trading partners:
+    * In the US, the [Book Industry Study Group](https://www.bisg.org/barcoding-guidelines-for-the-us-book-industry) specifies a leading `5` for prices in US dollars, so `51299` represents US$12.99.
+    * The same guidelines specify `90000` for a book with no cover price or whose price is not encoded.
+    * In Canada, a leading `6` is reserved for prices in Canadian dollars.
   * A two-digit add-on is not typically used with ISBN.
 * The **includetext** option should normally be supplied.
 * The **guardwhitespace** option enables the display of whitespace guard marks.
