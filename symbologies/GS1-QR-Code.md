@@ -6,6 +6,8 @@ Variants:
 
 * [GS1 Digital Link QR Code](GS1-Digital-Link-QR-Code) encodes GS1 data as a Digital Link URI.
 
+Data syntax: [GS1 Application Identifiers](GS1-Application-Identifier-Standard-Format).
+
 Standards: ISO/IEC 18004, ITS - QR Code, GS1 General Specifications.
 
 #### Data and Options

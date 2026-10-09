@@ -10,6 +10,8 @@ Variants:
 
 * [DotCode](DotCode) is the base symbology without GS1-specific formatting.
 
+Data syntax: [GS1 Application Identifiers](GS1-Application-Identifier-Standard-Format).
+
 Standards: AIM - ISS DotCode, GS1 General Specifications.
 
 #### Data and Options

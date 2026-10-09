@@ -14,6 +14,8 @@ Variants:
 * [HIBC Codablock F](#hibc-codablock-f) is a variant of [Codablock F](Codablock-F).
 * [HIBC Aztec Code](#hibc-aztec-code) is a variant of [Aztec Code](Aztec-Code).
 
+Data syntax: HIBC LIC/PAS.
+
 Standards: ANSI/HIBC Provider Applications Standard, ANSI/HIBC Supplier Labelling Standard, ANSI/HIBC Positive Identification for Patient Safety, ANSI/HIBC Syntax Standard.
 
 #### Data and Options

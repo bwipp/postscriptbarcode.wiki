@@ -4,6 +4,8 @@
 
 Also known as: GS1 DataBar Coupon, U.S. Coupon Code.
 
+Data syntax: [GS1 Application Identifiers](GS1-Application-Identifier-Standard-Format).
+
 Standards: North American Coupon Application Guideline Using GS1 DataBar Expanded Symbols, ISO/IEC 24724, GS1 General Specifications.
 
 #### Data and Options

@@ -6,6 +6,8 @@ Variants:
 
 * [GS1 DataMatrix](GS1-DataMatrix) encodes GS1 data in Application Identifier format.
 
+Data syntax: GS1 Digital Link URI.
+
 Standards: ISO/IEC 16022, ANSI/AIM BC11 ISS, GS1 Digital Link Standard: URI Syntax.
 
 #### Data and Options

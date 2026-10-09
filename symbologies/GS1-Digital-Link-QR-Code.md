@@ -10,6 +10,8 @@ Variants:
 
 * [GS1 QR Code](GS1-QR-Code) encodes GS1 data in Application Identifier format.
 
+Data syntax: GS1 Digital Link URI.
+
 Standards: ISO/IEC 18004, ITS - QR Code, GS1 Digital Link Standard: URI Syntax.
 
 #### Data and Options

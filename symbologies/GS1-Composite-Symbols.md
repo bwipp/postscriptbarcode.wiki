@@ -17,6 +17,8 @@ Variants:
 * [GS1 DataBar Limited Composite](#gs1-databar-limited-composite) is a variant of [GS1 DataBar Limited](GS1-DataBar-Limited).
 * [GS1-128 Composite](#gs1-128-composite) is a variant of [GS1-128](GS1-128).
 
+Data syntax: [GS1 Application Identifiers](GS1-Application-Identifier-Standard-Format).
+
 Standards: ISO/IEC 24723, ITS EAN.UCC Composite Symbology, AIM ISS - EAN.UCC Composite Symbology, GS1 General Specifications.
 
 #### Data and Options

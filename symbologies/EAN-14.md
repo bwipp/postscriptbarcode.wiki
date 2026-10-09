@@ -8,6 +8,8 @@ Also known as: GS1-128 without attribute data.
 
 Misnomers: UCC-14
 
+Data syntax: [GS1 Application Identifiers](GS1-Application-Identifier-Standard-Format).
+
 Standards: ISO/IEC 15417, ANSI/AIM BC4-1999 ISS, BS EN 799, GS1 General Specifications.
 
 #### Data and Options

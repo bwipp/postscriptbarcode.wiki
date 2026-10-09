@@ -8,7 +8,9 @@ Misnomers: EAN-18, NVE.
 
 Uses:
 
-* The SSCC alone on the logistic label of a pallet or other logistic unit.
+* The SSCC alone on the logistic (shipping) label of a pallet or other logistic unit.
+
+Data syntax: [GS1 Application Identifiers](GS1-Application-Identifier-Standard-Format).
 
 Standards: ISO/IEC 15417, ANSI/AIM BC4-1999 ISS, BS EN 799, GS1 General Specifications.
 
