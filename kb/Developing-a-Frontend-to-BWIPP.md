@@ -182,16 +182,17 @@ uk.co.terryburton.bwipp.report { exch =only ( ) print = } forall
 
 The dictionary receives the following keys, with dimensions in millimetres:
 
-| Key          | Value                                                                                             | Present                                                                   |
-|--------------|---------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------|
-| `xdim`       | The X-dimension drawn, after any grid-fitting                                                     | In a physical specification mode                                          |
-| `ydim`       | The height of a module drawn, or for MaxiCode the distance between rows                           | For 2D, stacked and composite symbols, in a physical specification mode   |
-| `hdim`       | The bar height drawn, from the baseline to the top of the tallest bar                             | For linear symbols, in a physical specification mode                      |
-| `hnom`       | The bar height that the specification calls for at the magnification drawn, measured as `hdim` is | When the specification defines a height, in a physical specification mode |
-| `xmin`       | The minimum X-dimension permitted by the specification or AST                                     | When a minimum applies                                                    |
-| `xmax`       | The maximum X-dimension permitted by the specification or AST                                     | When a maximum applies                                                    |
-| `fallback`   | The name of the error that strictspec would have raised, e.g. `/bwipp.renderNeedXnom`             | When loosespec drew without the specification                             |
-| `checkdigit` | The check characters that BWIPP added on the user's behalf, e.g. `(8)`                            | When a short input was completed, or for **includecheck**                 |
+| Key           | Value                                                                                             | Present                                                                   |
+|---------------|---------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------|
+| `xdim`        | The X-dimension drawn, after any grid-fitting                                                     | In a physical specification mode                                          |
+| `ydim`        | The height of a module drawn, or for MaxiCode the distance between rows                           | For 2D, stacked and composite symbols, in a physical specification mode   |
+| `hdim`        | The bar height drawn, from the baseline to the top of the tallest bar                             | For linear symbols, in a physical specification mode                      |
+| `hnom`        | The bar height that the specification calls for at the magnification drawn, measured as `hdim` is | When the specification defines a height, in a physical specification mode |
+| `xmin`        | The minimum X-dimension permitted by the specification or AST                                     | When a minimum applies                                                    |
+| `xmax`        | The maximum X-dimension permitted by the specification or AST                                     | When a maximum applies                                                    |
+| `fallback`    | The name of the error that strictspec would have raised, e.g. `/bwipp.renderNeedXnom`             | When loosespec drew without the specification                             |
+| `fallbackmsg` | The message of that error, saying why the specification could not be applied                      | With `fallback`                                                           |
+| `checkdigit`  | The check characters that BWIPP added on the user's behalf, e.g. `(8)`                            | When a short input was completed, or for **includecheck**                 |
 
 No dimensions are recorded when no physical specification mode is requested, so a dictionary without them means that the symbol was drawn at the default dimensions by request, whereas `fallback` means that loosespec was requested but the specification could not be applied. Under loosespec an `xdim` outside `xmin` and `xmax` shows that the symbol is drawn outside the permitted range. An `hdim` below `hnom`, which an explicit **hdim** gives, shows that the bars are shorter than specified; compare them with a tolerance, since both carry the rounding of real arithmetic.
 
