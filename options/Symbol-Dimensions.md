@@ -210,6 +210,7 @@ relative to its nominal specification dimensions. Default: `1.0` (100%).
 
 * Only meaningful with **strictspec**.
 * Mutually exclusive with **xdim** and **hdim**.
+* For a linear symbol the bar height is scaled with the X-dimension: the nominal height (**hnom**) is multiplied by **mag** too, so the symbol keeps its proportions.
 
 #### Example
 
@@ -233,6 +234,7 @@ millimetres. Overrides the nominal value from the AST.
 * Only meaningful with **strictspec**.
 * Mutually exclusive with **mag**.
 * If neither **xdim** nor **xnom** is available, an error is raised.
+* The bar height is not scaled with it: **xdim** and **hdim** are explicit physical overrides, so a linear symbol keeps its nominal bar height whatever the X-dimension. To scale both together use **mag** instead; to set the height as well, add **hdim**.
 
 #### Example
 
@@ -253,6 +255,7 @@ from the AST. Linear barcodes only.
 
 * Only meaningful with **strictspec**.
 * Mutually exclusive with **mag**.
+* A height below the specification's nominal height truncates the bars. The GS1 General Specifications allow a truncated symbol only where a full-height one cannot possibly be printed, because truncation removes omnidirectional scanning, and never truncate a symbol printed at its minimum size. To make a smaller symbol, use **mag**.
 
 ### xnom
 
