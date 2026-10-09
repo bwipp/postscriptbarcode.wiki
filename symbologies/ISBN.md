@@ -50,7 +50,7 @@ Add-on | Conventional Meaning
 `99991` | A desk copy (US college stores)
 
 * In the UK, booksellers look up a book's price from its ISBN, so the symbol without an add-on is generally recommended. UK publishers selling into the US add the US price.
-* In Korea, the add-on carries the Korean book number's additional code (부가기호) rather than a price: a readership digit, a publication form digit and a three-digit subject classification from the Korean Decimal Classification. The price is printed above the symbol, at its right.
+* In Korea, the add-on carries the Korean book number's additional code rather than a price: a readership digit, a publication form digit and a three-digit subject classification from the Korean Decimal Classification. The price is printed above the symbol, at its right.
 * Sources: [International ISBN Agency, ISBN Users' Manual](https://www.isbn-international.org/sites/default/files/ISBN%20Manual%202012%20-corr.pdf); [Book Industry Study Group, Barcoding Guidelines for the US Book Industry](https://www.bisg.org/barcoding-guidelines-for-the-us-book-industry); [Book Industry Communication, Bar Coding for Books](https://bic.org.uk/wp-content/uploads/2022/11/2019.05.31-Bar-Coding-for-Books-rev-09.pdf); [BookNet Canada, Product Bar Codes](https://booknetcanada.atlassian.net/wiki/spaces/UserDocs/pages/1378342/Product+Bar+Codes); [National Library of Korea, Korean ISBN and ISSN Manual](https://www.isbn-international.org/sites/default/files/Korean_ISBN_and_ISSN_manual.pdf).
 
 #### Examples
