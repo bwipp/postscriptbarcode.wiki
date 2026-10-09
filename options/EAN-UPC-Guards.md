@@ -4,7 +4,7 @@ These options control the whitespace guards (quiet zone indicators) for EAN/UPC 
 
 ### guardwhitespace
 
-Display whitespace guards.
+Display whitespace guards: a `<` at the left and a `>` at the right of the symbol, in its quiet zones, marking how far the light margins must extend. They help keep text and graphics clear of the quiet zones, which scanners need.
 
 #### Example
 

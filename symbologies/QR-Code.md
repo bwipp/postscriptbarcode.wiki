@@ -51,7 +51,7 @@ Phones recognise the following formats, which are conventions documented by [ZXi
 Content | Data
 ------- | ----
 Web link | `https://example.com/`
-Wi-Fi network | `WIFI:T:WPA;S:network;P:password;;` with `T` one of `WEP`, `WPA`, `WPA2-EAP` or `nopass`, and `H:true` added for a hidden network. In the network name and password, `\`, `;`, `,`, `"` and `:` are each preceded by `\`.
+Wi-Fi network | `WIFI:T:WPA;S:network;P:password;;` with `T` one of `WEP`, `WPA` (which also serves WPA2 personal networks), `WPA2-EAP` or `nopass`, and `H:true` added for a hidden network. In the network name and password, `\`, `;`, `,`, `"` and `:` are each preceded by `\`.
 Email | `mailto:someone@example.com`
 Phone number | `tel:+12125551212`
 Text message | `sms:+18005551212:Message` (`SMSTO:` is also seen)

@@ -75,3 +75,32 @@ Encoder: datamatrix
 ```
 
 ![](images/optdotty.svg)
+
+
+### barratio
+
+For linear barcodes, scales the width of the bars that are wider than one module, which sets the ratio of wide to narrow bars in symbologies such as [Code 39](Code-39), [Codabar](Codabar) and [Interleaved 2 of 5](Interleaved-2-of-5). A bar of _n_ modules is drawn (_n_ - 1) x **barratio** + 1 modules wide, so a narrow bar is unchanged and a wide bar of 3 modules becomes 2 modules at `barratio=0.5` and 2.5 modules at `barratio=0.75`. Default: `1` (the symbology's own widths).
+
+#### Notes
+
+* Values from 0.1 to 5 are accepted.
+* Use it with **spaceratio** to set the wide-to-narrow ratio of bars and spaces alike, such as to make a symbol narrower. The symbology's standard sets the ratios it permits: [Code 39](Code-39) (ISO/IEC 16388), for example, permits 2:1 to 3:1, and at least 2.2:1 where the X-dimension is below 0.5 mm.
+* A non-integer **barratio** disables [**gridfit**](Symbol-Dimensions#gridfit).
+
+#### Example
+
+A Code 39 with a 2.5:1 wide-to-narrow ratio:
+
+```
+Data:    TEZ
+Options: barratio=0.75 spaceratio=0.75
+Encoder: code39
+```
+
+### spaceratio
+
+For linear barcodes, scales the width of the spaces that are wider than one module, in the same way as **barratio** does for bars. A space of _n_ modules is drawn (_n_ - 1) x **spaceratio** + 1 modules wide. Default: `1`.
+
+#### Notes
+
+* Values from 0.1 to 5 are accepted.
