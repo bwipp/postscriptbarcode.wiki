@@ -4,7 +4,7 @@
 
 Uses:
 
-* Healthcare: pharmaceutical packs (including the EU Falsified Medicines Directive) and medical devices.
+* Healthcare: pharmaceutical packs (including the EU Falsified Medicines Directive) and medical devices. A pack dispensed to the patient, such as the outer pack that carries the EU Falsified Medicines Directive's unique identifier, is sized to GS1 SST 10 (`ast=gs1.sst10`), or to GS1 SST 8 (`ast=gs1.sst8`) if it is also scanned in general distribution; primary packaging, such as a blister or vial, to GS1 SST 6 (`ast=gs1.sst6`).
 * Direct part marking: type A with a connected finder pattern, such as by laser or chemical etching (`ast=gs1.sst7.dpm.a`), and type B with separate modules, such as by dot peen (`ast=gs1.sst7.dpm.b`).
 * Retail point of sale in 2D, one of the symbols that GS1 US's [Sunrise 2027](https://www.gs1us.org/industries-and-insights/by-topic/sunrise-2027) initiative aims for scanners to read.
 * Unit packets and aggregated packaging of tobacco products under EU traceability Regulation (EU) 2018/574 (GS1 SST 12).
