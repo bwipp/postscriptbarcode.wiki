@@ -29,6 +29,7 @@ Standards: ISO/IEC 18004, JIS X 0510, ITS - QR Code, AIM ISS - QR Code.
 * When the **parsefnc** option is specified, non-data function characters can be specified by escape sequences:
   * `^FNC1`: FNC1. _Recommendation: Use [GS1 QR Code](GS1-QR-Code) for encoding GS1 AI syntax data._
   * `^ECI000000` to `^ECI999999`: ECI indicators
+  * FNC1 and ECIs are encoded in the order written, and an FNC1 is only permitted before any data. A conforming symbol with both writes the ECIs first, e.g. `^ECI000026^FNC1...`, since ISO/IEC 18004 places the FNC1 mode indicator after any ECI header.
 * The **eclevel** option is used to specify the error correction level:
   * `eclevel=L` - Low
   * `eclevel=M` - Medium (default)
