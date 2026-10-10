@@ -29,39 +29,38 @@ rather ensure that the image is scaled to a fixed size, per the specification.
 A QR-bill payment with structured creditor reference:
 
 ```
-Data:
-         SPC
-         0200
-         1
-         CH5800791123000889012
-         S
-         Robert Schneider AG
-         Rue du Lac
-         1268
-         2501
-         Biel
-         CH
-         
-         
-         
-         
-         
-         
-         
-         199.95
-         CHF
-         K
-         Pia-Maria Rutschmann-Schnyder
-         Grosse Marktgasse 28
-         9400 Rorschach
-         
-         
-         CH
-         SCOR
-         RF18539007547034
-         
+Data:    SPC^010\
+         0200^010\
+         1^010\
+         CH5800791123000889012^010\
+         S^010\
+         Robert Schneider AG^010\
+         Rue du Lac^010\
+         1268^010\
+         2501^010\
+         Biel^010\
+         CH^010\
+         ^010\
+         ^010\
+         ^010\
+         ^010\
+         ^010\
+         ^010\
+         ^010\
+         199.95^010\
+         CHF^010\
+         S^010\
+         Pia-Maria Rutschmann-Schnyder^010\
+         Grosse Marktgasse^010\
+         28^010\
+         9400^010\
+         Rorschach^010\
+         CH^010\
+         SCOR^010\
+         RF18539007547034^010\
+         ^010\
          EPD
-Options:
+Options: parse
 Encoder: swissqrcode
 ```
 
