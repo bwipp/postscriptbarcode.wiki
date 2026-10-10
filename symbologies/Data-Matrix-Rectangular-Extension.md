@@ -4,6 +4,10 @@ The **Data Matrix Rectangular Extension** symbology is an enhancement to [Data M
 
 Also known as: DMRE.
 
+Uses:
+
+* Marking narrow areas with more data than a rectangular Data Matrix holds, where the readers support DMRE (ISO/IEC 21471).
+
 Variants:
 
 * [Data Matrix](Data-Matrix) is the standard square variant of the symbology.

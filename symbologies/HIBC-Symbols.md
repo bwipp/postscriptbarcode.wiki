@@ -2,6 +2,10 @@
 
 **HIBC barcodes** use a number of general symbologies as carrier symbols for data structured according to the LIC and PAS structured data definitions.
 
+Uses:
+
+* Healthcare products and medical devices labelled to the Health Industry Bar Code (HIBC) standards, including the UDI of devices issued through HIBCC.
+
 Variants:
 
 * [HIBC Code 39](#hibc-code-39) is a variant of [Code 39](Code-39).

@@ -4,6 +4,10 @@ The **Japan Post 4 state barcode** symbology is used by the Japan Post service t
 
 Also known as: Kasutama Barcode, Customer Barcode.
 
+Uses:
+
+* Mail in Japan: the customer barcode, carrying the postcode and address.
+
 Standards: Japan Post Customer Barcode Technical Specification.
 
 #### Data and Options

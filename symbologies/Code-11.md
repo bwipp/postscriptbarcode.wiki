@@ -4,6 +4,10 @@
 
 Also known as: USD-8.
 
+Uses:
+
+* Labelling telecommunications equipment.
+
 #### Data and Options
 
 * The data consists of digits and the dash character _-_.

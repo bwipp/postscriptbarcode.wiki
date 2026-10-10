@@ -8,6 +8,7 @@ Uses:
 
 * Asset and inventory labels.
 * US defence logistics labels (LOGMARS, MIL-STD-1189).
+* Automotive trading-partner labels (AIAG B-10), each field carrying its Data Identifier.
 
 Variants:
 

@@ -4,6 +4,10 @@
 
 Also known as: MSI, MSI Modified Plessey.
 
+Uses:
+
+* Shelf edge labels in retail stores and warehouses.
+
 Variants:
 
 * [Plessey (UK)](Plessey) is the original barcode upon which MSI Modified Plessey was based.

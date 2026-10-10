@@ -4,6 +4,10 @@ The **Royal TNT Post 4 state barcode** symbology is used by the Dutch Postal Ser
 
 Also known as: KIX, Klant IndeX.
 
+Uses:
+
+* Mail in the Netherlands (PostNL), carrying the postcode and house number.
+
 Standards: TPG Post Kix Code Specification.
 
 #### Data and Options

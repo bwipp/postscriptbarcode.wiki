@@ -4,6 +4,10 @@
 
 Also known as: Telepen Alpha, Telepen Full ASCII.
 
+Uses:
+
+* Library books and library cards, chiefly in UK libraries.
+
 Variants:
 
 * [Telepen Numeric](Telepen-Numeric).

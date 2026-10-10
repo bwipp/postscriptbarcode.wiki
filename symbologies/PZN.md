@@ -4,6 +4,10 @@
 
 Also known as: Pharmazentralnummer.
 
+Uses:
+
+* Medicines in Germany: the Pharmazentralnummer (PZN) on packs.
+
 Standards: IFA Coding System PZN.
 
 Variants:

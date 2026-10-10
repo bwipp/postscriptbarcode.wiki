@@ -4,6 +4,10 @@
 
 Also known as: RSS-14.
 
+Uses:
+
+* Small retail items scanned at point of sale, such as loose fresh produce.
+
 Variants:
 
 * [GS1 DataBar Stacked Omnidirectional](GS1-DataBar-Stacked-Omnidirectional) is a variant of GS1 DataBar Omnidirectional for use where a taller, narrower symbol is required.

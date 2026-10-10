@@ -36,6 +36,7 @@ Standards: ISO/IEC 18004, JIS X 0510, ITS - QR Code, AIM ISS - QR Code.
   * `eclevel=M` - Medium (default)
   * `eclevel=Q` - Quality
   * `eclevel=H` - High
+  * A higher level lets the symbol be read with more of it damaged, such as by wear or by a logo printed over its centre, at the cost of a larger symbol. Some applications fix the level, such as M for an EPC QR Code or a Swiss QR-bill, and H for unit packets of tobacco under Regulation (EU) 2018/574.
 * The **fixedeclevel** option will prevent the error correction level from being opportunistically raised when a better fix to the current matrix is possible.
 * The **version** option is used to specify the size of the symbol, 1 to 40.
 * If unspecified the encoder will select the version of the symbol that is the minimum size to represent the given data at the selected error correction level.

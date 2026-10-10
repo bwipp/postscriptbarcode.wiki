@@ -4,6 +4,10 @@ The **Australia Post 4 State Customer Code** is a barcode used by the Australian
 
 Also known as: 4SCC, 4 State Customer Code.
 
+Uses:
+
+* Letter mail in Australia, carrying the Delivery Point Identifier (DPID) for automated sorting.
+
 Standards: Australia Post Customer Barcode Technical Specifications.
 
 #### Data and Options

@@ -2,6 +2,10 @@
 
 The **USPS POSTNET** barcode symbology is used by the US Postal service to encode the ZIP code information on letter mail.
 
+Uses:
+
+* US mail, superseded by the [USPS Intelligent Mail](USPS-Intelligent-Mail) barcode.
+
 Standards: USPS Publication 25.
 
 #### Data and Options

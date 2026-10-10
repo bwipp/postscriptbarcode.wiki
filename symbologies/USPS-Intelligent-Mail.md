@@ -4,6 +4,10 @@ The **USPS Intelligent Mail** barcode is used by the US Postal service to encode
 
 Also known as: USPS OneCode.
 
+Uses:
+
+* US letters and flats, for automation prices and tracking.
+
 Standards: USPS-STD-11.
 
 #### Data and Options

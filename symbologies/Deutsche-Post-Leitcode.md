@@ -4,6 +4,10 @@ The **Deutsche Post Leitcode** barcode symbology is an implementation of the [In
 
 Also known as: DHL Leitcode.
 
+Uses:
+
+* Deutsche Post (DHL) parcels: the destination's routing code (postcode, street and house number).
+
 Standards: Deutsche Post AG Leitcode.
 
 #### Data and Options

@@ -11,6 +11,7 @@ Misnomers: UCC-13, GTIN-13
 Uses:
 
 * Retail products scanned at point of sale.
+* In-store items, such as weighed goods with price-embedded labels from a scale, using restricted circulation numbers (beginning 02, 04 or 20 to 29).
 
 Variants:
 

@@ -4,6 +4,11 @@
 
 Also known as: RSS Expanded.
 
+Uses:
+
+* Fresh and variable-measure products scanned at point of sale, carrying a weight, price, expiry date or batch with the GTIN.
+* Manufacturer coupons in the US and Canada (see [GS1 North American Coupon Code](GS1-North-American-Coupon-Code)).
+
 Variants:
 
 * [GS1 DataBar Expanded Stacked](GS1-DataBar-Expanded-Stacked) is a variant of GS1 DataBar Expanded for use where a taller, narrower symbol is required.

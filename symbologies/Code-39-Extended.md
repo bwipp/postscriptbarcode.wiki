@@ -4,6 +4,10 @@ The **Code 39 Extended** barcode symbology is discrete, variable length and self
 
 Also known as: Code 39 Full ASCII.
 
+Uses:
+
+* Code 39 labels that need lowercase letters or other ASCII characters, read by scanners set to Full ASCII.
+
 Variants:
 
 * [Code 39](Code-39) is a simpler variant of Code 39 Extended.

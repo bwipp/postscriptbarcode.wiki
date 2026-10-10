@@ -2,6 +2,10 @@
 
 The **Data Matrix Rectangular** symbology is a rectangular variant of [Data Matrix](Data-Matrix).
 
+Uses:
+
+* Marking narrow areas, such as the edge of a part or a narrow label.
+
 Variants:
 
 * [Data Matrix](Data-Matrix) is the standard square variant of the symbology.

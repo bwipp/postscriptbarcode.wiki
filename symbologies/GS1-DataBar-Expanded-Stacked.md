@@ -4,6 +4,10 @@
 
 Also known as: RSS Expanded Stacked.
 
+Uses:
+
+* Fresh and variable-measure products scanned at point of sale whose packaging is too narrow for GS1 DataBar Expanded, carrying a weight, price, expiry date or batch with the GTIN.
+
 Variants:
 
 * [GS1 DataBar Expanded](GS1-DataBar-Expanded) is a variant of GS1 DataBar Expanded Stacked for use where a shorter, wider symbol is required.

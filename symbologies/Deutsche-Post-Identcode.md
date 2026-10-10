@@ -4,6 +4,10 @@
 
 Also known as: DHL Identcode.
 
+Uses:
+
+* Deutsche Post (DHL) parcels: the parcel's identification for tracking.
+
 Standards: Deutsche Post AG Identcode.
 
 #### Data and Options

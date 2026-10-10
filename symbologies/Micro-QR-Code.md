@@ -4,6 +4,10 @@ The **Micro QR Code** symbology is a smaller variant of [QR Code](QR-Code) that 
 
 Also known as: Micro Quick Response Code.
 
+Uses:
+
+* Small items where a full QR Code does not fit, such as small parts and electronic components.
+
 Variants:
 
 * [QR Code](QR-Code) is the more popular, larger variant.

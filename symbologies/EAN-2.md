@@ -4,6 +4,10 @@
 
 Also known as: Two-Digit Add-On, Two-Digit Supplement, UPC-2.
 
+Uses:
+
+* The issue number of a magazine or other periodical, beside its ISSN barcode.
+
 Standards: ISO/IEC 15420, GS1 General Specifications.
 
 Note: The use of a two-digit add-on with EAN-8 is not defined by any symbology standard.
@@ -14,6 +18,7 @@ _Deprecated._ Standalone use of the EAN-2 encoder is discouraged. It is better t
 #### Data and Options
 
 * The data field must contain two digits.
+* For a periodical, the add-on usually carries the issue number, such as `01` to `12` for a monthly or `01` to `53` for a weekly, according to the [PPA's barcoding guidelines](https://ppa.co.uk/wp-content/uploads/2022/08/PPA_Best_Practice_for_Bar_Code_Guidelines.pdf).
 * The **includetext** option should normally be supplied.
 
 #### Examples

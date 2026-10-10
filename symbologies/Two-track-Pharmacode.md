@@ -4,6 +4,10 @@
 
 Also known as: Two-track Pharmaceutical Binary Code, Two-track Laetus Code.
 
+Uses:
+
+* Checking the printed packaging materials of pharmaceuticals on packaging lines, rather than identifying an item in trade.
+
 Variants:
 
 * [Pharmacode](Pharmacode) is a variant of the Two-track Pharmacode barcode.

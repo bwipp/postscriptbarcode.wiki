@@ -4,6 +4,10 @@ The **Royal Mail 4 State Customer Code** is a barcode symbology used by the Brit
 
 Also known as: RM4SCC, CBC, BPO 4 State Code.
 
+Uses:
+
+* UK business mail sorted by postcode and delivery point, now largely replaced by [Mailmark](Mailmark).
+
 Standards: BS 14500.
 
 #### Data and Options

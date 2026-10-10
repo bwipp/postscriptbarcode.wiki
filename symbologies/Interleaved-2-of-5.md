@@ -4,6 +4,11 @@
 
 Also known as: ITF, Code 2 of 5 Interleaved, USD-1, USS-Interleaved 2 of 5.
 
+Uses:
+
+* Brazilian bank payment slips (boleto bancário), carrying the 44-digit payment code.
+* Numeric identifiers on cartons and in warehousing; for the GTIN of a case, [ITF-14](ITF-14) is its GS1 form.
+
 Variants:
 
 * [ITF-14](ITF-14) is a variant of Interleaved 2 of 5 that should be used when encoding a fourteen-digit GTIN.

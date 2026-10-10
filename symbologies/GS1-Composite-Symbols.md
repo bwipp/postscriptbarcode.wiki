@@ -2,6 +2,10 @@
 
 **GS1 Composite** barcode symbologies consist of a primary component beneath a 2D component (variations of [MicroPDF417](MicroPDF417) and [PDF417](PDF417)) used to encode supplementary [GS1 formatted data](GS1-Application-Identifier-Standard-Format).
 
+Uses:
+
+* Fresh and variable-measure products carrying a batch, an expiry date or a weight beside their GTIN.
+
 Variants:
 
 * [EAN-13 Composite](#ean-13-composite) is a variant of [EAN-13](EAN-13).

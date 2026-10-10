@@ -10,6 +10,9 @@ Uses:
 * Documents and forms.
 * Mobile airline boarding passes (IATA Bar Coded Boarding Pass).
 * Unit packets and aggregated packaging of tobacco products under EU traceability Regulation (EU) 2018/574.
+* US military part marking under the Department of Defense IUID rules (MIL-STD-130), carrying an ISO/IEC 15434 message.
+* German pharmacy packs under securPharm in the IFA format, carrying the PPN in an ISO/IEC 15434 message.
+* Electronic component reel and bag labels (ECIA EIGP 114).
 
 Variants:
 

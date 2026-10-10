@@ -4,6 +4,10 @@ The **MaxiCode** barcode symbology is a 2D barcode based on a hexagonal matrix s
 
 Also known as: UPS Code, Code 6, Dense Code.
 
+Uses:
+
+* UPS parcel labels, carrying the structured carrier message (postcode, country and service class).
+
 Standards: ISO/IEC 16023, ANSI/AIM BC10 - ISS MaxiCode.
 
 #### Data and Options

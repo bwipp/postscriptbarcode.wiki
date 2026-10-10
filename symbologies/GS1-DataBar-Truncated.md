@@ -4,6 +4,10 @@
 
 Also known as: RSS-14 Truncated.
 
+Uses:
+
+* Small items not scanned at point of sale, such as healthcare products.
+
 Variants:
 
 * [GS1 DataBar Stacked](GS1-DataBar-Stacked) is a variant of GS1 DataBar Truncated for use where a taller, narrower symbol is required.

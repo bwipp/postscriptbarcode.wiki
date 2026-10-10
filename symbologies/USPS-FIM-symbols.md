@@ -2,6 +2,10 @@
 
 The **USPS FIM** encoder is used to generate static predefined barcode symbols.
 
+Uses:
+
+* Facing identification marks on US business reply and courtesy reply mail.
+
 Standards: USPS Publication 25.
 
 #### Data and Options

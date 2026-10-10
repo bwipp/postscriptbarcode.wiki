@@ -11,6 +11,7 @@ Misnomers: UCC-12.
 Uses:
 
 * Retail products scanned at point of sale, chiefly in the US and Canada.
+* In-store items, such as weighed goods with price-embedded labels from a scale, using restricted circulation numbers (beginning 2 or 4).
 
 Variants:
 

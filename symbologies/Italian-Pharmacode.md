@@ -4,6 +4,10 @@
 
 Also known as: Code 32, IMH, Radix 32.
 
+Uses:
+
+* Medicines in Italy: the Codice Farmaceutico (AIC) on packs.
+
 Standards: Italian Ministerial Decree 2003.
 
 #### Data and Options

@@ -9,6 +9,7 @@ Uses:
 * Identifiers outside the GS1 system, such as carrier tracking numbers and warehouse, bin, inventory and asset labels.
 * Amazon FNSKU product labels.
 * Aggregated packaging of tobacco products under EU traceability Regulation (EU) 2018/574.
+* Blood, tissue and cell products labelled to ISBT 128.
 
 Variants:
 

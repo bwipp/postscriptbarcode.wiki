@@ -2,6 +2,10 @@
 
 **GS1 Digital Link Data Matrix** is an implementation of the [Data Matrix](Data-Matrix) (ECC 200) barcode symbology containing a GS1 Digital Link URI.
 
+Uses:
+
+* Products whose 2D code a point-of-sale scanner reads for the GTIN and a phone opens as a web page (GS1 Digital Link).
+
 Variants:
 
 * [GS1 DataMatrix](GS1-DataMatrix) encodes GS1 data in Application Identifier format.

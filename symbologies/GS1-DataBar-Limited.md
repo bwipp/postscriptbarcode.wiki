@@ -4,6 +4,10 @@
 
 Also known as: RSS Limited.
 
+Uses:
+
+* Small items not scanned at point of sale, such as healthcare products.
+
 Variants:
 
 * [GS1 DataBar Limited Composite](GS1-Composite-Symbols) is a variant of GS1 DataBar Limited that should be used when a CC-A or CC-B GS1 composite 2D component is required.
