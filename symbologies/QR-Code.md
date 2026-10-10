@@ -41,7 +41,7 @@ Standards: ISO/IEC 18004, JIS X 0510, ITS - QR Code, AIM ISS - QR Code.
   * **sampos** is the position of the symbol in the sequence, from 1 to **samtotal**.
   * **samtotal** is the number of symbols in the sequence.
   * **samparity** is the parity of the whole message, from 0 to 255, and is the same in every symbol of the sequence. It is the XOR of the bytes of the message, and is reported by the encoder for the data that it encodes (see [Developing a Frontend to BWIPP](Developing-a-Frontend-to-BWIPP)), so the parity of a message is the XOR of the parities reported for its parts.
-  * Structured Append is not available for Micro QR Code or Rectangular Micro QR Code symbols.
+  * Structured Append is not available for Micro QR Code, Rectangular Micro QR Code, GS1 QR Code, GS1 Digital Link QR Code or Swiss QR Code symbols.
 * _Deprecated_: The **suppresskanjimode** option will prevent the use of Kanji Mode internal encodation. Some readers erroneously consider a Kanji Mode section as an indication that the affected part of the message should be interpreted using a Shift-JIS character set rather than as a data compaction strategy. There's nothing that can be done other than to disable the use of Kanji Mode data compaction for symbols intended to be read by such broken readers.
 * _Deprecated_: The **format** option is used to specify the symbol type, either:
   * `full` (default)
