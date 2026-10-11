@@ -7,7 +7,6 @@ Also known as: RSS Expanded Stacked.
 Uses:
 
 * Fresh and variable-measure products scanned at point of sale whose packaging is too narrow for GS1 DataBar Expanded, carrying a weight, price, expiry date or batch with the GTIN.
-* Manufacturer coupons in the US and Canada (see [GS1 North American Coupon Code](GS1-North-American-Coupon-Code)).
 * Healthcare packaging carrying a batch or expiry date with the GTIN.
 * Patient wristbands and loyalty cards (GSRN).
 
@@ -15,7 +14,7 @@ Variants:
 
 * [GS1 DataBar Expanded](GS1-DataBar-Expanded) is a variant of GS1 DataBar Expanded Stacked for use where a shorter, wider symbol is required.
 * [GS1 DataBar Expanded Stacked Composite](GS1-Composite-Symbols) is a variant of GS1 DataBar Expanded Stacked that should be used when a CC-A or CC-B GS1 composite 2D component is required.
-* [GS1 North American Coupon Code](GS1-North-American-Coupon-Code) is an application of GS1 DataBar Expanded for use with a paperless coupon system.
+* [GS1 North American Coupon Code](GS1-North-American-Coupon-Code) is an application of GS1 DataBar Expanded for manufacturer coupons in the US and Canada.
 
 Data syntax: [GS1 Application Identifiers](GS1-Application-Identifier-Standard-Format).
 
