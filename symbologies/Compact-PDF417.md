@@ -31,6 +31,7 @@ Standards: ISO/IEC 15438, DD ENV 12925, AIM USS - PDF417.
   * **samid** is the file ID, which is the same in every symbol of the sequence, given as one or more groups of three digits, each from 000 to 899, for example `samid=017053`.
   * The optional fields that describe the file, such as its name, sender and time stamp, are not supported.
   * Macro PDF417 is not available with the **raw** option.
+* The **readerinit** option denotes that the symbol is used for programming the barcode reader. Every symbol of a Macro PDF417 sequence for reader programming is given it. It is not available with the **raw** option.
 
 #### Examples
 
