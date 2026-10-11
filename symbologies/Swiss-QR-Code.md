@@ -13,7 +13,7 @@ Standards: Swiss Implementation Guidelines QR-bill, ISO/IEC 18004, ITS - QR Code
 * The data field input is provided in the format described in the Swiss Implementation Guidelines QR-bill document.
 * When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent ASCII value, useful for specifying unprintable characters.
 * The **version** option is used to specify the size of the symbol. This is not typically specified.
-* If the **version** is unspecified the encoder will default to creating a symbol that is the minimum size to represent the given data at the selected error correction level.
+* If the **version** is unspecified the encoder will default to creating a symbol that is the minimum size to represent the given data at error correction level M, which the Swiss Implementation Guidelines require.
 * _Deprecated_: The **suppresskanjimode** option will prevent the use of Kanji Mode internal encodation. Some readers erroneously consider a Kanji Mode section as an indication that the affected part of the message should be interpreted using a Shift-JIS character set rather than as a data compaction strategy.
 
 Note: The symbol is drawn 46mm x 46mm, excluding the quiet zone, whatever its version, with a 7mm x 7mm Swiss Cross over its centre.
