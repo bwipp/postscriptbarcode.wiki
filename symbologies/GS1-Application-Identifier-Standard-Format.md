@@ -5,7 +5,7 @@ Certain barcode symbologies (including [GS1-128](GS1-128), [GS1 DataBar Expanded
 The AIs are a set of approximately one hundred two-, three- or four-digit prefixes written within parentheses that represent physical attributes and business information, e.g.
 
 * _(00)_ is an eighteen-digit SSCC.
-* _(01)_ is a fourteen-digit GTIN.
+* _(01)_ is a fourteen-digit GTIN. A GTIN-13, GTIN-12 or GTIN-8 is written zero-filled on the left to fourteen digits.
 * _(403)_ is a variable-length routing code.
 
 The following input represents GTIN-14 _09521234543213_; Expiration Date _1 January 2010_; Batch _123ABC_; Serial _1234567890_:

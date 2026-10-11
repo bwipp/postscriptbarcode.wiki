@@ -2,7 +2,7 @@
 
 **EAN-8** is derived from the [EAN-13](EAN-13) barcode symbology and is designed for small packaging. It usually carries a GTIN-8.
 
-A GTIN-8 is assigned individually, on request, by a GS1 Member Organisation for an item whose packaging is too small for an EAN-13. It is not formed by shortening a GTIN-13 or GTIN-12, and scanners transmit it as eight digits after the symbology identifier `]E4`.
+A GTIN-8 is assigned individually, on request, by a GS1 Member Organisation for an item whose packaging is too small for an EAN-13.
 
 Also known as: JAN-8.
 
