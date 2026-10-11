@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="59" height="47" viewBox="0 0 59 47">
-<rect x="-5.9" y="-4.7" width="70.8" height="56.4" fill="rgb(100%, 100%, 100%)" fill-opacity="1"/>
-<path fill-rule="nonzero" fill="rgb(100%, 100%, 100%)" fill-opacity="1" d="M 0.148438 46 L 58.101562 46 L 58.101562 1 L 0.148438 1 Z M 0.148438 46 "/>
-<path fill-rule="nonzero" fill="rgb(0%, 0%, 0%)" fill-opacity="1" d="M 10.074219 1 L 12.175781 1 L 12.175781 46 L 10.074219 46 Z M 14.574219 1 L 16.675781 1 L 16.675781 46 L 14.574219 46 Z M 23.574219 1 L 25.675781 1 L 25.675781 46 L 23.574219 46 Z M 32.574219 1 L 34.675781 1 L 34.675781 46 L 32.574219 46 Z M 41.574219 1 L 43.675781 1 L 43.675781 46 L 41.574219 46 Z M 46.074219 1 L 48.175781 1 L 48.175781 46 L 46.074219 46 Z M 46.074219 1 "/>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="59" height="45" viewBox="0 0 59 45">
+<rect x="-5.9" y="-4.5" width="70.8" height="54" fill="rgb(100%, 100%, 100%)" fill-opacity="1"/>
+<path fill-rule="nonzero" fill="rgb(100%, 100%, 100%)" fill-opacity="1" d="M 0 45 L 58.25 45 L 58.25 0 L 0 0 Z M 0 45 "/>
+<path fill-rule="nonzero" fill="rgb(0%, 0%, 0%)" fill-opacity="1" d="M 10.074219 0 L 12.175781 0 L 12.175781 45 L 10.074219 45 Z M 14.574219 0 L 16.675781 0 L 16.675781 45 L 14.574219 45 Z M 23.574219 0 L 25.675781 0 L 25.675781 45 L 23.574219 45 Z M 32.574219 0 L 34.675781 0 L 34.675781 45 L 32.574219 45 Z M 41.574219 0 L 43.675781 0 L 43.675781 45 L 41.574219 45 Z M 46.074219 0 L 48.175781 0 L 48.175781 45 L 46.074219 45 Z M 46.074219 0 "/>
 </svg>

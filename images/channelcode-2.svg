@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="26" height="81" viewBox="0 0 26 81">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="26" height="80" viewBox="0 0 26 80">
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -13,12 +13,12 @@
 </g>
 </g>
 </defs>
-<rect x="-2.6" y="-8.1" width="31.2" height="97.2" fill="rgb(100%, 100%, 100%)" fill-opacity="1"/>
-<path fill-rule="nonzero" fill="rgb(100%, 100%, 100%)" fill-opacity="1" d="M 0.148438 73 L 25.851562 73 L 25.851562 1 L 0.148438 1 Z M 0.148438 73 "/>
-<path fill-rule="nonzero" fill="rgb(0%, 0%, 0%)" fill-opacity="1" d="M 1.074219 1 L 1.925781 1 L 1.925781 73 L 1.074219 73 Z M 3.074219 1 L 3.925781 1 L 3.925781 73 L 3.074219 73 Z M 5.074219 1 L 5.925781 1 L 5.925781 73 L 5.074219 73 Z M 7.074219 1 L 7.925781 1 L 7.925781 73 L 7.074219 73 Z M 9.074219 1 L 9.925781 1 L 9.925781 73 L 9.074219 73 Z M 12.074219 1 L 12.925781 1 L 12.925781 73 L 12.074219 73 Z M 14.074219 1 L 16.925781 1 L 16.925781 73 L 14.074219 73 Z M 20.074219 1 L 20.925781 1 L 20.925781 73 L 20.074219 73 Z M 22.074219 1 L 23.925781 1 L 23.925781 73 L 22.074219 73 Z M 22.074219 1 "/>
+<rect x="-2.6" y="-8" width="31.2" height="96" fill="rgb(100%, 100%, 100%)" fill-opacity="1"/>
+<path fill-rule="nonzero" fill="rgb(100%, 100%, 100%)" fill-opacity="1" d="M 0 72 L 26 72 L 26 0 L 0 0 Z M 0 72 "/>
+<path fill-rule="nonzero" fill="rgb(0%, 0%, 0%)" fill-opacity="1" d="M 1.074219 0 L 1.925781 0 L 1.925781 72 L 1.074219 72 Z M 3.074219 0 L 3.925781 0 L 3.925781 72 L 3.074219 72 Z M 5.074219 0 L 5.925781 0 L 5.925781 72 L 5.074219 72 Z M 7.074219 0 L 7.925781 0 L 7.925781 72 L 7.074219 72 Z M 9.074219 0 L 9.925781 0 L 9.925781 72 L 9.074219 72 Z M 12.074219 0 L 12.925781 0 L 12.925781 72 L 12.074219 72 Z M 14.074219 0 L 16.925781 0 L 16.925781 72 L 14.074219 72 Z M 20.074219 0 L 20.925781 0 L 20.925781 72 L 20.074219 72 Z M 22.074219 0 L 23.925781 0 L 23.925781 72 L 22.074219 72 Z M 22.074219 0 "/>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#glyph-0-0" x="3.5" y="80.157812"/>
-<use xlink:href="#glyph-0-1" x="9.5" y="80.157812"/>
-<use xlink:href="#glyph-0-2" x="15.5" y="80.157812"/>
+<use xlink:href="#glyph-0-0" x="3.5" y="79.157812"/>
+<use xlink:href="#glyph-0-1" x="9.5" y="79.157812"/>
+<use xlink:href="#glyph-0-2" x="15.5" y="79.157812"/>
 </g>
 </svg>

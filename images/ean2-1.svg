@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="38" height="62" viewBox="0 0 38 62">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="37" height="66" viewBox="0 0 37 66">
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -10,14 +10,14 @@
 </g>
 </g>
 </defs>
-<rect x="-3.8" y="-6.2" width="45.6" height="74.4" fill="rgb(100%, 100%, 100%)" fill-opacity="1"/>
-<path fill-rule="nonzero" fill="rgb(100%, 100%, 100%)" fill-opacity="1" d="M 0.148438 61 L 36.851562 61 L 36.851562 0.601562 L 0.148438 0.601562 Z M 0.148438 61 "/>
-<path fill-rule="nonzero" fill="rgb(0%, 0%, 0%)" fill-opacity="1" d="M 12.074219 10.601562 L 12.925781 10.601562 L 12.925781 61 L 12.074219 61 Z M 14.074219 10.601562 L 15.925781 10.601562 L 15.925781 61 L 14.074219 61 Z M 19.074219 10.601562 L 20.925781 10.601562 L 20.925781 61 L 19.074219 61 Z M 22.074219 10.601562 L 22.925781 10.601562 L 22.925781 61 L 22.074219 61 Z M 24.074219 10.601562 L 24.925781 10.601562 L 24.925781 61 L 24.074219 61 Z M 26.074219 10.601562 L 28.925781 10.601562 L 28.925781 61 L 26.074219 61 Z M 31.074219 10.601562 L 31.925781 10.601562 L 31.925781 61 L 31.074219 61 Z M 31.074219 10.601562 "/>
+<rect x="-3.7" y="-6.6" width="44.4" height="79.2" fill="rgb(100%, 100%, 100%)" fill-opacity="1"/>
+<path fill-rule="nonzero" fill="rgb(100%, 100%, 100%)" fill-opacity="1" d="M 0 61 L 37 61 L 37 0.601562 L 0 0.601562 Z M 0 61 "/>
+<path fill-rule="nonzero" fill="rgb(0%, 0%, 0%)" fill-opacity="1" d="M 12.074219 10.601562 L 12.925781 10.601562 L 12.925781 66 L 12.074219 66 Z M 14.074219 10.601562 L 15.925781 10.601562 L 15.925781 66 L 14.074219 66 Z M 19.074219 10.601562 L 20.925781 10.601562 L 20.925781 66 L 19.074219 66 Z M 22.074219 10.601562 L 22.925781 10.601562 L 22.925781 66 L 22.074219 66 Z M 24.074219 10.601562 L 24.925781 10.601562 L 24.925781 66 L 24.074219 66 Z M 26.074219 10.601562 L 28.925781 10.601562 L 28.925781 66 L 26.074219 66 Z M 31.074219 10.601562 L 31.925781 10.601562 L 31.925781 66 L 31.074219 66 Z M 31.074219 10.601562 "/>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#glyph-0-0" x="13" y="9.6"/>
+<use xlink:href="#glyph-0-0" x="12.9141" y="9.0477"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
-<use xlink:href="#glyph-0-1" x="22" y="9.6"/>
+<use xlink:href="#glyph-0-1" x="21.9141" y="9.0477"/>
 </g>
-<path fill="none" stroke-width="7.5" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 320 598.984375 L 370 563.984375 L 320 528.984375 " transform="matrix(0.1, 0, 0, -0.1, 0, 62)"/>
+<path fill="none" stroke-width="7.5" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="2.74379" d="M 313.476562 646.484375 L 363.476562 611.484375 L 313.476562 576.484375 " transform="matrix(0.1, 0, 0, -0.1, 0, 66)"/>
 </svg>

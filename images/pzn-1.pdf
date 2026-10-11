@@ -1,17 +1,17 @@
 %PDF-1.7
 %Çì¢
-%%Invocation: gs -q -dNOSAFER -dNOPAUSE -dBATCH -sDEVICE=pdfwrite -dAutoRotatePages=/None -dDEVICEWIDTHPOINTS=179 -dDEVICEHEIGHTPOINTS=81 -sOutputFile=? ? ? ? ? ? ?
+%%Invocation: gs -q -dNOSAFER -dNOPAUSE -dBATCH -sDEVICE=pdfwrite -dAutoRotatePages=/None -dDEVICEWIDTHPOINTS=179 -dDEVICEHEIGHTPOINTS=80 -sOutputFile=? ? ? ? ? ? ?
 5 0 obj
 <</Length 6 0 R/Filter /FlateDecode>>
 stream
-xœuT»NÄ0ìı[BqawıÚ´'Ñ"@©hO	)Åİÿ8\„(fäÂÒ¬3;ø*:™è¾ı²%“}İ¾’MUBÅzté®rûLkRÕ©ï5•gNGÑ
-†ÛìÿqW‚coÎXKvÜ3Æ‹‹©XLÅb*SoÄ¯†µ4ÌÒ	K'b:q&ğ”‹	,fÆ~ÍØ¯™iÄOÉôLK¶wÌğÅÌ	‘ã«™³™ÌË2ùÛ2€e¢´°$ãVQeD•(%97tkÌ$’õ5]Ç¬ßµc»lr^ÒÓ{ßeM÷GÏ¤êøL§(n²léáõãENbKmş¸|§ç%½õ·²(endstream
+xœuT»NÄ@ìı.¡¸`{Ÿi‘h T´'rRŠ»ÿ/n¢˜Ñ+7ãÙñd¯j“«íëØÏ›¸îëvÓnêm6mazû’u@q³©•Qõ©èé(zÆpıƒã?FpLÂ	kIáŒ{¦ñÇb
+S°˜BÄ”WâWÅZ*fi„¥18Óñ”:Ó±˜û5c¿f¤G<#ÓscL,ÙNÜqÇó D¯æÁ$2/OäoKxˆÒÌŒ{&D…¢”äÜYĞ½2“HÖW¹Yÿ¼jÇvŞôy‘§¶Ë*¿Ok±ñ™M=‡÷®Ë&oŸ¯zR”KÇå[^yë‘—¾endstream
 endobj
 6 0 obj
-267
+266
 endobj
 4 0 obj
-<</Type/Page/MediaBox [0 0 179 81]
+<</Type/Page/MediaBox [0 0 179 80]
 /Parent 3 0 R
 /Resources<</ProcSet[/PDF /Text]
 /Font 8 0 R
@@ -46,10 +46,10 @@ endobj
 <x:xmpmeta xmlns:x='adobe:ns:meta/' x:xmptk='XMP toolkit 2.9.1-13, framework 1.6'>
 <rdf:RDF xmlns:rdf='http://www.w3.org/1999/02/22-rdf-syntax-ns#' xmlns:iX='http://ns.adobe.com/iX/1.0/'>
 <rdf:Description rdf:about="" xmlns:pdf='http://ns.adobe.com/pdf/1.3/' pdf:Producer='GPL Ghostscript 10.02.1'/>
-<rdf:Description rdf:about="" xmlns:xmp='http://ns.adobe.com/xap/1.0/'><xmp:ModifyDate>2026-02-03T18:58:26Z</xmp:ModifyDate>
-<xmp:CreateDate>2026-02-03T18:58:26Z</xmp:CreateDate>
+<rdf:Description rdf:about="" xmlns:xmp='http://ns.adobe.com/xap/1.0/'><xmp:ModifyDate>1970-01-01T00:00:00Z</xmp:ModifyDate>
+<xmp:CreateDate>1970-01-01T00:00:00Z</xmp:CreateDate>
 <xmp:CreatorTool>UnknownApplication</xmp:CreatorTool></rdf:Description>
-<rdf:Description rdf:about="" xmlns:xapMM='http://ns.adobe.com/xap/1.0/mm/' xapMM:DocumentID='uuid:ded44f4b-394e-11fc-0000-dda4b83a4e4d'/>
+<rdf:Description rdf:about="" xmlns:xapMM='http://ns.adobe.com/xap/1.0/mm/' xapMM:DocumentID='uuid:9f558000-55ee-11bd-0000-800f775b6c82'/>
 <rdf:Description rdf:about="" xmlns:dc='http://purl.org/dc/elements/1.1/' dc:format='application/pdf'><dc:title><rdf:Alt><rdf:li xml:lang='x-default'>Untitled</rdf:li></rdf:Alt></dc:title></rdf:Description>
 </rdf:RDF>
 </x:xmpmeta>
@@ -60,24 +60,24 @@ endstream
 endobj
 2 0 obj
 <</Producer(GPL Ghostscript 10.02.1)
-/CreationDate(D:20260203185826Z00'00')
-/ModDate(D:20260203185826Z00'00')>>endobj
+/CreationDate(D:19700101000000Z00'00')
+/ModDate(D:19700101000000Z00'00')>>endobj
 xref
 0 10
 0000000000 65535 f 
-0000000726 00000 n 
-0000002130 00000 n 
-0000000667 00000 n 
-0000000536 00000 n 
+0000000725 00000 n 
+0000002129 00000 n 
+0000000666 00000 n 
+0000000535 00000 n 
 0000000180 00000 n 
-0000000517 00000 n 
-0000000819 00000 n 
-0000000790 00000 n 
-0000000881 00000 n 
+0000000516 00000 n 
+0000000818 00000 n 
+0000000789 00000 n 
+0000000880 00000 n 
 trailer
 << /Size 10 /Root 1 0 R /Info 2 0 R
-/ID [<2B4E24B3CC909C30FD0B0E43888ECAEA><2B4E24B3CC909C30FD0B0E43888ECAEA>]
+/ID [<7C965922BD9E2589DF63C435EEFD4EB2><7C965922BD9E2589DF63C435EEFD4EB2>]
 >>
 startxref
-2256
+2255
 %%EOF
