@@ -16,6 +16,7 @@ Standards: ANSI/AIM BC7 - USS Code 16K, BS EN 12323.
   * `^FNC2`: FNC2
   * `^FNC3`: FNC3
 * The **sam** option specifies this symbol to be part of multi-part structured data held in up to nine symbols. For example `sam=25` specifies this to be the second symbol in a group of five symbols.
+* The **sampos** and **samtotal** options are an alternative to **sam** that give the position and the total separately, for example `sampos=2 samtotal=5`. They cannot be combined with **sam**.
 * The **rows** option specifies the number of rows in the symbol, between two and sixteen.
 * If **rows** is unspecified the encoder will default to the smallest number of rows that can hold the given data.
 * The **raw** option denotes that the data field is providing the input as pre-encoded codewords in `^NNN` format, suitable for direct low-level encoding.

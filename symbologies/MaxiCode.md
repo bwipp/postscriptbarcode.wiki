@@ -28,6 +28,7 @@ Standards: ISO/IEC 16023, ANSI/AIM BC10 - ISS MaxiCode.
 * The structured carrier message contains a postal code, a three-digit ISO country code and a three-digit class of service separated by _GS_ (ASCII 29) characters. It is formatted in the data field as follows: `[postal code]^029[country code]^029[service class]^029`. If `mode=2` the postcode is up to nine digits, whilst if `mode=3` the postcode is up to six characters from capital letters, digits, space and ``"#$%&'()*+,-./:``.
 * Alternatively, messages may begin with the special application field identifier "[)>{RS}01{GS}yy" where "{RS}" represents ASCII value 30, "{GS}" represents ASCII value 29 and "yy" is a two-digit year. In **parse** mode this is represented as `[)>^03001^029yy`. If `mode=2` or `mode=3` this must be immediately followed by the structured carrier message.
 * The **sam** option specifies this symbol to be part of multi-part structured data held in up to eight symbols. For example `sam=25` specifies this to be the second symbol in a group of five symbols.
+* The **sampos** and **samtotal** options are an alternative to **sam** that give the position and the total separately, for example `sampos=2 samtotal=5`. They cannot be combined with **sam**.
 
 #### Rendering
 
