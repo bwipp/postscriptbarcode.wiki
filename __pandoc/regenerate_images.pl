@@ -77,12 +77,12 @@ for my $mdfile (@mdfiles) {
     # ![](images/name.svg)  (or .png for backwards compatibility)
 
     while ($md =~ /
-        ^Data:[ ]*(.*?)
+        ^Data:[ ]*((?:(?!^```).)*?)      # Each field within its own code block
         (?=^Options:)
-        ^Options:[ ]*(.*?)
+        ^Options:[ ]*((?:(?!^```).)*?)
         (?=^Encoder:)
         ^Encoder:[ ]*(\S+)
-        .*?
+        (?:(?!^\#).)*?                    # Not past a heading, for an example without an image
         ^\!\[.*?\]\(images\/([^)]+)\.(?:svg|png)\)
     /msgx) {
 
