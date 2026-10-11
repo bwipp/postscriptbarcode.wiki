@@ -7,7 +7,6 @@ Also known as: RSS-14.
 Uses:
 
 * Small retail items scanned at point of sale, such as loose fresh produce.
-* Healthcare packaging, carrying the GTIN alone.
 
 Variants:
 

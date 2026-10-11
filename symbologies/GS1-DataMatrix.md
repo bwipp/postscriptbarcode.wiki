@@ -4,17 +4,13 @@
 
 Uses:
 
-* Healthcare: pharmaceutical (drug) packs (including the EU Falsified Medicines Directive and the US Drug Supply Chain Security Act) and medical devices (UDI).
+* Healthcare: human and veterinary pharmaceutical (drug) packs (including the EU Falsified Medicines Directive and the US Drug Supply Chain Security Act) and medical devices (UDI).
 * Direct part marking, such as by laser, chemical etching or dot peen.
 * Retail point of sale in 2D, one of the symbols that GS1 US's [Sunrise 2027](https://www.gs1us.org/industries-and-insights/by-topic/sunrise-2027) initiative aims for scanners to read.
 * Unit packets and aggregated packaging of tobacco products under EU traceability Regulation (EU) 2018/574.
 * Patient wristbands and staff identification in hospitals (GSRN).
 * Logistic (shipping) labels, beside the GS1-128 barcode or alone on small logistic units.
-* Parts in manufacturing and in maintenance, repair and overhaul.
-* Returnable and individual assets, locations and documents (GRAI, GIAI, GLN, GDTI).
-* Durable labels scanned from a long distance.
-* Mobile phone and tablet packaging, carrying the serial number and IMEI for activation at sale.
-* Veterinary medicines.
+* Returnable and individual assets (GRAI, GIAI).
 
 Variants:
 

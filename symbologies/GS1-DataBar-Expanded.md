@@ -7,9 +7,6 @@ Also known as: RSS Expanded.
 Uses:
 
 * Fresh and variable-measure products scanned at point of sale, carrying a weight, price, expiry date or batch with the GTIN.
-* Healthcare packaging carrying a batch or expiry date with the GTIN.
-* Patient wristbands and loyalty cards (GSRN).
-* Variable-measure cases in distribution, carrying a weight with the GTIN.
 
 Variants:
 

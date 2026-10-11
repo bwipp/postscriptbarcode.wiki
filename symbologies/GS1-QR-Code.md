@@ -6,10 +6,8 @@ Uses:
 
 * Logistic (shipping) labels, beside the GS1-128 barcode or alone on small logistic units.
 * Unit packets and aggregated packaging of tobacco products under EU traceability Regulation (EU) 2018/574.
-* Returnable and individual assets, locations and documents (GRAI, GIAI, GLN, GDTI).
-* Parts in manufacturing and in maintenance, repair and overhaul, and direct marking of items other than medical devices.
-* Durable labels scanned from a long distance.
-* Loyalty, membership and service cards (GSRN).
+* Returnable and individual assets (GRAI, GIAI).
+* Direct part marking of items other than medical devices.
 
 Variants:
 

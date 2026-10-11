@@ -7,8 +7,6 @@ Also known as: RSS Expanded Stacked.
 Uses:
 
 * Fresh and variable-measure products scanned at point of sale whose packaging is too narrow for GS1 DataBar Expanded, carrying a weight, price, expiry date or batch with the GTIN.
-* Healthcare packaging carrying a batch or expiry date with the GTIN.
-* Patient wristbands and loyalty cards (GSRN).
 
 Variants:
 

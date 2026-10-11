@@ -7,7 +7,6 @@ Also known as: RSS-14 Stacked Omnidirectional.
 Uses:
 
 * Small retail items scanned at point of sale, such as loose fruit and vegetables.
-* Healthcare packaging, carrying the GTIN alone.
 
 Variants:
 

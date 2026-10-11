@@ -13,7 +13,6 @@ Uses:
 * Retail products scanned at point of sale.
 * In-store items, such as weighed goods with price-embedded labels from a scale, using restricted circulation numbers (beginning 02, 04 or 20 to 29).
 * Store, national and euro coupons (beginning 99, or 981 to 983).
-* Refund receipts for returned bottles and crates (beginning 980).
 
 Variants:
 

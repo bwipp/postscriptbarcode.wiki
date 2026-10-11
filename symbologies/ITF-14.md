@@ -7,7 +7,6 @@ Also known as: UPC Shipping Container Symbol, SCS, UPC Case Code.
 Uses:
 
 * The GTIN of outer cases and cartons of trade items in distribution, often printed directly onto corrugated board.
-* Cases of variable-measure goods in distribution, such as meat or cheese sold by weight.
 
 Standards: ISO/IEC 16390, ANSI/AIM BC2 - USS Interleaved 2 of 5, BS EN 801, GS1 General Specifications.
 

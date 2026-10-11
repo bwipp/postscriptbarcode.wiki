@@ -5,9 +5,6 @@
 Uses:
 
 * Products whose 2D code a point-of-sale scanner reads for the GTIN and a phone opens as a web page (GS1 Digital Link).
-* Fresh foods sold by weight, beside their GS1 DataBar barcode.
-* Assets, locations and documents, beside a GS1-128, GS1 DataMatrix or GS1 QR Code.
-* Mobile phone and tablet packaging, carrying the serial number and IMEI for activation at sale.
 
 Variants:
 

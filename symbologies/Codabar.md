@@ -7,7 +7,6 @@ Also known as: Rationalized Codabar, Ames Code, NW-7, USD-4, USS-Codabar, ABC Co
 Uses:
 
 * Library books and library cards.
-* Blood bags (ABC Codabar), now largely replaced by ISBT 128.
 
 Standards: ANSI/AIM BC3 - USS Codabar, BS EN 798.
 

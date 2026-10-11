@@ -12,7 +12,6 @@ Uses:
 * Unit packets and aggregated packaging of tobacco products under EU traceability Regulation (EU) 2018/574, with error correction level H.
 * Merchant payment QR codes to the EMVCo QR Code Specification, such as Brazil's Pix.
 * Automotive transport labels (Global Transport Label: Odette, AIAG B-16, VDA 4994).
-* Product item labels and direct product marking with Data Identifiers (ISO 28219).
 
 Variants:
 

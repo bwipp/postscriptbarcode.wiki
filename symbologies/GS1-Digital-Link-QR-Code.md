@@ -5,9 +5,6 @@
 Uses:
 
 * Retail product packaging that a phone opens as a web page and a 2D point-of-sale scanner reads for the GTIN, one of the symbols that GS1 US's [Sunrise 2027](https://www.gs1us.org/industries-and-insights/by-topic/sunrise-2027) initiative aims for scanners to read. Until they do, products usually also carry their EAN/UPC barcode.
-* Fresh foods sold by weight, beside their GS1 DataBar barcode.
-* Assets, locations and documents, beside a GS1-128, GS1 DataMatrix or GS1 QR Code.
-* Mobile phone and tablet packaging, carrying the serial number and IMEI for activation at sale.
 
 Variants:
 

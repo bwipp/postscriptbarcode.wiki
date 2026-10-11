@@ -2,10 +2,6 @@
 
 The **MicroPDF417** barcode symbology is 2D stacked-linear barcode based on [PDF417](PDF417) that can encode full 256 character extended-ASCII.
 
-Uses:
-
-* Product item labels and direct product marking with Data Identifiers (ISO 28219).
-
 Variants:
 
 * [PDF417](PDF417) is a larger variant of the MicroPDF417 barcode.

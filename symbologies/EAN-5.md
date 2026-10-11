@@ -7,7 +7,6 @@ Also known as: Five-Digit Add-On, Five-Digit Supplement, UPC-5.
 Uses:
 
 * The suggested retail price of a book, beside its ISBN barcode.
-* The issue date of a magazine or other periodical.
 
 Standards: ISO/IEC 15420, GS1 General Specifications.
 

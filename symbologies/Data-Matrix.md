@@ -7,7 +7,6 @@ Also known as: Data Matrix ECC 200, DataMatrix.
 Uses:
 
 * Marking small parts and electronic components, and direct part marking.
-* Documents and forms.
 * Mobile airline boarding passes (IATA Bar Coded Boarding Pass).
 * Unit packets and aggregated packaging of tobacco products under EU traceability Regulation (EU) 2018/574.
 * US military part marking under the Department of Defense IUID rules (MIL-STD-130), carrying an ISO/IEC 15434 message.
