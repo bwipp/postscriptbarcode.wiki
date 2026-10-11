@@ -27,7 +27,11 @@ Standards: AIM - ISS DotCode.
 * The **columns** and **rows** options are used to specify the size of the symbol, each from 5 to 200, with an odd sum. When these are not specified a symbol is generated that maintains the selected aspect ratio.
 * The **mask** option selects mask `0` to `3` instead of the best one.
 * _Deprecated._ The **fast** option is used to enable the optional high-speed symbol masking algorithm.
-
+* The **sampos** and **samtotal** options make the symbol one of a Structured Append sequence of 2 to 35 symbols, which a reader reassembles into a single message. Both are required:
+  * **sampos** is the position of the symbol in the sequence, from 1 to **samtotal**.
+  * **samtotal** is the number of symbols in the sequence.
+  * The position and total are encoded at the end of the data, followed by FNC2.
+  * Structured Append is not available with FNC3, for reader initialisation or symbol separation, nor for GS1 DotCode symbols.
 
 #### Examples
 

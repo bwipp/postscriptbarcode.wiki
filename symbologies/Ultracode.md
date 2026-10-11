@@ -18,6 +18,11 @@ Standards: AIM ISS - Ultracode.
   * `eclevel=EC4`
   * `eclevel=EC5` - Highest
 * _Deprecated_: `eclevel=EC0`, error detection only, is accepted only with **rev=1**, the legacy revision.
+* The **sampos** and **samtotal** options make the symbol one of a Structured Append Group of 2 to 8 symbols, which a reader reassembles into a single message. Both are required:
+  * **sampos** is the position of the symbol in the group, from 1 to **samtotal**.
+  * **samtotal** is the number of symbols in the group.
+  * The optional File Number of a Structured Append Group is not supported.
+  * Structured Append is not available for revision 1 symbols, with FNC1 in first position, with FNC3 or with the **raw** option.
 
 #### Examples
 

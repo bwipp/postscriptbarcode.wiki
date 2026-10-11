@@ -28,6 +28,11 @@ Standards: ISO/IEC 24778, ANSI/AIM BC13 - ISS Aztec Code.
 * The **raw** option denotes that the data field is providing the input as a pre-encoded bitstream suitable for direct low-level encoding.
 * _Deprecated: Consider [Compact Aztec Code](Compact-Aztec-Code) instead._ The **format** option can also be used to create Compact Aztec Code symbols, using `format=compact`.
 * _Deprecated: Consider [Aztec Runes](Aztec-Runes) instead._ The **format** option can also be used to create Aztec Code "runes", using `format=rune`. In this case the rune symbol number should be given in the data field.
+* The **sampos**, **samtotal** and **samid** options make the symbol one of a Structured Append sequence of 2 to 26 symbols, which a reader reassembles into a single message. **sampos** and **samtotal** are required:
+  * **sampos** is the position of the symbol in the sequence, from 1 to **samtotal**.
+  * **samtotal** is the number of symbols in the sequence.
+  * **samid** is an optional message ID, which is the same in every symbol of the sequence and must not contain spaces. Uppercase letters encode most compactly.
+  * Structured Append is not available for Aztec Runes, reader initialisation symbols or with the **raw** option.
 
 #### Examples
 

@@ -19,6 +19,10 @@ Standards: AIM USS - Code One.
   * `version=A` to `version=H` - for standard format symbols (default automatic selection)
   * `version=T-16`, `version=T-32`, `version=T-48` - _T-type_ symbols
   * `version=S-10`, `version=S-20`, `version=S-30` - _S-type_ symbols
+* The **sampos** and **samtotal** options make the symbol one of a Structured Append sequence of 2 to 128 symbols, which a reader reassembles into a single message. Both are required:
+  * **sampos** is the position of the symbol in the sequence, from 1 to **samtotal**.
+  * **samtotal** is the number of symbols in the sequence. Up to 15 symbols are encoded in Group mode, and more in Extended Group mode.
+  * Structured Append is not available for S-Type symbols, with FNC1 in first position or with reader programming (FNC3).
 
 #### Examples
 

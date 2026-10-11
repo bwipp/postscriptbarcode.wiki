@@ -21,7 +21,11 @@ Standards: ISO/IEC 24778, ANSI/AIM BC13 - ISS Aztec Code.
 * The **layers** option is used to specify a particular number of layers in which to encode the data, between `1` and `4`. By default the encoder will create a symbol with the minimal number of layers to encode the given data.
 * The **readerinit** option denotes that the symbol is used for programming the barcode reader. Reader programming is only compatible with 1-layer Compact Aztec Code symbols.
 * The **raw** option denotes that the data field is providing the input as a pre-encoded bitstream suitable for direct low-level encoding.
-
+* The **sampos**, **samtotal** and **samid** options make the symbol one of a Structured Append sequence of 2 to 26 symbols, which a reader reassembles into a single message. **sampos** and **samtotal** are required:
+  * **sampos** is the position of the symbol in the sequence, from 1 to **samtotal**.
+  * **samtotal** is the number of symbols in the sequence.
+  * **samid** is an optional message ID, which is the same in every symbol of the sequence and must not contain spaces. Uppercase letters encode most compactly.
+  * Structured Append is not available for reader initialisation symbols or with the **raw** option.
 
 #### Examples
 
