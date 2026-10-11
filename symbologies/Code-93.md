@@ -15,7 +15,7 @@ Standards: ANSI/AIM BC5 - USS Code 93, ITS 93i.
 * The data field can hold any of the following:
   * Numbers 0-9
   * Capital letters A-Z
-  * Symbols `-.$/+%*` and _space_
+  * Symbols `-.$/+%` and _space_
 * The **includecheck** option calculates the two check digits.
 * _Deprecated: For internal use._ The **parsefnc** option allows the special shift characters to be supplied as escape sequences:
   * `^SFT$`: ($)

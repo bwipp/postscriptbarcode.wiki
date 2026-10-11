@@ -4,10 +4,17 @@
 
 Uses:
 
-* Healthcare: pharmaceutical (drug) packs (including the EU Falsified Medicines Directive and the US Drug Supply Chain Security Act) and medical devices. A pack dispensed to the patient, such as the outer pack that carries the EU Falsified Medicines Directive's unique identifier, is sized to GS1 SST 10 (`ast=gs1.sst10`), or to GS1 SST 8 (`ast=gs1.sst8`) if it is also scanned in general distribution; primary packaging, such as a blister or vial, to GS1 SST 6 (`ast=gs1.sst6`).
+* Healthcare: pharmaceutical (drug) packs (including the EU Falsified Medicines Directive and the US Drug Supply Chain Security Act) and medical devices (UDI). A pack dispensed to the patient, such as the outer pack that carries the EU Falsified Medicines Directive's unique identifier, is sized to GS1 SST 10 (`ast=gs1.sst10`), or to GS1 SST 8 (`ast=gs1.sst8`) if it is also scanned in general distribution; primary packaging, such as a blister or vial, to GS1 SST 6 (`ast=gs1.sst6`).
 * Direct part marking: type A with a connected finder pattern, such as by laser or chemical etching (`ast=gs1.sst7.dpm.a`), and type B with separate modules, such as by dot peen (`ast=gs1.sst7.dpm.b`).
 * Retail point of sale in 2D, one of the symbols that GS1 US's [Sunrise 2027](https://www.gs1us.org/industries-and-insights/by-topic/sunrise-2027) initiative aims for scanners to read.
-* Unit packets and aggregated packaging of tobacco products under EU traceability Regulation (EU) 2018/574 (GS1 SST 12).
+* Unit packets and aggregated packaging of tobacco products under EU traceability Regulation (EU) 2018/574, sized to GS1 SST 12 (`ast=gs1.sst12.trade` for unit packets, `ast=gs1.sst12.group` for aggregated packaging).
+* Patient wristbands and staff identification in hospitals (GSRN).
+* Logistic (shipping) labels, beside the GS1-128 barcode or alone on small logistic units.
+* Parts in manufacturing and in maintenance, repair and overhaul.
+* Returnable and individual assets, locations and documents (GRAI, GIAI, GLN, GDTI).
+* Durable labels scanned from a long distance.
+* Mobile phone and tablet packaging, carrying the serial number and IMEI for activation at sale.
+* Veterinary medicines.
 
 Variants:
 
@@ -16,7 +23,7 @@ Variants:
 
 Data syntax: [GS1 Application Identifiers](GS1-Application-Identifier-Standard-Format).
 
-Standards: ISO/IEC 16022, ANSI/AIM BC11 ISS, GS1 General Specifications.
+Standards: ISO/IEC 16022, ANSI/AIM BC11 - ISS Data Matrix, GS1 General Specifications.
 
 #### Data and Options
 

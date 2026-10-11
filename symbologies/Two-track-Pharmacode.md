@@ -1,6 +1,6 @@
 ### Two-Track Pharmacode
 
-**Two-Track Pharmacode** is a binary barcode symbology used by the Pharmaceutical industry.
+**Two-Track Pharmacode** is a binary barcode symbology used by the pharmaceutical industry.
 
 Also known as: Two-track Pharmaceutical Binary Code, Two-track Laetus Code.
 
@@ -10,7 +10,7 @@ Uses:
 
 Variants:
 
-* [Pharmacode](Pharmacode) is a variant of the Two-track Pharmacode barcode.
+* [Pharmacode](Pharmacode) is the one-track form.
 
 #### Data and Options
 

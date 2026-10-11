@@ -1,8 +1,6 @@
 ### Codablock F
 
-The **Codablock F** barcode symbology is 2D stacked-linear barcode that
-consists of a number of stacked [Code 128](Code-128) symbols. It can encode
-full 256 character extended-ASCII.
+The **Codablock F** barcode symbology is a 2D stacked-linear barcode that consists of a number of stacked [Code 128](Code-128) symbols. It can encode full 256 character extended-ASCII.
 
 Variants:
 
@@ -18,11 +16,11 @@ Standards: USS Codablock F.
 * When the **parsefnc** option is specified, non-data function characters can be specified by escape sequences:
   * `^FNC1`: FNC1
   * `^FNC3`: FNC3
-* The **columns** option specifies the number of columns in the symbol, default 8.
+* The **columns** option specifies the number of columns in the symbol, from 4 to 62, default 8.
 * The **rows** option specifies the number of rows in the symbol, between 2 and 44.
 * If **rows** is unspecified the encoder will default to the smallest number of rows that can hold the given data.
-* The **rowheight** option specifies the height of the bars in each row in points. The default is 10.
-* The **sepheight** option specifies the height of the separator bars enclosing the rows in points. The default is 1.
+* The **rowheight** option specifies the height of the bars in each row in modules, from 8 to 50. The default is 10.
+* The **sepheight** option specifies the height of the separator bars enclosing the rows in modules, from 1 to 5. The default is 1.
 
 #### Examples
 

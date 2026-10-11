@@ -2,15 +2,15 @@
 
 **EAN-14** is an implementation of the [GS1-128](GS1-128) barcode symbology with _AI (01)_ that is used to encode a lone GTIN-14.
 
-Uses:
-
-* The GTIN of a trade item grouping, such as a case or carton, alone on a GS1 logistic label.
-
 Note: EAN-14 is a colloquial term used to describe a GS1-128 barcode symbol containing only a GTIN.
 
 Also known as: GS1-128 without attribute data.
 
-Misnomers: UCC-14
+Misnomers: UCC-14.
+
+Uses:
+
+* The GTIN of a trade item grouping, such as a case or carton, alone on a GS1 logistic label.
 
 Data syntax: [GS1 Application Identifiers](GS1-Application-Identifier-Standard-Format).
 

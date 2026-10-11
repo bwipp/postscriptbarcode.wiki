@@ -1,17 +1,19 @@
 ### EAN-13
 
-**EAN-13** is an extension of the [UPC-A](UPC-A) barcode symbology that usually carries a GTIN-13. It was designed by the International Article Numbering Association in 1976 for identification of retail goods at point of sale outside of the US.
+**EAN-13** is an extension of the [UPC-A](UPC-A) barcode symbology that usually carries a GTIN-13.
 
 An EAN-13 whose first digit is 0 has the same bars as the [UPC-A](UPC-A) carrying the remaining twelve digits: EAN-13 encodes its leading digit by mirroring some of the symbol characters in the left half, and for a leading 0 none are mirrored.
 
 Also known as: EAN, European Article Number, International Article Number, JAN, JAN-13, IAN, WPC, SAAN, UCCET, ABAC, BCCI, ICA, MANA, KANC, ANA, ANC.
 
-Misnomers: UCC-13, GTIN-13
+Misnomers: UCC-13, GTIN-13.
 
 Uses:
 
 * Retail products scanned at point of sale.
 * In-store items, such as weighed goods with price-embedded labels from a scale, using restricted circulation numbers (beginning 02, 04 or 20 to 29).
+* Store, national and euro coupons (beginning 99, or 981 to 983).
+* Refund receipts for returned bottles and crates (beginning 980).
 
 Variants:
 
@@ -22,7 +24,7 @@ Variants:
 * [ISBN](ISBN) is a variant of EAN-13 used to identify books.
 * [ISMN](ISMN) is a variant of EAN-13 used to identify printed music.
 * [ISSN](ISSN) is a variant of EAN-13 used to identify periodicals.
-* [EAN-13 Composite](GS1-Composite-Symbols) is a variant of EAN-13 that should be used when a CC-A or CC-B  GS1 Composite 2D component is required.
+* [EAN-13 Composite](GS1-Composite-Symbols) is a variant of EAN-13 that should be used when a CC-A or CC-B GS1 Composite 2D component is required.
 
 Standards: ISO/IEC 15420, BS EN 797, GS1 General Specifications.
 

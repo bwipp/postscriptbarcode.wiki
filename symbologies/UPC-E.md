@@ -23,7 +23,7 @@ Standards: ISO/IEC 15420, BS EN 797, GS1 General Specifications.
 * The data field takes either seven or eight digits, optionally followed by a space then two or five digits if an [EAN-2](EAN-2) or [EAN-5](EAN-5) add-on is required.
 * Alternatively, the data field may contain eleven or twelve digits of a [UPC-A](UPC-A) to produce the equivalent UPC-E symbol, provided that the input can be zero suppressed.
 * If seven digits of primary data are supplied then the check digit is calculated automatically. Otherwise the provided check digit will be verified.
-* For a regular UPC-E the primary data should start with "0". For a UPC-E1 the data should start with "1".
+* The primary data must start with "0", or "1" for a UPC-E1.
 * The **includetext** option should normally be supplied.
 * The **guarddescent** option controls how far the guard bars extend below the data bars, in multiples of the X-dimension (default: 5).
 * The **addondescent** option controls how far the add-on bars extend below the baseline, in multiples of the X-dimension (defaults to the value of **guarddescent**).

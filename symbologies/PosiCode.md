@@ -2,6 +2,10 @@
 
 **PosiCode** is a continuous, variable length, non-self-checking, bidirectional barcode symbology that is designed for use within printing processes where it is difficult to precisely control the width of a bar.
 
+Uses:
+
+* Direct part marking where bar widths are hard to control, such as laser engraving, chemical etching, dot peen or indent marking.
+
 Standards: ITS PosiCode.
 
 #### Data and Options

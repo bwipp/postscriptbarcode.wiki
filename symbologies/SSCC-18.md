@@ -2,9 +2,11 @@
 
 **SSCC-18** is an implementation of the [GS1-128](GS1-128) barcode symbology with _AI (00)_ that is typically used to encode a lone eighteen-digit shipping container serial number.
 
-Note: SSCC-18 is a colloquial term used to describe a GS1-128 barcode symbol containing only a SSCC.
+Note: SSCC-18 is a colloquial term used to describe a GS1-128 barcode symbol containing only an SSCC.
 
-Misnomers: EAN-18, NVE.
+Also known as: NVE.
+
+Misnomers: EAN-18.
 
 Uses:
 

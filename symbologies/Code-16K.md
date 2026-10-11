@@ -1,6 +1,6 @@
 ### Code 16K
 
-The **Code 16K** barcode symbology is 2D stacked-linear barcode that can encode full 256 character extended-ASCII with the use of the _FNC4_ shift character.
+The **Code 16K** barcode symbology is a 2D stacked-linear barcode that can encode full 256 character extended-ASCII with the use of the _FNC4_ shift character.
 
 Also known as: USS-16K.
 
@@ -15,12 +15,12 @@ Standards: ANSI/AIM BC7 - USS Code 16K, BS EN 12323.
   * `^FNC1`: FNC1
   * `^FNC2`: FNC2
   * `^FNC3`: FNC3
-* The **sam** option specifies this symbol to be part of multi-part structured data held in up to eight symbols. For example `sam=25` specifies this to be the second symbol in a group of five symbols.
+* The **sam** option specifies this symbol to be part of multi-part structured data held in up to nine symbols. For example `sam=25` specifies this to be the second symbol in a group of five symbols.
 * The **rows** option specifies the number of rows in the symbol, between two and sixteen.
 * If **rows** is unspecified the encoder will default to the smallest number of rows that can hold the given data.
-* The **raw** option denotes that the data field is providing the input as a pre-encoded codewords in `^NNN` format, suitable for direct low-level encoding.
-* The **rowheight** option specifies the height of the bars in each row in points. The default is 10.
-* The **sepheight** option specifies the height of the separator bars enclosing the rows in points. The default is 1.
+* The **raw** option denotes that the data field is providing the input as pre-encoded codewords in `^NNN` format, suitable for direct low-level encoding.
+* The **rowheight** option specifies the height of the bars in each row in modules, from 8 to 50. The default is 8.
+* The **sepheight** option specifies the height of the separator bars enclosing the rows in modules, from 1 to 5. The default is 1.
 
 #### Examples
 

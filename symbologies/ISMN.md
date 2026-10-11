@@ -19,6 +19,7 @@ Standards: ISO 10957, ISO/IEC 15420, BS EN 797, GS1 General Specifications.
 * The data should contain twelve or thirteen digits separated appropriately by dash characters _-_.
 * The data can also be provided in legacy ISMN-10 format start _M-_ then eight or nine digits separated appropriately by dash characters _-_. This will be automatically upgraded to the ISMN-13 format.
 * If the last digit of the primary data is not given then the ISMN check digit is calculated automatically, otherwise it will be verified.
+* The primary data can optionally be followed by a space and two or five digits for an [EAN-2](EAN-2) or [EAN-5](EAN-5) add-on.
 * The **includetext** option should normally be supplied.
 * The **guardwhitespace** option enables the display of whitespace guard marks.
 * The following options control the placement and styling of the ISMN text above the symbol. Each is equivalent to the corresponding `extratext*` option:
@@ -31,7 +32,7 @@ Standards: ISO 10957, ISO/IEC 15420, BS EN 797, GS1 General Specifications.
   * **ismntextdirection**: Direction of the text above symbol
   * **ismntextgaps**: Gap between characters in the text above symbol, in points
   * **ismntextsubspace**, **ismntextsplit**, **ismntextlinegaps**: See [Text Properties](Text-Properties)
-* _Deprecated._ The **legacy** option prevents ISMN-10 input from being upgraded to ISMN-13 and will result in a symbol that is obsolete and should not be used at point of sale.
+* _Deprecated._ The **legacy** option shows the ISMN-10 above the symbol in place of the ISMN-13. The bars are the same.
 
 #### Examples
 
@@ -69,11 +70,9 @@ Encoder: ismn
 
 ![](images/ismn-2.svg)
 
-##### ISMN-10 (Legacy)
+##### ISMN-10 label (Legacy)
 
-Note that ISMN-10 is a legacy format not for use at P.O.S.
-
-The following will generate an obsolete ISMN-10 symbol:
+The following show the ISMN-10 above the symbol:
 
 ```
 Data:    M-345-24680-5

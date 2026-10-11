@@ -1,6 +1,6 @@
 ### Code 25
 
-**Code 2 of 5** is a simple low density numeric barcode symbology.
+**Code 25** is a simple low density numeric barcode symbology.
 
 Also known as: Code 25, Industrial 2 of 5, Standard 2 of 5.
 
@@ -11,17 +11,18 @@ Variants:
 * [Matrix 2 of 5](Matrix-2-of-5).
 * [COOP 2 of 5](COOP-2-of-5).
 
-
 #### Data and Options
 
 * The data consists of any number of digits.
 * The **includecheck** option calculates the check digit.
-* _Deprecated_: The **version** option determines which variant to use:
+* The **validatecheck** option takes the last digit of the data to be the check digit and refuses the data if it is wrong.
+* The **includecheckintext** option makes the calculated check digit appear in the human readable text.
+* _Deprecated:_ The **version** option determines which variant to use:
   * `version=industrial` (default) - Industrial 2 of 5.
-  * `version=iata` - _Deprecated: Use [IATA 2 of 5](IATA-2-of-5)_
-  * `version=datalogic` - _Deprecated: Use [Datalogic 2 of 5](Datalogic-2-of-5)_
-  * `version=matrix` - _Deprecated: Use [Matrix 2 of 5](Matrix-2-of-5)_
-  * `version=coop` - _Deprecated: Use [COOP 2 of 5](COOP-2-of-5)_
+  * `version=iata` - _Deprecated: Consider [IATA 2 of 5](IATA-2-of-5)_
+  * `version=datalogic` - _Deprecated: Consider [Datalogic 2 of 5](Datalogic-2-of-5)_
+  * `version=matrix` - _Deprecated: Consider [Matrix 2 of 5](Matrix-2-of-5)_
+  * `version=coop` - _Deprecated: Consider [COOP 2 of 5](COOP-2-of-5)_
 
 #### Examples
 

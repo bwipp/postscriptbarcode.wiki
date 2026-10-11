@@ -1,6 +1,6 @@
 ### USPS Intelligent Mail
 
-The **USPS Intelligent Mail** barcode is used by the US Postal service to encode the delivery and sender information on letter mail.
+The **USPS Intelligent Mail** barcode is used by the US Postal Service to encode the delivery and sender information on letter mail.
 
 Also known as: USPS OneCode.
 
@@ -8,16 +8,16 @@ Uses:
 
 * US letters and flats, for automation prices and tracking.
 
-Standards: USPS-STD-11.
+Standards: USPS-B-3200.
 
 #### Data and Options
 
-* The data contains 31 digits representing the following:
+* The data contains 20, 25, 29 or 31 digits representing the following:
   * Barcode Identifier - two digits
   * Service Type Identifier - three digits
   * Mailer ID, Sequence Number - either six then nine digits respectively or nine then six digits respectively
-  * Delivery Point ZIP Code - eleven digits
-* The mandatory checksum digit is calculated automatically and must not be included in the data field.
+  * Delivery Point ZIP Code - none, five, nine or eleven digits
+* An 11-bit CRC is added automatically.
 
 #### Examples
 

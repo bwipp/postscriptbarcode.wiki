@@ -4,9 +4,13 @@ The **Rectangular Micro QR Code** (rMQR) symbology is a rectangular variant of [
 
 Also known as: rMQR.
 
+Uses:
+
+* Long, narrow spaces, such as the edges and margins of boxes and labels.
+
 Variants:
 
-* [QR Code](QR-Code) is the standard square variant of the symbology.
+* [QR Code](QR-Code) is the more popular, larger square variant.
 * [Micro QR Code](Micro-QR-Code) is a smaller square variant.
 
 Standards: ISO/IEC 23941.
@@ -16,8 +20,9 @@ Standards: ISO/IEC 23941.
 * The data field can contain any extended ASCII data. The default interpretation of data by readers is in accordance with ISO/IEC 8859-1. When supported by the receiver characters from other code pages can be encoded using Extended Channel Interpretation (ECI).
 * When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent ASCII value, useful for specifying unprintable characters.
 * When the **parsefnc** option is specified, non-data function characters can be specified by escape sequences:
-  * `^FNC1`: FNC1. _Recommendation: Use [GS1 QR Code](GS1-QR-Code) for encoding GS1 AI syntax data._
+  * `^FNC1`: FNC1. _Recommendation: Consider [GS1 QR Code](GS1-QR-Code) with an `R` version for encoding GS1 AI syntax data._
   * `^ECI000000` to `^ECI999999`: ECI indicators
+  * An FNC1 before any data selects FNC1 mode, in which any further FNC1 is a field separator. Without FNC1 mode an FNC1 after data cannot be encoded.
 * The **version** option is **required** and specifies the size of the symbol in `RHxW` format, where H is the height and W is the width in modules:
   * R7x43, R7x59, R7x77, R7x99, R7x139
   * R9x43, R9x59, R9x77, R9x99, R9x139

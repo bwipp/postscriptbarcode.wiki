@@ -4,15 +4,15 @@
 
 #### Data and Options
 
-* The data field holds a sequence of digits corresponding to a 9 module width with the following meaning:
-  * `1-9`: a single mark exists in the corresponding module position
-  * `0`: unmarked sequence of modules
+* The data field holds a sequence of digits, each a group of nine modules:
+  * `1-9`: a single mark at that module of the group
+  * `0`: the group is left blank
 * The **inkspread** option can be used to adjust the width of the bars.
 * If greater fidelity is required then the [raw](Raw) encoder should be used instead.
 
 #### Examples
 
-Marks at positions 1, 3 and 4:
+Marks in the first, second and fourth groups, at modules 1, 3 and 4:
 
 ```
 Data:    1304

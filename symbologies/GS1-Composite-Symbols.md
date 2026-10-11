@@ -4,7 +4,7 @@
 
 Uses:
 
-* Fresh and variable-measure products carrying a batch, an expiry date or a weight beside their GTIN.
+* Small healthcare items, such as vials and ampoules, carrying a batch and expiry date with the GTIN; consider [GS1 DataMatrix](GS1-DataMatrix), which GS1 prefers.
 
 Variants:
 
@@ -36,11 +36,12 @@ Standards: ISO/IEC 24723, ITS EAN.UCC Composite Symbology, AIM ISS - EAN.UCC Com
   * `(11)...(10)...`
   * `(17)...(10)...`
   * `(90){0-3 digits not starting 0}{upper alpha}...`
-* _Deprecated: Default is best unless your application dictates otherwise._ The **ccversion** option is used to select a specific 2D component:
+* The **ccversion** option is used to select a specific 2D component, and is normally left to the default:
   * `ccversion=a` - [CC-A](#cc-a)
   * `ccversion=b` - [CC-B](#cc-b)
   * `ccversion=c` - [CC-C](#cc-c) ([GS1-128 Composite](#gs1-128-composite) only)
   * If **ccversion** is not specified a CC-A component will be selected if the data will fit, otherwise a CC-B component will be used. In the case of [GS1-128 Composite](#gs1-128-composite) a CC-C component will be used if the data does not fit within either a CC-A or CC-B component.
+* The **gs1-cc** encoder draws the 2D component alone, and its **cccolumns** option sets the component's width in columns: 2 to 4 for CC-A and CC-B, and up to 30 for CC-C.
 
 ### EAN-13 Composite
 

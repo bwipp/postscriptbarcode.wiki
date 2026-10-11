@@ -1,6 +1,6 @@
 ### UPC-A
 
-The **UPC-A** barcode symbology is used for identification of retail goods at point of sale inside of the US. It usually carries a GTIN-12.
+The **UPC-A** barcode symbology is used for identification of retail goods at point of sale. It usually carries a GTIN-12.
 
 A UPC-A has the same bars as an [EAN-13](EAN-13) whose first digit is 0. EAN-13 encodes its additional leading digit by mirroring some of the symbol characters in the left half, and for a leading 0 none are mirrored.
 
@@ -19,7 +19,6 @@ Variants:
 * UPC-A+5 is an extension of UPC-A that includes a [five-digit add-on](EAN-5).
 * [UPC-E](UPC-E) is a barcode symbology derived from UPC-A that is designed for small packaging.
 * [UPC-A Composite](GS1-Composite-Symbols) is a variant of UPC-A that should be used when a CC-A or CC-B [GS1 composite](GS1-Composite-Symbols) 2D component is required.
-* A UPC-A symbol can be converted to an [EAN-13](EAN-13) symbol by prefixing the GTIN-12 with 0 to make the equivalent GTIN-13.
 
 Standards: ISO/IEC 15420, BS EN 797, GS1 General Specifications.
 
@@ -29,6 +28,7 @@ Standards: ISO/IEC 15420, BS EN 797, GS1 General Specifications.
 * Alternatively, the data field may contain seven or eight digits of a [UPC-E](UPC-E) to produce the equivalent UPC-A symbol.
 * If eleven digits of primary data are supplied then the check digit is calculated automatically. Otherwise the provided check digit will be verified.
 * The **includetext** option should normally be supplied.
+* The **guardwhitespace** option enables the display of whitespace guard marks.
 * The **guarddescent** option controls how far the guard bars extend below the data bars, in multiples of the X-dimension (default: 5).
 * The **addondescent** option controls how far the add-on bars extend below the baseline, in multiples of the X-dimension (defaults to the value of **guarddescent**).
 

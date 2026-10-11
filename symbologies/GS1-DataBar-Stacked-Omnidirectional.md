@@ -1,17 +1,18 @@
 ### GS1 DataBar Stacked Omnidirectional
 
-**GS1 DataBar Stacked Omnidirectional** is a fixed-length, stacked linear barcode symbology that can be used to encode a GTIN-14 for use a point of sale.
+**GS1 DataBar Stacked Omnidirectional** is a fixed-length, stacked linear barcode symbology that can be used to encode a GTIN-14 for use at point of sale.
 
 Also known as: RSS-14 Stacked Omnidirectional.
 
 Uses:
 
 * Small retail items scanned at point of sale, such as loose fruit and vegetables.
+* Healthcare packaging, carrying the GTIN alone.
 
 Variants:
 
 * [GS1 DataBar Omnidirectional](GS1-DataBar-Omnidirectional) is a variant of GS1 DataBar Stacked Omnidirectional for use where a shorter, wider symbol is required.
-* [GS1 DataBar Stacked Omnidirectional Composite](GS1-Composite-Symbols) is a variant of GS1 DataBar Stacked Omnidirectional that should be used when a CC-A or CC-B [GS1 composite](GS1-Composite-Symbols) 2D component is required.
+* [GS1 DataBar Stacked Omnidirectional Composite](GS1-Composite-Symbols) is a variant of GS1 DataBar Stacked Omnidirectional that should be used when a CC-A or CC-B GS1 composite 2D component is required.
 
 Data syntax: [GS1 Application Identifiers](GS1-Application-Identifier-Standard-Format).
 
@@ -21,6 +22,7 @@ Standards: ISO/IEC 24724, ITS Reduced Space Symbology (RSS), AIM ISS - Reduced S
 
 * The data field input must be a solitary _AI (01)_ with thirteen or fourteen digits of a GTIN, i.e. `(01)...`.
 * If thirteen digits of _AI (01)_ data are supplied then the check digit is calculated automatically, otherwise the provided check digit will be verified.
+* The **barxmult** option specifies the height of each row in modules, at least _33_. The default is _33_.
 * _Deprecated: For internal use._ The **linkage** option signifies the presence of a GS1 composite 2D component.
 
 #### Examples

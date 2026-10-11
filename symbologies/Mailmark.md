@@ -12,11 +12,12 @@ Standards: Royal Mail Mailmark Barcode Definition Document.
 
 * The data field input consists of 45 characters of Mailmark structured data (including required space padding) followed by variable-length, free-formatted customer data.
 * Note: Due to the fixed-length field format of the message data it is important to carefully preserve spaces in the data field.
-* The mandatory **type** option is used to specify the size of the symbol, either `7`, `9` or `29`.
+* When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent ASCII value, useful for specifying unprintable characters.
+* The mandatory **type** option is used to specify the size of the symbol, either `7` (24x24), `9` (32x32) or `29` (16x48).
 
 #### Examples
 
-A type 29 (144x144) symbol:
+A type 29 (16x48) symbol:
 
 ```
 Data:    JGB 012100123412345678AB19XY1A 0             www.xyz.com

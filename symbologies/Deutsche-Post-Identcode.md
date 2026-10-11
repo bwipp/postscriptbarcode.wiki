@@ -1,6 +1,6 @@
 ### Deutsche Post Identcode
 
-**Deutsche Post Identcode** is an implementation of the [Interleaved 2 of 5](Interleaved-2-of-5) barcode symbology that is used by German Post for mail routing.
+**Deutsche Post Identcode** is an implementation of the [Interleaved 2 of 5](Interleaved-2-of-5) barcode symbology that is used by Deutsche Post to identify parcels for tracking.
 
 Also known as: DHL Identcode.
 

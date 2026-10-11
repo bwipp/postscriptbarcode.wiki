@@ -4,13 +4,14 @@
 
 Variants:
 
-* [Telepen Alpha](Telepen).
+* [Telepen](Telepen) is the full ASCII form.
 
 Standards: USS Telepen.
 
 #### Data and Options
 
-* The data is provided as either pairs of digits or `0X`, `1X`, etc. The singular values `^000` to `^016` can also be encoded using the *parse* option.
+* The data is provided as pairs of digits, where the second digit of a pair may be `X`, as in `0X`, `1X`, etc. The singular values `^000` to `^015` and `^127` can also be encoded using the *parse* option.
+* With the *parse* option, `^016` (DLE) switches the rest of the data to full ASCII, for example for an odd final digit or a suffix. It cannot be the first character.
 * When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent ASCII value, useful for specifying unprintable characters.
 * The mandatory check digit is automatically included.
 

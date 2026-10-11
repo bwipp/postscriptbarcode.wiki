@@ -13,6 +13,8 @@ Variants:
 
 * The data consists of any number of digits.
 * The **includecheck** option calculates the check digit.
+* The **validatecheck** option takes the last digit of the data to be the check digit and refuses the data if it is wrong.
+* The **includecheckintext** option makes the calculated check digit appear in the human readable text.
 
 #### Examples
 

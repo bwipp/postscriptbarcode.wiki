@@ -12,12 +12,12 @@ Standards: AIM ISS - Ultracode.
   * `^FNC1`: FNC1
   * `^FNC3`: FNC3
 * The **eclevel** option is used to specify the error correction level:
-  * `eclevel=EC0` - Error detection only
   * `eclevel=EC1` - Low
   * `eclevel=EC2` - Medium (default)
   * `eclevel=EC3`
   * `eclevel=EC4`
   * `eclevel=EC5` - Highest
+* _Deprecated_: `eclevel=EC0`, error detection only, is accepted only with **rev=1**, the legacy revision.
 
 #### Examples
 

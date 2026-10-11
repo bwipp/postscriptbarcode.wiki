@@ -2,6 +2,15 @@
 
 **GS1 QR Code** is an implementation of the [QR Code](QR-Code) barcode symbology with [GS1 formatted data](GS1-Application-Identifier-Standard-Format).
 
+Uses:
+
+* Logistic (shipping) labels, beside the GS1-128 barcode or alone on small logistic units.
+* Unit packets and aggregated packaging of tobacco products under EU traceability Regulation (EU) 2018/574, sized to GS1 SST 12 (`ast=gs1.sst12.trade` for unit packets, `ast=gs1.sst12.group` for aggregated packaging), with error correction level H on unit packets.
+* Returnable and individual assets, locations and documents (GRAI, GIAI, GLN, GDTI).
+* Parts in manufacturing and in maintenance, repair and overhaul, and direct marking of items other than medical devices.
+* Durable labels scanned from a long distance.
+* Loyalty, membership and service cards (GSRN).
+
 Variants:
 
 * [GS1 Digital Link QR Code](GS1-Digital-Link-QR-Code) encodes GS1 data as a Digital Link URI.
@@ -20,7 +29,7 @@ Standards: ISO/IEC 18004, ITS - QR Code, GS1 General Specifications.
   * `eclevel=M` - Medium (default)
   * `eclevel=Q` - Quality
   * `eclevel=H` - High
-* The **fixedeclevel** option will prevent the error correction level from being opportunistically raised when a better fix to the current matrix is possible.
+* The **fixedeclevel** option will prevent the error correction level from being opportunistically raised when a better fit to the current matrix is possible.
 * The **version** option is used to specify the size of the symbol, 1 to 40.
 * If the **version** is unspecified the encoder will default to creating a symbol that is the minimum size to represent the given data at the selected error correction level.
 

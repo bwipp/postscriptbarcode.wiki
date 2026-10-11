@@ -10,6 +10,9 @@ Uses:
 * Amazon FNSKU product labels.
 * Aggregated packaging of tobacco products under EU traceability Regulation (EU) 2018/574.
 * Blood, tissue and cell products labelled to ISBT 128.
+* International registered mail, parcels and EMS, carrying the UPU S10 tracking number.
+* Clinical laboratory specimen tubes (CLSI AUTO02).
+* Automotive transport labels (Global Transport Label: Odette, AIAG B-16, VDA 4994).
 
 Variants:
 
@@ -20,12 +23,12 @@ Standards: ISO/IEC 15417, ANSI/AIM BC4 - ISS Code 128, BS EN 799.
 
 #### Data and Options
 
-* The data field input can consist of any extended ASCII data. The default interpretation of data by readers is in accordance with ISO/IEC 8859-1.
+* The data field can consist of any extended ASCII data. The default interpretation of data by readers is in accordance with ISO/IEC 8859-1.
 * The mandatory check digit is calculated automatically.
 * When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent ASCII or extended-ASCII value, useful for specifying unprintable characters, e.g. `^029` for _GS_, `^209` for _Ñ_, etc.
 * _FNC4_ function characters will be inserted automatically to allow the encoding of extended ASCII characters.
 * When the **parsefnc** option is specified, non-data function characters can be specified by escape sequences:
-  * `^FNC1`: FNC1. _Recommendation: Use [GS1-128](GS1-128) for encoding GS1 AI syntax data._
+  * `^FNC1`: FNC1. _Recommendation: Consider [GS1-128](GS1-128) for encoding GS1 AI syntax data._
   * `^FNC2`: FNC2
   * `^FNC3`: FNC3
 * _Deprecated:_ The **raw** option denotes that the data field is providing the input as pre-encoded codewords in `^NNN` format, suitable for direct low-level encoding. You can use the **alttext** option to specify human-readable text.

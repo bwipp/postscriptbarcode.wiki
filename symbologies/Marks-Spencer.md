@@ -7,7 +7,8 @@ Also known as: M&S Barcode.
 #### Data and Options
 
 * The data field takes either seven or eight digits.
-* If seven digits are supplied then the check digit is calculated automatically. Otherwise the provided check digit will be verified.
+* Seven digits are taken as the eight-digit code without its leading zero.
+* The last digit is the check digit, which is verified.
 * The **includetext** option should normally be supplied.
 
 #### Examples

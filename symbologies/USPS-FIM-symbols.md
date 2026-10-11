@@ -1,6 +1,6 @@
 ### USPS FIM Symbols
 
-The **USPS FIM** encoder is used to generate static predefined barcode symbols.
+The **symbol** encoder generates the USPS Facing Identification Marks.
 
 Uses:
 
@@ -11,10 +11,11 @@ Standards: USPS Publication 25.
 #### Data and Options
 
 * The data field accepts one of the following values:
-  * `fima` - US Postal Service FIM-A symbol
-  * `fimb` - US Postal Service FIM-B symbol
-  * `fimc` - US Postal Service FIM-C symbol
-  * `fimd` - US Postal Service FIM-D symbol
+  * `fima` - FIM-A
+  * `fimb` - FIM-B
+  * `fimc` - FIM-C
+  * `fimd` - FIM-D
+  * `fime` - FIM-E
 
 #### Examples
 

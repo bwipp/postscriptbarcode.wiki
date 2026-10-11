@@ -12,6 +12,8 @@ Uses:
 Variants:
 
 * [ITF-14](ITF-14) is a variant of Interleaved 2 of 5 that should be used when encoding a fourteen-digit GTIN.
+* [Deutsche Post Identcode](Deutsche-Post-Identcode) is a variant of Interleaved 2 of 5 that is used by Deutsche Post to identify parcels.
+* [Deutsche Post Leitcode](Deutsche-Post-Leitcode) is a variant of Interleaved 2 of 5 that is used by Deutsche Post to carry a parcel's routing code.
 
 Standards: ISO/IEC 16390, ANSI/AIM BC2 - USS Interleaved 2 of 5, BS EN 801.
 

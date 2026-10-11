@@ -4,6 +4,10 @@
 
 Also known as: Anker Code.
 
+Uses:
+
+* Library books.
+
 Variants:
 
 * [MSI Modified Plessey](MSI-Plessey) is a variant of the Plessey (UK) barcode developed by the MSI Data Corporation.
@@ -11,9 +15,10 @@ Variants:
 #### Data and Options
 
 * The data can contain any of the following:
-  * Numbers `0-9`
+  * Digits `0-9`
   * Capital letters `A-F`
 * Two mandatory check characters implementing a CRC check are automatically included.
+* The **validatecheck** option takes the last two characters of the data to be the check characters and refuses the data if they are wrong.
 * The **includecheckintext** option makes the calculated check characters appear in the human readable text.
 * The **unidirectional** option generates a unidirectional Plessey symbol.
 

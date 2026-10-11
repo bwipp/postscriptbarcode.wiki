@@ -24,9 +24,10 @@ Standards: ANSI/HIBC Provider Applications Standard, ANSI/HIBC Supplier Labellin
 
 #### Data and Options
 
-* The data should be pre-encoded to describe the intended barcode content.
+* The data is the HIBC LIC or PAS data, without the leading _+_, and contains only digits, capital letters, space and `-.$/+%`.
 * The HIBC _+_ character is prefixed automatically.
-* The mandatory HIBC check character is automatically appended to the input.
+* The mandatory HIBC check character is automatically appended to the input, unless **validatecheck** is given.
+* The **validatecheck** option takes the last character of the data to be the check character and refuses the data if it is wrong.
 
 ### HIBC Code 39
 

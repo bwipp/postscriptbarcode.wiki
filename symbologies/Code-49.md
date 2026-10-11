@@ -1,6 +1,6 @@
 ### Code 49
 
-The **Code 49** barcode symbology is 2D stacked-linear barcode that can encode 128 character ASCII.
+The **Code 49** barcode symbology is a 2D stacked-linear barcode that can encode 128 character ASCII.
 
 Also known as: USS-49.
 
@@ -15,11 +15,11 @@ Standards: ANSI/AIM BC6 - USS Code 49.
   * `^FNC2`: FNC2
   * `^FNC3`: FNC3
 * The **sam** option specifies this symbol is part of multi-part structured data held in up to nine "mode 3" symbols. For example `sam=25` specifies this to be the second symbol in a group of five symbols.
-* The **concat** option specifies that this symbol is an alphanumeric continuation symbol ("mode 1").
+* The **append** option specifies that this symbol is an alphanumeric continuation symbol ("mode 1").
 * The **rows** option specifies the number of rows in the symbol, between _2_ and _8_.
 * If **rows** is unspecified the encoder will default to the smallest number of rows that can hold the given data.
-* The **rowheight** option specifies the height of the bars in each row in points. The default is _10_.
-* The **sepheight** option specifies the height of the separator bars enclosing the rows in points. The default is _1_.
+* The **rowheight** option specifies the height of the bars in each row in modules, from _8_ to _50_. The default is _8_.
+* The **sepheight** option specifies the height of the separator bars enclosing the rows in modules, from _1_ to _5_. The default is _1_.
 
 #### Examples
 

@@ -5,6 +5,9 @@
 Uses:
 
 * Retail product packaging that a phone opens as a web page and a 2D point-of-sale scanner reads for the GTIN, one of the symbols that GS1 US's [Sunrise 2027](https://www.gs1us.org/industries-and-insights/by-topic/sunrise-2027) initiative aims for scanners to read. Until they do, products usually also carry their EAN/UPC barcode.
+* Fresh foods sold by weight, beside their GS1 DataBar barcode.
+* Assets, locations and documents, beside a GS1-128, GS1 DataMatrix or GS1 QR Code.
+* Mobile phone and tablet packaging, carrying the serial number and IMEI for activation at sale.
 
 Variants:
 
@@ -24,7 +27,7 @@ Standards: ISO/IEC 18004, ITS - QR Code, GS1 Digital Link Standard: URI Syntax.
   * `eclevel=M` - Medium (default)
   * `eclevel=Q` - Quality
   * `eclevel=H` - High
-* The **fixedeclevel** option will prevent the error correction level from being opportunistically raised when a better fix to the current matrix is possible.
+* The **fixedeclevel** option will prevent the error correction level from being opportunistically raised when a better fit to the current matrix is possible.
 * The **version** option is used to specify the size of the symbol, 1 to 40.
 * If the **version** is unspecified the encoder will default to creating a symbol that is the minimum size to represent the given data at the selected error correction level.
 

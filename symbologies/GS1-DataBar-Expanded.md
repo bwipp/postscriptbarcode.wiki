@@ -8,6 +8,9 @@ Uses:
 
 * Fresh and variable-measure products scanned at point of sale, carrying a weight, price, expiry date or batch with the GTIN.
 * Manufacturer coupons in the US and Canada (see [GS1 North American Coupon Code](GS1-North-American-Coupon-Code)).
+* Healthcare packaging carrying a batch or expiry date with the GTIN.
+* Patient wristbands and loyalty cards (GSRN).
+* Variable-measure cases in distribution, carrying a weight with the GTIN.
 
 Variants:
 
@@ -25,7 +28,7 @@ Standards: ISO/IEC 24724, ITS Reduced Space Symbology (RSS), AIM ISS - Reduced S
 * Note that it is not necessary to specify _FNC1_ characters since the encoder will insert these automatically where necessary.
 * _Deprecated._ The **dontlint** option disables GS1 Application Identifier syntax validation allowing images to be generated for input that does not comply with GS1 standards.
 * If the data contains a number of application identifiers matching any of the specifications below then they should be provided in this given order for maximum encoding efficiency:
-  * `(01)9...(3103)...`
+  * `(01)9...(3103)...` (this and the next four only when no other AIs follow)
   * `(01)9...(3202)...`
   * `(01)9...(3203)...`
   * `(01)9...(310x/320x)...(11/13/15/17)...`

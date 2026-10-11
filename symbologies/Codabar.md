@@ -1,12 +1,13 @@
 ### Codabar
 
-**Codabar** is a linear, discrete, self-checking, bidirectional barcode symbology that can encode digits, six symbols and four delimiter characters. It is primarily used by libraries and blood banks, photo labs and FedEx airbills.
+**Codabar** is a linear, discrete, self-checking, bidirectional barcode symbology that can encode digits, six symbols and four delimiter characters.
 
 Also known as: Rationalized Codabar, Ames Code, NW-7, USD-4, USS-Codabar, ABC Codabar, Monarch, Code 2 of 7.
 
 Uses:
 
 * Library books and library cards.
+* Blood bags (ABC Codabar), now largely replaced by ISBT 128.
 
 Standards: ANSI/AIM BC3 - USS Codabar, BS EN 798.
 
@@ -19,8 +20,9 @@ Standards: ANSI/AIM BC3 - USS Codabar, BS EN 798.
   * Digits 0-9
   * Symbols `-$:/.+`
 * The **altstartstop** option specifies that the alternative set of delimiter characters is in use.
-* The **includecheck** option calculates the check digit.
-* The **includecheckintext** option makes the calculated check characters appear in the human readable text.
+* The **includecheck** option calculates the check character.
+* The **validatecheck** option takes the last character before the stop delimiter to be the check character and refuses the data if it is wrong.
+* The **includecheckintext** option makes the calculated check character appear in the human readable text.
 
 #### Examples
 

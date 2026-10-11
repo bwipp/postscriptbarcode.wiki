@@ -12,8 +12,10 @@ Uses:
 
 * The data consists of digits and the dash character _-_.
 * The **includecheck** option calculates the check digits.
-* For less than 10 data digits a single check digit is used.
-* For 10 or more data digits two check digits are used.
+* For fewer than 10 data characters a single check digit is used.
+* For 10 or more data characters two check digits are used.
+* The **validatecheck** option takes the last digit of the data (the last two digits when the data is twelve or more characters long) to be the check digits and refuses the data if they are wrong.
+* The **includecheckintext** option makes the calculated check digits appear in the human readable text.
 
 #### Examples
 

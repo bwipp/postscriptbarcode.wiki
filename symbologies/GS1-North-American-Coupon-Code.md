@@ -1,6 +1,6 @@
 ### GS1 North American Coupon Code
 
-**GS1 North American Coupon Code** is an implementation of the [GS1 DataBar Expanded](GS1-DataBar-Expanded) barcode symbology with AI (8110) that is used as a paperless coupon system at point of sale.
+**GS1 North American Coupon Code** is an implementation of the [GS1 DataBar Expanded](GS1-DataBar-Expanded) barcode symbology with AI (8110) that is used for paper manufacturer coupons at point of sale.
 
 Also known as: GS1 DataBar Coupon, U.S. Coupon Code.
 
@@ -15,6 +15,7 @@ Standards: North American Coupon Application Guideline Using GS1 DataBar Expande
 #### Data and Options
 
 * The data field input is provided in [GS1 Application Identifier standard format](GS1-Application-Identifier-Standard-Format) and must be a solitary AI (8110).
+* The **includetext** option shows the GS1 Company Prefix and Offer Code, separated by a dash, above the symbol.
 * The **segments** option is used to specify the maximum number of segments per row which must be an even number. The default is _4_.
 * The following options control the placement and styling of the coupon text above the symbol. Each is equivalent to the corresponding `text1*` option (see [Text Properties](Text-Properties)):
   * **coupontext**: Override the coupon label content

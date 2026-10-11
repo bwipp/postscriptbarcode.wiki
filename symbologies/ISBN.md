@@ -32,7 +32,7 @@ Standards: ISO 2108, ISO/IEC 15420, BS EN 797, GS1 General Specifications.
   * **isbntextdirection**: Direction of the text above symbol
   * **isbntextgaps**: Gap between characters in the text above symbol, in points
   * **isbntextsubspace**, **isbntextsplit**, **isbntextlinegaps**: See [Text Properties](Text-Properties)
-* _Deprecated._ The **legacy** option prevents ISBN-10 input from being upgraded to ISBN-13 and will result in a symbol that is obsolete and should not be used at point of sale.
+* _Deprecated._ The **legacy** option shows the ISBN-10 above the symbol in place of the ISBN-13. The bars are the same.
 
 #### Price Add-On
 
@@ -50,7 +50,7 @@ Add-on | Conventional Meaning
 `99991` | A desk copy (US college stores)
 
 * In the UK, booksellers look up a book's price from its ISBN, so the symbol without an add-on is generally recommended. UK publishers selling into the US add the US price.
-* In Korea, the add-on carries the Korean book number's additional code rather than a price: a readership digit, a publication form digit and a three-digit subject classification from the Korean Decimal Classification. The price is printed above the symbol, at its right.
+* In Korea, the add-on carries the Korean book number's additional code rather than a price: a readership digit, a publication form digit and a three-digit subject classification from the Korean Decimal Classification.
 * Sources: [International ISBN Agency, ISBN Users' Manual](https://www.isbn-international.org/sites/default/files/ISBN%20Manual%202012%20-corr.pdf); [Book Industry Study Group, Barcoding Guidelines for the US Book Industry](https://www.bisg.org/barcoding-guidelines-for-the-us-book-industry); [Book Industry Communication, Bar Coding for Books](https://bic.org.uk/wp-content/uploads/2022/11/2019.05.31-Bar-Coding-for-Books-rev-09.pdf); [BookNet Canada, Product Bar Codes](https://booknetcanada.atlassian.net/wiki/spaces/UserDocs/pages/1378342/Product+Bar+Codes); [National Library of Korea, Korean ISBN and ISSN Manual](https://www.isbn-international.org/sites/default/files/Korean_ISBN_and_ISSN_manual.pdf).
 
 #### Examples
@@ -99,11 +99,9 @@ Encoder: isbn
 
 ![](images/isbn-3.svg)
 
-##### ISBN-10 (Legacy)
+##### ISBN-10 label (Legacy)
 
-Note that ISBN-10 is a legacy format not for use at P.O.S.
-
-The following will generate an obsolete ISBN-10 symbol:
+The following show the ISBN-10 above the symbol:
 
 ```
 Data:    1-86074-271-8

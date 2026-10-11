@@ -16,6 +16,9 @@ Standards: Japan Post Customer Barcode Technical Specification.
   * Capital letters `A-Z`
   * Digits `0-9`
   * Hyphen `-`
+* The data is at most 20 characters, each letter counting as two.
+* The mandatory check digit is calculated automatically.
+* The **includecheckintext** option makes the calculated check digit appear in the human readable text.
 
 #### Examples
 

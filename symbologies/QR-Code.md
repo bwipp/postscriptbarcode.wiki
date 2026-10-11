@@ -10,6 +10,9 @@ Uses:
 * SEPA credit transfers (EPC QR Code, also known as GiroCode).
 * Mobile airline boarding passes (IATA Bar Coded Boarding Pass).
 * Unit packets and aggregated packaging of tobacco products under EU traceability Regulation (EU) 2018/574, with error correction level H.
+* Merchant payment QR codes to the EMVCo QR Code Specification, such as Brazil's Pix.
+* Automotive transport labels (Global Transport Label: Odette, AIAG B-16, VDA 4994).
+* Product item labels and direct product marking with Data Identifiers (ISO 28219).
 
 Variants:
 
@@ -27,7 +30,7 @@ Standards: ISO/IEC 18004, JIS X 0510, ITS - QR Code, AIM ISS - QR Code.
 * The data field can contain any extended ASCII data. The default interpretation of data by readers is in accordance with ISO/IEC 8859-1. When supported by the receiver characters from other code pages can be encoded using Extended Channel Interpretation (ECI).
 * When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent ASCII value, useful for specifying unprintable characters.
 * When the **parsefnc** option is specified, non-data function characters can be specified by escape sequences:
-  * `^FNC1`: FNC1. _Recommendation: Use [GS1 QR Code](GS1-QR-Code) for encoding GS1 AI syntax data._
+  * `^FNC1`: FNC1. _Recommendation: Consider [GS1 QR Code](GS1-QR-Code) for encoding GS1 AI syntax data._
   * `^ECI000000` to `^ECI999999`: ECI indicators
   * An FNC1 before any data selects FNC1 mode, in which any further FNC1 is a field separator. Without FNC1 mode an FNC1 after data cannot be encoded.
   * FNC1 and ECIs are encoded in the order written. A conforming symbol with both writes the ECIs first, e.g. `^ECI000026^FNC1...`, since ISO/IEC 18004 places the FNC1 mode indicator after any ECI header.
@@ -37,9 +40,10 @@ Standards: ISO/IEC 18004, JIS X 0510, ITS - QR Code, AIM ISS - QR Code.
   * `eclevel=Q` - Quality
   * `eclevel=H` - High
   * A higher level lets the symbol be read with more of it damaged, such as by wear or by a logo printed over its centre, at the cost of a larger symbol. Some applications fix the level, such as M for an EPC QR Code or a Swiss QR-bill, and H for unit packets of tobacco under Regulation (EU) 2018/574.
-* The **fixedeclevel** option will prevent the error correction level from being opportunistically raised when a better fix to the current matrix is possible.
+* The **fixedeclevel** option will prevent the error correction level from being opportunistically raised when a better fit to the current matrix is possible.
 * The **version** option is used to specify the size of the symbol, 1 to 40.
 * If unspecified the encoder will select the version of the symbol that is the minimum size to represent the given data at the selected error correction level.
+* The **mask** option is used to specify the mask pattern, 1 to 8. If unspecified the encoder selects the best mask.
 * The **sampos**, **samtotal** and **samparity** options make the symbol one of a Structured Append sequence of 2 to 16 symbols, which a reader reassembles into a single message. All three are required:
   * **sampos** is the position of the symbol in the sequence, from 1 to **samtotal**.
   * **samtotal** is the number of symbols in the sequence.
@@ -48,8 +52,8 @@ Standards: ISO/IEC 18004, JIS X 0510, ITS - QR Code, AIM ISS - QR Code.
 * _Deprecated_: The **suppresskanjimode** option will prevent the use of Kanji Mode internal encodation. Some readers erroneously consider a Kanji Mode section as an indication that the affected part of the message should be interpreted using a Shift-JIS character set rather than as a data compaction strategy. There's nothing that can be done other than to disable the use of Kanji Mode data compaction for symbols intended to be read by such broken readers.
 * _Deprecated_: The **format** option is used to specify the symbol type, either:
   * `full` (default)
-  * `micro`: Use [Micro QR Code](Micro-QR-Code) for Micro QR Code symbols.
-  * `rmqr`: The standard is still in draft.
+  * `micro`: Consider [Micro QR Code](Micro-QR-Code) for Micro QR Code symbols.
+  * `rmqr`: Consider [Rectangular Micro QR Code](Rectangular-Micro-QR-Code) for rMQR symbols.
 
 
 #### Common Content
