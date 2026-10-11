@@ -4,7 +4,7 @@
 
 Uses:
 
-* Unit packets of tobacco products under EU traceability Regulation (EU) 2018/574, sized to GS1 SST 12 (`ast=gs1.sst12.trade`).
+* Unit packets of tobacco products under EU traceability Regulation (EU) 2018/574.
 
 Variants:
 
@@ -21,6 +21,7 @@ Standards: AIM - ISS DotCode, GS1 General Specifications.
 * _Deprecated._ The **dontlint** option disables GS1 Application Identifier syntax validation allowing images to be generated for input that does not comply with GS1 standards.
 * The **ratio** option is used to specify the aspect ratio of the symbol. The default is 1.5.
 * The **columns** and **rows** options are used to specify the size of the symbol. When these are not specified a symbol is generated that maintains the selected aspect ratio.
+* With **strictspec**, the **ast** option sizes the symbol to a GS1 application standard, such as `ast=gs1.sst12.trade` for tobacco unit packets.
 * _Deprecated: Use only if performance is a concern._ The **fast** option is used to enable the optional high-speed symbol masking algorithm.
 
 #### Examples
