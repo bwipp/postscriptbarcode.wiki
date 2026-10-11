@@ -2,7 +2,7 @@ Note that besides these general options some encoders have additional options th
 
 Property                               | Options
 ---------------------------------------|-------------------------
-[Check digits](Check-Digits)           | [includecheck](Check-Digits#includecheck), [includecheckintext](Check-Digits#includecheckintext)
+[Check digits](Check-Digits)           | [includecheck](Check-Digits#includecheck), [includecheckintext](Check-Digits#includecheckintext), [validatecheck](Check-Digits#validatecheck)
 [Input processing](Input-Processing)   | [parse](Input-Processing#parse), [parsefnc](Input-Processing#parsefnc)
 [Symbol dimensions](Symbol-Dimensions) | [height](Symbol-Dimensions#height), [width](Symbol-Dimensions#width), [loosespec](Symbol-Dimensions#loosespec), [strictspec](Symbol-Dimensions#strictspec), [propspec](Symbol-Dimensions#propspec), [mag](Symbol-Dimensions#mag), [xdim](Symbol-Dimensions#xdim), [hdim](Symbol-Dimensions#hdim), [xnom](Symbol-Dimensions#xnom), [hnom](Symbol-Dimensions#hnom), [xmin](Symbol-Dimensions#xmin), [xmax](Symbol-Dimensions#xmax), [ast](Symbol-Dimensions#ast), [gridfit](Symbol-Dimensions#gridfit), [griddpi](Symbol-Dimensions#griddpi)
 [Element properties](Element-Properties)   | [inkspread](Element-Properties#inkspread), [inkspreadh](Element-Properties#inkspreadh), [inkspreadv](Element-Properties#inkspreadv), [dotty](Element-Properties#dotty)

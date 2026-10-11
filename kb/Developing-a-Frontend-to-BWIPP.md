@@ -199,7 +199,7 @@ No dimensions are recorded when no physical specification mode is requested, so 
 
 The `samparity` of QR Code is the XOR of the bytes of the data, with any FNC1 other than in first position counted as GS, and ECIs excluded. A frontend that splits a message across a Structured Append sequence can encode the whole message, or each part, and combine the reported parities by XOR to give the **samparity** for every symbol of the sequence.
 
-Check characters that a symbology always carries, such as those of Code 128, Code 93, HIBC and POSTNET, are not reported as `checkdigit`, since the user could neither supply nor omit them.
+Check characters that a symbology always carries, such as those of Code 128, HIBC and POSTNET, are not reported as `checkdigit`, since the user could neither supply nor omit them.
 
 The dimensions assume that the coordinate system has not been scaled before drawing. Use a fresh dictionary for each symbol: when several symbols are drawn with one dictionary, each key holds the value of the last symbol to record it.
 
