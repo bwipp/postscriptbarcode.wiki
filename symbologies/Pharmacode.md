@@ -33,7 +33,7 @@ A symbol with custom bar widths:
 
 ```
 Data:    117480
-Options: nwidth=1.5 wwidth=4.5 swidth=3
+Options: nwidth=2 wwidth=6 swidth=4
 Encoder: pharmacode
 ```
 
