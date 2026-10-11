@@ -15,6 +15,7 @@ Variants:
 #### Data and Options
 
 * The data field must contain a number between `4` and `64570080` inclusive.
+* The **height** option specifies the height of each of the two tracks in inches, so a full-height bar is twice as tall. The default is 4mm (`height=0.1575`).
 
 #### Examples
 
