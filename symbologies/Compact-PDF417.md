@@ -25,6 +25,12 @@ Standards: ISO/IEC 15438, DD ENV 12925, AIM USS - PDF417.
 * If **rows** is unspecified the encoder will select a number that creates a symbol that is the minimum size to represent the given data.
 * The **rowmult** option is used to specify how tall each bar is, with respect to the minimum module width. The default is 3.
 * The **raw** option denotes that the data field is providing the input as pre-encoded codewords in `^NNN` format, suitable for direct low-level encoding.
+* The **sampos**, **samtotal** and **samid** options make the symbol one of a Macro PDF417 sequence of 2 to 99999 symbols, which a reader reassembles into a single message. All three are required:
+  * **sampos** is the position of the symbol in the sequence, from 1 to **samtotal**.
+  * **samtotal** is the number of symbols in the sequence. It is encoded as the segment count, and the last symbol of the sequence is marked as such.
+  * **samid** is the file ID, which is the same in every symbol of the sequence, given as one or more groups of three digits, each from 000 to 899, for example `samid=017053`.
+  * The optional fields that describe the file, such as its name, sender and time stamp, are not supported.
+  * Macro PDF417 is not available with the **raw** option.
 
 #### Examples
 
