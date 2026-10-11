@@ -22,6 +22,7 @@ Standards: ISO/IEC 16390, ANSI/AIM BC2 - USS Interleaved 2 of 5, BS EN 801.
 * The data can consist of any number of digits.
 * If the length of the symbol including the possible check digit would be odd then the data is prefixed by _0_.
 * The **includecheck** option calculates the check digit.
+* The **validatecheck** option takes the last digit of the data to be the check digit and refuses the data if it is wrong.
 * The **includecheckintext** option makes the calculated checksum appear in the human readable text.
 
 #### Examples

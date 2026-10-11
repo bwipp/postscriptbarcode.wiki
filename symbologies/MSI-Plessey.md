@@ -17,7 +17,8 @@ Variants:
 * The data can consist of any number of digits.
 * The **includecheck** option calculates the check digit or check digits.
 * The **includecheckintext** option makes the calculated check characters appear in the human readable text.
-* The **checktype** option is used with **includecheck** to specify the type of checksum, either:
+* The **validatecheck** option takes the last digits of the data to be the check digits of the **checktype**, as many as it adds, and refuses the data if they are wrong.
+* The **checktype** option is used with **includecheck** or **validatecheck** to specify the type of checksum, either:
   * `checktype=mod10` (default)
   * `checktype=mod1010`
   * `checktype=mod11`

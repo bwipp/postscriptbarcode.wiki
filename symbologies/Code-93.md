@@ -17,6 +17,7 @@ Standards: ANSI/AIM BC5 - USS Code 93, ITS 93i.
   * Capital letters A-Z
   * Symbols `-.$/+%` and _space_
 * The **includecheck** option calculates the two check digits.
+* The **validatecheck** option takes the last two characters of the data to be the check characters C and K and refuses the data if they are wrong. A check character that is a shift character is given as `^SFT$`, `^SFT%`, `^SFT/` or `^SFT+` with **parsefnc**.
 * _Deprecated: For internal use._ The **parsefnc** option allows the special shift characters to be supplied as escape sequences:
   * `^SFT$`: ($)
   * `^SFT%`: (%)
