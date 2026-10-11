@@ -22,7 +22,13 @@ Standards: ISO/IEC 16022, ANSI/AIM BC11 - ISS Data Matrix.
   * `^FNC1`: FNC1. _Recommendation: Consider [GS1 DataMatrix](GS1-DataMatrix) for encoding GS1 AI syntax data._
   * `^PROG`: PROG - Reader programming
   * `^ECI000000` to `^ECI999999`: ECI indicators
-* The encoder compresses ISO/IEC 15434 messages in Format 05 or 06.
+* The encoder compresses ISO/IEC 15434 messages in Format 05 or 06, except in a Structured Append symbol.
+* The **sampos**, **samtotal** and **samid** options make the symbol one of a Structured Append sequence of 2 to 16 symbols, which a reader reassembles into a single message. All three are required:
+  * **sampos** is the position of the symbol in the sequence, from 1 to **samtotal**.
+  * **samtotal** is the number of symbols in the sequence.
+  * **samid** is the file identification, from 1 to 64516, and is the same in every symbol of the sequence. It distinguishes the symbols of one message from those of another.
+  * An FNC1 at the start of the first symbol selects GS1 mode for the whole message. At the start of a later symbol it is a field separator.
+  * Structured Append is not available with the **raw** option or reader programming, nor for GS1 DataMatrix, GS1 Digital Link Data Matrix or Royal Mail Mailmark symbols.
 * When the **dotty** option is specified the modules are rendered as dots rather than squares. The dot radius can be adjusted using the **inkspread** option.
 * The **columns** and **rows** options are used to specify the size of the symbol.
 * The **version** option can also be used to specify the symbol size, as `version=RxC`. Valid options are _8x18_, _8x32_, _12x26_, _12x36_, _16x36_, _16x48_.
