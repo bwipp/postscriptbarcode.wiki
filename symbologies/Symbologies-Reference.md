@@ -268,6 +268,12 @@ Code One, Code 1, Code 1S
 [![Code One](images/codeone-1.svg)](Code-One) | [![Code One T-type](images/codeone-3.svg)](Code-One) | [![Code One S-type](images/codeone-4.svg)](Code-One)
 --- | --- | ---
 
+[Grid Matrix](Grid-Matrix)
+--------------------------
+
+| [![Grid Matrix](images/gridmatrix-1.svg)](Grid-Matrix) |
+| --- |
+
 [DotCode](DotCode)
 --------------------------
 

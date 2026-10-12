@@ -116,6 +116,7 @@
 * [COOP 2 of 5](COOP-2-of-5)
 * [Code 49](Code-49)
 * [Code One](Code-One)
+* [Grid Matrix](Grid-Matrix)
 * [MSI Plessey](MSI-Plessey)
 * [Plessey](Plessey)
 * [PosiCode](PosiCode)
