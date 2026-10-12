@@ -85,11 +85,11 @@ Encoder: code93
 
 FNC1 in first position, written `^FNC1` at the start of the data, denotes data in [GS1 Application Identifier standard format](GS1-Application-Identifier-Standard-Format). Elsewhere in the data `^FNC1` is a field separator.
 
+The names first and second position come from Code 128, where FNC1 directly follows the Start character for GS1 data, or follows an AIM application indicator in a single symbol character for AIM data. Other symbologies use the names for these two declarations rather than for literal positions.
+
 #### FNC1 in second position
 
 FNC1 in second position marks data that conforms to an industry format identified by an AIM application indicator: one letter or two digits at the start of the data. With the **parsefnc** option, write `^FNC@` at the start of the data followed by the AIM application indicator, e.g. `^FNC@T...` or `^FNC@99...`, and the encoder places the FNC1 where the symbology requires it. A reader transmits the AIM application indicator followed by the data, and reports FNC1 in second position in the symbology identifier, e.g. `]C2T...` for [Code 128](Code-128).
-
-The names first and second position come from Code 128, where FNC1 directly follows the Start character for GS1 data, or follows an AIM application indicator in a single symbol character for AIM data. Other symbologies use the names for these two declarations rather than for literal positions.
 
 * `^FNC@` is available for [Code 128](Code-128), [Code 16K](Code-16K), [Code 49](Code-49), [PosiCode](PosiCode), [Data Matrix](Data-Matrix), [Data Matrix Rectangular](Data-Matrix-Rectangular), [Data Matrix Rectangular Extension](Data-Matrix-Rectangular-Extension), [Aztec Code](Aztec-Code), [Compact Aztec Code](Compact-Aztec-Code), [Code One](Code-One), [DotCode](DotCode), [QR Code](QR-Code), [Rectangular Micro QR Code](Rectangular-Micro-QR-Code) and [MicroPDF417](MicroPDF417). The symbology pages give any limits.
 * The AIM application indicator must be one letter `A` to `Z` or `a` to `z`, or two digits. With a digit it is always two characters, so `^FNC@123` is the AIM application indicator `12` followed by data `3`.
