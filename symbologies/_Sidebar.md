@@ -117,6 +117,7 @@
 * [Code 49](Code-49)
 * [Code One](Code-One)
 * [Grid Matrix](Grid-Matrix)
+* [Datastrip 2D](Datastrip-2D)
 * [MSI Plessey](MSI-Plessey)
 * [Plessey](Plessey)
 * [PosiCode](PosiCode)

@@ -115,6 +115,7 @@ define SYMBOLOGY_FILES
   symbologies/Code-49.md \
   symbologies/Code-One.md \
   symbologies/Grid-Matrix.md \
+  symbologies/Datastrip-2D.md \
   symbologies/MSI-Plessey.md \
   symbologies/Marks-Spencer.md \
   symbologies/Plessey.md \

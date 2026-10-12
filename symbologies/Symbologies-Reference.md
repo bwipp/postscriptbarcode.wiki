@@ -274,6 +274,12 @@ Code One, Code 1, Code 1S
 | [![Grid Matrix](images/gridmatrix-1.svg)](Grid-Matrix) |
 | --- |
 
+[Datastrip 2D](Datastrip-2D)
+----------------------------
+
+| [![Datastrip 2D](images/datastrip-1.svg)](Datastrip-2D) |
+| --- |
+
 [DotCode](DotCode)
 --------------------------
 
