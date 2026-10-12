@@ -80,3 +80,24 @@ Encoder: code93
 
 ![](images/optparsefnc.svg)
 
+
+#### FNC1 in second position
+
+FNC1 in second position marks data that conforms to an industry format identified by an AIM application indicator: one letter or two digits at the start of the data. With the **parsefnc** option, write `^FNC@` at the start of the data followed by the AIM application indicator, e.g. `^FNC@T...` or `^FNC@99...`, and the encoder places the FNC1 where the symbology requires it. A reader transmits the AIM application indicator followed by the data, and reports FNC1 in second position in the symbology identifier, e.g. `]C2T...` for Code 128.
+
+* `^FNC@` is available for Code 128, Code 16K, Code 49, PosiCode, Data Matrix, Aztec Code, Code One, DotCode, QR Code, Rectangular Micro QR Code and MicroPDF417. The symbology pages give any limits.
+* The AIM application indicator must be one letter `A` to `Z` or `a` to `z`, or two digits. With a digit it is always two characters, so `^FNC@123` is the AIM application indicator `12` followed by data `3`.
+* A further `^FNC1` in the data is a field separator.
+* ECIs are not available with FNC1 in first or second position.
+
+#### Example
+
+Code 128 with AIM application indicator `T`:
+
+```
+Data:    ^FNC@T12345^FNC1ABC
+Options: parsefnc includetext
+Encoder: code128
+```
+
+![](images/optparsefncsecond.svg)

@@ -16,6 +16,8 @@ Standards: ISO/IEC 24778, ANSI/AIM BC13 - ISS Aztec Code.
 * When the **parsefnc** option is specified, non-data function characters can be specified by escape sequences:
   * `^FNC1`: FNC1
   * `^ECI000000` to `^ECI999999`: ECI indicators
+  * `^FNC@`: FNC1 in second position, written before an AIM application indicator of one letter or two digits at the start of the data, e.g. `^FNC@T...` or `^FNC@99...`. See [FNC1 in second position](Input-Processing#fnc1-in-second-position).
+  * ECIs are not available with FNC1 in first or second position.
 * The **eclevel** option is used to specify the percentage of error correction to be applied when expanding the data, from `5` to `95`, by default `23`.
 * The **ecaddchars** option is used to specify how many additional error correction characters to add after applying the eclevel percentage, `3` or more, by default `3`.
 * The **layers** option is used to specify a particular number of layers in which to encode the data, between `1` and `4`. By default the encoder will create a symbol with the minimal number of layers to encode the given data.

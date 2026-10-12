@@ -15,6 +15,9 @@ Standards: ISO/IEC 24728, AIM ISS - MicroPDF417.
 * When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent ASCII value, useful for specifying unprintable characters.
 * When the **parsefnc** option is specified, non-data function characters can be specified by escape sequences:
   * `^ECI000000` to `^ECI811799`: ECI indicators
+  * `^FNC@`: FNC1 in second position, written before an AIM application indicator of one letter or two digits at the start of the data, e.g. `^FNC@T...` or `^FNC@99...`. See [FNC1 in second position](Input-Processing#fnc1-in-second-position). The symbol is encoded in Code 128 emulation, which readers report as `]C2` or `]L4`. It is not available with **readerinit**, and only in the first symbol of a Structured Append sequence.
+  * `^FNC1`: FNC1, a field separator after FNC1 in second position.
+  * ECIs are not available with FNC1 in second position.
 * Whenever the data field contains suitable input, the encoder will compress ISO/IEC 15434 structured data (internally using the 05 Macro and 06 Macro codewords), except in a Structured Append symbol or with **readerinit**.
 * The **columns** and **rows** options are used to specify the size of the symbol. Valid values, as columns x rows, are:
   * _1x11_, _1x14_, _1x17_, _1x20_, _1x24_, _1x28_, _2x8_, _2x11_, _2x14_, _2x17_, _2x20_, _2x23_, _2x26_, _3x6_, _3x8_, _3x10_, _3x12_, _3x15_, _3x20_, _3x26_, _3x32_, _3x38_, _3x44_, _4x4_, _4x6_, _4x8_, _4x10_, _4x12_, _4x15_, _4x20_, _4x26_, _4x32_, _4x38_, _4x44_

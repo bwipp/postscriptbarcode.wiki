@@ -197,7 +197,7 @@ The dictionary receives the following keys, with dimensions in millimetres:
 
 No dimensions are recorded when no physical specification mode is requested, so a dictionary without them means that the symbol was drawn at the default dimensions by request, whereas `fallback` means that loosespec was requested but the specification could not be applied. Under loosespec an `xdim` outside `xmin` and `xmax` shows that the symbol is drawn outside the permitted range. An `hdim` below `hnom`, which an explicit **hdim** gives, shows that the bars are shorter than specified; compare them with a tolerance, since both carry the rounding of real arithmetic.
 
-The `samparity` of QR Code is the XOR of the bytes of the data, with any FNC1 other than in first position counted as GS, and ECIs excluded. A frontend that splits a message across a Structured Append sequence can encode the whole message, or each part, and combine the reported parities by XOR to give the **samparity** for every symbol of the sequence.
+The `samparity` of QR Code is the XOR of the bytes of the data, including any AIM application indicator after FNC1 in second position, with any FNC1 that is a field separator counted as GS. A frontend that splits a message across a Structured Append sequence can encode the whole message, or each part, and combine the reported parities by XOR to give the **samparity** for every symbol of the sequence.
 
 Check characters that a symbology always carries, such as those of Code 128, HIBC and POSTNET, are not reported as `checkdigit`, since the user could neither supply nor omit them.
 

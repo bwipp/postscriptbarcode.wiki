@@ -22,7 +22,8 @@ Standards: ISO/IEC 23941.
 * When the **parsefnc** option is specified, non-data function characters can be specified by escape sequences:
   * `^FNC1`: FNC1. _Recommendation: Consider [GS1 QR Code](GS1-QR-Code) with an `R` version for encoding GS1 AI syntax data._
   * `^ECI000000` to `^ECI999999`: ECI indicators
-  * An FNC1 before any data selects FNC1 mode, in which any further FNC1 is a field separator. Without FNC1 mode an FNC1 after data cannot be encoded.
+  * `^FNC@`: FNC1 in second position, written before an AIM application indicator of one letter or two digits at the start of the data, e.g. `^FNC@T...` or `^FNC@99...`. See [FNC1 in second position](Input-Processing#fnc1-in-second-position).
+  * An FNC1 before any data, or FNC1 in second position, selects FNC1 mode, in which any further FNC1 is a field separator. Without FNC1 mode an FNC1 after data cannot be encoded.
 * The **version** option is **required** and specifies the size of the symbol in `RHxW` format, where H is the height and W is the width in modules:
   * R7x43, R7x59, R7x77, R7x99, R7x139
   * R9x43, R9x59, R9x77, R9x99, R9x139

@@ -14,6 +14,7 @@ Standards: ANSI/AIM BC6 - USS Code 49.
   * `^FNC1`: FNC1
   * `^FNC2`: FNC2
   * `^FNC3`: FNC3
+  * `^FNC@`: FNC1 in second position, written before an AIM application indicator at the start of the data, e.g. `^FNC@T...`. See [FNC1 in second position](Input-Processing#fnc1-in-second-position). Code 49 can encode an upper case letter, or a lower case letter except with **append**, but not two digits. It is not available with Structured Append.
 * The **sam** option specifies this symbol is part of multi-part structured data held in up to nine "mode 3" symbols. For example `sam=25` specifies this to be the second symbol in a group of five symbols.
 * The **sampos** and **samtotal** options are an alternative to **sam** that give the position and the total separately, for example `sampos=2 samtotal=5`. They cannot be combined with **sam**.
 * The **append** option specifies that this symbol is an alphanumeric continuation symbol ("mode 1").

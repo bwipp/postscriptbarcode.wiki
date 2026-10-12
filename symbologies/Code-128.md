@@ -29,6 +29,7 @@ Standards: ISO/IEC 15417, ANSI/AIM BC4 - ISS Code 128, BS EN 799.
 * _FNC4_ function characters will be inserted automatically to allow the encoding of extended ASCII characters.
 * When the **parsefnc** option is specified, non-data function characters can be specified by escape sequences:
   * `^FNC1`: FNC1. _Recommendation: Consider [GS1-128](GS1-128) for encoding GS1 AI syntax data._
+  * `^FNC@`: FNC1 in second position, written before an AIM application indicator of one letter or two digits at the start of the data, e.g. `^FNC@T...` or `^FNC@99...`. See [FNC1 in second position](Input-Processing#fnc1-in-second-position). The human readable text leaves out this FNC1.
   * `^FNC2`: FNC2
   * `^FNC3`: FNC3
 * _Deprecated:_ The **raw** option denotes that the data field is providing the input as pre-encoded codewords in `^NNN` format, suitable for direct low-level encoding. You can use the **alttext** option to specify human-readable text.

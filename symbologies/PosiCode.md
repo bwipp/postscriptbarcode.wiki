@@ -24,6 +24,7 @@ Standards: ITS PosiCode.
   * `^FNC1`: FNC1
   * `^FNC2`: FNC2
   * `^FNC3`: FNC3
+  * `^FNC@`: FNC1 in second position, written before an AIM application indicator of one letter or two digits at the start of the data, e.g. `^FNC@T...` or `^FNC@99...`. See [FNC1 in second position](Input-Processing#fnc1-in-second-position). It is not available in the limited versions.
 * The **inkspread** option can be used to adjust the width of the bars.
 
 #### Examples

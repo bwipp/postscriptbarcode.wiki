@@ -23,6 +23,8 @@ Standards: AIM - ISS DotCode.
   * `^FNC1`: FNC1. _Recommendation: Consider [GS1 DotCode](GS1-DotCode) for encoding GS1 AI syntax data._
   * `^FNC3`: FNC3
   * `^ECI000000` to `^ECI999999`: ECI indicators
+  * `^FNC@`: FNC1 in second position, written before an AIM application indicator of one letter or two digits at the start of the data or of a message segment that follows FNC3, e.g. `^FNC@T...` or `^FNC@99...`. See [FNC1 in second position](Input-Processing#fnc1-in-second-position).
+  * ECIs are not available with FNC1 in first or second position.
 * The **ratio** option sets the width-to-height ratio of the symbol. The default is 1.5.
 * The **columns** and **rows** options are used to specify the size of the symbol, each from 5 to 200, with an odd sum. When these are not specified a symbol is generated that maintains the selected aspect ratio.
 * The **mask** option selects mask `0` to `3` instead of the best one.
