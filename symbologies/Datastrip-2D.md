@@ -12,7 +12,7 @@ Standards: ANSI/AIM BC15 - Datastrip 2D.
 * The **fieldsubtype** option gives the subtype of the field, from 0 to 255. The default is 0. For a text field 0 denotes US-ASCII, 2 UTF-16LE and 3 UTF-16BE.
 * The **disposition** option gives the disposition byte of the field, from 0 to 255. The default is 0. Bit 0 asks the reader not to display the field and bit 1 asks it not to transmit the field; the other bits select special processing of the field.
 * The **stripid** option identifies the system that created the symbol, as 12 hexadecimal digits. The default is all zeros.
-* The **columns** option is used to specify the width of the data area in bytes, from 4 to 19. The default is 10. The symbol is eight modules per column plus sixteen modules of framing wide.
+* The **columns** option is used to specify the width of the data area in bytes, from 4 to 19. The default is 10. The symbol is eight modules per column plus twelve modules of framing wide, within a quiet zone of two modules at each side.
 * The **rows** option is used to specify the number of data rows, from 31 to 3968. The symbol has four further rows of framing at each end. If unspecified the encoder will select the fewest rows that hold the data with at least a quarter of each block of bytes as error correction, which tolerates the substitution of an eighth of the block, the minimum that the specification requires.
 
 #### Examples
