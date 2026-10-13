@@ -379,6 +379,12 @@ Royal TNT Post, KIX
 [![Australia Post alpha customer information field](images/auspost-1.svg)](Australia-Post) | [![Australia Post numeric customer information field](images/auspost-2.svg)](Australia-Post)
 --- | ---
 
+[CEPNet](CEPNet)
+----------------
+
+| [![CEPNet](images/cepnet-1.svg)](CEPNet) |
+| --- |
+
 [DPD Parcel Label](DPD-Parcel-Label)
 ------------------------------------
 

@@ -72,6 +72,7 @@
 **Postal Symbols**
 
 * [Australia Post](Australia-Post)
+* [CEPNet](CEPNet)
 * [DPD Parcel Label](DPD-Parcel-Label)
 * [Deutsche Post Identcode](Deutsche-Post-Identcode)
 * [Deutsche Post Leitcode](Deutsche-Post-Leitcode)
