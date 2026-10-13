@@ -80,6 +80,7 @@
 * [Royal Mail Mailmark](Mailmark)
 * [Royal Mail Mailmark 4-state](Mailmark-4-state)
 * [Royal TNT Post](Royal-TNT-Post)
+* [UPU S10](UPU-S10)
 * [USPS Intelligent Mail](USPS-Intelligent-Mail)
 * [USPS POSTNET](USPS-POSTNET)
 * [USPS PLANET](USPS-PLANET)

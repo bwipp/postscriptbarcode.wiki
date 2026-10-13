@@ -361,6 +361,12 @@ Royal TNT Post, KIX
 | [![Royal TNT Post](images/kix-1.svg)](Royal-TNT-Post) |
 | --- |
 
+[UPU S10](UPU-S10)
+------------------
+
+| [![UPU S10](images/upus10-1.svg)](UPU-S10) |
+| --- |
+
 [Japan Post](Japan-Post)
 ------------------------
 

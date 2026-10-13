@@ -90,6 +90,7 @@ define SYMBOLOGY_FILES
   symbologies/Mailmark.md \
   symbologies/Mailmark-4-state.md \
   symbologies/Royal-TNT-Post.md \
+  symbologies/UPU-S10.md \
   symbologies/USPS-Intelligent-Mail.md \
   symbologies/USPS-POSTNET.md \
   symbologies/USPS-PLANET.md \
