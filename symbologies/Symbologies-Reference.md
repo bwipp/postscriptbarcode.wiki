@@ -385,6 +385,12 @@ Royal TNT Post, KIX
 [![Australia Post alpha customer information field](images/auspost-1.svg)](Australia-Post) | [![Australia Post numeric customer information field](images/auspost-2.svg)](Australia-Post)
 --- | ---
 
+[Canada Post PostBar](Canada-Post-PostBar)
+------------------------------------------
+
+| [![Canada Post PostBar](images/postbar-1.svg)](Canada-Post-PostBar) |
+| --- |
+
 [CEPNet](CEPNet)
 ----------------
 
