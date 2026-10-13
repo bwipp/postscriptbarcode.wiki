@@ -53,6 +53,7 @@ define SYMBOLOGY_FILES
   symbologies/Micro-QR-Code.md \
   symbologies/Rectangular-Micro-QR-Code.md \
   symbologies/Swiss-QR-Code.md \
+  symbologies/EPC-QR-Code.md \
   $(PANDOC_DIR)/__symbology-1d.md \
   symbologies/Code-128.md \
   symbologies/Code-39.md \

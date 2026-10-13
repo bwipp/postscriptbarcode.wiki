@@ -179,6 +179,12 @@ Full | Micro
 | [![Swiss QR Code](images/swissqrcode-1.svg)](Swiss-QR-Code) |
 | --- |
 
+[EPC QR Code](EPC-QR-Code)
+--------------------------
+
+| [![EPC QR Code](images/epcqrcode-1.svg)](EPC-QR-Code) |
+| --- |
+
 [Data Matrix](Data-Matrix)
 --------------------------
 
