@@ -79,6 +79,7 @@
 * [Deutsche Post Identcode](Deutsche-Post-Identcode)
 * [Deutsche Post Leitcode](Deutsche-Post-Leitcode)
 * [Japan Post](Japan-Post)
+* [Korea Post](Korea-Post)
 * [MaxiCode](MaxiCode)
 * [UPS MaxiCode](UPS-MaxiCode)
 * [Royal Mail](Royal-Mail)

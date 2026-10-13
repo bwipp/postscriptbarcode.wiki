@@ -89,6 +89,7 @@ define SYMBOLOGY_FILES
   symbologies/Deutsche-Post-Identcode.md \
   symbologies/Deutsche-Post-Leitcode.md \
   symbologies/Japan-Post.md \
+  symbologies/Korea-Post.md \
   symbologies/MaxiCode.md \
   symbologies/UPS-MaxiCode.md \
   symbologies/Royal-Mail.md \
