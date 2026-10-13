@@ -82,6 +82,7 @@ define SYMBOLOGY_FILES
   symbologies/GS1-North-American-Coupon-Code.md \
   $(PANDOC_DIR)/__symbology-postal.md \
   symbologies/Australia-Post.md \
+  symbologies/DPD-Parcel-Label.md \
   symbologies/Deutsche-Post-Identcode.md \
   symbologies/Deutsche-Post-Leitcode.md \
   symbologies/Japan-Post.md \

@@ -379,6 +379,12 @@ Royal TNT Post, KIX
 [![Australia Post alpha customer information field](images/auspost-1.svg)](Australia-Post) | [![Australia Post numeric customer information field](images/auspost-2.svg)](Australia-Post)
 --- | ---
 
+[DPD Parcel Label](DPD-Parcel-Label)
+------------------------------------
+
+| [![DPD Parcel Label](images/dpd-1.svg)](DPD-Parcel-Label) |
+| --- |
+
 [Deutsche Post Identcode](Deutsche-Post-Identcode)
 --------------------------------------------------
 
