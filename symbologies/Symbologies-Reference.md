@@ -185,6 +185,12 @@ Full | Micro
 | [![EPC QR Code](images/epcqrcode-1.svg)](EPC-QR-Code) |
 | --- |
 
+[EMV QR Code](EMV-QR-Code)
+--------------------------
+
+| [![EMV QR Code](images/emvqrcode-1.svg)](EMV-QR-Code) |
+| --- |
+
 [Data Matrix](Data-Matrix)
 --------------------------
 
