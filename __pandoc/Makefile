@@ -87,6 +87,7 @@ define SYMBOLOGY_FILES
   symbologies/MaxiCode.md \
   symbologies/Royal-Mail.md \
   symbologies/Mailmark.md \
+  symbologies/Mailmark-4-state.md \
   symbologies/Royal-TNT-Post.md \
   symbologies/USPS-Intelligent-Mail.md \
   symbologies/USPS-POSTNET.md \

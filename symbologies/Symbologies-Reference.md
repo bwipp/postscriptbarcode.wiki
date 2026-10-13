@@ -341,6 +341,12 @@ Royal Mail Mailmark
 | [![Royal Mail Mailmark](images/mailmark-1.svg)](Mailmark) |
 | --- |
 
+[Royal Mail Mailmark 4-state](Mailmark-4-state)
+-----------------------------------------------
+
+| [![Royal Mail Mailmark 4-state](images/mailmark4state-1.svg)](Mailmark-4-state) |
+| --- |
+
 [Royal TNT Post](Royal-TNT-Post)
 --------------------------------
 
