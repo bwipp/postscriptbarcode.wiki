@@ -126,6 +126,7 @@
 * [Datastrip 2D](Datastrip-2D)
 * [MSI Plessey](MSI-Plessey)
 * [Plessey](Plessey)
+* [Anker Code](Anker-Code)
 * [PosiCode](PosiCode)
 * [Telepen](Telepen)
 * [Telepen Numeric](Telepen-Numeric)

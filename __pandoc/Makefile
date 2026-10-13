@@ -125,6 +125,7 @@ define SYMBOLOGY_FILES
   symbologies/MSI-Plessey.md \
   symbologies/Marks-Spencer.md \
   symbologies/Plessey.md \
+  symbologies/Anker-Code.md \
   symbologies/PosiCode.md \
   symbologies/Telepen.md \
   symbologies/Telepen-Numeric.md \
