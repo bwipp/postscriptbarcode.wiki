@@ -102,6 +102,7 @@ define SYMBOLOGY_FILES
   symbologies/Pharmacode.md \
   symbologies/Two-track-Pharmacode.md \
   symbologies/PZN.md \
+  symbologies/PPN-Code.md \
   symbologies/HIBC-Symbols.md \
   $(PANDOC_DIR)/__symbology-lessused.md \
   symbologies/BC412.md \

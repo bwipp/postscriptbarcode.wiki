@@ -94,6 +94,7 @@
 * [Pharmacode](Pharmacode)
 * [Two-track Pharmacode](Two-track-Pharmacode)
 * [PZN](PZN)
+* [PPN-Code](PPN-Code)
 * [HIBC Code 39](HIBC-Symbols)
 * [HIBC Code 128](HIBC-Symbols)
 * [HIBC PDF417](HIBC-Symbols)

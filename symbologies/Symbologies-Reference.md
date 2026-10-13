@@ -440,6 +440,12 @@ Pharmazentralnummer, PZN, PZN-8, PZN-7
 ----- | -----
 PZN-8 | PZN-7
 
+[PPN-Code](PPN-Code)
+--------------------
+
+| [![PPN-Code](images/ppncode-1.svg)](PPN-Code) |
+| --- |
+
 [Code 39](Code-39)
 ------------------
 
