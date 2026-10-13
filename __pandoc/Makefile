@@ -109,6 +109,7 @@ define SYMBOLOGY_FILES
   symbologies/Channel-Code.md \
   symbologies/Codabar.md \
   symbologies/Codablock-F.md \
+  symbologies/Codablock-A.md \
   symbologies/Code-11.md \
   symbologies/Code-16K.md \
   symbologies/Code-25.md \

@@ -111,6 +111,7 @@
 * [Channel Code](Channel-Code)
 * [Codabar](Codabar)
 * [Codablock F](Codablock-F)
+* [Codablock A](Codablock-A)
 * [Code 11](Code-11)
 * [Code 16K](Code-16K)
 * [Code 25](Code-25)

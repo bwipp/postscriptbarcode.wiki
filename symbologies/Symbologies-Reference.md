@@ -250,6 +250,12 @@ MaxiCode, UPS Code, Code 6
 | [![Codablock-F](images/codablockf-2.svg)](Codablock-F) |
 | --- |
 
+[Codablock A](Codablock-A)
+--------------------------
+
+| [![Codablock A](images/codablocka-1.svg)](Codablock-A) |
+| --- |
+
 [Code 16K](Code-16K)
 --------------------
 
