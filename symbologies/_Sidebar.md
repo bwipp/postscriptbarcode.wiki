@@ -134,6 +134,7 @@
 * [Telepen Numeric](Telepen-Numeric)
 * [Kodak Patch Codes](Kodak-Patch-Codes)
 * [VIN](VIN)
+* [DX Film Edge](DX-Film-Edge)
 
 **[GS1 Composite Symbols](GS1-Composite-Symbols)**
 

@@ -583,6 +583,12 @@ Patch 2 | Patch T | Patch 4
 | [![VIN](images/vin-1.svg)](VIN) |
 | --- |
 
+[DX Film Edge](DX-Film-Edge)
+----------------------------
+
+| [![DX Film Edge](images/dxfilmedge-1.svg)](DX-Film-Edge) |
+| --- |
+
 [Channel Code](Channel-Code)
 ----------------------------
 
