@@ -128,6 +128,7 @@
 * [Telepen](Telepen)
 * [Telepen Numeric](Telepen-Numeric)
 * [Kodak Patch Codes](Kodak-Patch-Codes)
+* [VIN](VIN)
 
 **[GS1 Composite Symbols](GS1-Composite-Symbols)**
 

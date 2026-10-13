@@ -547,6 +547,12 @@ Telepen Alpha | Telepen Numeric
 --- | --- | ---
 Patch 2 | Patch T | Patch 4
 
+[VIN](VIN)
+----------
+
+| [![VIN](images/vin-1.svg)](VIN) |
+| --- |
+
 [Channel Code](Channel-Code)
 ----------------------------
 
