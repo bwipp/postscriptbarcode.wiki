@@ -122,6 +122,7 @@ define SYMBOLOGY_FILES
   symbologies/PosiCode.md \
   symbologies/Telepen.md \
   symbologies/Telepen-Numeric.md \
+  symbologies/Kodak-Patch-Codes.md \
   symbologies/GS1-Composite-Symbols.md \
   $(PANDOC_DIR)/__symbology-rawtype.md \
   symbologies/DAFT.md \

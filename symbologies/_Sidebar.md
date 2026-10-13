@@ -123,6 +123,7 @@
 * [PosiCode](PosiCode)
 * [Telepen](Telepen)
 * [Telepen Numeric](Telepen-Numeric)
+* [Kodak Patch Codes](Kodak-Patch-Codes)
 
 **[GS1 Composite Symbols](GS1-Composite-Symbols)**
 

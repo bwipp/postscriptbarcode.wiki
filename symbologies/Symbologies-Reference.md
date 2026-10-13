@@ -516,6 +516,13 @@ Telepen, Telepen Alpha, Telepen Full ASCII, Telepen Numeric
 ------------- | ---------------
 Telepen Alpha | Telepen Numeric
 
+[Kodak Patch Codes](Kodak-Patch-Codes)
+--------------------------------------
+
+[![Patch 2](images/patch2-1.svg)](Kodak-Patch-Codes) | [![Patch T](images/patcht-1.svg)](Kodak-Patch-Codes) | [![Patch 4](images/patch4-1.svg)](Kodak-Patch-Codes)
+--- | --- | ---
+Patch 2 | Patch T | Patch 4
+
 [Channel Code](Channel-Code)
 ----------------------------
 
