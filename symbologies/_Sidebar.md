@@ -80,6 +80,7 @@
 * [Deutsche Post Leitcode](Deutsche-Post-Leitcode)
 * [Japan Post](Japan-Post)
 * [MaxiCode](MaxiCode)
+* [UPS MaxiCode](UPS-MaxiCode)
 * [Royal Mail](Royal-Mail)
 * [Royal Mail Mailmark](Mailmark)
 * [Royal Mail Mailmark 4-state](Mailmark-4-state)

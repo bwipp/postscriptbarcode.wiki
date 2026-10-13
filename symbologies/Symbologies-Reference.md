@@ -250,6 +250,12 @@ MaxiCode, UPS Code, Code 6
 | [![MaxiCode](images/maxicode-1.svg)](MaxiCode) |
 | --- |
 
+[UPS MaxiCode](UPS-MaxiCode)
+----------------------------
+
+| [![UPS MaxiCode](images/upsmaxicode-1.svg)](UPS-MaxiCode) |
+| --- |
+
 [Codablock-F](Codablock-F)
 --------------------------
 

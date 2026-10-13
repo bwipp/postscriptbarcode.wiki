@@ -90,6 +90,7 @@ define SYMBOLOGY_FILES
   symbologies/Deutsche-Post-Leitcode.md \
   symbologies/Japan-Post.md \
   symbologies/MaxiCode.md \
+  symbologies/UPS-MaxiCode.md \
   symbologies/Royal-Mail.md \
   symbologies/Mailmark.md \
   symbologies/Mailmark-4-state.md \
