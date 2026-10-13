@@ -133,6 +133,7 @@ define SYMBOLOGY_FILES
   symbologies/Telepen-Numeric.md \
   symbologies/Kodak-Patch-Codes.md \
   symbologies/VIN.md \
+  symbologies/LOGMARS.md \
   symbologies/DX-Film-Edge.md \
   symbologies/GS1-Composite-Symbols.md \
   $(PANDOC_DIR)/__symbology-rawtype.md \

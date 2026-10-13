@@ -583,6 +583,12 @@ Patch 2 | Patch T | Patch 4
 | [![VIN](images/vin-1.svg)](VIN) |
 | --- |
 
+[LOGMARS](LOGMARS)
+------------------
+
+| [![LOGMARS](images/logmars-1.svg)](LOGMARS) |
+| --- |
+
 [DX Film Edge](DX-Film-Edge)
 ----------------------------
 
