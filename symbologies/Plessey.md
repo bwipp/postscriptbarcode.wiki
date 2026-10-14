@@ -2,11 +2,10 @@
 
 **Plessey** is a continuous, arbitrary length barcode symbology for encoding hexadecimal data.
 
-Also known as: Anker Code.
-
 Variants:
 
 * [MSI Modified Plessey](MSI-Plessey) is a variant of the Plessey (UK) barcode developed by the MSI Data Corporation.
+* [Anker Code](Anker-Code) is a variant of the Plessey barcode used by Anker point of sale systems.
 
 #### Data and Options
 

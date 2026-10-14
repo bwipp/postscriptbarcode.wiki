@@ -10,7 +10,8 @@ Uses:
 * Amazon FNSKU product labels.
 * Aggregated packaging of tobacco products under EU traceability Regulation (EU) 2018/574.
 * Blood, tissue and cell products labelled to ISBT 128.
-* International registered mail, parcels and EMS, carrying the UPU S10 tracking number.
+* International registered mail, parcels and EMS, carrying the [UPU S10](UPU-S10) tracking number.
+* DPD parcel labels ([DPD Parcel Label](DPD-Parcel-Label)).
 * Clinical laboratory specimen tubes (CLSI AUTO02).
 * Automotive transport labels (Global Transport Label: Odette, AIAG B-16, VDA 4994).
 
@@ -18,6 +19,8 @@ Variants:
 
 * [GS1-128](GS1-128) is a variant of Code 128 that should be used when encoding data that is in [GS1 Application Identifier standard format](GS1-Application-Identifier-Standard-Format).
 * [HIBC Code 128](HIBC-Symbols) is a variant of Code 128 that should be used when encoding HIBC formatted data.
+* [UPU S10](UPU-S10) is a variant of Code 128 carrying the S10 identifier of a postal item.
+* [DPD Parcel Label](DPD-Parcel-Label) is a variant of Code 128 on the parcel labels of DPD.
 
 Standards: ISO/IEC 15417, ANSI/AIM BC4 - ISS Code 128, BS EN 799.
 

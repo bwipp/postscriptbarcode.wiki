@@ -26,6 +26,7 @@ Variants:
 * [GS1 Digital Link Data Matrix](GS1-Digital-Link-Data-Matrix) is a variant of Data Matrix that should be used when encoding a GS1 Digital Link URI.
 * [HIBC Data Matrix](HIBC-Symbols) is a variant of Data Matrix that should be used when encoding HIBC formatted data.
 * [Royal Mail Mailmark](Mailmark) is a variant of Data Matrix that is used by the Royal Mail postal service on letters and other small mailpieces.
+* [PPN-Code](PPN-Code) is a variant of Data Matrix that carries the Pharmacy Product Number and pack data of pharmaceutical packs.
 
 Standards: ISO/IEC 16022, ANSI/AIM BC11 - ISS Data Matrix.
 
@@ -47,7 +48,7 @@ Standards: ISO/IEC 16022, ANSI/AIM BC11 - ISS Data Matrix.
   * **samid** is the file identification, from 1 to 64516, and is the same in every symbol of the sequence. It distinguishes the symbols of one message from those of another.
   * An FNC1 at the start of the first symbol selects GS1 mode for the whole message. At the start of a later symbol it is a field separator.
   * FNC1 in second position is only available in the first symbol.
-  * Structured Append is not available with the **raw** option or reader programming, nor for GS1 DataMatrix, GS1 Digital Link Data Matrix or Royal Mail Mailmark symbols.
+  * Structured Append is not available with the **raw** option or reader programming, nor for GS1 DataMatrix, GS1 Digital Link Data Matrix, Royal Mail Mailmark or PPN-Code symbols.
 * When the **dotty** option is specified the modules are rendered as dots rather than squares. The dot radius can be adjusted using the **inkspread** option.
 * The **columns** and **rows** options are used to specify the size of the symbol.
 * The **version** option can also be used to specify the symbol size, as `version=RxC`. Valid options are _10x10_, _12x12_, _14x14_, _16x16_, _18x18_, _20x20_, _22x22_, _24x24_, _26x26_, _32x32_, _36x36_, _40x40_, _44x44_, _48x48_, _52x52_, _64x64_, _72x72_, _80x80_, _88x88_, _96x96_, _104x104_, _120x120_, _132x132_, _144x144_

@@ -7,10 +7,10 @@ Also known as: Quick Response Code.
 Uses:
 
 * Content for phones: web links, Wi-Fi network details, contact cards, email, phone numbers, text messages, locations and calendar events.
-* SEPA credit transfers (EPC QR Code, also known as GiroCode).
+* SEPA credit transfers ([EPC QR Code](EPC-QR-Code), also known as GiroCode).
 * Mobile airline boarding passes (IATA Bar Coded Boarding Pass).
 * Unit packets and aggregated packaging of tobacco products under EU traceability Regulation (EU) 2018/574, with error correction level H.
-* Merchant payment QR codes to the EMVCo QR Code Specification, such as Brazil's Pix.
+* Merchant payment QR codes to the EMVCo QR Code Specification, such as Brazil's Pix ([EMV QR Code](EMV-QR-Code)).
 * Automotive transport labels (Global Transport Label: Odette, AIAG B-16, VDA 4994).
 
 Variants:
@@ -21,6 +21,8 @@ Variants:
 * [GS1 Digital Link QR Code](GS1-Digital-Link-QR-Code) is a variant that should be used when encoding a GS1 Digital Link URI.
 * [HIBC QR Code](HIBC-Symbols) is a variant of QR Code that should be used when encoding HIBC formatted data.
 * [Swiss QR Code](Swiss-QR-Code) is a variant of the QR Code for use with the QR-bill application supporting Swiss payments.
+* [EPC QR Code](EPC-QR-Code) is a variant of QR Code carrying the details of a SEPA credit transfer.
+* [EMV QR Code](EMV-QR-Code) is a variant of QR Code carrying EMV merchant-presented payment data.
 
 Standards: ISO/IEC 18004, JIS X 0510, ITS - QR Code, AIM ISS - QR Code.
 
@@ -48,7 +50,7 @@ Standards: ISO/IEC 18004, JIS X 0510, ITS - QR Code, AIM ISS - QR Code.
   * **sampos** is the position of the symbol in the sequence, from 1 to **samtotal**.
   * **samtotal** is the number of symbols in the sequence.
   * **samparity** is the parity of the whole message, from 0 to 255, and is the same in every symbol of the sequence. It is the XOR of the bytes of the message, and is reported by the encoder for the data that it encodes (see [Developing a Frontend to BWIPP](Developing-a-Frontend-to-BWIPP)), so the parity of a message is the XOR of the parities reported for its parts.
-  * Structured Append is not available for Micro QR Code, Rectangular Micro QR Code, GS1 QR Code, GS1 Digital Link QR Code or Swiss QR Code symbols.
+  * Structured Append is not available for Micro QR Code, Rectangular Micro QR Code, GS1 QR Code, GS1 Digital Link QR Code, Swiss QR Code, EPC QR Code or EMV QR Code symbols.
 * _Deprecated_: The **suppresskanjimode** option will prevent the use of Kanji Mode internal encodation. Some readers erroneously consider a Kanji Mode section as an indication that the affected part of the message should be interpreted using a Shift-JIS character set rather than as a data compaction strategy. There's nothing that can be done other than to disable the use of Kanji Mode data compaction for symbols intended to be read by such broken readers.
 * _Deprecated_: The **format** option is used to specify the symbol type, either:
   * `full` (default)
@@ -71,7 +73,7 @@ Location | `geo:40.71872,-73.98905,100` (latitude, longitude and optionally alti
 Contact | `MECARD:N:Owen,Sean;TEL:12125551212;EMAIL:srowen@example.com;;`, or a vCard from `BEGIN:VCARD` to `END:VCARD`
 Calendar event | An iCalendar event from `BEGIN:VEVENT` to `END:VEVENT`
 
-The European Payments Council's [EPC QR Code](https://www.europeanpaymentscouncil.eu/sites/default/files/kb/file/2024-03/EPC069-12%20v3.1%20Quick%20Response%20Code%20-%20Guidelines%20to%20Enable%20the%20Data%20Capture%20for%20the%20Initiation%20of%20an%20SCT.pdf), also known as GiroCode, initiates a SEPA credit transfer. Its data is a series of lines separated by line feeds: `BCD`, the version `002`, the character set (`1` for UTF-8), `SCT`, the beneficiary's BIC (optional within the EEA), name and IBAN, then optionally the amount (such as `EUR12.30`), a purpose code, and a structured reference or unstructured remittance text. It uses error correction level M (`eclevel=M`), within QR Code version 13 (331 bytes).
+The European Payments Council's EPC QR Code, also known as GiroCode, which initiates a SEPA credit transfer, is available as the [EPC QR Code](EPC-QR-Code) variant, which validates its data.
 
 #### Examples
 

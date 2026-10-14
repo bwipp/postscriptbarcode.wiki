@@ -8,6 +8,10 @@ Uses:
 
 * UPS parcel labels, carrying the structured carrier message (postcode, country and service class).
 
+Variants:
+
+* [UPS MaxiCode](UPS-MaxiCode) is a variant of MaxiCode that validates the UPS message of a package label.
+
 Standards: ISO/IEC 16023, ANSI/AIM BC10 - ISS MaxiCode.
 
 #### Data and Options

@@ -6,6 +6,10 @@ Uses:
 
 * UK mail sorted and tracked by Royal Mail.
 
+Variants:
+
+* [Royal Mail Mailmark 4-state](Mailmark-4-state) is the 4-state barcode form of Mailmark, for mailers that cannot print Data Matrix.
+
 Standards: Royal Mail Mailmark Barcode Definition Document.
 
 #### Data and Options

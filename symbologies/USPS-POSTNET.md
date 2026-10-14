@@ -6,6 +6,10 @@ Uses:
 
 * US mail, superseded by the [USPS Intelligent Mail](USPS-Intelligent-Mail) barcode.
 
+Variants:
+
+* [CEPNet](CEPNet) has the bars of POSTNET and carries the Brazilian CEP postal code.
+
 Standards: USPS Publication 25.
 
 #### Data and Options
