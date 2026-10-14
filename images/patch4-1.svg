@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="78" height="180" viewBox="0 0 78 180">
-<rect x="-7.8" y="-18" width="93.6" height="216" fill="rgb(100%, 100%, 100%)" fill-opacity="1"/>
-<path fill-rule="nonzero" fill="rgb(100%, 100%, 100%)" fill-opacity="1" d="M 0 180 L 77.601562 180 L 77.601562 0 L 0 0 Z M 0 180 "/>
-<path fill-rule="nonzero" fill="rgb(0%, 0%, 0%)" fill-opacity="1" d="M 10.074219 0 L 15.683594 0 L 15.683594 180 L 10.074219 180 Z M 21.59375 0 L 35.84375 0 L 35.84375 180 L 21.59375 180 Z M 41.753906 0 L 56.003906 0 L 56.003906 180 L 41.753906 180 Z M 61.914062 0 L 67.523438 0 L 67.523438 180 L 61.914062 180 Z M 61.914062 0 "/>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="94" height="216" viewBox="0 0 94 216">
+<rect x="-9.4" y="-21.6" width="112.8" height="259.2" fill="rgb(100%, 100%, 100%)" fill-opacity="1"/>
+<path fill-rule="nonzero" fill="rgb(100%, 100%, 100%)" fill-opacity="1" d="M 0 216 L 93.601562 216 L 93.601562 0 L 0 0 Z M 0 216 "/>
+<path fill-rule="nonzero" fill="rgb(0%, 0%, 0%)" fill-opacity="1" d="M 18.074219 18 L 23.683594 18 L 23.683594 198 L 18.074219 198 Z M 29.59375 18 L 43.84375 18 L 43.84375 198 L 29.59375 198 Z M 49.753906 18 L 64.003906 18 L 64.003906 198 L 49.753906 198 Z M 69.914062 18 L 75.523438 18 L 75.523438 198 L 69.914062 198 Z M 69.914062 18 "/>
 </svg>
