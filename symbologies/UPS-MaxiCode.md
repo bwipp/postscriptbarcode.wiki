@@ -2,6 +2,10 @@
 
 **UPS MaxiCode** is the use of [MaxiCode](MaxiCode) on UPS package labels, carrying a structured carrier message with the destination postal code, country and class of service, followed by the UPS shipment details.
 
+Uses:
+
+* UPS package labels.
+
 Standards: ISO/IEC 16023 MaxiCode; UPS Guide to Bar Coding, which is available to UPS customers.
 
 #### Data and Options

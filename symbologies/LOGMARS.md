@@ -2,6 +2,10 @@
 
 **LOGMARS** (Logistics Applications of Automated Marking and Reading Symbols) is the use of [Code 39](Code-39) by the US Department of Defense for marking unit packs, outer containers and documents.
 
+Uses:
+
+* US Department of Defense marking of unit packs, outer containers and documents.
+
 Standards: MIL-STD-1189B Standard Department of Defense Bar Code Symbology.
 
 #### Data and Options

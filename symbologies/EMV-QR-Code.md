@@ -2,6 +2,10 @@
 
 **EMV QR Code** is a variant of the [QR Code](QR-Code) barcode symbology that carries the merchant-presented payment data of the EMV QR Code Specification for Payment Systems, which is the basis of national payment QR codes such as Pix (Brazil), Bharat QR (India), PayNow (Singapore), PromptPay (Thailand), DuitNow (Malaysia), QRIS (Indonesia) and KE-QR (Kenya).
 
+Uses:
+
+* Payment QR codes presented by merchants at the point of sale, under national schemes such as Pix, Bharat QR, PayNow, PromptPay, DuitNow, QRIS and KE-QR.
+
 Standards: EMV QR Code Specification for Payment Systems (EMV QRCPS) - Merchant-Presented Mode; ISO/IEC 18004.
 
 #### Data and Options
