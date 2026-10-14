@@ -186,6 +186,7 @@ define MD_FILES
   kb/Resizing-Symbols.md \
   kb/Named-Colors.md \
   kb/Developing-a-Frontend-to-BWIPP.md \
+  Metadata-Specification.md \
   \
   ../THANKS.md \
   ../cited-by.md
