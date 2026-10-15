@@ -19,6 +19,8 @@ Standards: ITS PosiCode.
   * `version=b`
   * `version=limiteda`
   * `version=limitedb`
+* The **rows** option stacks the symbol in 2 to 5 rows (_Stacked PosiCode_), each row being a complete symbol whose check character identifies the row. The rows are of equal length, the last taking any remainder.
+* For stacked symbols, the **rowheight** option sets the height of the rows, and the **sepheight** option the space between them, in units of the grid spacing. By default the rows are approximately 15% of their length in height and are separated by twice the grid spacing.
 * When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent ASCII value, useful for specifying unprintable characters, e.g. `^029` for _GS_, etc.
 * When the **parsefnc** option is specified, non-data function characters can be specified by escape sequences:
   * `^FNC1`: FNC1
@@ -98,3 +100,15 @@ Encoder: posicode
 ```
 
 ![](images/posicode-6.svg)
+
+##### Stacked PosiCode
+
+Stacked PosiCode B in three rows:
+
+```
+Data:    PosiCode B Stacked
+Options: version=b rows=3
+Encoder: posicode
+```
+
+![](images/posicode-7.svg)
