@@ -24,13 +24,15 @@ Standards: ISO/IEC 23941.
   * `^ECI000000` to `^ECI999999`: ECI indicators
   * `^FNC@`: FNC1 in second position, written before an AIM application indicator of one letter or two digits at the start of the data, e.g. `^FNC@T...` or `^FNC@99...`. See [FNC1 in second position](Input-Processing#fnc1-in-second-position).
   * An FNC1 before any data, or FNC1 in second position, selects FNC1 mode, in which any further FNC1 is a field separator. Without FNC1 mode an FNC1 after data cannot be encoded.
-* The **version** option is **required** and specifies the size of the symbol in `RHxW` format, where H is the height and W is the width in modules:
+* The **version** option specifies the size of the symbol in `RHxW` format, where H is the height and W is the width in modules:
   * R7x43, R7x59, R7x77, R7x99, R7x139
   * R9x43, R9x59, R9x77, R9x99, R9x139
   * R11x27, R11x43, R11x59, R11x77, R11x99, R11x139
   * R13x27, R13x43, R13x59, R13x77, R13x99, R13x139
   * R15x43, R15x59, R15x77, R15x99, R15x139
   * R17x43, R17x59, R17x77, R17x99, R17x139
+  * Without a version the symbol is the smallest that holds the data, by area and then by width.
+  * A version giving only the height, `R7`, `R9`, `R11`, `R13`, `R15` or `R17`, selects the narrowest symbol of that height that holds the data, for printers with a fixed number of vertical elements.
 * The **eclevel** option is used to specify the error correction level:
   * `eclevel=M` - Medium (default)
   * `eclevel=H` - High

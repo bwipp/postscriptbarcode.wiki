@@ -19,8 +19,9 @@ Standards: AIM USS - Code One.
   * ECIs are not available with FNC1 in first or second position.
 * The **version** option is used to specify the size and type of the symbol:
   * `version=A` to `version=H` - for standard format symbols (default automatic selection)
-  * `version=T-16`, `version=T-32`, `version=T-48` - _T-type_ symbols
-  * `version=S-10`, `version=S-20`, `version=S-30` - _S-type_ symbols
+  * `version=T-16`, `version=T-32`, `version=T-48` - _T-type_ symbols, 16 modules high
+  * `version=S-10`, `version=S-20`, `version=S-30` - _S-type_ symbols, 8 modules high, which encode only digits
+  * `version=T` and `version=S` - the smallest _T-type_ or _S-type_ symbol that holds the data
 * The **sampos** and **samtotal** options make the symbol one of a Structured Append sequence of 2 to 128 symbols, which a reader reassembles into a single message. Both are required:
   * **sampos** is the position of the symbol in the sequence, from 1 to **samtotal**.
   * **samtotal** is the number of symbols in the sequence. Up to 15 symbols are encoded in Group mode, and more in Extended Group mode.
