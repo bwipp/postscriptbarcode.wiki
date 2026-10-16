@@ -13,6 +13,7 @@ Standards: Australia Post Customer Barcode Technical Specifications.
 #### Data and Options
 
 * The first two digits of the data field are the mandatory Format Control Code (FCC), either:
+  * `00`: Null Customer Barcode, for customer use only, which Australia Post treats as unbarcoded. It takes the length of FCC `11`, `59` or `62` as its customer information requires.
   * `11`: Customer Barcode 1 ("Standard Customer Barcode")
   * `45`: Reply Paid Barcode
   * `59`: Customer Barcode 2
