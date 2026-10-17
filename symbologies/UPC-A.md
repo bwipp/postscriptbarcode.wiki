@@ -18,7 +18,7 @@ Variants:
 * UPC-A+2 is an extension of UPC-A that includes a [two-digit add-on](EAN-2).
 * UPC-A+5 is an extension of UPC-A that includes a [five-digit add-on](EAN-5).
 * [UPC-E](UPC-E) is a barcode symbology derived from UPC-A that is designed for small packaging.
-* [UPC-A Composite](GS1-Composite-Symbols) is a variant of UPC-A that should be used when a CC-A or CC-B [GS1 composite](GS1-Composite-Symbols) 2D component is required.
+* [UPC-A Composite](UPC-A-Composite) is a variant of UPC-A that should be used when a CC-A or CC-B [GS1 composite](GS1-Composite-Symbols) 2D component is required.
 
 Standards: ISO/IEC 15420, BS EN 797, GS1 General Specifications.
 

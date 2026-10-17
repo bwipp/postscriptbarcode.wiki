@@ -147,6 +147,18 @@ define SYMBOLOGY_FILES
   symbologies/LOGMARS.md \
   symbologies/DX-Film-Edge.md \
   symbologies/GS1-Composite-Symbols.md \
+  symbologies/EAN-13-Composite.md \
+  symbologies/EAN-8-Composite.md \
+  symbologies/UPC-A-Composite.md \
+  symbologies/UPC-E-Composite.md \
+  symbologies/GS1-DataBar-Omnidirectional-Composite.md \
+  symbologies/GS1-DataBar-Stacked-Omnidirectional-Composite.md \
+  symbologies/GS1-DataBar-Expanded-Composite.md \
+  symbologies/GS1-DataBar-Expanded-Stacked-Composite.md \
+  symbologies/GS1-DataBar-Truncated-Composite.md \
+  symbologies/GS1-DataBar-Stacked-Composite.md \
+  symbologies/GS1-DataBar-Limited-Composite.md \
+  symbologies/GS1-128-Composite.md \
   $(PANDOC_DIR)/__symbology-rawtype.md \
   symbologies/DAFT.md \
   symbologies/Flattermarken.md \

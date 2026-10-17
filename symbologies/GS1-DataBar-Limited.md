@@ -10,7 +10,7 @@ Uses:
 
 Variants:
 
-* [GS1 DataBar Limited Composite](GS1-Composite-Symbols) is a variant of GS1 DataBar Limited that should be used when a CC-A or CC-B GS1 composite 2D component is required.
+* [GS1 DataBar Limited Composite](GS1-DataBar-Limited-Composite) is a variant of GS1 DataBar Limited that should be used when a CC-A or CC-B GS1 composite 2D component is required.
 
 Data syntax: [GS1 Application Identifiers](GS1-Application-Identifier-Standard-Format).
 

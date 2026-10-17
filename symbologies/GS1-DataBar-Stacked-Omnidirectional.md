@@ -11,7 +11,7 @@ Uses:
 Variants:
 
 * [GS1 DataBar Omnidirectional](GS1-DataBar-Omnidirectional) is a variant of GS1 DataBar Stacked Omnidirectional for use where a shorter, wider symbol is required.
-* [GS1 DataBar Stacked Omnidirectional Composite](GS1-Composite-Symbols) is a variant of GS1 DataBar Stacked Omnidirectional that should be used when a CC-A or CC-B GS1 composite 2D component is required.
+* [GS1 DataBar Stacked Omnidirectional Composite](GS1-DataBar-Stacked-Omnidirectional-Composite) is a variant of GS1 DataBar Stacked Omnidirectional that should be used when a CC-A or CC-B GS1 composite 2D component is required.
 
 Data syntax: [GS1 Application Identifiers](GS1-Application-Identifier-Standard-Format).
 

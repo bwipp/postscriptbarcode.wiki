@@ -12,7 +12,7 @@ Variants:
 
 * [GS1 DataBar Stacked](GS1-DataBar-Stacked) is a variant of GS1 DataBar Truncated for use where a taller, narrower symbol is required.
 * [GS1 DataBar Omnidirectional](GS1-DataBar-Omnidirectional) is a variant of GS1 DataBar Truncated of full height for items scanned at point of sale.
-* [GS1 DataBar Truncated Composite](GS1-Composite-Symbols) is a variant of GS1 DataBar Truncated that should be used when a CC-A or CC-B GS1 composite 2D component is required.
+* [GS1 DataBar Truncated Composite](GS1-DataBar-Truncated-Composite) is a variant of GS1 DataBar Truncated that should be used when a CC-A or CC-B GS1 composite 2D component is required.
 
 Data syntax: [GS1 Application Identifiers](GS1-Application-Identifier-Standard-Format).
 

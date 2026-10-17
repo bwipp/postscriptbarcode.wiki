@@ -23,7 +23,7 @@ Variants:
 * [ISBN](ISBN) is a variant of EAN-13 used to identify books.
 * [ISMN](ISMN) is a variant of EAN-13 used to identify printed music.
 * [ISSN](ISSN) is a variant of EAN-13 used to identify periodicals.
-* [EAN-13 Composite](GS1-Composite-Symbols) is a variant of EAN-13 that should be used when a CC-A or CC-B GS1 Composite 2D component is required.
+* [EAN-13 Composite](EAN-13-Composite) is a variant of EAN-13 that should be used when a CC-A or CC-B GS1 Composite 2D component is required.
 
 Standards: ISO/IEC 15420, BS EN 797, GS1 General Specifications.
 
