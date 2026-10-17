@@ -508,6 +508,14 @@ Code 93 Extended, Code 93 Full ASCII
 | [![Code 93 Extended](images/code93ext-1.svg)](Code-93-Extended) |
 | --- |
 
+[Code 93i](Code-93i)
+--------------------
+
+Code 93i, 93i
+
+| [![Code 93i](images/code93i-1.svg)](Code-93i) |
+| --- |
+
 [Code 128](Code-128)
 --------------------
 

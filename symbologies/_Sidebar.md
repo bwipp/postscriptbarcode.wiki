@@ -68,6 +68,7 @@
 * [Code 39 Extended](Code-39-Extended)
 * [Code 93](Code-93)
 * [Code 93 Extended](Code-93-Extended)
+* [Code 93i](Code-93i)
 * [Interleaved 2 of 5](Interleaved-2-of-5)
 
 **Postal Symbols**

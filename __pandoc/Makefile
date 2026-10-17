@@ -61,6 +61,7 @@ define SYMBOLOGY_FILES
   symbologies/Code-39-Extended.md \
   symbologies/Code-93.md \
   symbologies/Code-93-Extended.md \
+  symbologies/Code-93i.md \
   symbologies/Interleaved-2-of-5.md \
   $(PANDOC_DIR)/__symbology-supplychain.md \
   symbologies/EAN-14.md \

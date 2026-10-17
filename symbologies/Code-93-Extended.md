@@ -4,11 +4,13 @@ The **Code 93 Extended** barcode symbology is continuous, variable length and se
 
 Also known as: Code 93 Full ASCII.
 
+Misnomers: Code 93i.
+
 Variants:
 
 * [Code 93](Code-93) is a simpler variant of the Code 93 Extended barcode symbology.
 
-Standards: ANSI/AIM BC5 - USS Code 93, ITS 93i.
+Standards: ANSI/AIM BC5 - USS Code 93 (full ASCII).
 
 #### Data and Options
 
