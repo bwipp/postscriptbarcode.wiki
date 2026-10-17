@@ -2,12 +2,16 @@
 
 **Datalogic 2 of 5** is a variant of the [Code 2 of 5](Code-25) barcode symbology.
 
+Uses:
+
+* Mail processing by China Post, on domestic registered and express items.
+
 Variants:
 
 * [Industrial 2 of 5](Code-25), Standard 2 of 5.
 * [IATA 2 of 5](IATA-2-of-5), Computer Identics 2 of 5.
 * [Matrix 2 of 5](Matrix-2-of-5).
-* [COOP 2 of 5](COOP-2-of-5).
+* [COOP 2 of 5](COOP-2-of-5), NEC 2 of 5.
 
 #### Data and Options
 

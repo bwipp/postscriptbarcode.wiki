@@ -2,6 +2,12 @@
 
 **COOP 2 of 5** is a variant of the [Code 2 of 5](Code-25) barcode symbology.
 
+Also known as: NEC 2 of 5.
+
+Uses:
+
+* Logistics cartons of Japanese consumer co-operatives.
+
 Variants:
 
 * [Industrial 2 of 5](Code-25), Standard 2 of 5.

@@ -528,7 +528,7 @@ Code 128, Code 128A, Code 128B, Code 128C, USD-6, USS-128
 --------------------------
 
 Code 2 of 5, Code 25, Industrial 2 of 5, IATA 2 of 5, Data Logic 2 of 5, 
-Matrix 2 of 5, COOP 2 of 5
+Matrix 2 of 5, COOP 2 of 5, NEC 2 of 5
 
 | [![Code 2 of 5](images/code25-1.svg)](Code-25) |
 | --- |

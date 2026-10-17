@@ -9,7 +9,7 @@ Variants:
 * [IATA 2 of 5](IATA-2-of-5), Computer Identics 2 of 5.
 * [Datalogic 2 of 5](Datalogic-2-of-5).
 * [Matrix 2 of 5](Matrix-2-of-5).
-* [COOP 2 of 5](COOP-2-of-5).
+* [COOP 2 of 5](COOP-2-of-5), NEC 2 of 5.
 
 #### Data and Options
 
