@@ -22,9 +22,9 @@ Standards: ISO/IEC 15417, ANSI/AIM BC4-1999 ISS, BS EN 799, ISO/IEC 24723, ITS E
   * `(17)...(10)...`
   * `(90){0-3 digits not starting 0}{upper alpha}...`
 * The **ccversion** option selects the [2D component](GS1-Composite-Symbols), and is normally left to the default:
-  * `ccversion=a` - [CC-A](GS1-Composite-Symbols#cc-a)
-  * `ccversion=b` - [CC-B](GS1-Composite-Symbols#cc-b)
-  * `ccversion=c` - [CC-C](GS1-Composite-Symbols#cc-c)
+  * `ccversion=a` - [CC-A](CC-A)
+  * `ccversion=b` - [CC-B](CC-B)
+  * `ccversion=c` - [CC-C](CC-C)
   * If **ccversion** is not specified a CC-A component will be selected if the data will fit, otherwise a CC-B component, and otherwise a CC-C component.
 
 #### Example

@@ -166,6 +166,6 @@
 
 * [EAN-2](EAN-2)
 * [EAN-5](EAN-5)
-* [CC-A](GS1-Composite-Symbols#cc-a)
-* [CC-B](GS1-Composite-Symbols#cc-b)
-* [CC-C](GS1-Composite-Symbols#cc-c)
+* [CC-A](CC-A)
+* [CC-B](CC-B)
+* [CC-C](CC-C)

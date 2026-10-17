@@ -165,7 +165,10 @@ define SYMBOLOGY_FILES
   symbologies/Raw.md \
   $(PANDOC_DIR)/__symbology-partial.md \
   symbologies/EAN-2.md \
-  symbologies/EAN-5.md
+  symbologies/EAN-5.md \
+  symbologies/CC-A.md \
+  symbologies/CC-B.md \
+  symbologies/CC-C.md
 endef
 
 define GS1AI_FILES
