@@ -205,79 +205,11 @@ The dimensions assume that the coordinate system has not been scaled before draw
 
 #### Generating images with quiet zones
 
-Frontends often have a requirement to render an image file (vector or bitmap) based on the PostScript description of the symbol. The image should include the barcode's quiet zone (the required white space surrounding the symbol).
+Frontends often need to render an image file (vector or bitmap) whose extent includes the barcode's quiet zone. A dependable method takes two passes with Ghostscript:
 
-One approach is to create an EPS file that includes a BoundingBox description. It is usual to derive the BoundingBox using a dedicated pass over the PostScript with GhostScript's "bbox" driver. To include quiet zones, configure BWIPP to render a white background via its global context, and instruct GhostScript's bbox device to treat white as opaque.
+1. Draw the symbol on Ghostscript's `bbox` device to measure it. To include the quiet zone, set `default_backgroundcolor` to `FFFFFF` in the global context and set the device's `/WhiteIsOpaque` to `true`; to crop to the marks, do neither. Set the device's `/PageOffset` far enough to put the whole symbol in the first quadrant, which the device requires.
+2. Draw the symbol again on the output device, with a page the size of the measured box and the origin translated by the page offset less the box's lower-left corner. For vector output, fill the page with white first so that the background is opaque.
 
-Start by populating a basic PostScript template from the user input:
+Pass the data and options as hex strings to avoid PostScript escaping. When **gridfit** is used without a **griddpi**, set `default_griddpi` in the global context to the output device's resolution in both passes; otherwise each pass snaps to its own device's grid and the measured box does not fit the drawing.
 
-```
-%!PS
-currentglobal true setglobal
-/uk.co.terryburton.bwipp.global_ctx 100 dict def
-uk.co.terryburton.bwipp.global_ctx /default_backgroundcolor (FFFFFF) put
-setglobal
-[% BWIPP_resources %]
-0 0 moveto
-[% hexify($DAT) %] [% hexify($OPT) %] [% hexify($ENC) %] cvn
-/uk.co.terryburton.bwipp findresource exec
-showpage
-```
-
-Process the populated template (`in.ps`) with the `bbox` device to extract the bounding box with something like:
-
-    PAGE_OFFSET=3000
-    gs -dSAFER -dQUIET -dNOPAUSE -dBATCH -sDEVICE=bbox \
-        -c "<</PageOffset [$PAGE_OFFSET $PAGE_OFFSET] /WhiteIsOpaque true>> setpagedevice" \
-        -f in.ps
-
-Note: `PAGE_OFFSET` is an arbitrarily large value sufficient to force the entire symbol into the first quadrant due to deficiencies in GhostScript's `bbox` driver. `WhiteIsOpaque` ensures that the white background rendered by BWIPP is included in the bounding box.
-
-The output will be of the form:
-
-    %%BoundingBox: <BB_X1> <BB_Y1> <BB_X2> <BB_Y2>
-
-From this output, you can now derive the symbol dimensions and the translation that is required to draw from the coordinate system's origin:
-
-  * `WID = $BB_X2 - $BB_X1`
-  * `HEI = $BB_Y2 - $BB_Y1`
-  * `T_X = $PAGE_OFFSET - $BB_X1`
-  * `T_Y = $PAGE_OFFSET - $BB_Y1`
-
-Finally, create an EPS file by populating a template such as the one below from the user input and the values derived above:
-
-```
-%!PS-Adobe-3.0 EPSF-3.0
-%%BoundingBox: 0 0 [% $WID %] [% $HEI %]
-%%Pages: 1
-%%LanguageLevel: 2
-%%EndComments
-%%BeginProlog
-[% BWIPP_resources_with_DSC_comments %]
-%%EndProlog
-%%Page: 1 1
-[% $T_X %] [% $T_Y %] translate
-gsave 1 setgray clippath fill grestore
-0 0 moveto
-[% hexify($DAT) %] [% hexify($OPT) %] [% hexify($ENC) %] cvn
-/uk.co.terryburton.bwipp findresource exec
-showpage
-%%Trailer
-%%EOF
-```
-
-Note: The `gsave 1 setgray clippath fill grestore` line fills the page with white before drawing the barcode, ensuring an opaque background in vector output formats.
-
-This EPS could now be rendered to a vector format such as PDF with something like:
-
-    gs -dSAFER -dQUIET -dNOPAUSE -dBATCH -sDEVICE=pdfwrite \
-        "-dDEVICEWIDTHPOINTS=$WID" "-dDEVICEHEIGHTPOINTS=$HEI" \
-        -sOutputFile=out.pdf in.eps
-
-Or to a bitmap format such as PNG with something like:
-
-    gs -dSAFER -dQUIET -dNOPAUSE -dBATCH -sDEVICE=png16m \
-        "-dDEVICEWIDTHPOINTS=$WID" "-dDEVICEHEIGHTPOINTS=$HEI" -r288 \
-        -dTextAlphaBits=4 -dGraphicsAlphaBits=1 -sOutputFile=out.png in.eps
-
-Note: To generate images cropped tightly to the barcode content (without quiet zones), omit the global context setup for `default_backgroundcolor`, remove `/WhiteIsOpaque true` from the bbox device configuration, and remove the white fill line from the EPS template.
+[`contrib/development/make_image.sh`](https://github.com/bwipp/postscriptbarcode/blob/master/contrib/development/make_image.sh) in the BWIPP repository implements this for PNG, PNM, EPS, PDF and SVG output, and serves as a working example.
