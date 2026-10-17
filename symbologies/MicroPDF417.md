@@ -5,7 +5,7 @@ The **MicroPDF417** barcode symbology is 2D stacked-linear barcode based on [PDF
 Variants:
 
 * [PDF417](PDF417) is a larger variant of the MicroPDF417 barcode.
-* [HIBC MicroPDF417](HIBC-Symbols) is a variant of MicroPDF417 that should be used when encoding HIBC formatted data.
+* [HIBC MicroPDF417](HIBC-MicroPDF417) is a variant of MicroPDF417 that should be used when encoding [HIBC formatted data](HIBC-Data-Structures).
 
 Standards: ISO/IEC 24728, AIM ISS - MicroPDF417.
 

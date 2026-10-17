@@ -18,7 +18,7 @@ Uses:
 Variants:
 
 * [GS1-128](GS1-128) is a variant of Code 128 that should be used when encoding data that is in [GS1 Application Identifier standard format](GS1-Application-Identifier-Standard-Format).
-* [HIBC Code 128](HIBC-Symbols) is a variant of Code 128 that should be used when encoding HIBC formatted data.
+* [HIBC Code 128](HIBC-Code-128) is a variant of Code 128 that should be used when encoding [HIBC formatted data](HIBC-Data-Structures).
 * [UPU S10](UPU-S10) is a variant of Code 128 carrying the S10 identifier of a postal item.
 * [DPD Parcel Label](DPD-Parcel-Label) is a variant of Code 128 on the parcel labels of DPD.
 

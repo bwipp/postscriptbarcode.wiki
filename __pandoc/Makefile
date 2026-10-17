@@ -108,7 +108,14 @@ define SYMBOLOGY_FILES
   symbologies/Two-track-Pharmacode.md \
   symbologies/PZN.md \
   symbologies/PPN-Code.md \
-  symbologies/HIBC-Symbols.md \
+  symbologies/HIBC-Code-39.md \
+  symbologies/HIBC-Code-128.md \
+  symbologies/HIBC-PDF417.md \
+  symbologies/HIBC-MicroPDF417.md \
+  symbologies/HIBC-QR-Code.md \
+  symbologies/HIBC-Data-Matrix.md \
+  symbologies/HIBC-Codablock-F.md \
+  symbologies/HIBC-Aztec-Code.md \
   $(PANDOC_DIR)/__symbology-lessused.md \
   symbologies/BC412.md \
   symbologies/Channel-Code.md \
@@ -153,6 +160,10 @@ define GS1AI_FILES
   symbologies/GS1-Application-Identifier-Standard-Format.md
 endef
 
+define HIBC_FILES
+  symbologies/HIBC-Data-Structures.md
+endef
+
 define OPTIONS_FILES
   $(PANDOC_DIR)/__options-reference.md \
   options/Check-Digits.md \
@@ -170,6 +181,7 @@ endef
 define REF_FILES
   $(SYMBOLOGY_FILES) \
   $(GS1AI_FILES) \
+  $(HIBC_FILES) \
   $(OPTIONS_FILES)
 endef
 
@@ -202,8 +214,9 @@ PST_BARCODE_DOCS = $(PANDOC_DIR)/pst-barcode-doc.tex
 SCRIBUS_DIR      = $(PANDOC_DIR)/scribus
 SCRIBUS_SYMS     = $(SCRIBUS_DIR)/bwipp-symbologies.html
 SCRIBUS_GS1AI    = $(SCRIBUS_DIR)/bwipp-gs1ai.html
+SCRIBUS_HIBC     = $(SCRIBUS_DIR)/bwipp-hibc.html
 SCRIBUS_OPTS     = $(SCRIBUS_DIR)/bwipp-options.html
-SCRIBUS_DOCS     = $(SCRIBUS_SYMS) $(SCRIBUS_GS1AI) $(SCRIBUS_OPTS)
+SCRIBUS_DOCS     = $(SCRIBUS_SYMS) $(SCRIBUS_GS1AI) $(SCRIBUS_HIBC) $(SCRIBUS_OPTS)
 ADOC_DIR         = $(PANDOC_DIR)/adoc
 ADOC_SYMS        = $(ADOC_DIR)/bwipp-symbologies.adoc
 ADOC_OPTS        = $(ADOC_DIR)/bwipp-options.adoc
@@ -293,6 +306,19 @@ $(SCRIBUS_GS1AI): $(GS1AI_FILES) $(PANDOC_TEMPLATE_SCRIBUS) $(FILTER_SCRIBUS) $(
 	  -o $@ \
 	  $(GS1AI_FILES)
 
+$(SCRIBUS_HIBC): $(HIBC_FILES) $(PANDOC_TEMPLATE_SCRIBUS) $(FILTER_SCRIBUS) $(FILTER_SHIELDS)
+	mkdir -p $(SCRIBUS_DIR)
+	pandoc \
+	  -f gfm -t html \
+	  --data-dir=$(PANDOC_DIR) --template $(notdir $(PANDOC_TEMPLATE_SCRIBUS)) \
+	  --lua-filter=$(FILTER_SCRIBUS) \
+	  --lua-filter=$(FILTER_SHIELDS) \
+	  -M title="HIBC Data Structures" \
+	  -M scribus-target=hibc \
+	  --self-contained \
+	  -o $@ \
+	  $(HIBC_FILES)
+
 $(SCRIBUS_OPTS): $(OPTIONS_FILES) $(SVG_IMAGES) $(PANDOC_TEMPLATE_SCRIBUS) $(FILTER_SCRIBUS) $(FILTER_SHIELDS) $(FILTER_SCALE)
 	mkdir -p $(SCRIBUS_DIR)
 	pandoc \
@@ -320,7 +346,7 @@ $(PST_BARCODE_DOCS): $(REF_FILES) $(PDF_IMAGES) $(PANDOC_TEMPLATE_PST_BARCODE) $
 	    -o $@ \
 	    $(REF_FILES)
 
-$(ADOC_SYMS): $(SYMBOLOGY_FILES) $(GS1AI_FILES) $(SVG_IMAGES) $(FILTER_LINKS) $(FILTER_SHIELDS) $(FILTER_EMBED) $(FILTER_ADOCXRF)
+$(ADOC_SYMS): $(SYMBOLOGY_FILES) $(GS1AI_FILES) $(HIBC_FILES) $(SVG_IMAGES) $(FILTER_LINKS) $(FILTER_SHIELDS) $(FILTER_EMBED) $(FILTER_ADOCXRF)
 	mkdir -p $(ADOC_DIR)
 	pandoc \
 	  -f gfm -t asciidoctor --wrap=none \
@@ -329,7 +355,7 @@ $(ADOC_SYMS): $(SYMBOLOGY_FILES) $(GS1AI_FILES) $(SVG_IMAGES) $(FILTER_LINKS) $(
 	  --lua-filter=$(FILTER_EMBED) \
 	  --lua-filter=$(FILTER_ADOCXRF) \
 	  -o $@ \
-	  $(SYMBOLOGY_FILES) $(GS1AI_FILES)
+	  $(SYMBOLOGY_FILES) $(GS1AI_FILES) $(HIBC_FILES)
 
 $(ADOC_OPTS): $(OPTIONS_FILES) $(SVG_IMAGES) $(FILTER_LINKS) $(FILTER_SHIELDS) $(FILTER_EMBED) $(FILTER_ADOCXRF)
 	mkdir -p $(ADOC_DIR)

@@ -654,23 +654,53 @@ EAN-13 Composite, EAN-8 Composite, UPC-A Composite, UPC-E Composite, GS1 DataBar
 [![EAN-8 Composite](images/ean8composite-1.svg)](GS1-Composite-Symbols) | [![GS1 DataBar Expanded Composite](images/databarexpandedcomposite-1.svg)](GS1-Composite-Symbols) | [![GS1-128 Composite](images/ean128composite-1.svg)](GS1-Composite-Symbols)
 --- | --- | ---
 
-[HIBC Symbols](HIBC-Symbols)
+[HIBC Code 39](HIBC-Code-39)
+----------------------------
+
+| [![HIBC Code 39](images/hibccode39-1.svg)](HIBC-Code-39) |
+| --- |
+
+[HIBC Code 128](HIBC-Code-128)
 ------------------------------
 
-HIBC Code 39, HIBC Code 128, HIBC Data Matrix, HIBC Data Matrix Rectangular, HIBC PDF417, HIBC MicroPDF417, HIBC QR Code, HIBC CodablockF, HIBC Aztec Code
+| [![HIBC Code 128](images/hibccode128-1.svg)](HIBC-Code-128) |
+| --- |
 
-[![HIBC Code 39](images/hibccode39-1.svg)](HIBC-Symbols) | [![HIBC Code 128](images/hibccode128-1.svg)](HIBC-Symbols)
------------- | -------------
-HIBC Code 39 | HIBC Code 128
+[HIBC PDF417](HIBC-PDF417)
+--------------------------
 
-[![HIBC PDF417](images/hibcpdf417-1.svg)](HIBC-Symbols) | [![HIBC MicroPDF417](images/hibcmicropdf417-1.svg)](HIBC-Symbols) | [![HIBC QR Code](images/hibcqrcode-1.svg)](HIBC-Symbols)
------------ | ---------------- | ------------
-HIBC PDF417 | HIBC MicroPDF417 | HIBC QR Code
+| [![HIBC PDF417](images/hibcpdf417-1.svg)](HIBC-PDF417) |
+| --- |
 
-[![HIBC Data Matrix](images/hibcdatamatrix-1.svg)](HIBC-Symbols) | [![HIBC Data Matrix Rectangular](images/hibcdatamatrixrectangular-1.svg)](HIBC-Symbols) | [![HIBC CodablockF](images/hibccodablockf-1.svg)](HIBC-Symbols)
----------------- | --------------------------- | ---------------
-HIBC Data Matrix | HIBC Data Matrix Rectangular | HIBC CodablockF
+[HIBC MicroPDF417](HIBC-MicroPDF417)
+------------------------------------
 
-[![HIBC Aztec Code](images/hibcazteccode-1.svg)](HIBC-Symbols) |
---------------- |
-HIBC Aztec Code |
+| [![HIBC MicroPDF417](images/hibcmicropdf417-1.svg)](HIBC-MicroPDF417) |
+| --- |
+
+[HIBC QR Code](HIBC-QR-Code)
+----------------------------
+
+| [![HIBC QR Code](images/hibcqrcode-1.svg)](HIBC-QR-Code) |
+| --- |
+
+[HIBC Data Matrix](HIBC-Data-Matrix)
+------------------------------------
+
+HIBC Data Matrix, HIBC Data Matrix Rectangular
+
+| [![HIBC Data Matrix](images/hibcdatamatrix-1.svg)](HIBC-Data-Matrix) | [![HIBC Data Matrix Rectangular](images/hibcdatamatrixrectangular-1.svg)](HIBC-Data-Matrix#hibc-data-matrix-rectangular) |
+| ---- | ---- |
+| Square | Rectangular |
+
+[HIBC Codablock F](HIBC-Codablock-F)
+------------------------------------
+
+| [![HIBC Codablock F](images/hibccodablockf-1.svg)](HIBC-Codablock-F) |
+| --- |
+
+[HIBC Aztec Code](HIBC-Aztec-Code)
+----------------------------------
+
+| [![HIBC Aztec Code](images/hibcazteccode-1.svg)](HIBC-Aztec-Code) |
+| --- |

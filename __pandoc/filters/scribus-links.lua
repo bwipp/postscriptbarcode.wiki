@@ -11,22 +11,25 @@
 -- Page classification is determined by probing the filesystem for
 -- options/<page>.md and symbologies/<page>.md.
 --
--- Pass -M scribus-target=symbologies, -M scribus-target=options, or
--- -M scribus-target=gs1ai to indicate which output file is being built.
+-- Pass -M scribus-target=symbologies, -M scribus-target=options,
+-- -M scribus-target=gs1ai or -M scribus-target=hibc to indicate which output
+-- file is being built.
 
 local FILE_FOR = {
   symbologies = "bwipp-symbologies.html",
   options     = "bwipp-options.html",
   gs1ai       = "bwipp-gs1ai.html",
+  hibc        = "bwipp-hibc.html",
 }
 
 -- Pages that live in the symbologies/ directory but belong to a different
 -- target type.
 local OVERRIDE = {
   ["GS1-Application-Identifier-Standard-Format"] = "gs1ai",
+  ["HIBC-Data-Structures"]                       = "hibc",
 }
 
-local target_type  -- "symbologies", "options", or "gs1ai"
+local target_type  -- "symbologies", "options", "gs1ai" or "hibc"
 
 function Meta(meta)
   target_type = pandoc.utils.stringify(meta["scribus-target"] or "")

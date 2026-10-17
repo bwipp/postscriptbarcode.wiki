@@ -19,7 +19,7 @@ Variants:
 * [Rectangular Micro QR Code](Rectangular-Micro-QR-Code) is a rectangular variant that provides a compact symbol suitable for narrow, elongated spaces.
 * [GS1 QR Code](GS1-QR-Code) is a variant that should be used when encoding data that is in [GS1 Application Identifier standard format](GS1-Application-Identifier-Standard-Format).
 * [GS1 Digital Link QR Code](GS1-Digital-Link-QR-Code) is a variant that should be used when encoding a GS1 Digital Link URI.
-* [HIBC QR Code](HIBC-Symbols) is a variant of QR Code that should be used when encoding HIBC formatted data.
+* [HIBC QR Code](HIBC-QR-Code) is a variant of QR Code that should be used when encoding [HIBC formatted data](HIBC-Data-Structures).
 * [Swiss QR Code](Swiss-QR-Code) is a variant of the QR Code for use with the QR-bill application supporting Swiss payments.
 * [EPC QR Code](EPC-QR-Code) is a variant of QR Code carrying the details of a SEPA credit transfer.
 * [EMV QR Code](EMV-QR-Code) is a variant of QR Code carrying EMV merchant-presented payment data.

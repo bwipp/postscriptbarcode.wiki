@@ -15,7 +15,7 @@ Uses:
 Variants:
 
 * [Code 39 Extended](Code-39-Extended) is a variant of Code 39 that can be used to encode full 128 character ASCII with the use of shift character combinations.
-* [HIBC Code 39](HIBC-Symbols) is a variant of Code 39 that should be used when encoding HIBC formatted data.
+* [HIBC Code 39](HIBC-Code-39) is a variant of Code 39 that should be used when encoding [HIBC formatted data](HIBC-Data-Structures).
 * [LOGMARS](LOGMARS) is the use of Code 39 by the US Department of Defense.
 * [VIN](VIN) is a variant of Code 39 carrying a Vehicle Identification Number.
 * [Codablock A](Codablock-A) is a stacked symbology whose rows are Code 39 symbols.

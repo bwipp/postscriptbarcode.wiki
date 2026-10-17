@@ -4,7 +4,7 @@ The **Codablock F** barcode symbology is a 2D stacked-linear barcode that consis
 
 Variants:
 
-* [HIBC Codablock F](HIBC-Symbols) is a variant of Codablock F that should be used when encoding HIBC formatted data.
+* [HIBC Codablock F](HIBC-Codablock-F) is a variant of Codablock F that should be used when encoding [HIBC formatted data](HIBC-Data-Structures).
 * [Codablock A](Codablock-A) is the related symbology whose rows are Code 39 symbols.
 
 Standards: USS Codablock F.
