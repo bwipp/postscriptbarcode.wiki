@@ -142,7 +142,7 @@
 * [LOGMARS](LOGMARS)
 * [DX Film Edge](DX-Film-Edge)
 
-**[GS1 Composite Symbols](GS1-Composite-Symbols)**
+**GS1 Composite Symbols**
 
 * [EAN-13 Composite](EAN-13-Composite)
 * [EAN-8 Composite](EAN-8-Composite)

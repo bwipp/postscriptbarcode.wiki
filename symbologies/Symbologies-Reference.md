@@ -644,15 +644,23 @@ BC412, BC412 SEMI, BC412 IBM
 [![BC412](images/bc412-1.svg)](BC412) | [![BC412](images/bc412-2.svg)](BC412)
 --- | ---
 
-[GS1 Composite Components](GS1-Composite-Symbols)
------------------------------------------------------------------
+[CC-A](CC-A)
+------------
 
-CC-A, CC-B, CC-C
+| [![CC-A](images/gs1composite-1.svg)](CC-A) |
+| --- |
 
-EAN-13 Composite, EAN-8 Composite, UPC-A Composite, UPC-E Composite, GS1 DataBar Omnidirectional Composite, GS1 DataBar Stacked Composite, GS1 DataBar Stacked Omni Composite, GS1 DataBar Truncated Composite, GS1 DataBar Limited Composite, GS1 DataBar Expanded Composite, GS1 DataBar Expanded Stacked Composite, GS1-128 Composite
+[CC-B](CC-B)
+------------
 
-[![EAN-8 Composite](images/ean8composite-1.svg)](EAN-8-Composite) | [![GS1 DataBar Expanded Composite](images/databarexpandedcomposite-1.svg)](GS1-DataBar-Expanded-Composite) | [![GS1-128 Composite](images/ean128composite-1.svg)](GS1-128-Composite)
---- | --- | ---
+| [![CC-B](images/gs1composite-2.svg)](CC-B) |
+| --- |
+
+[CC-C](CC-C)
+------------
+
+| [![CC-C](images/gs1composite-3.svg)](CC-C) |
+| --- |
 
 [HIBC Code 39](HIBC-Code-39)
 ----------------------------

@@ -148,7 +148,6 @@ define SYMBOLOGY_FILES
   symbologies/VIN.md \
   symbologies/LOGMARS.md \
   symbologies/DX-Film-Edge.md \
-  symbologies/GS1-Composite-Symbols.md \
   symbologies/EAN-13-Composite.md \
   symbologies/EAN-8-Composite.md \
   symbologies/UPC-A-Composite.md \

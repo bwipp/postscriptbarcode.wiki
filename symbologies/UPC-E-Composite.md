@@ -1,6 +1,6 @@
 ### UPC-E Composite
 
-**UPC-E Composite** is a [GS1 Composite](GS1-Composite-Symbols) symbol with a [UPC-E](UPC-E) linear component beneath a 2D component that encodes supplementary [GS1 formatted data](GS1-Application-Identifier-Standard-Format).
+**UPC-E Composite** is a GS1 Composite symbol with a [UPC-E](UPC-E) linear component beneath a [CC-A](CC-A) or [CC-B](CC-B) 2D component that encodes supplementary [GS1 formatted data](GS1-Application-Identifier-Standard-Format).
 
 Uses:
 
@@ -21,10 +21,11 @@ Standards: ISO/IEC 15420, BS EN 797, ISO/IEC 24723, ITS EAN.UCC Composite Symbol
   * `(11)...(10)...`
   * `(17)...(10)...`
   * `(90){0-3 digits not starting 0}{upper alpha}...`
-* The **ccversion** option selects the [2D component](GS1-Composite-Symbols), and is normally left to the default:
+* The **ccversion** option selects the 2D component, and is normally left to the default:
   * `ccversion=a` - [CC-A](CC-A)
   * `ccversion=b` - [CC-B](CC-B)
   * If **ccversion** is not specified a CC-A component will be selected if the data will fit, otherwise a CC-B component will be used.
+* A CC-A or CC-B component has 2 columns, to match the width of the linear component.
 
 #### Example
 

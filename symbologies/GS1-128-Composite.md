@@ -1,6 +1,6 @@
 ### GS1-128 Composite
 
-**GS1-128 Composite** is a [GS1 Composite](GS1-Composite-Symbols) symbol with a [GS1-128](GS1-128) linear component beneath a 2D component that encodes supplementary [GS1 formatted data](GS1-Application-Identifier-Standard-Format).
+**GS1-128 Composite** is a GS1 Composite symbol with a [GS1-128](GS1-128) linear component beneath a [CC-A](CC-A), [CC-B](CC-B) or [CC-C](CC-C) 2D component that encodes supplementary [GS1 formatted data](GS1-Application-Identifier-Standard-Format).
 
 Uses:
 
@@ -21,11 +21,13 @@ Standards: ISO/IEC 15417, ANSI/AIM BC4-1999 ISS, BS EN 799, ISO/IEC 24723, ITS E
   * `(11)...(10)...`
   * `(17)...(10)...`
   * `(90){0-3 digits not starting 0}{upper alpha}...`
-* The **ccversion** option selects the [2D component](GS1-Composite-Symbols), and is normally left to the default:
+* The **ccversion** option selects the 2D component, and is normally left to the default:
   * `ccversion=a` - [CC-A](CC-A)
   * `ccversion=b` - [CC-B](CC-B)
   * `ccversion=c` - [CC-C](CC-C)
   * If **ccversion** is not specified a CC-A component will be selected if the data will fit, otherwise a CC-B component, and otherwise a CC-C component.
+* A CC-A or CC-B component has 4 columns, to match the width of the linear component.
+* A CC-C component is normally as wide as the linear component; the **cccolumns** option sets its width in columns, up to 30.
 
 #### Example
 
