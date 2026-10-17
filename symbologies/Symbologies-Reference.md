@@ -342,10 +342,10 @@ USPS Intelligent Mail, USPS OneCode
 | [![USPS Intelligent Mail](images/onecode-1.svg)](USPS-Intelligent-Mail) |
 | --- |
 
-[USPS FIM](USPS-FIM)
+[USPS FIM](USPS-FIM-symbols)
 --------------------
 
-[![USPS FIM A](images/fima-1.svg)](USPS-FIM) | [![USPS FIM B](images/fimb-1.svg)](USPS-FIM) | [![USPS FIM C](images/fimc-1.svg)](USPS-FIM) | [![USPS FIM D](images/fimd-1.svg)](USPS-FIM)
+[![USPS FIM A](images/fima-1.svg)](USPS-FIM-symbols) | [![USPS FIM B](images/fimb-1.svg)](USPS-FIM-symbols) | [![USPS FIM C](images/fimc-1.svg)](USPS-FIM-symbols) | [![USPS FIM D](images/fimd-1.svg)](USPS-FIM-symbols)
 ----- | ----- | ----- | -----
 FIM A | FIM B | FIM C | FIM D
 
@@ -388,7 +388,7 @@ Royal TNT Post, KIX
 [Japan Post](Japan-Post)
 ------------------------
 
-| [![Japan Post](images/japanpost-1.svg)](JapanPost) |
+| [![Japan Post](images/japanpost-1.svg)](Japan-Post) |
 | --- |
 
 [Korea Post](Korea-Post)
