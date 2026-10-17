@@ -56,4 +56,4 @@ PAS data begins with `/` and a flag indicating where the data is located, _A_ to
 
 #### HIBC Data Structure Linting
 
-The input is checked against the data structures of the SLS and the PAS, including the formats of dates, unless the **dontlint** option is given. Reserved flags, unknown Data Identifiers and the split data structures of the PAS are refused. The standards are provided by the [Health Industry Business Communications Council](https://www.hibcc.org/udi-labeling-standards/barcode-standards/).
+The input is checked against the data structures of the SLS and the PAS, including the validity of dates and times, unless the **dontlint** option is given. Reserved flags, unknown Data Identifiers and the split data structures of the PAS are refused. The standards are provided by the [Health Industry Business Communications Council](https://www.hibcc.org/udi-labeling-standards/barcode-standards/).
