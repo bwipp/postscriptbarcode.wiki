@@ -323,7 +323,7 @@ $(PST_BARCODE_DOCS): $(REF_FILES) $(PDF_IMAGES) $(PANDOC_TEMPLATE_PST_BARCODE) $
 $(ADOC_SYMS): $(SYMBOLOGY_FILES) $(GS1AI_FILES) $(SVG_IMAGES) $(FILTER_LINKS) $(FILTER_SHIELDS) $(FILTER_EMBED) $(FILTER_ADOCXRF)
 	mkdir -p $(ADOC_DIR)
 	pandoc \
-	  -f gfm -t asciidoctor \
+	  -f gfm -t asciidoctor --wrap=none \
 	  --lua-filter=$(FILTER_LINKS) \
 	  --lua-filter=$(FILTER_SHIELDS) \
 	  --lua-filter=$(FILTER_EMBED) \
@@ -334,7 +334,7 @@ $(ADOC_SYMS): $(SYMBOLOGY_FILES) $(GS1AI_FILES) $(SVG_IMAGES) $(FILTER_LINKS) $(
 $(ADOC_OPTS): $(OPTIONS_FILES) $(SVG_IMAGES) $(FILTER_LINKS) $(FILTER_SHIELDS) $(FILTER_EMBED) $(FILTER_ADOCXRF)
 	mkdir -p $(ADOC_DIR)
 	pandoc \
-	  -f gfm -t asciidoctor \
+	  -f gfm -t asciidoctor --wrap=none \
 	  --lua-filter=$(FILTER_LINKS) \
 	  --lua-filter=$(FILTER_SHIELDS) \
 	  --lua-filter=$(FILTER_EMBED) \
