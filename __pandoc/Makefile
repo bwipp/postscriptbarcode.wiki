@@ -68,6 +68,7 @@ define SYMBOLOGY_FILES
   symbologies/ITF-14.md \
   symbologies/SSCC-18.md \
   symbologies/GS1-DataMatrix.md \
+  symbologies/GS1-DataMatrix-Rectangular.md \
   symbologies/GS1-QR-Code.md \
   symbologies/GS1-Digital-Link-Data-Matrix.md \
   symbologies/GS1-Digital-Link-QR-Code.md \
@@ -114,6 +115,7 @@ define SYMBOLOGY_FILES
   symbologies/HIBC-MicroPDF417.md \
   symbologies/HIBC-QR-Code.md \
   symbologies/HIBC-Data-Matrix.md \
+  symbologies/HIBC-Data-Matrix-Rectangular.md \
   symbologies/HIBC-Codablock-F.md \
   symbologies/HIBC-Aztec-Code.md \
   $(PANDOC_DIR)/__symbology-lessused.md \

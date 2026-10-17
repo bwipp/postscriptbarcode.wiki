@@ -14,7 +14,7 @@ Uses:
 
 Variants:
 
-* [GS1 DataMatrix Rectangular](#gs1-datamatrix-rectangular) is equivalent to using `format=rectangle`.
+* [GS1 DataMatrix Rectangular](GS1-DataMatrix-Rectangular) is equivalent to using `format=rectangle`.
 * [GS1 Digital Link Data Matrix](GS1-Digital-Link-Data-Matrix) encodes GS1 data as a Digital Link URI.
 
 Data syntax: [GS1 Application Identifiers](GS1-Application-Identifier-Standard-Format).
@@ -51,15 +51,3 @@ Encoder: gs1datamatrix
 ```
 
 ![](images/gs1datamatrix-1.svg)
-
-### GS1 DataMatrix Rectangular
-
-GTIN _9521234543213_; Expiration date; Batch; Ship to location:
-
-```
-Data:    (01)09521234543213(17)120508(10)ABCD1234(410)9501101020917
-Options:
-Encoder: gs1datamatrixrectangular
-```
-
-![](images/gs1datamatrixrectangular-1.svg)

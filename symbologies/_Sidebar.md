@@ -36,6 +36,7 @@
 * [SSCC-18](SSCC-18)
 * [GS1-128](GS1-128)
 * [GS1 DataMatrix](GS1-DataMatrix)
+* [GS1 DataMatrix Rectangular](GS1-DataMatrix-Rectangular)
 * [GS1 QR Code](GS1-QR-Code)
 * [GS1 Digital Link Data Matrix](GS1-Digital-Link-Data-Matrix)
 * [GS1 Digital Link QR Code](GS1-Digital-Link-QR-Code)
@@ -106,7 +107,7 @@
 * [HIBC MicroPDF417](HIBC-MicroPDF417)
 * [HIBC QR Code](HIBC-QR-Code)
 * [HIBC Data Matrix](HIBC-Data-Matrix)
-* [HIBC Data Matrix Rectangular](HIBC-Data-Matrix#hibc-data-matrix-rectangular)
+* [HIBC Data Matrix Rectangular](HIBC-Data-Matrix-Rectangular)
 * [HIBC Codablock F](HIBC-Codablock-F)
 * [HIBC Aztec Code](HIBC-Aztec-Code)
 

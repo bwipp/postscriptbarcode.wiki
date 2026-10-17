@@ -689,7 +689,7 @@ EAN-13 Composite, EAN-8 Composite, UPC-A Composite, UPC-E Composite, GS1 DataBar
 
 HIBC Data Matrix, HIBC Data Matrix Rectangular
 
-| [![HIBC Data Matrix](images/hibcdatamatrix-1.svg)](HIBC-Data-Matrix) | [![HIBC Data Matrix Rectangular](images/hibcdatamatrixrectangular-1.svg)](HIBC-Data-Matrix#hibc-data-matrix-rectangular) |
+| [![HIBC Data Matrix](images/hibcdatamatrix-1.svg)](HIBC-Data-Matrix) | [![HIBC Data Matrix Rectangular](images/hibcdatamatrixrectangular-1.svg)](HIBC-Data-Matrix-Rectangular) |
 | ---- | ---- |
 | Square | Rectangular |
 

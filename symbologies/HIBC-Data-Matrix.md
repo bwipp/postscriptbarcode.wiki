@@ -10,7 +10,7 @@ Uses:
 
 Variants:
 
-* [HIBC Data Matrix Rectangular](#hibc-data-matrix-rectangular) is equivalent to using `format=rectangle`.
+* [HIBC Data Matrix Rectangular](HIBC-Data-Matrix-Rectangular) is equivalent to using `format=rectangle`.
 
 Data syntax: [HIBC LIC/PAS](HIBC-Data-Structures).
 
@@ -34,13 +34,3 @@ Encoder: hibcdatamatrix
 ```
 
 ![](images/hibcdatamatrix-1.svg)
-
-### HIBC Data Matrix Rectangular
-
-```
-Data:    A999BJC5D6E71
-Options:
-Encoder: hibcdatamatrixrectangular
-```
-
-![](images/hibcdatamatrixrectangular-1.svg)
