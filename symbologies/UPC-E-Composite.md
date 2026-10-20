@@ -13,8 +13,8 @@ Standards: ISO/IEC 15420, BS EN 797, ISO/IEC 24723, ITS EAN.UCC Composite Symbol
 #### Data and Options
 
 * The data field consists of a primary and secondary component separated by a pipe `|` character.
-* The data for the primary component (preceding the pipe) is entered in a format identical to [UPC-E](UPC-E).
-* The data for the 2D component (following the pipe) is entered in [GS1 Application Identifier standard format](GS1-Application-Identifier-Standard-Format).
+  * The data for the primary component (preceding the pipe) is entered in a format identical to [UPC-E](UPC-E).
+  * The data for the 2D component (following the pipe) is entered in [GS1 Application Identifier standard format](GS1-Application-Identifier-Standard-Format).
 * Note that it is not necessary to specify _FNC1_ characters since the encoder will insert these automatically where necessary.
 * _Deprecated._ The **dontlint** option disables GS1 Application Identifier syntax validation allowing images to be generated for input that does not comply with GS1 standards.
 * For maximum efficiency, if the data for the 2D component contains a number of application identifiers matching any of the specifications below then they should be provided in this given order:
