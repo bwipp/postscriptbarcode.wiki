@@ -9,9 +9,9 @@ Standards: AIM ITS/99-003 - ISS Aztec Mesas.
 #### Data and Options
 
 * The data field consists of a primary and secondary component separated by a pipe `|` character.
-* The data for the primary component (preceding the pipe) is entered in the format of the host symbology. A pipe character in it is given as `^124` with the **parse** option.
-* A host that encodes only zeros, or nothing, is not transmitted by readers, so that the Mesa functions as a stand-alone symbol. The zeros are given as digits, or as `^048` with the **parse** option; a host that transmits only zeros from raw codewords or after FNC1 is not treated as one.
-* The data for the 2D component (following the pipe) can contain any extended ASCII data. The default interpretation of data by readers is in accordance with ISO/IEC 8859-1. When supported by the receiver, characters from other code pages can be encoded using Extended Channel Interpretation (ECI).
+  * The data for the primary component (preceding the pipe) is entered in the format of the host symbology. A pipe character in it is given as `^124` with the **parse** option.
+  * A host that encodes only zeros, or nothing, is not transmitted by readers, so that the Mesa functions as a stand-alone symbol. The zeros are given as digits, or as `^048` with the **parse** option; a host that transmits only zeros from raw codewords or after FNC1 is not treated as one.
+  * The data for the 2D component (following the pipe) can contain any extended ASCII data. The default interpretation of data by readers is in accordance with ISO/IEC 8859-1. When supported by the receiver, characters from other code pages can be encoded using Extended Channel Interpretation (ECI).
 * When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent ASCII value, useful for specifying unprintable characters.
 * When the **parsefnc** option is specified, non-data function characters can be specified by escape sequences:
   * `^FNC1`: FNC1. Readers transmit the data of the host before that of the 2D component, so FNC1 at the start of the 2D component is in first position only with a host that encodes only zeros. Otherwise it is a field separator.
