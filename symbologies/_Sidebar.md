@@ -141,6 +141,7 @@
 * [VIN](VIN)
 * [LOGMARS](LOGMARS)
 * [DX Film Edge](DX-Film-Edge)
+* [Aztec Mesas](Aztec-Mesas)
 
 **GS1 Composite Symbols**
 

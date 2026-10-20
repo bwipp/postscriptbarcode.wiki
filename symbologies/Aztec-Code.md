@@ -11,6 +11,7 @@ Variants:
 
 * [Compact Aztec Code](Compact-Aztec-Code) is a reduced form of Aztec Code used in applications where the space for the symbol is restricted.
 * [Aztec Runes](Aztec-Runes) are a set of small barcode symbols that are used for special applications.
+* [Aztec Mesas](Aztec-Mesas) rearrange an Aztec Code symbol into layers attached to a linear host symbol.
 
 Standards: ISO/IEC 24778, ANSI/AIM BC13 - ISS Aztec Code.
 
