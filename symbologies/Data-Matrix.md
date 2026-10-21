@@ -41,6 +41,7 @@ Standards: ISO/IEC 16022, ANSI/AIM BC11 - ISS Data Matrix.
   * `^ECI000000` to `^ECI999999`: ECI indicators
   * `^FNC@`: FNC1 in second position, written before an AIM application indicator of one letter or two digits at the start of the data, e.g. `^FNC@T...` or `^FNC@99...`. See [FNC1 in second position](Input-Processing#fnc1-in-second-position).
   * ECIs are not available with FNC1 in first or second position.
+* The **readerinit** option denotes that the symbol is used for programming the barcode reader, by placing the Reader Programming codeword (`^PROG`) at the start of the data. With the **raw** option it precedes the raw codewords. It is not available with FNC1 in first or second position, nor with Structured Append.
 * The encoder compresses ISO/IEC 15434 messages in Format 05 or 06, except in a Structured Append symbol.
 * The **sampos**, **samtotal** and **samid** options make the symbol one of a Structured Append sequence of 2 to 16 symbols, which a reader reassembles into a single message. All three are required:
   * **sampos** is the position of the symbol in the sequence, from 1 to **samtotal**.

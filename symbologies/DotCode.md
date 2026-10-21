@@ -25,6 +25,7 @@ Standards: AIM - ISS DotCode.
   * `^ECI000000` to `^ECI999999`: ECI indicators
   * `^FNC@`: FNC1 in second position, written before an AIM application indicator of one letter or two digits at the start of the data or of a message segment that follows FNC3, e.g. `^FNC@T...` or `^FNC@99...`. See [FNC1 in second position](Input-Processing#fnc1-in-second-position).
   * ECIs are not available with FNC1 in first or second position.
+* The **readerinit** option denotes that the symbol is used for programming the barcode reader, by placing _FNC3_ in the first position. It is not available with FNC1 in first or second position, nor with Structured Append.
 * The **ratio** option sets the width-to-height ratio of the symbol. The default is 1.5.
 * The **columns** and **rows** options are used to specify the size of the symbol, each from 5 to 200, with an odd sum. When these are not specified a symbol is generated that maintains the selected aspect ratio.
 * The **mask** option selects mask `0` to `3` instead of the best one.

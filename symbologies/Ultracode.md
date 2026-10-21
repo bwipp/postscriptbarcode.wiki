@@ -15,6 +15,7 @@ Standards: AIM ISS - Ultracode, ISO/IEC CD 25449.
   * `^FNC3`: FNC3
   * `^ECI000000` to `^ECI811799`: ECI indicators
   * ECIs are not available with FNC1 in first position, and FNC1 is not available in second position.
+* The **readerinit** option denotes that the symbol is used for programming the barcode reader, by placing _FNC3_ at the start of the data. With the **raw** option it precedes the raw codewords, other than with **link1**, whose codewords can include _FNC3_ directly. It is not available with FNC1 in first position, nor with Structured Append.
 * The **eclevel** option is used to specify the error correction level:
   * `eclevel=EC1` - Low
   * `eclevel=EC2` - Medium (default)

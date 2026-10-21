@@ -17,6 +17,7 @@ Standards: USS Codablock F.
 * When the **parsefnc** option is specified, non-data function characters can be specified by escape sequences:
   * `^FNC1`: FNC1
   * `^FNC3`: FNC3
+* The **readerinit** option denotes that the symbol is used for programming the barcode reader, by placing _FNC3_ at the start of the symbol. It is not available with FNC1 in first position.
 * The **columns** option specifies the number of columns in the symbol, from 4 to 62, default 8.
 * The **rows** option specifies the number of rows in the symbol, between 2 and 44.
 * If **rows** is unspecified the encoder will default to the smallest number of rows that can hold the given data.

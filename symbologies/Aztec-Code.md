@@ -27,7 +27,7 @@ Standards: ISO/IEC 24778, ANSI/AIM BC13 - ISS Aztec Code.
 * The **eclevel** option is used to specify the percentage of error correction to be applied when expanding the data, from `5` to `95`, by default `23`.
 * The **ecaddchars** option is used to specify how many additional error correction characters to add after applying the eclevel percentage, `3` or more, by default `3`.
 * The **layers** option is used to specify a particular number of layers in which to encode the data, between `1` and `32`. By default the encoder will create a symbol with the minimal number of layers to encode the given data.
-* The **readerinit** option denotes that the symbol is used for programming the barcode reader. Reader programming is only compatible with 1- to 22-layer full-range Aztec Code symbols, so **layers** must also be given, from `1` to `22`.
+* The **readerinit** option denotes that the symbol is used for programming the barcode reader. Reader programming is only compatible with 1- to 22-layer full-range Aztec Code symbols, so **layers** must also be given, from `1` to `22`. It is also available with the **raw** option.
 * The **raw** option denotes that the data field is providing the input as a pre-encoded bitstream suitable for direct low-level encoding.
 * _Deprecated: Consider [Compact Aztec Code](Compact-Aztec-Code) instead._ The **format** option can also be used to create Compact Aztec Code symbols, using `format=compact`.
 * _Deprecated: Consider [Aztec Runes](Aztec-Runes) instead._ The **format** option can also be used to create Aztec Code "runes", using `format=rune`. In this case the rune symbol number should be given in the data field.

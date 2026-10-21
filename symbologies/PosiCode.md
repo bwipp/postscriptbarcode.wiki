@@ -27,6 +27,7 @@ Standards: ITS PosiCode.
   * `^FNC2`: FNC2
   * `^FNC3`: FNC3
   * `^FNC@`: FNC1 in second position, written before an AIM application indicator of one letter or two digits at the start of the data, e.g. `^FNC@T...` or `^FNC@99...`. See [FNC1 in second position](Input-Processing#fnc1-in-second-position). It is not available in the limited versions.
+* The **readerinit** option denotes that the symbol is used for programming the barcode reader, by placing _FNC3_ at the start of the data. It is not available for _limited_ symbols, with FNC1 in first or second position, nor with the **raw** option, whose codewords can include _FNC3_ directly.
 * The **inkspread** option can be used to adjust the width of the bars.
 
 #### Examples

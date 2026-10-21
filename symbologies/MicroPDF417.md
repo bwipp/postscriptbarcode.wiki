@@ -31,7 +31,7 @@ Standards: ISO/IEC 24728, AIM ISS - MicroPDF417.
   * **samid** is the file ID, which is the same in every symbol of the sequence, given as one or more groups of three digits, each from 000 to 899, for example `samid=017053`.
   * The optional fields that describe the file, such as its name, sender and time stamp, are not supported.
   * Structured Append is not available with the **raw** option or for GS1 Composite symbols.
-* The **readerinit** option denotes that the symbol is used for programming the barcode reader. Every symbol of a Structured Append sequence for reader programming is given it. It is not available with the **raw** option or for GS1 Composite symbols.
+* The **readerinit** option denotes that the symbol is used for programming the barcode reader. Every symbol of a Structured Append sequence for reader programming is given it. With the **raw** option it precedes the raw codewords, which readers dictate for programming. It is not available for GS1 Composite symbols.
 * _Deprecated: Internal use._ The **cca** option identifies this symbol as a [CC-A](CC-A) 2D component of a GS1 Composite symbol.
   * Special size rules apply when the **cca** option is given, in which case the **columns** and **rows** options that are used to specify the size of the symbol must be one of:
     * _2x5_, _2x6_, _2x7_, _2x8_, _2x9_, _2x10_, _2x12_, _3x4_, _3x5_, _3x6_, _3x7_, _3x8_, _4x3_, _4x4_, _4x5_, _4x6_, _4x7_

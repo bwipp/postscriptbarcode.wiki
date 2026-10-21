@@ -17,6 +17,7 @@ Standards: AIM USS - Code One.
   * `^ECI000000` to `^ECI999999`: ECI indicators
   * `^FNC@`: FNC1 in second position, written before an AIM application indicator of one letter or two digits at the start of the data, e.g. `^FNC@T...` or `^FNC@99...`. See [FNC1 in second position](Input-Processing#fnc1-in-second-position).
   * ECIs are not available with FNC1 in first or second position.
+* The **readerinit** option denotes that the symbol is used for programming the barcode reader, by placing _FNC3_ at the start of the data. It is not available for _S-type_ symbols, with FNC1 in first or second position, nor with Structured Append.
 * The **version** option is used to specify the size and type of the symbol:
   * `version=A` to `version=H` - for standard format symbols (default automatic selection)
   * `version=T-16`, `version=T-32`, `version=T-48` - _T-type_ symbols, 16 modules high
