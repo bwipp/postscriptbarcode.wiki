@@ -27,7 +27,11 @@ Standards: AIM - ISS DotCode.
   * ECIs are not available with FNC1 in first or second position.
 * The **readerinit** option denotes that the symbol is used for programming the barcode reader, by placing _FNC3_ in the first position. It is not available with FNC1 in first or second position, nor with Structured Append.
 * The **ratio** option sets the width-to-height ratio of the symbol. The default is 1.5.
-* The **columns** and **rows** options are used to specify the size of the symbol, each from 5 to 200, with an odd sum. When these are not specified a symbol is generated that maintains the selected aspect ratio.
+* The **columns** and **rows** options are used to specify the size of the symbol, each from 5 to 200, with an odd sum. When these are not specified a symbol is generated that maintains the selected aspect ratio, except that a dimension that would exceed 200 is held at 200. Data that does not fit within 200 rows and 200 columns is refused.
+* The specification places no limit on the size of a symbol, so the limit of 200 rows and columns can be changed by defining `dotcode.maxrows` and `dotcode.maxcols` in the global context:
+  ```postscript
+  /uk.co.terryburton.bwipp.global_ctx << /dotcode.maxrows 300 /dotcode.maxcols 1000 >> def
+  ```
 * The **mask** option selects mask `0` to `3` instead of the best one.
 * _Deprecated._ The **fast** option is used to enable the optional high-speed symbol masking algorithm.
 * The **sampos** and **samtotal** options make the symbol one of a Structured Append sequence of 2 to 35 symbols, which a reader reassembles into a single message. Both are required:
