@@ -194,10 +194,22 @@ The dictionary receives the following keys, with dimensions in millimetres:
 | `fallbackmsg` | The message of that error, saying why the specification could not be applied                      | With `fallback`                                                           |
 | `checkdigit`  | The check characters that BWIPP added on the user's behalf, e.g. `(8)`                            | When a short input was completed, or for **includecheck**                 |
 | `samparity`   | The Structured Append parity of the data encoded, e.g. `133`                                      | For QR Code and the encoders based on it                                  |
+| `version`     | The version of the symbol, e.g. `(2)` for QR Code or `(18x18)` for Data Matrix                    | For QR Code, Data Matrix, MicroPDF417, Code One, Grid Matrix and Han Xin  |
+| `eclevel`     | The error correction level, after any raise, e.g. `(M)` for QR Code                               | For QR Code, PDF417, Grid Matrix, Han Xin and Ultracode                   |
+| `mask`        | The mask applied, e.g. `3`                                                                        | For QR Code except rMQR, Han Xin and DotCode                              |
+| `columns`     | The number of columns, e.g. `4`                                                                   | For PDF417, DotCode, Ultracode, Codablock and Data Strip                  |
+| `rows`        | The number of rows, e.g. `10`                                                                     | For the above, and for Code 16K and Code 49                               |
+| `format`      | The Aztec Code format, e.g. `(compact)`                                                           | For Aztec Code, except Aztec Mesas                                        |
+| `layers`      | The number of Aztec Code layers, e.g. `2`                                                         | For Aztec Code, except runes                                              |
+| `mode`        | The MaxiCode mode, e.g. `4`                                                                       | For MaxiCode                                                              |
+| `ccversion`   | The version of the 2D component, e.g. `(b)`                                                       | For composite symbols                                                     |
+| `cccolumns`   | The number of columns of the 2D component, e.g. `4`                                               | For composite symbols                                                     |
 
 No dimensions are recorded when no physical specification mode is requested, so a dictionary without them means that the symbol was drawn at the default dimensions by request, whereas `fallback` means that loosespec was requested but the specification could not be applied. Under loosespec an `xdim` outside `xmin` and `xmax` shows that the symbol is drawn outside the permitted range. An `hdim` below `hnom`, which an explicit **hdim** gives, shows that the bars are shorter than specified; compare them with a tolerance, since both carry the rounding of real arithmetic.
 
 The `samparity` of QR Code is the XOR of the bytes of the data, including any AIM application indicator after FNC1 in second position, with any FNC1 that is a field separator counted as GS. A frontend that splits a message across a Structured Append sequence can encode the whole message, or each part, and combine the reported parities by XOR to give the **samparity** for every symbol of the sequence.
+
+The keys from `version` to `cccolumns` are the choices that the encoder made, or that the user gave, in the form of the options that select them: put into the options dictionary in place of any values given for the same options, they reproduce the symbol, so that a frontend can fix the appearance of a symbol that it first generated with automatic choices. A composite symbol records the choices of its 2D component as `ccversion` and `cccolumns`, which are the options of the composite encoders, rather than those of PDF417 or MicroPDF417.
 
 Check characters that a symbology always carries, such as those of Code 128, HIBC and POSTNET, are not reported as `checkdigit`, since the user could neither supply nor omit them.
 
