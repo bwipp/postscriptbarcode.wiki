@@ -27,9 +27,17 @@ The input is checked against the structural rules for the GS1 Application Identi
 
 #### Use of Group Separator character (GS; ASCII 29) as an AI separator
 
-FNC1 is the canonical AI separator in GS1 symbols, and BWIPP always encodes it. GS characters are tolerated as separators by the GS1 standards but not encouraged, and can produce larger symbols.
+FNC1 is the canonical AI separator in GS1 symbols, and BWIPP encodes it by default. GS characters are tolerated as separators by the GS1 standards but not encouraged, and can produce larger symbols.
 
-Where an application nevertheless requires GS separators, the message can be encoded manually with a general (non-GS1) encoder, without the benefit of BWIPP's validation of the AI data:
+Where an application nevertheless mandates GS separators in GS1 DataMatrix, the [GS1 DataMatrix](GS1-DataMatrix) and [GS1 DataMatrix Rectangular](GS1-DataMatrix-Rectangular) encoders accept the **gssep** option, which retains BWIPP's validation of the AI data:
+
+```
+Data:    (01)09521234543213(17)100101(10)123ABC(21)1234567890
+Options: gssep
+Encoder: gs1datamatrix
+```
+
+For other symbologies, the message can be encoded manually with a general (non-GS1) encoder, without the benefit of BWIPP's validation of the AI data:
 
 ```
 Data:    ^FNC1095212345432131710010110123ABC^GS211234567890

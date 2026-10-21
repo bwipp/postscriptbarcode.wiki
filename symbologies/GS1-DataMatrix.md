@@ -26,6 +26,7 @@ Standards: ISO/IEC 16022, ANSI/AIM BC11 - ISS Data Matrix, GS1 General Specifica
 * The data field input is provided in [GS1 Application Identifier standard format](GS1-Application-Identifier-Standard-Format).
 * Note that it is not necessary to specify _FNC1_ characters since the encoder will insert these automatically where necessary.
 * _Deprecated._ The **dontlint** option disables GS1 Application Identifier syntax validation allowing images to be generated for input that does not comply with GS1 standards.
+* The **gssep** option separates the AIs with _GS_ (ASCII 29) characters in place of _FNC1_. The GS1 standards tolerate this but do not encourage it. It is intended only for applications that mandate it, since a reader that conforms to the standards transmits either separator as _GS_. See [Use of Group Separator character as an AI separator](GS1-Application-Identifier-Standard-Format#use-of-group-separator-character-gs-ascii-29-as-an-ai-separator).
 * The **format** option is used to specify the shape of the symbol, either `square` (default) or `rectangle`.
 * The **columns** and **rows** options are used to specify the size of the symbol.
 * The **version** option can also be used to specify the symbol size, as `version=RxC`. Valid options are:
