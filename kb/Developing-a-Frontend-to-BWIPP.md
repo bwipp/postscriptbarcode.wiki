@@ -166,6 +166,10 @@ sub hexify {
 }
 ```
 
+#### VM Allocation Mode
+
+Invoke the encoders in local VM allocation mode, which is the default. In global mode, the data and options must also be in global VM, since PostScript does not permit a string in local VM to be stored in a dictionary in global VM. If an encoder raises an error, the allocation mode is local on return, as for any PostScript error.
+
 #### Reading back the drawn dimensions
 
 A frontend that renders symbols at physical dimensions (with [**strictspec** or **loosespec**](Symbol-Dimensions)) can ask the renderer to report the dimensions that it draws the symbol at, for example to state the X-dimension that a bitmap actually achieves after [**gridfit**](Symbol-Dimensions#gridfit) has snapped modules to whole pixels.
