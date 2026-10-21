@@ -74,7 +74,9 @@ The preferred way to do this is to wrap the BWIPP invocation in a "stopped conte
   dup ( ) writestring
   dup $error /errorinfo get dup length string cvs writestring
   dup (\n) writestring
-  dup flushfile
+  flushfile
+  $error /newerror false put
+  $error /errorinfo null put
 } if
 ```
 
