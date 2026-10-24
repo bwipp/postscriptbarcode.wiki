@@ -8,7 +8,7 @@ Standards: ANSI/AIM BC6 - USS Code 49.
 
 #### Data and Options
 
-* The input can consist of any ASCII data.
+* The input can consist of any ASCII data. The interpretation of data by readers is in accordance with ISO/IEC 646 IRV (US-ASCII).
 * When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent ASCII value, useful for specifying unprintable characters.
 * When the **parsefnc** option is specified, non-data function characters can be specified by escape sequences:
   * `^FNC1`: FNC1

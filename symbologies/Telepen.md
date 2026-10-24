@@ -16,7 +16,7 @@ Standards: USS Telepen.
 
 #### Data and Options
 
-* The data can contain any standard ASCII data, values 0-127.
+* The data can contain any standard ASCII data, values 0-127. The interpretation of data by readers is in accordance with ISO/IEC 646 IRV (US-ASCII).
 * When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent ASCII value, useful for specifying unprintable characters.
 * The **aimstartstop** option uses the start and stop characters of the AIM Uniform Symbology Specification, which tell a reader whether the symbol contains compressed numeric data. With it, `^016` (DLE) in the data, using the *parse* option, switches the rest of the data to compressed numeric digit pairs. It cannot be the first character.
 * The mandatory check digit is automatically included.

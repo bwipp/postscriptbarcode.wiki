@@ -1,6 +1,6 @@
 ### QR Code
 
-The **QR Code** symbology is a 2D matrix-style barcode symbology that can encode full 256 character extended-ASCII.
+The **QR Code** symbology is a 2D matrix-style barcode symbology that can encode any byte values.
 
 Also known as: Quick Response Code.
 
@@ -28,8 +28,8 @@ Standards: ISO/IEC 18004, JIS X 0510, ITS - QR Code, AIM ISS - QR Code.
 
 #### Data and Options
 
-* The data field can contain any extended ASCII data. The default interpretation of data by readers is in accordance with ISO/IEC 8859-1. When supported by the receiver characters from other code pages can be encoded using Extended Channel Interpretation (ECI).
-* When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent ASCII value, useful for specifying unprintable characters.
+* The data field can contain any byte values. The default interpretation of data by readers is in accordance with ISO/IEC 8859-1. When supported by the receiver characters from other code pages can be encoded using Extended Channel Interpretation (ECI).
+* When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent byte value, useful for specifying unprintable characters.
 * When the **parsefnc** option is specified, non-data function characters can be specified by escape sequences:
   * `^FNC1`: FNC1. _Recommendation: Consider [GS1 QR Code](GS1-QR-Code) for encoding GS1 AI syntax data._
   * `^ECI000000` to `^ECI999999`: ECI indicators

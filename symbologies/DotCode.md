@@ -1,6 +1,6 @@
 ### DotCode
 
-The **DotCode** symbology is a 2D matrix-style barcode that can encode full 256 character extended-ASCII.
+The **DotCode** symbology is a 2D matrix-style barcode that can encode any byte values.
 
 Also known as: Ribbon Code.
 
@@ -17,8 +17,8 @@ Standards: AIM - ISS DotCode.
 
 #### Data and Options
 
-* The data field can contain any extended ASCII data. The default interpretation of data by readers is in accordance with ISO/IEC 8859-1. When supported by the receiver, characters from other code pages can be encoded using Extended Channel Interpretation (ECI).
-* When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent ASCII value. This is useful for specifying unprintable characters.
+* The data field can contain any byte values. The default interpretation of data by readers is in accordance with ISO/IEC 8859-1. When supported by the receiver, characters from other code pages can be encoded using Extended Channel Interpretation (ECI).
+* When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent byte value. This is useful for specifying unprintable characters.
 * When the **parsefnc** option is specified, non-data function characters can be specified by escape sequences:
   * `^FNC1`: FNC1. _Recommendation: Consider [GS1 DotCode](GS1-DotCode) for encoding GS1 AI syntax data._
   * `^FNC3`: FNC3

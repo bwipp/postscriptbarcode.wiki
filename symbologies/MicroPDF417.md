@@ -1,6 +1,6 @@
 ### MicroPDF417
 
-The **MicroPDF417** barcode symbology is 2D stacked-linear barcode based on [PDF417](PDF417) that can encode full 256 character extended-ASCII.
+The **MicroPDF417** barcode symbology is 2D stacked-linear barcode based on [PDF417](PDF417) that can encode any byte values.
 
 Variants:
 
@@ -11,8 +11,8 @@ Standards: ISO/IEC 24728, AIM ISS - MicroPDF417.
 
 #### Data and Options
 
-* The data field can contain any extended ASCII data. The default interpretation of data by readers is in accordance with ISO/IEC 8859-1. When supported by the receiver characters from other code pages can be encoded using Extended Channel Interpretation (ECI).
-* When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent ASCII value, useful for specifying unprintable characters.
+* The data field can contain any byte values. The default interpretation of data by readers is in accordance with ISO/IEC 8859-1. When supported by the receiver characters from other code pages can be encoded using Extended Channel Interpretation (ECI).
+* When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent byte value, useful for specifying unprintable characters.
 * When the **parsefnc** option is specified, non-data function characters can be specified by escape sequences:
   * `^ECI000000` to `^ECI811799`: ECI indicators
   * `^FNC@`: FNC1 in second position, written before an AIM application indicator of one letter or two digits at the start of the data, e.g. `^FNC@T...` or `^FNC@99...`. See [FNC1 in second position](Input-Processing#fnc1-in-second-position). The symbol is encoded in Code 128 emulation, which readers report as `]C2` or `]L4`. It is not available with **readerinit**, and only in the first symbol of a Structured Append sequence.

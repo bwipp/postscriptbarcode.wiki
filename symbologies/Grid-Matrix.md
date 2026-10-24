@@ -1,14 +1,14 @@
 ### Grid Matrix
 
-The **Grid Matrix** symbology is a 2D matrix-style barcode symbology that can encode full 256 character extended-ASCII, with a compact encodation of Chinese characters.
+The **Grid Matrix** symbology is a 2D matrix-style barcode symbology that can encode any byte values, with a compact encodation of Chinese characters.
 
 Standards: AIM ISS - Grid Matrix (AIMD014), GB/T 27766.
 
 #### Data and Options
 
-* The data field can contain any extended ASCII data. The default interpretation of data by readers is in accordance with GB 2312, in its EUC-CN form that includes ASCII. When supported by the receiver characters from other code pages can be encoded using Extended Channel Interpretation (ECI), for example `^ECI000003` for ISO/IEC 8859-1.
+* The data field can contain any byte values. The default interpretation of data by readers is in accordance with GB 2312, in its EUC-CN form that includes ASCII. When supported by the receiver characters from other code pages can be encoded using Extended Channel Interpretation (ECI), for example `^ECI000003` for ISO/IEC 8859-1.
 * Data containing the two-byte EUC-CN form of GB 2312 characters is encoded compactly.
-* When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent ASCII value, useful for specifying unprintable characters.
+* When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent byte value, useful for specifying unprintable characters.
 * When the **parsefnc** option is specified, non-data function characters can be specified by escape sequences:
   * `^FNC1`: FNC1
   * `^ECI000000` to `^ECI811799`: ECI indicators

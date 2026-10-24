@@ -10,8 +10,8 @@ Standards: AIM ITS/99-004 - ISS 93i.
 
 #### Data and Options
 
-* The data field can contain any extended ASCII data. The default interpretation of data by readers is in accordance with ISO/IEC 8859-1. When supported by the receiver, characters from other code pages can be encoded using Extended Channel Interpretation (ECI).
-* When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent ASCII value, useful for specifying unprintable characters, e.g. `^233` for _é_.
+* The data field can contain any byte values. The default interpretation of data by readers is in accordance with ISO/IEC 8859-1. When supported by the receiver, characters from other code pages can be encoded using Extended Channel Interpretation (ECI).
+* When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent byte value, useful for specifying unprintable characters, e.g. `^233` for _é_.
 * The encoder chooses a shortest encodation using the base Code 93 characters, shifts, group shifts, Numeric Mode and Byte Mode.
 * Data that Code 93 can encode is encoded as a [Code 93](Code-93) symbol, with the Code 93 start and stop characters and check characters, unless 93i compaction gives a shorter symbol. Otherwise the symbol has the 93i stop character and check characters calculated modulo 53.
 * The data never begins with a space, which would ask the reader to append the following symbol; a leading space is encoded in Byte Mode, and data consisting of a single space requires **errorcorrection**.

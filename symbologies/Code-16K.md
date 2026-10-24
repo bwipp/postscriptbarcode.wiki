@@ -1,6 +1,6 @@
 ### Code 16K
 
-The **Code 16K** barcode symbology is a 2D stacked-linear barcode that can encode full 256 character extended-ASCII with the use of the _FNC4_ shift character.
+The **Code 16K** barcode symbology is a 2D stacked-linear barcode that can encode any byte values with the use of the _FNC4_ shift character.
 
 Also known as: USS-16K.
 
@@ -8,9 +8,9 @@ Standards: ANSI/AIM BC7 - USS Code 16K, BS EN 12323.
 
 #### Data and Options
 
-* The data field can consist of any extended ASCII data. The default interpretation of data by readers is in accordance with ISO/IEC 8859-1.
-* _FNC4_ function characters will be inserted automatically to allow the encoding of extended ASCII characters.
-* When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent ASCII value, useful for specifying unprintable characters.
+* The data field can consist of any byte values. The interpretation of data by readers is in accordance with ISO/IEC 8859-1.
+* _FNC4_ function characters will be inserted automatically to allow the encoding of byte values 128 to 255.
+* When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent byte value, useful for specifying unprintable characters.
 * When the **parsefnc** option is specified, non-data function characters can be specified by escape sequences:
   * `^FNC1`: FNC1
   * `^FNC2`: FNC2

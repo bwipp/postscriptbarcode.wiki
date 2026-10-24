@@ -11,8 +11,8 @@ Standards: ITS PosiCode.
 #### Data and Options
 
 * The data field can hold the following:
-  * For _standard_ symbols: Any extended ASCII data. The default interpretation of data by readers is in accordance with ISO/IEC 8859-1.
-    * _FNC4_ function characters will be inserted automatically to allow the encoding of extended ASCII characters.
+  * For _standard_ symbols: Any byte values. The interpretation of data by readers is in accordance with ISO/IEC 8859-1.
+    * _FNC4_ function characters will be inserted automatically to allow the encoding of byte values 128 to 255.
   * For _limited_ symbols: letters `A-Z`, digits `0-9`, symbols `-` and `.`
 * The **version** option is used to specify the variant of the symbol, either:
   * `version=a` (default)
@@ -21,7 +21,7 @@ Standards: ITS PosiCode.
   * `version=limitedb`
 * The **rows** option stacks the symbol in 2 to 5 rows (_Stacked PosiCode_), each row being a complete symbol whose check character identifies the row. The rows are of equal length, the last taking any remainder.
 * For stacked symbols, the **rowheight** option sets the height of the rows, and the **sepheight** option the space between them, in units of the grid spacing. By default the rows are approximately 15% of their length in height and are separated by twice the grid spacing.
-* When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent ASCII value, useful for specifying unprintable characters, e.g. `^029` for _GS_, etc.
+* When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent byte value, useful for specifying unprintable characters, e.g. `^029` for _GS_, etc.
 * When the **parsefnc** option is specified, non-data function characters can be specified by escape sequences:
   * `^FNC1`: FNC1
   * `^FNC2`: FNC2

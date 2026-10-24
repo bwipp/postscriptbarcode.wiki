@@ -14,7 +14,7 @@ Standards: ANSI/AIM BC5 - USS Code 93 (full ASCII).
 
 #### Data and Options
 
-* The data field can consist of any ASCII data.
+* The data field can consist of any ASCII data. The interpretation of data by readers is in accordance with ISO/IEC 646 IRV (US-ASCII).
 * When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent ASCII value, useful for specifying unprintable characters, e.g. `^029` for _GS_, etc.
 * The **includecheck** option calculates the two check digits.
 * The **validatecheck** option is not available, since the check characters need not be ASCII characters.

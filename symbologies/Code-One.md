@@ -1,6 +1,6 @@
 ### Code One
 
-**Code One** was the earliest public domain 2D matrix-style barcode. It can encode full 256 character extended-ASCII.
+**Code One** was the earliest public domain 2D matrix-style barcode. It can encode any byte values.
 
 Also known as: Code 1, Code 1S.
 
@@ -8,9 +8,9 @@ Standards: AIM USS - Code One.
 
 #### Data and Options
 
-* The data field can consist of any extended ASCII data for _standard_ and _T-type_ symbols. The default interpretation of data by readers is in accordance with ISO/IEC 8859-1. When supported by the receiver, characters from other code pages can be encoded using Extended Channel Interpretation (ECI).
+* The data field can consist of any byte values for _standard_ and _T-type_ symbols. The default interpretation of data by readers is in accordance with ISO/IEC 8859-1. When supported by the receiver, characters from other code pages can be encoded using Extended Channel Interpretation (ECI).
 * Note: _S-type_ symbols are special in that they represent a numeric value so may only contain digits.
-* When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent ASCII value, useful for specifying unprintable characters, e.g. `^029` for _GS_, etc.
+* When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent byte value, useful for specifying unprintable characters, e.g. `^029` for _GS_, etc.
 * When the **parsefnc** option is specified, non-data function characters can be specified by escape sequences:
   * `^FNC1`: FNC1
   * `^FNC3`: FNC3
