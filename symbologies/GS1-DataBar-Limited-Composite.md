@@ -16,6 +16,7 @@ Standards: ISO/IEC 24724, ITS Reduced Space Symbology (RSS), AIM ISS - Reduced S
 * The data field consists of a primary and secondary component separated by a pipe `|` character.
   * The data for the primary component (preceding the pipe) is entered in a format identical to [GS1 DataBar Limited](GS1-DataBar-Limited).
   * The data for the 2D component (following the pipe) is entered in [GS1 Application Identifier standard format](GS1-Application-Identifier-Standard-Format).
+* The interpretation of data by readers is in accordance with ISO/IEC 646 IRV (US-ASCII), as the GS1 General Specifications restrict element strings to a subset of it.
 * Note that it is not necessary to specify _FNC1_ characters since the encoder will insert these automatically where necessary.
 * _Deprecated._ The **dontlint** option disables GS1 Application Identifier syntax validation allowing images to be generated for input that does not comply with GS1 standards.
 * For maximum efficiency, if the data for the 2D component contains a number of application identifiers matching any of the specifications below then they should be provided in this given order:

@@ -17,6 +17,7 @@ Standards: ISO/IEC 16022, ANSI/AIM BC11 - ISS Data Matrix, ANSI/HIBC Provider Ap
 #### Data and Options
 
 * The data field input is provided as [HIBC LIC or PAS data](HIBC-Data-Structures), without the leading _+_, and contains only digits, capital letters, space and `-.$/+%`.
+* The interpretation of data by readers is in accordance with ISO/IEC 646 IRV (US-ASCII), whose characters the HIBC standards use.
 * The HIBC _+_ character is prefixed automatically.
 * The mandatory HIBC check character is automatically appended to the input, unless **validatecheck** is given.
 * The **validatecheck** option takes the last character of the data to be the check character and refuses the data if it is wrong.

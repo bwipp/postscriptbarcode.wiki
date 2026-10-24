@@ -29,6 +29,7 @@ Standards: ISO/IEC 16388, ANSI/AIM BC1 - USS Code 39, BS EN 800, MIL-STD-1189.
   * Numbers 0-9
   * Capital letters A-Z
   * Symbols `-.$/+%` and _space_
+* The interpretation of data by readers is in accordance with ISO/IEC 646 IRV (US-ASCII).
 * The **includecheck** option calculates the check digit.
 * The **validatecheck** option takes the last character of the data to be the check character and refuses the data if it is wrong.
 * The **includecheckintext** option makes the calculated check digit appear in the human readable text.

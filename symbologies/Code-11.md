@@ -10,7 +10,7 @@ Uses:
 
 #### Data and Options
 
-* The data consists of digits and the dash character _-_.
+* The data consists of digits and the dash character _-_. The interpretation of data by readers is in accordance with ISO/IEC 646 IRV (US-ASCII).
 * The **includecheck** option calculates the check digits.
 * The **numcheckdigits** option sets the number of check digits: `numcheckdigits=2` (default) for the two check digits that Code 11 is designed to use, or `numcheckdigits=1` for a single check digit, which some readers accept for data of up to 10 characters.
 * The **validatecheck** option takes the last **numcheckdigits** characters of the data to be the check digits and refuses the data if they are wrong.

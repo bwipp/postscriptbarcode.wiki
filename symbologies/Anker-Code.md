@@ -9,6 +9,7 @@ Standards: AIM HD/13-007 Historical Document - Anker, Plessey and MSI.
 * The data can contain up to 28 of the following:
   * Digits `0-9`
   * Capital letters `A-F`
+* The interpretation of data by readers is in accordance with ISO/IEC 646 IRV (US-ASCII).
 * Two mandatory check characters are automatically included. They are the complement of the CRC check characters of Plessey.
 * The symbol has the start pattern of Plessey and ends with a wide termination bar and the reverse code, which allows reading in either direction.
 * The **validatecheck** option takes the last two characters of the data to be the check characters and refuses the data if they are wrong.

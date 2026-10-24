@@ -12,6 +12,7 @@ Standards: UPU S10 - Identification of postal items - 13-character identifier.
 #### Data and Options
 
 * The data field is the S10 identifier: a two-letter service indicator, an eight-digit serial number, a check digit and the two-letter ISO country code of the issuing postal operator, without spaces.
+* The interpretation of data by readers is in accordance with ISO/IEC 646 IRV (US-ASCII).
 * If the check digit is omitted then the encoder will calculate and add it. If it is given then it is verified.
 * Service indicators beginning with J, K, S, T or W are reserved and are refused.
 * The human readable text is spaced in groups for readability.

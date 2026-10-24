@@ -18,6 +18,7 @@ Standards: ANSI/AIM BC3 - USS Codabar, BS EN 798.
 * The data field can otherwise hold any of the following
   * Digits 0-9
   * Symbols `-$:/.+`
+* The interpretation of data by readers is in accordance with ISO/IEC 646 IRV (US-ASCII).
 * The **altstartstop** option specifies that the alternative set of delimiter characters is in use.
 * The **includecheck** option calculates the check character.
 * The **validatecheck** option takes the last character before the stop delimiter to be the check character and refuses the data if it is wrong.

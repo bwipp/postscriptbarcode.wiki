@@ -8,7 +8,7 @@ Standards: AIM HD/13-005 Historical Document - Codablock A (ICS Codablock A symb
 
 #### Data and Options
 
-* The data field can contain upper case letters, digits and the characters `-`, `.`, space, `$`, `/`, `+` and `%`, up to 1340 characters.
+* The data field can contain upper case letters, digits and the characters `-`, `.`, space, `$`, `/`, `+` and `%`, up to 1340 characters. The interpretation of data by readers is in accordance with ISO/IEC 646 IRV (US-ASCII).
 * Each row begins and ends with a row indicator, the first row's giving the number of rows and the others the position of the row. A symbol of a single row has only the indicator at its start. Two check characters calculated over all of the data end the last row, preceded by filler spaces when the data does not fill it.
 * The **columns** option specifies the number of data characters in each row, from 1 to 61. The default is 8.
 * The **rows** option specifies the number of rows in the symbol, from 1 to 22.

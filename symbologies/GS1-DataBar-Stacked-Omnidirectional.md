@@ -20,6 +20,7 @@ Standards: ISO/IEC 24724, ITS Reduced Space Symbology (RSS), AIM ISS - Reduced S
 #### Data and Options
 
 * The data field input must be a solitary _AI (01)_ with thirteen or fourteen digits of a GTIN, i.e. `(01)...`.
+* The interpretation of data by readers is in accordance with ISO/IEC 646 IRV (US-ASCII), as the GS1 General Specifications restrict element strings to a subset of it.
 * If thirteen digits of _AI (01)_ data are supplied then the check digit is calculated automatically, otherwise the provided check digit will be verified.
 * The **barxmult** option specifies the height of each row in modules, at least _33_. The default is _33_.
 * _Deprecated: For internal use._ The **linkage** option signifies the presence of a GS1 composite 2D component.

@@ -15,6 +15,7 @@ Standards: Geopost Barcode & Label Layout Specification (GeoLabel); DPD Parcel L
   * The tracking number, a four-digit range code and a ten-digit parcel number, the first two characters of which may be letters.
   * The three-digit service code.
   * The three-digit destination country or network code.
+* The interpretation of data by readers is in accordance with ISO/IEC 646 IRV (US-ASCII).
 * The postal code and the first two characters of the tracking number may be upper case letters or digits. The remaining characters are digits.
 * The human readable text is the data in groups, followed by its ISO/IEC 7064 MOD 37,36 check character, which is not encoded in the barcode.
 * The **relabel** option creates the barcode of a relabel, which has no identification tag and half the height.

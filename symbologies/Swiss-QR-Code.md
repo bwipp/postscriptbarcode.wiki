@@ -11,6 +11,7 @@ Standards: Swiss Implementation Guidelines QR-bill, ISO/IEC 18004, ITS - QR Code
 #### Data and Options
 
 * The data field input is provided in the format described in the Swiss Implementation Guidelines QR-bill document.
+* The Swiss Implementation Guidelines require the data to be encoded in UTF-8, restricted to the Latin characters that they list, although the symbol carries no ECI and the default interpretation of QR Code is ISO/IEC 8859-1.
 * When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent ASCII value, useful for specifying unprintable characters.
 * The **version** option is used to specify the size of the symbol. This is not typically specified.
 * If the **version** is unspecified the encoder will default to creating a symbol that is the minimum size to represent the given data at error correction level M, which the Swiss Implementation Guidelines require.

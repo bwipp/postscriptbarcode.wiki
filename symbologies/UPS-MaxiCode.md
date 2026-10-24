@@ -25,6 +25,7 @@ Standards: ISO/IEC 16023 MaxiCode; UPS Guide to Bar Coding, which is available t
   * The ship to address, of up to 35 characters, which may be empty.
   * The ship to city, of up to 20 characters.
   * The ship to state, two upper case letters.
+* The interpretation of data by readers is in accordance with ISO/IEC 646 IRV (US-ASCII).
 * The symbol is in mode 2 for a postal code of five or nine digits, otherwise in mode 3.
 * When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent ASCII value, useful for specifying GS as `^029`, RS as `^030` and EOT as `^004`.
 

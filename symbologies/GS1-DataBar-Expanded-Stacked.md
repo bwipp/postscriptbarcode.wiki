@@ -21,6 +21,7 @@ Standards: ISO/IEC 24724, ITS Reduced Space Symbology (RSS), AIM ISS - Reduced S
 #### Data and Options
 
 * The data field input is provided in [GS1 Application Identifier standard format](GS1-Application-Identifier-Standard-Format).
+* The interpretation of data by readers is in accordance with ISO/IEC 646 IRV (US-ASCII), as the GS1 General Specifications restrict element strings to a subset of it.
 * Note that it is not necessary to specify _FNC1_ characters since the encoder will insert these automatically where necessary.
 * _Deprecated._ The **dontlint** option disables GS1 Application Identifier syntax validation allowing images to be generated for input that does not comply with GS1 standards.
 * If the data contains a number of application identifiers matching any of the specifications below then they should be provided in this given order for maximum encoding efficiency:

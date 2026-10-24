@@ -11,6 +11,7 @@ Standards: IFA PPN-Code Specification for Retail Packaging; ISO/IEC 15434; ISO/I
 #### Data and Options
 
 * The data field contains the data elements, each a Data Identifier followed by its data, separated by GS characters. The envelope is added by the encoder.
+* The interpretation of data by readers is in accordance with ISO/IEC 646 IRV (US-ASCII).
 * The elements are in any order, and those of the specification are validated:
   * `9N` - The Pharmacy Product Number, which is required: a PRA Code, the product number and two check digits. For PRA Code `11` the product number is a German PZN, whose check digit is also verified.
   * `S` - The serial number, up to 20 characters of the GS1 character set 82.

@@ -19,6 +19,7 @@ Standards: ISO/IEC 15417, ANSI/AIM BC4-1999 ISS, BS EN 799, GS1 General Specific
 #### Data and Options
 
 * The data field input must be a solitary _AI (01)_ with thirteen or fourteen digits of a GTIN, i.e. `(01)...`.
+* The interpretation of data by readers is in accordance with ISO/IEC 646 IRV (US-ASCII), as the GS1 General Specifications restrict element strings to a subset of it.
 * Arbitrary spacing may be placed between the digits to format the human readable text without interfering with the encoded data.
 * If thirteen digits of primary data are supplied then the check digit is calculated automatically. Otherwise the provided check digit will be verified.
 * With **strictspec**, the **ast** option takes the [GS1-128](GS1-128) application standards, such as `ast=gs1.sst2` for trade items scanned in general distribution.

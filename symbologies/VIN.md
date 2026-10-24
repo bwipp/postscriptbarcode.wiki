@@ -10,7 +10,7 @@ Standards: ISO 3779 Road vehicles - Vehicle identification number (VIN) - Conten
 
 #### Data and Options
 
-* The data field is the 17-character VIN, of digits and upper case letters other than I, O and Q.
+* The data field is the 17-character VIN, of digits and upper case letters other than I, O and Q. The interpretation of data by readers is in accordance with ISO/IEC 646 IRV (US-ASCII).
 * The check digit in the ninth position is required of every vehicle for the US market, and is verified when the World Manufacturer Identifier begins with a digit from 1 to 5, for North America. Elsewhere the ninth position may be any VIN character.
 * The options of [Code 39](Code-39) are available, such as **hidestars** to omit the asterisks from the human readable text, except for those of the symbol check character.
 

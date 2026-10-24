@@ -22,6 +22,7 @@ Standards: EPC069-12 Quick Response Code - Guidelines to Enable the Data Capture
   * Optionally the purpose: a code of up to 4 characters.
   * Optionally either a structured creditor reference of up to 35 characters, such as an ISO 11649 `RF` reference, or remittance text of up to 140 characters, but not both.
   * Optionally information for the payer, up to 70 characters.
+* The interpretation of data by readers is given by the Character set element, from UTF-8 and parts of ISO/IEC 8859, since the symbol carries no ECI.
 * The encoder validates the elements, including the check digits of the IBAN and of an `RF` creditor reference. The whole payload must not exceed 331 bytes.
 * When the **parse** option is specified, any instances of `^NNN` in the data field are replaced with their equivalent ASCII value, useful for specifying the line feeds as `^010` and other characters.
 * The symbol is created at error correction level M, which the EPC guidelines require.
