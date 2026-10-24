@@ -60,7 +60,6 @@
 * [Rectangular Micro QR Code](Rectangular-Micro-QR-Code)
 * [Swiss QR Code](Swiss-QR-Code)
 * [EPC QR Code](EPC-QR-Code)
-* [EMV QR Code](EMV-QR-Code)
 
 **One-dimensional Symbols**
 
