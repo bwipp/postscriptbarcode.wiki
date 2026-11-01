@@ -4,6 +4,10 @@
 
 Also known as: USD-7, USS-93.
 
+Uses:
+
+* Supplementary delivery information on Canada Post items.
+
 Variants:
 
 * [Code 93 Extended](Code-93-Extended) is a variant of Code 93 that can be used to encode full 128 character ASCII with the use of special shift character combinations.
