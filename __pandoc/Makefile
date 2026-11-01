@@ -173,7 +173,8 @@ define SYMBOLOGY_FILES
 endef
 
 define GS1AI_FILES
-  symbologies/GS1-Application-Identifier-Standard-Format.md
+  symbologies/GS1-Application-Identifier-Standard-Format.md \
+  symbologies/GS1-Digital-Link-URIs.md
 endef
 
 define HIBC_FILES

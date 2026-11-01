@@ -11,7 +11,7 @@ Uses:
 
 Variants:
 
-* [GS1 Digital Link QR Code](GS1-Digital-Link-QR-Code) encodes GS1 data as a Digital Link URI.
+* [GS1 Digital Link QR Code](GS1-Digital-Link-QR-Code) encodes GS1 data as a [Digital Link URI](GS1-Digital-Link-URIs).
 
 Data syntax: [GS1 Application Identifiers](GS1-Application-Identifier-Standard-Format).
 
