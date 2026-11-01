@@ -66,4 +66,5 @@ The structure of the URI is always checked. Input is refused if:
 Unless the **dontlint** option is given, the following are also checked:
 
 * Each Application Identifier in the query string must be a valid GS1 Digital Link data attribute.
-* Each value must meet the rules described under [GS1 Application Identifier Linting](GS1-Application-Identifier-Standard-Format#gs1-application-identifier-linting), such as a correct check digit or a valid date.
+* Each value must meet the structural rules for its Application Identifier, as given in the [GS1 Barcode Syntax Dictionary](https://github.com/gs1/gs1-syntax-dictionary), such as a correct check digit or a valid date. The Application Identifier definitions are provided in the [GS1 General Specifications](https://ref.gs1.org/standards/genspecs/).
+* Application Identifiers that are mutually exclusive are refused, such as (01) and (37).
